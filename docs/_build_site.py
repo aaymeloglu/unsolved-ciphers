@@ -52,6 +52,12 @@ EXTRA_STYLE = """
 table.ciphers { width:100%; min-width:0; border-collapse:collapse; font-size:14.5px; }
 table.ciphers th { text-align:left; font-family:var(--sans); font-weight:600; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); padding:8px 12px; border-bottom:1px solid var(--rule); }
 table.ciphers td { vertical-align:top; padding:14px 12px; border-bottom:1px solid var(--rule); }
+table.ciphers th button.sort { all:unset; cursor:pointer; color:inherit; font:inherit; letter-spacing:inherit; text-transform:inherit; white-space:nowrap; }
+table.ciphers th button.sort:focus-visible { outline:2px solid var(--link); outline-offset:3px; border-radius:2px; }
+table.ciphers th button.sort::after { content:"↕"; margin-left:5px; opacity:.45; }
+table.ciphers th[aria-sort="ascending"] button.sort::after { content:"↑"; opacity:1; }
+table.ciphers th[aria-sort="descending"] button.sort::after { content:"↓"; opacity:1; }
+table.ciphers th[aria-sort] { color:var(--ink); }
 table.ciphers tr { border-left:4px solid transparent; }
 table.ciphers tr.solved { border-left-color:var(--ok-ink); }
 table.ciphers tr.substantial { border-left-color:var(--sub-ink); }
@@ -74,8 +80,12 @@ table.ciphers td.links { width:16%; font-size:14px; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; } }
 :root[data-theme="dark"] { --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; }
 @media screen and (max-width: 900px) {
-  table.ciphers thead { display:none; }
   table.ciphers, table.ciphers tbody, table.ciphers tr, table.ciphers td { display:block; width:auto; }
+  table.ciphers thead { display:block; }
+  table.ciphers thead tr { display:flex; gap:20px; align-items:baseline; padding:0 0 8px; border-left:0; border-bottom:1px solid var(--rule); }
+  table.ciphers thead tr::before { content:"Sort by"; font-family:var(--sans); font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+  table.ciphers thead th { display:none; padding:0; border:0; }
+  table.ciphers thead th.sortable { display:block; }
   table.ciphers tr { padding:14px 0 14px 14px; border-bottom:1px solid var(--rule); }
   table.ciphers td { border:0; padding:4px 0; }
   table.ciphers td.name, table.ciphers td.st, table.ciphers td.links { width:auto; }
@@ -320,7 +330,7 @@ def index():
 <section class="ledger">
   <p class="legend"><span class="pill solved">Deciphered</span> 3 <span class="pill substantial">Substantially deciphered</span> 6 <span class="pill partial">Partial</span> 3 <span class="pill open">Open</span> 2</p>
   <table class="ciphers">
-    <thead><tr><th>Year</th><th>Cipher</th><th>Status</th><th>What it says</th><th>Read</th></tr></thead>
+    <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
       <tr class="solved">
         <td class="yr">1432</td>
@@ -423,6 +433,37 @@ def index():
     </tbody>
   </table>
 </section>
+<script>
+(function () {{
+  // Status sorts by how far a cipher is read; year breaks ties, and status breaks ties when sorting by year.
+  var RANK = {{ solved: 0, substantial: 1, partial: 2, open: 3 }};
+  var table = document.querySelector("table.ciphers");
+  var body = table.tBodies[0];
+  var rows = Array.prototype.slice.call(body.rows);
+  function year(r) {{ return parseInt(r.querySelector("td.yr").textContent, 10) || 0; }}
+  function rank(r) {{ return r.className in RANK ? RANK[r.className] : 9; }}
+  var KEYS = {{ year: [year, rank], status: [rank, year] }};
+  var current = {{ key: "status", dir: 1 }};
+  function sort(key, dir) {{
+    var fns = KEYS[key];
+    rows.sort(function (a, b) {{
+      return dir * (fns[0](a) - fns[0](b)) || fns[1](a) - fns[1](b);
+    }}).forEach(function (r) {{ body.appendChild(r); }});
+    Array.prototype.forEach.call(table.querySelectorAll("th.sortable"), function (th) {{
+      var mine = th.querySelector("button").dataset.key === key;
+      if (mine) th.setAttribute("aria-sort", dir > 0 ? "ascending" : "descending");
+      else th.removeAttribute("aria-sort");
+    }});
+    current = {{ key: key, dir: dir }};
+  }}
+  Array.prototype.forEach.call(table.querySelectorAll("button.sort"), function (b) {{
+    b.addEventListener("click", function () {{
+      var key = b.dataset.key;
+      sort(key, current.key === key ? -current.dir : 1);
+    }});
+  }});
+}})();
+</script>
 
 <div class="more">
   <h3>Also in the repository</h3>
