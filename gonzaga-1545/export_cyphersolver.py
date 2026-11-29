@@ -27,15 +27,20 @@ META = {"A": ("0078_0079", "cc. 78r-79r, Ercole Gonzaga to Ferrante Gonzaga, Man
 # README marks that Cyphersolver writes differently: a doubtful or unread stretch inside a word, with its size in words.
 FIX = [("pensau[28]a", "[?pensaua]"), ("Mirand…la", "[?Mirandola]"), ("manda… fra", "[... 3] fra"), ("disfa…rla", "[?disfarla]"),
        ("particol…ar", "[?particolar]"), ("uo… operar…", "[?uole] [?operar]"), ("illustrissi… a", "[?illustrissime] a"),
-       ("bisogno di …,", "bisogno di [... 3],")]
+       ("esser bisogno* di …,", "esser bisogno* di [... 3],")]
 
 
 def lines(path):
     return [ln for ln in open(os.path.join(HERE, path), encoding="utf-8").read().split("\n") if ln.strip()]
 
 
+FIX_USED = set()
+
+
 def conv(x):
     for a, b in FIX:
+        if a in x:
+            FIX_USED.add(a)
         x = x.replace(a, b)
     x = re.sub(r"\[([^\]\[?]+)\?\]", r"[?\1]", x)
     return x.replace("…", "[...]")
@@ -58,11 +63,13 @@ def main(out):
         it = [f"# Reading of {title} (Andrew Aymeloglu, 25 Nov 2026; recounted 29 Nov 2026)", "",
               f"Built from `transcription_{f}.txt` and `decryption_{f}.txt` in this folder. Line labels are those of WAINUT's files in the parent folder (A 78r, B 78v, C 79r, D 174r, E 174v, F 175r, G 175v).", "",
               "Marks: an unmarked word is what the key gives for the signs, in their spelling; word division, capitals and punctuation are editorial. A letter in brackets inside a word (`co[n]`, `[g]enti`) is supplied: the transcription has another sign there, and the word is counted as a hole. `word*` is probable: it holds a sign the editor (an AI agent) changed from the frozen shape reading (`frozen/`) to a look-alike or otherwise, or a code valued from the Vatican register; it is counted outside the sure words (as in `../dudout/`), and `departures.tsv` lists every such edit. `[?word]` is a word proposed where a sign is doubtful or a code is read from context. `[...]` is one unread word and `[... 3]` three. `[63]` is a code with no value. A name or title without brackets is a code read from `key.tsv`.", ""]
-        en = [f"# Translation of {title}", "", f"Same blocks and the same holes as `reading_{f}.md`.", ""]
+        en = [f"# Translation of {title}", "", f"Same blocks and the same holes as `reading_{f}.md`; probable words (`word*`) are not marked again here.", ""]
         for c in rows:
             it += [f"IT[{tag(c[0])}]: {conv(c[1])}", ""]
             en += [f"EN[{tag(c[0])}]: {conv(c[2])}", ""]
         w(f"reading_{f}.md", it[:-1])
+        if name == "B":                 # a FIX that no longer matches (a * mark moved) would lose a hole's size
+            assert FIX_USED == {a for a, _ in FIX}, {a for a, _ in FIX} - FIX_USED
         w(f"translation_{f}.md", en[:-1])
         tr = [f"# {title}. Edited transcription, 25 Nov 2026.",
               "# Signs set off by spaces. Letters are cipher letters as written; 2o 3o 4o are figure groups with a ring; L is the L sign, Lnn an L with raised figures (WAINUT writes L^nn).",

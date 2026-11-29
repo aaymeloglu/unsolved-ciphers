@@ -125,7 +125,7 @@ Claude made the frozen transcriptions and first editions. Codex collated the reg
 | `departures.tsv` | every edit of the frozen reading (558): line, sign, class, the word it falls in and how that word is counted (written by `export_cyphersolver.py`) |
 | `transcription/` | the three shape readings of each page, their notes, and the frozen hashes |
 | `decode/` | the frozen reading through the key, before editing |
-| `key.tsv`, `decode.py`, `check_edition.py`, `check_readme.py` | key, decoder, the checker for the edition, and the checker and word count for this page |
+| `key.tsv`, `decode.py`, `check_edition.py`, `check_readme.py`, `mark_probable.py` | key, decoder, the checker for the edition, the checker and word count for this page, and the script that puts the * marks on the probable words |
 | `blind/` | the blind readings and the second edit of B174r behind the checks above |
 | `c96_*`, `sib102_*`, `sib106_*` | the 1544 siblings: cipher, period decipherment, alignment |
 | `BRIEF.md`, `TRANSCRIBE.md`, `ADJUDICATE.md`, `EDIT.md` | the instructions each reader and editor worked from |
