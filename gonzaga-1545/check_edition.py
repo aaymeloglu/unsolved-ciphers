@@ -55,16 +55,38 @@ def classify(old, new):
     return "regrouped"
 
 
+def line_departures(fz, new):
+    """Yield (class, edition token indices, frozen tokens) for every departure of one edited line from its frozen
+    line, counted as main() counts them: one per sign in a same-length replacement, one per other change, one per
+    reader's doubt settled for its first reading. A dropped sign has no edition token: its neighbours are given."""
+    sm = difflib.SequenceMatcher(a=[strip_alts(t) for t in fz], b=[strip_alts(t.rstrip('!')) if len(t) > 1 else t for t in new], autojunk=False)
+    for op, i1, i2, j1, j2 in sm.get_opcodes():
+        if op == "equal":
+            for k in range(i2 - i1):          # a reader's doubt settled for its first reading
+                if fz[i1 + k].startswith("{") and not new[j1 + k].startswith("{"):
+                    yield "reader-doubt", [j1 + k], [fz[i1 + k]]
+            continue
+        if op == "replace" and (i2 - i1) == (j2 - j1):
+            for k in range(i2 - i1):
+                yield classify([fz[i1 + k]], [new[j1 + k]]), [j1 + k], [fz[i1 + k]]
+        else:
+            js = list(range(j1, j2)) or [j for j in (j1 - 1, j1) if 0 <= j < len(new)]
+            yield classify(fz[i1:i2], new[j1:j2]), js, fz[i1:i2]
+
+
+def load_page(page):
+    frozen = [ln.split() for ln in open(os.path.join(HERE, "transcription", f"{page}.C.txt")) if ln.strip()]
+    cipher = [ln.strip() for ln in open(os.path.join(HERE, "edition", f"{page}.cipher.txt"), encoding="utf-8") if ln.strip()]
+    ital = [ln.strip() for ln in open(os.path.join(HERE, "edition", f"{page}.it.txt"), encoding="utf-8") if ln.strip()]
+    return frozen, cipher, ital
+
+
 def main(pages):
     key = decode.load_key()
     ok = True
     total = {}
     for page in pages:
-        cpath = os.path.join(HERE, "edition", f"{page}.cipher.txt")
-        ipath = os.path.join(HERE, "edition", f"{page}.it.txt")
-        frozen = [ln.split() for ln in open(os.path.join(HERE, "transcription", f"{page}.C.txt")) if ln.strip()]
-        cipher = [ln.strip() for ln in open(cpath, encoding="utf-8") if ln.strip()]
-        ital = [ln.strip() for ln in open(ipath, encoding="utf-8") if ln.strip()]
+        frozen, cipher, ital = load_page(page)
         if not (len(frozen) == len(cipher) == len(ital)):
             print(f"{page}: line counts differ: frozen {len(frozen)}, cipher {len(cipher)}, italian {len(ital)}")
             ok = False
@@ -78,20 +100,8 @@ def main(pages):
                 print(f"{page} L{n:02d} MISMATCH\n   cipher decodes: {want}\n   italian text:   {got}")
             new = c.split()
             signs += len(new)
-            sm = difflib.SequenceMatcher(a=[strip_alts(t) for t in fz], b=[strip_alts(t.rstrip('!')) if len(t) > 1 else t for t in new], autojunk=False)
-            for op, i1, i2, j1, j2 in sm.get_opcodes():
-                if op == "equal":
-                    for k in range(i2 - i1):          # a reader's doubt settled for its first reading
-                        if fz[i1 + k].startswith("{") and not new[j1 + k].startswith("{"):
-                            counts["reader-doubt"] = counts.get("reader-doubt", 0) + 1
-                    continue
-                if op == "replace" and (i2 - i1) == (j2 - j1):
-                    for k in range(i2 - i1):
-                        cls = classify([fz[i1 + k]], [new[j1 + k]])
-                        counts[cls] = counts.get(cls, 0) + 1
-                else:
-                    cls = classify(fz[i1:i2], new[j1:j2])
-                    counts[cls] = counts.get(cls, 0) + 1
+            for cls, _, _ in line_departures(fz, new):
+                counts[cls] = counts.get(cls, 0) + 1
         dep = sum(counts.values())
         print(f"{page}: {len(cipher)} lines, {signs} signs, {bad} lines where text and cipher differ; "
               f"{dep} departures from the frozen transcription ({dep / max(signs, 1):.1%}): "
