@@ -1,23 +1,23 @@
 # Mantuan cipher extracts of 1524 (BAV Vat. lat. 8214)
 
-**Status: partial, 17 November 2026.** Three leaves of a volume of letters and extracts sent to Federico II Gonzaga, marquis of Mantua, in 1523-24 share one homophonic cipher. Large parts read as Italian under a key reconstructed from the text alone (all values grade S; no key sheet, gloss or contemporary decipherment is known). The best passages are nearly all strict; names, rare signs and code signs remain open.
+**Status: partial, 1 December 2026.** Three leaves of a volume of letters and extracts sent to Federico II Gonzaga, marquis of Mantua, in 1523-24 share one homophonic cipher. Large parts read as Italian under a key reconstructed from the text alone (all values grade S; no key sheet, gloss or contemporary decipherment is known). The best passages are nearly all strict; names, rare signs and code signs remain open.
 
 | Leaf | Content | Segments | strict | forced | lenient | doubt | unread |
 |---|---|---|---|---|---|---|---|
-| f. 298r | "Ex litteris Suardini": G.B. Suardino at the Imperial court, heading and 23 lines | 49 | 22 | 8 | 9 | 4 | 6 |
+| f. 298r | "Ex litteris Suardini": G.B. Suardino at the Imperial court, heading and 23 lines | 49 | 23 | 8 | 9 | 3 | 6 |
 | f. 298v | the same extract, 8 lines | 20 | 15 | 1 | 3 | 0 | 1 |
-| f. 68r, lines 1-19 | a letter almost all in cipher, first person plural | 114 | 72 | 9 | 17 | 8 | 8 |
+| f. 68r, lines 1-19 | a letter almost all in cipher, first person plural | 114 | 77 | 9 | 13 | 7 | 8 |
 | f. 68r, lines 20-23 | the same letter; reserved control lines (see Controls) | 31 | 23 | 3 | 4 | 1 | 0 |
 | f. 198r | "Ex litteris D. Cappini dat. in Robio 8 Aprilis 1524", two cipher lines | 13 | 10 | 2 | 1 | 0 | 0 |
-| **all** | | 227 | 142 | 23 | 34 | 13 | 15 |
+| **all** | | 227 | 148 | 23 | 30 | 11 | 15 |
 
-A segment is one run of cipher between clear words or gaps, as transcribed: it can be part of a word (`scr-`, `-sar`) or several words (`la investitura`). Strict counts include short function words. The read fractions are coverage, not accuracy: there is no blind calibration on this hand.
+A segment is one run of cipher between clear words or gaps, as transcribed: it can be part of a word (`scr-`, `-sar`) or several words (`la investitura`). Strict counts include short function words. The read fractions are coverage, not accuracy: there is no blind calibration of the key on this hand.
 
 Files: [reading.md](reading.md) (Italian, English and notes per leaf), [reading-words.tsv](reading-words.tsv) (units, key output, reading, tier and note per segment), [key.json](key.json), the transcriptions [transcription-298.tsv](transcription-298.tsv), [transcription-68r.tsv](transcription-68r.tsv), [transcription-198r.tsv](transcription-198r.tsv), the sign inventory [signs.md](signs.md), [images.tsv](images.tsv) (IIIF URLs and hashes; the images are not redistributed), and [audit/](audit/) (decisions log, reserved-line protocol, the Codex review, control outputs). `python3 mantua-1524/verify.py` recomputes every key output from the transcriptions and the key, enforces the tier rules and prints the counts above.
 
 ## What the letters say
 
-**f. 298r-v, Suardino at the Imperial court.** Heading: Ex litteris **Suardini** datis **Victorie?** 26 **Februarii** ("from the letter of Suardino, dated at Vitoria (?), 26 February"). Charles V's court was at Vitoria from 5 January to 6 March 1524, so the date fits; the place itself is doubt (below). The subject is Carpi, confiscated from Alberto Pio and promised to Prospero Colonna, who died at Milan in late December 1523:
+**f. 298r-v, Suardino at the Imperial court.** Heading: Ex litteris **Suardini** datis **Victorie** 26 **Februarii** ("from the letter of Suardino, dated at Vitoria, 26 February"). Charles V's court was at Vitoria from 5 January to 6 March 1524, so place and date agree. The subject is Carpi, confiscated from Alberto Pio and promised to Prospero Colonna, who died at Milan in late December 1523:
 
 > ...essendosi inteso **la morte del S. Prosper(o)** ... me fu detto **[BOX] haver donato al S. Prospero Carpi per lui et per li heredi: ma che non li dava [..] fatto la investitura** ... **volendosene prevaler** di qualche **summa di denari in questo bisogno di Italia, et recompensar poi li heredi del S. Prospe(r)o** in quel che **altra cosa**.
 
@@ -85,10 +85,11 @@ Transcribed from the BAV images ([images.tsv](images.tsv)) sign by sign with alt
 - **Matched synthetic control**: an unaided anneal on 1,200 units of homophonic Italian of this shape and 38 symbols recovered 94% of the text in one run of three and 45% in two, on an earlier unit scheme. An unaided anneal is unreliable at this length, which is why the frequent values were checked against words.
 - **Independent review**: a second model (Codex) checked 174 signs in 19 key groups on the images, reproduced every key output and the control arithmetic, and checked the historical claims ([audit/codex-review.md](audit/codex-review.md)). Its transcription corrections at 298v 04/6 and 68r 23/4, 23/5, its reading "ve parirà" and its historical corrections are applied. It could not locate the segment 68r 19/2; two loop-and-descender signs are visible there between `b b` and `9+ 8 m i x`, and the segment is kept, unread.
 
+- **Blind sign check by a person**: Brice Dudout compared ten doubtful signs with examples of the same hand on the same leaf, on the full-size BAV images. He saw shapes only, not the key or the reading; the selection and crop boxes were fixed and hashed beforehand, and he answered three hidden controls correctly ([Cyphersolver #697](https://github.com/dbourdeau/cyphersolver/issues/697)). Six places read as he matched them: the heading *Victorie* (the cluster after p# is the four-minim `m i`), *Milano* at 68r 05 (x), *dovea venire* at 68r 10 (9), *gian-netto* at 68r 13-14 (n), and *facendo* at 68r 18 (9). All six are strict; no key value changed. The other four places stand as transcribed: *orinato* (68r 19, the sign is 7), *denari* (298r 15, the sign is i), the code sign at 298r 03 (IZ), and CROSS (68r 18, unread). At *haveti* (68r 01) the doubtful sign is l, and points under the l and the blotted o with a raised `la` above look like the writer's own correction; the word stays forced.
+
 ## Open points
 
-- **Heading place**: the key gives `uf[n]fctorie`. Victorie needs the minim cluster after the crossed p to be one i, and the image shows three minims, not the four of `m i`. The court's presence at Vitoria makes it plausible; the signs do not settle it.
-- The `lo` t/l question; the minim clusters (`i n i`, `n i`, `r n i`) behind Victorie and *Italia*.
+- The `lo` t/l question; the minim clusters (`n i`, `r n i`) behind *Italia*.
 - Unread: H, the exact titles represented by BOX and IZ, CROSS, `p@`, `b+`, `8+`, `) )`; the given name at 68r 07 (key output `cchilte`, conjecturally *Achille*); the clear word "salve" (68r 02, 10), possibly a code name; 68r 01-02, blotted and partly clear text.
 - One-word values (q, o, bb, c, S, b, g1, p+) and the weak units mo, gr, bu.
 - The ASMn originals (Archivio Gonzaga, Carteggio estero: Spagna for Suardino, Milano for Capino, and Federico's minutes to Castiglione) may carry chancery decipherments, which would give the first C-grade values.

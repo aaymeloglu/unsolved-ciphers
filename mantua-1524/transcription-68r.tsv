@@ -35,7 +35,7 @@ leaf	line	seq	kind	text
 68r	05	2	cipher	e+ 9
 68r	05	3	cipher	7 4 2
 68r	05	4	cipher	m i x
-68r	05	5	cipher	e+ m i ss# 9 p+{?} 9+
+68r	05	5	cipher	e+ m i ss# 9 x 9+
 68r	05	6	cipher	n o 9+ x
 68r	05	7	cipher	l a 2
 68r	05	8	cipher	a 9 I= 2 a
@@ -63,7 +63,7 @@ leaf	line	seq	kind	text
 68r	09	2	clear	p[er] littere ic{?} et ultimam[en]te p[er]
 68r	09	3	cipher	3 8 9+ a l a m i x 9+
 68r	09	4	clear	il{?} q[ua]le sapeuamo
-68r	10	1	cipher	s 9+ p# 2 7 p# 2 x m i 8 2
+68r	10	1	cipher	s 9+ p# 2 9 p# 2 x m i 8 2
 68r	10	2	cipher	p# 9+ ss# 2 x s 9+
 68r	10	3	cipher	8# I p# 8
 68r	10	4	cipher	a 9 l o m i a i 9 8 2 9
@@ -87,7 +87,7 @@ leaf	line	seq	kind	text
 68r	13	3	cipher	4 2 8 m i
 68r	13	4	cipher	e+ 9 n o 2 3 H a m i 9 l a a m i e+ 9+
 68r	13	5	cipher	p# n o
-68r	13	6	cipher	3 m i 9 m{n}? o
+68r	13	6	cipher	3 m i 9 n o
 68r	14	1	cipher	x 2 o o l o 9+
 68r	14	2	cipher	2 l o
 68r	14	3	cipher	e+ 9+ a o o 8 9 a l a m i e+ 9+
@@ -116,7 +116,7 @@ leaf	line	seq	kind	text
 68r	18	2	cipher	7 9+ n o
 68r	18	3	cipher	a 9 n o 3 p# 2
 68r	18	4	cipher	CROSS
-68r	18	5	cipher	i 7 7 2 n o s 9+
+68r	18	5	cipher	i 9 7 2 n o s 9+
 68r	18	6	cipher	p# a 7 m i 8 2
 68r	18	7	cipher	p# 9+ 7 2
 68r	18	8	cipher	7 4 2

@@ -97,3 +97,22 @@ Counts after these changes (segments): non-reserved 118 strict, 19 forced, 31 le
 - Accepted: all transcription corrections except 68r 19/2 (see above); the decoder fix; the independent-support rule for strict; the reframing of the reserved-line control; the `lo` presentation; "ve parirà"; the historical corrections and the Benzoni identification.
 - Not accepted: removal of 68r 19/2, because the signs are on the image. The review's own caution (only remove it if the position cannot be shown) is met by the crop.
 - Noted, unchanged: `bb` = o, `p+` = u and `S` = d stay as provisional values with forced or lenient words; `pa` stays merged despite the inconclusive split test, for its repeated function (Suardini, Februarii, Carpi, heredi, orine).
+
+## Blind sign check by Brice Dudout (accepted 1 Dec 2026)
+
+Brice Dudout compared ten doubtful signs with examples of the same hand on the same leaf, on the full-size BAV images, seeing shapes only (not the key or the reading). The selection rule and crop boxes were hashed before any crop was made; three hidden controls (68r 11 second 7 of cavalcato, 68r 19 x of orinato, 298r 05 first `m i`) were all answered correctly. Proposed in [Cyphersolver #697](https://github.com/dbourdeau/cyphersolver/issues/697) (25 Nov 2026), accepted by Andrew Aymeloglu and adopted upstream on 1 Dec 2026.
+
+| place | transcription | reading | tier |
+|---|---|---|---|
+| 298r H1/4 | `p# i n{m}? i 7 ...` -> `p# m i 7 ...` (four-minim `m i`, as end of H1 and 298r 05) | Victorie | doubt -> strict |
+| 68r 05/5 | `... 9 p+{?} 9+` -> `... 9 x 9+` (x, as 68r 15) | Milano | lenient -> strict |
+| 68r 10/1 | `s 9+ p# 2 7 ...` -> `s 9+ p# 2 9 ...` (9, as 68r 11) | dovea venire | doubt -> strict |
+| 68r 13/6 | `3 m i 9 m{n}? o` -> `3 m i 9 n o` (two minims, as 68r 13, 68r 19) | gian- | lenient -> strict |
+| 68r 14/1 | unchanged; all units A, lenient only through 13/6 | -netto | lenient -> strict |
+| 68r 18/5 | `i 7 7 2 ...` -> `i 9 7 2 ...` (9, as 68r 11) | facendo | lenient -> strict |
+
+Confirmed as transcribed, no change: 68r 19/3 orinato (the sign is 7; lenient), 298r 15/5 denari (the sign is i; lenient), 298r 03/2 (IZ), 68r 18/4 CROSS (matches neither x nor 4; unread). 68r 01/5 haveti: the doubtful sign is l; points under the l and the blotted o, with the raised `la` of 01/6 above, look like the writer's expunction and interlinear correction; the segment stays forced.
+
+No key value changed. Unit counts `n` in key.json: 9 +2, 7 -2, i -2, x +1, mi +1, no +1, p+ -1, mo -1, n -1.
+
+Counts after these changes (segments): non-reserved 125 strict, 20 forced, 26 lenient, 10 doubt, 15 unread (196); reserved unchanged.

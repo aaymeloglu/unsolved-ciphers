@@ -1,6 +1,6 @@
 leaf	line	seq	kind	units	key_output	reading	tier	note	control
 298r	H1	2	cipher	a p# q 8 s mi no pa	suardini	Suardini	forced	q=a only here; name of G.B. Suardino	
-298r	H1	4	cipher	p# i n i 7 oo 9+ 8 mi 2	uf[n]fctorie	Victorie	doubt	key gives uf[n]fctorie; Victorie needs the cluster after p# to be one i, but the image shows three minims (dotted i + u/n), not the four of m i	
+298r	H1	4	cipher	p# mi 7 oo 9+ 8 mi 2	uictorie	Victorie	strict	1 Dec 2026 correction (Dudout blind sign check, 25 Nov 2026): the minim cluster after p# matched to the four-minim m i (as at the end of H1 and on 298r 05), so the key gives Victorie	
 298r	H2	1	cipher	2 6	eb		unread	probably clear numerals 26 (the day), not cipher; the key would give eb	
 298r	H2	2	cipher	i dd 6 8 p# 9 8 mi pa	februarii	Februarii	strict		
 298r	01	1	cipher	b+ a ss# a 7 9 x 7 2 ss# lo 2 8 2	[b+]slscanceltere	[..] .S. cancellere	lenient	b+ a ss# unread (Il? Al?); . a . = .s. = S[ignor]; key gives canceltere, l substituted for lo = t	
@@ -97,7 +97,7 @@ leaf	line	seq	kind	units	key_output	reading	tier	note	control
 68r	05	2	cipher	e+ 9	ma	ma	strict		
 68r	05	3	cipher	7 4 2	che	che	strict		
 68r	05	4	cipher	mi x	in	in	strict		
-68r	05	5	cipher	e+ mi ss# 9 p+ 9+	milauo	Milano	lenient	p+ blotted, read n	
+68r	05	5	cipher	e+ mi ss# 9 x 9+	milano	Milano	strict	1 Dec 2026 correction (Dudout blind sign check): the blotted sign matched to x (as 68r 15)	
 68r	05	6	cipher	no 9+ x	non	non	strict		
 68r	05	7	cipher	la 2	se	se	strict		
 68r	05	8	cipher	a 9 I= 2 a	sapes	sapes-	strict		
@@ -120,7 +120,7 @@ leaf	line	seq	kind	units	key_output	reading	tier	note	control
 68r	08	8	cipher	s p# 7 9 s mi e+ mi	ducadimi	Duca di Mi-	strict		
 68r	09	1	cipher	ss# 9 x 9+	lano	-lano	strict		
 68r	09	3	cipher	3 8 9+ a la mi x 9+	grossino	Grossino	strict		
-68r	10	1	cipher	s 9+ p# 2 7 p# 2 x mi 8 2	douecuenire	dove(c)venire	doubt	key gives douecuenire; dovea venire? the extra c is unexplained	
+68r	10	1	cipher	s 9+ p# 2 9 p# 2 x mi 8 2	doueauenire	dovea venire	strict	1 Dec 2026 correction (Dudout blind sign check): the fifth sign matched to 9 (as 68r 11), so the key gives dovea venire and the unexplained c goes	
 68r	10	2	cipher	p# 9+ ss# 2 x s 9+	uolendo	uolendo	strict		
 68r	10	3	cipher	8# I p# 8	[8#]pur	pur	lenient	8# blotted, ignored	
 68r	10	4	cipher	a 9 lo mi a i 9 8 2 9	satisfarea	satisfare a	strict		
@@ -143,8 +143,8 @@ leaf	line	seq	kind	units	key_output	reading	tier	note	control
 68r	13	3	cipher	4 2 8 mi	heri	heri	strict		
 68r	13	4	cipher	e+ 9 no 2 3 H a mi 9 la a mi e+ 9+	maneg[H]siassimo	maneggiassimo	lenient	H a = g?	
 68r	13	5	cipher	p# no	un	un	strict		
-68r	13	6	cipher	3 mi 9 mo	giam	gian-	lenient	mo read n	
-68r	14	1	cipher	x 2 oo lo 9+	netto	-netto	lenient	giannetto, a jennet (horse)	
+68r	13	6	cipher	3 mi 9 no	gian	gian-	strict	1 Dec 2026 correction (Dudout blind sign check): two minims, n (as 68r 13 no, 68r 19), so n o, not m o	
+68r	14	1	cipher	x 2 oo lo 9+	netto	-netto	strict	1 Dec 2026: no sign changed; its units are all A and it was lenient only through 13/6, so giannetto (a jennet) is read	
 68r	14	2	cipher	2 lo	et	et	strict		
 68r	14	3	cipher	e+ 9+ a oo 8 9 a la mi e+ 9+	mostrassimo	mostrassimo	strict	checked by eye (not in corpus lexicon)	
 68r	14	4	cipher	4 9 p# 2 8 x 2	hauerne	haverne	strict	checked by eye (not in corpus lexicon)	
@@ -172,7 +172,7 @@ leaf	line	seq	kind	units	key_output	reading	tier	note	control
 68r	18	2	cipher	7 9+ no	con	con	strict		
 68r	18	3	cipher	a 9 no 3 p# 2	sangue	sangue	strict		
 68r	18	4	cipher	CROSS	[CROSS]	[CROSS]	unread		
-68r	18	5	cipher	i 7 7 2 no s 9+	fccendo	facendo	lenient	7 7 = ac?	
+68r	18	5	cipher	i 9 7 2 no s 9+	facendo	facendo	strict	1 Dec 2026 correction (Dudout blind sign check): the second sign matched to 9 (as 68r 11), so the key gives facendo	
 68r	18	6	cipher	p# a 7 mi 8 2	uscire	uscire	strict		
 68r	18	7	cipher	p# 9+ 7 2	uoce	uoce	strict		
 68r	18	8	cipher	7 4 2	che	che	strict		
