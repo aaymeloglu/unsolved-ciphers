@@ -4,7 +4,7 @@
  "9": {
   "value": "a",
   "grade": "S",
-  "n": 114,
+  "n": 116,
   "source": "anneal+hand",
   "from": "fatto, donato, carpi, havea, matina, mandato, cavalcato, Milano, Pavia, Cremona",
   "confidence": "A",
@@ -34,7 +34,7 @@
  "mi": {
   "value": "i",
   "grade": "S",
-  "n": 82,
+  "n": 83,
   "source": "anneal+hand",
   "from": "heredi, Carpi, investitura, matina, Milano, Pavia, fiume, Grossino",
   "confidence": "A",
@@ -74,7 +74,7 @@
  "x": {
   "value": "n",
   "grade": "S",
-  "n": 47,
+  "n": 48,
   "source": "anneal+hand",
   "from": "investitura, donato, bisogno, Milano, Cremona, havendo, matina, tanto",
   "confidence": "A",
@@ -84,7 +84,7 @@
  "7": {
   "value": "c",
   "grade": "S",
-  "n": 41,
+  "n": 39,
   "source": "anneal+hand",
   "from": "Carpi x5, che x3, Cremona, cancellere, cavalcato, cosa",
   "confidence": "A",
@@ -134,7 +134,7 @@
  "no": {
   "value": "n",
   "grade": "S",
-  "n": 23,
+  "n": 24,
   "source": "anneal+hand",
   "from": "Suardini, ragione, non x2, quanto, havendo, sangue",
   "confidence": "A",
@@ -154,7 +154,7 @@
  "i": {
   "value": "f",
   "grade": "S",
-  "n": 20,
+  "n": 18,
   "source": "hand (anneal had r)",
   "from": "fatto (r13, v04), fiume x2 (198r), februarii, infirmita, satisfare",
   "confidence": "A",
@@ -274,9 +274,9 @@
  "mo": {
   "value": "m",
   "grade": "S",
-  "n": 4,
+  "n": 3,
   "source": "hand (merge new)",
-  "from": "summa (r15) clean; mandato (68r 16) has m{n}?; gian-netto reads n and is not support",
+  "from": "summa (r15) clean; mandato (68r 16) has m{n}?",
   "confidence": "W",
   "loo": "m",
   "anneal6": "r"
@@ -334,7 +334,7 @@
  "p+": {
   "value": "u",
   "grade": "S",
-  "n": 5,
+  "n": 4,
   "source": "hand",
   "from": "sua (r09); reads per in per lui (r12), u in qualcheuno (v08)",
   "confidence": "C",
@@ -432,8 +432,8 @@
  "n": {
   "value": null,
   "grade": null,
-  "n": 6,
-  "note": "no value; in minim clusters (i n i, n i, r n i)",
+  "n": 5,
+  "note": "no value; in minim clusters (n i, r n i)",
   "anneal6": "f"
  },
  "r": {
