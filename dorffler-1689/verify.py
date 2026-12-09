@@ -67,7 +67,7 @@ def main():
               "edits_slip": sum(k == "slip" for *_, k in edits.values()), "cipher_words": total, "holes": holes,
               "words_read_only_with_a_slip_edit": slips, "read_share_slips_counted_as_read": round((total - holes) / total, 3),
               "read_share_slips_counted_as_holes": round((total - holes - slips) / total, 3)}
-    if slips != counts["edits_slip"]:
+    if slips != counts["edits_slip"]:  # the number only; which word each ~ marks is not checked
         sys.exit(f"{slips} words are marked ~ but edits.tsv has {counts['edits_slip']} slip edits")
     dec_text = "# key.tsv applied to transcription.txt after edits.tsv; {words} are clear words on the page\n" + "\n".join(out) + "\n"
     cj = json.dumps(counts, indent=1) + "\n"

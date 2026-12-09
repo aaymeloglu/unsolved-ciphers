@@ -6,40 +6,41 @@ The cipher is Dörffler's numeric code. Its original key survives (Riksarkivet, 
 
 ## Result
 
-Read in part: 113 of 120 cipher words (94.2%), under the 95% bar. 103 read as the key gives them, 10 read only after changing one digit against the ink, 7 do not read as they stand.
+Read in part: 114 of 121 cipher words (94.2%), under the 95% bar. 105 read as the key gives them, 9 read only after changing one digit against the ink, 7 do not read as they stand. E. K. Mt. is one code group and counts as three words, as in the other Dörffler readings.
 
 | | words | share |
 |---|---|---|
-| read, counting the ten one-digit slips as read | 113 of 120 | 94.2% |
-| read with no digit changed | 103 of 120 | 85.8% |
+| read, counting the nine one-digit slips as read | 114 of 121 | 94.2% |
+| read with no digit changed | 105 of 121 | 86.8% |
+| if the last digit of *Holstein*, half hidden in the binding fold, is taken as 4 | 115 of 121 | 95.0% |
 
-The sense is continuous, and the Stockholm clerk's decipherment between the lines has the word wanted at six of the seven holes. The seven holes are the writer's errors, not gaps in the transcription: two blind readers agreed on 332 of the 340 groups. The transcription is by AI sessions; no person has compared it with the images.
+The sense is continuous, and the Stockholm clerk's decipherment between the lines has the word wanted at six of the seven holes. Six of the holes are the writer's errors; the seventh, *Holstein*, is a digit in the binding fold. Two blind readers agreed on 332 of the 340 groups. The transcription is by AI sessions; no person has compared it with the images.
 
 ## Reading
 
 Clear words on the page are in italics; those are loosely read and not part of the count. [Square brackets] mark letters the cipher as written does not give. The seven words in bold are the holes, shown as the key gives them.
 
-> *... allergnädigst erinnern daß* ich in dehnen Sachen, die dess Churfürsten zu Brandenburg Interesse bey diesem Hofe concerniren, fortan behutsam gehen, *und mit dehm, daß* ich vor diesem auf E. K. Mt. Ordre zu dessen Faveur ge[s]prochen, biss auf ferneren Bescheid an mich halten soll, *werde ich mit schul[digster ... zu menagiren mir angelegen seyn lassen; gestalten ich] auch ohne dehm* hievon weiter zu s[p]rechen für unnöthig erachtet, *nach dehm ich vernommen,* wessen sich die hiesige Proceres, **ri** auch der [König] **zwischenst** i[n] puncto securitatis dess Hertzogthumbs Preussen gegen die beyde[n] **letxrn** Reichstage allhier erschienene Churfürstliche Ministros erkläret haben.
+> *... allergnädigst erinnern daß* ich in dehnen Sachen, die dess Churfürsten zu Brandenburg Interesse bey diesem Hofe concerniren, fortan behutsam gehen, *und mit dehm, waß* ich vor diesem auf E. K. Mt. Ordre zu dess[s]en Faveur ge[s]prochen, biss auf ferneren Bescheid an mich halten soll, *werde ich mit schuldigster Treue zu menagiren mir angelegen seyn lassen; gestalten ich auch ohne dehm* hievon weiter zu s[p]rechen für unnöthig erachtet, *nach dehm ich vernommen,* wessen sich die hiesige Proceres, **ri** auch der [König] **zwischenst** i[n] puncto securitatis dess Hertzogthumbs Preussen gegen die bey dem **letxrn** Reichstage allhier erschienene Churfürstliche Ministros erkläret haben.
 >
 > *Es hatt auch schon für 6. Wochen* der Kayserliche **Minirte** an E. K. Mt. Hofe, Graf von Nostiz, gegen dem Baron Zi[e]rowski etwas gedacht, dass die Churfürst[liche] Brandenburg[ische] Conduite in der **q**schen Sache E. K. Mt. verdächtig [vor]gekommen. *Wornach ich auch sofort meine mesures genommen. Gott aber sey Lob und Danck gesagt daß* diese Diffidenz und zu besorgende Weit[r]ung entlich einmah[l] durch die zu Altona g[lü]cklich vollzogene **tgctaten** ist **gehodan** worden. *Womit in tiefster devotion verbleibe ...*
 
-What the holes should be, from the clerk's line, except *selbst*, which the readers could not make out there and which rests on the key (203): *wie* (`ri`), *selbst* (`zwischenst`), *letzten* (`letxrn`), *Minister* (`minirte`), *Holsteinschen* (`q`schen), *Tractaten* (`tgctaten`), *gehoben* (`gehodan`). None is one digit from the ink:
+What the holes should be, from the clerk's line, except *selbst*, which the clerk left out and which rests on the key (203) alone: *wie* (`ri`), *selbst* (`zwischenst`), *letzten* (`letxrn`), *Minister* (`minirte`), *Holsteinschen* (`q`schen), *Tractaten* (`tgctaten`), *gehoben* (`gehodan`). None is one digit from the ink:
 
 - `zwischenst`: 230 (*zwischen*) stands where 203 (*selb*) is wanted, two digits exchanged.
 - `gehodan`: 76 (*da*) for 67 (*be*), two digits exchanged.
-- `tgctaten`: 21 (*g*) for 121 (*ra*), a digit dropped.
+- `tgctaten`: 21 (*g*) for 121 (*ra*), a digit dropped; the slip rule here takes only a changed digit, not an added one.
 - `letxrn`: 37 (*x*) for 39 (*z*) and 32 (*r*) for 132 (*te*), two errors in one word.
 - `ri`: 123 for 225 (*wie*).
 - `minirte`: 58 (*r*) where *s* is wanted, and the final *r* is missing.
-- `q`: the group is 31 followed by part of an upright stroke at the binding fold. 314 is *Holstein*; the last digit cannot be read.
+- `q`: the group is 31 followed by part of a stroke at the binding fold, and 31 alone gives *q*. 314 is *Holstein*. All three readers saw the stroke and none named the digit; an independent reviewer (Codex) read it as a probable 4.
 
 ## Translation
 
-... [Your Majesty's rescript] most graciously reminds me that I should henceforth go carefully in the matters that concern the Elector of Brandenburg's interest at this court, and that I should hold back what I have said before now in his favour on Your Royal Majesty's order, until further instruction. I shall make it my care to manage this most dutifully; as it is, I had already thought it unnecessary to say more of it, after I learned what the lords here, as also the King himself, declared on the point of the security of the Duchy of Prussia to the Elector's ministers who appeared at the two last diets here.
+... [Your Majesty's rescript] most graciously reminds me that I should henceforth go carefully in the matters that concern the Elector of Brandenburg's interest at this court, and that, having spoken before now in his favour on Your Royal Majesty's order, I should hold back until further instruction. I shall make it my care to manage this with the most dutiful loyalty; as it is, I had already thought it unnecessary to say more of it, after I learned what the lords here, as also the King himself (?), declared on the point of the security of the Duchy of Prussia to the Elector's ministers who appeared at the last diet here.
 
 Six weeks ago the Imperial minister at Your Royal Majesty's court, Count Nostitz, also let fall to Baron Zierowsky that the Elector of Brandenburg's conduct in the Holstein affair had seemed suspect to Your Royal Majesty. I took my measures at once accordingly. God be praised and thanked that this distrust, and the trouble that was to be feared from it, has at last been lifted by the treaty happily concluded at Altona. With which I remain in deepest devotion ...
 
-The men and the treaty: Johann Christoph Zierowsky, Imperial resident in Poland; Count Nostitz, Imperial envoy at Stockholm; the Altona settlement of June 1689 restored the Duke of Holstein-Gottorp. These identifications are mine, from the offices named in the text.
+The men and the treaty: Johann Christoph Zierowsky, Imperial resident in Poland; Anton Johann von Nostitz, Imperial ambassador at Stockholm from the end of 1685 ([his instruction](https://projekty.upce.cz/sites/default/files/public/jahe3135/03-nostica_132428.pdf)); the Altona settlement of 1689 restored the Duke of Holstein-Gottorp. Zierowsky and Altona are from my own knowledge and were not checked.
 
 ## How it was read
 
@@ -47,9 +48,10 @@ The men and the treaty: Johann Christoph Zierowsky, Imperial resident in Poland;
 2. Two AI sessions each transcribed both pages from the images alone, with no key and no other file. They agreed on 332 of 340 groups. A third read the six lines where they differed.
 3. The rule was fixed before decoding: the first reading of a group is the one most readers gave first (reader A's where no two agree), and every other reading any reader gave is kept after a slash. That text was frozen: `transcription.txt`, SHA-256 `e6ab1b1bd24dac5d831785804a7f785457f49544a27dfa428774b7b464b70bbe`.
 4. `key.tsv` was applied. Where a reader's other reading gave the word the sentence needs and the first reading did not, that one was taken (8 places, `edits.tsv`, kind `alt`).
-5. Ten groups give the word only with one digit changed against what the readers saw (kind `slip`). The clerk's line has the expected word at nine of them; the tenth, 56 for 58 in *Weitrung*, is the least sure, and the readers took the clerk's word there for *Zerrüttung* or *Weiterung*.
+5. Nine groups give the word only with one digit changed against what the readers saw (kind `slip`). The clerk's line has the expected word at each, by the reviewers' reading of it; the readers' own records of the clerk's line are rougher (`blind/`). The least sure is 56 for 58 in *Weitrung*.
+6. Two independent reviews (Codex, and Gemini 4 Neon through Antigravity) read the files against the images. One found that a tenth slip I had made, *beyden* for the key's *bey dem*, was wrong: the cipher as written is right (*die bey dem letzten Reichstage allhier erschienene Ministros*). The clear words in the reading above are the editor's; `transcription.txt` keeps reader A's.
 
-`python3 dorffler-1689/verify.py` checks the hash, every edit, that `words.txt` is exactly what the key gives, that every slip edit has its marked word, and the counts in `counts.json`.
+`python3 dorffler-1689/verify.py` checks the hash, every edit, that `words.txt` is exactly what the key gives, that the number of words marked as slips equals the number of slip edits, and the counts in `counts.json`.
 
 ## Files
 
@@ -57,6 +59,6 @@ The men and the treaty: Johann Christoph Zierowsky, Imperial resident in Poland;
 
 ## Open
 
-- The seven holes.
+- The seven holes, and above all the fold digit of *Holstein*: with it the reading stands at 95.0%, without it at 94.2%.
 - No person has checked the transcription against the images.
-- A printed edition of the despatch was not searched for.
+- Two web searches found no printed edition of the despatch. Printed sources were not searched.
