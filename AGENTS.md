@@ -1,6 +1,9 @@
 # Repository instructions
 
-The work here was done by LLM agents (Claude Code and Codex) with a person checking it. Every
+The work here was done by LLM agents (Claude Code, Codex, and Gemini through Antigravity) with a
+person checking it. Everything an agent needs to reproduce a result or add one is in this
+repository: these instructions, `CONVENTIONS.md`, the tools and the verifiers. Nothing depends on a
+private note. Every
 reading in this repo came from finding something outside the ciphertext: a surviving key, a draft
 in clear, a contemporary gloss, a printed edition, or word boundaries plus a period lexicon. Blind
 cryptanalysis of a short nomenclator read nothing on its own. Most of the time lost went to three
@@ -10,7 +13,7 @@ solvers whose negative results meant nothing because no control had been run.
 Read these before touching a target:
 
 - `CONVENTIONS.md`: the evidence standard (grades H/C/S/M/I, matched controls, printed editions
-  first, absolute dates).
+  first, absolute dates) and, in section 7, how words are counted and what clears the 95% bar.
 - `TARGETS.md`: every target touched, its status and next step. `CATALOGUE.md` section 5 is the
   queue of new leads from the DECODE, BNE and PARES sweep.
 - `cipherkit/README.md`: the shared solver package. New scripts import it rather than copying a
@@ -112,7 +115,7 @@ Expect less than the count of places suggests: a word can sit on several, and wo
 probable for an inferred value stay probable. In `venetian-cifer-1624`, 34 places gave 19 settled
 and moved 13 of 266 cipher words to sure.
 
-**7. A second model for review.** Overclaiming is the characteristic failure here, and the model
+**7. A different model for review.** Overclaiming is the characteristic failure here, and the model
 that wrote a reading does not catch it in its own work. The forms it takes: word-like output from
 an annealer presented as plaintext (shuffled Gun Wa ciphertext also yields convincing fragments),
 a conjecture promoted into the key because it completes a sentence, a partial gloss written up as
@@ -121,11 +124,59 @@ and reviewed by Claude, which disputed several readings and found the title-page
 broke it in 1589. Have the other model check every claimed reading against the image and the key
 before anything is published.
 
+Run the reviewer read-only, with a shell, on the target folder and the page images, before the
+pull request. Ask it to: recount the words from the files; say which words counted as read are
+not words or lack a letter; check each edit and whether any is unnecessary; read a dozen groups
+from the image before opening the transcription; compare the clear words and the translation with
+the image; and list every README claim the files do not support. Read its whole answer. One
+reviewer is enough unless the result is within two words of the 95% bar; then use two different
+models, because each has caught count-changing errors the other missed. Invocations that work
+headless:
+
+    codex exec --sandbox read-only "<prompt>" < /dev/null
+    agy -p "<prompt>" --sandbox --add-dir <image folder> < /dev/null    # no --mode flag: any --mode value blocks its shell
+
+A finding that changes a count is applied before the pull request, and the README says which
+reviewer found what.
+
 ## What you do not need
 
 No paid databases, no archive visits, no OCR or image-processing libraries beyond Pillow (the
 model reads the page; `cipherkit.transcribe` cuts it into line strips), and no email access until
 there is a result to report.
+
+## Reading with a surviving key
+
+This is the route that has produced complete readings, and it is a procedure, not a search. The
+three Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechanical part.
+
+1. **Pick a sibling of something already read.** A document in the same hand and key as one a
+   project has accepted as read, where the key that read it is published. Check how the neighbour
+   was read and that its key applies. Prefer right-hand pages (left-hand line ends run into the
+   binding) and a text that is all on the pages you take. A rough hole forecast from someone
+   else's transcription does not predict the result; the writer's own error rate decides it.
+2. **Transcribe blind, twice.** Two agents, each with the page image and nothing else: no key, no
+   decode, no other file, its own folder. A third reads only the lines where they differ. Give
+   crops no candidate reading. If the readers also see a contemporary decipherment on the page,
+   say so: they were then not blind to the plaintext.
+3. **Fix the rule, then freeze.** Before decoding: the first reading of a group is the one most
+   readers gave first, and every other reading any reader gave is kept after a slash. Write
+   `transcription.txt`, hash it, and put the hash in `verify.py`. Nothing in it changes afterwards.
+4. **Apply the key unchanged.** Everything that departs from the frozen first reading goes in
+   `edits.tsv`: `alt` (a reading a blind reader gave), `slip` (one digit changed, same length).
+   A correction to the key goes in `key-corrections.tsv` with its grounds, never into `key.tsv`;
+   test it against every use of those codes you can find, and say what the count is without it.
+5. **Cut the output into words** in `words.txt`, `?` for a hole and `~` for a word read with a
+   slip, by the rule in `CONVENTIONS.md` section 7. Run the verifier with `--write`.
+6. **Compare with any independent transcription** of the same page, group by group, and report
+   the agreement and what it has at each edit. Where it already has the corrected digit, the
+   "slip" is probably a reader's misreading.
+7. **Search for a printed edition** (archive.org and Google Books full text for the distinctive
+   phrases and names) and record what was searched and found.
+8. **Have a different model review it** (capability 7 above), apply what holds, then open the pull
+   request with the folder, its CI line, the index row and the reading page together.
+9. **Offer the person the doubted places** (`tools/sign_check.py`). Only a person's reading moves
+   a doubtful sign to sure.
 
 ## Before you attack a target
 
@@ -177,12 +228,30 @@ the verifier to `.github/workflows/ci.yml`, update the row in `TARGETS.md` and t
 Every target folder also gets a row on the Pages index in the same pull request: add it to
 `index()` in `docs/_build_site.py`, update the legend counts, and regenerate. This holds
 whatever the outcome. An open or failed attempt gets a row with the `Open` or `Partial` pill and
-a link to its folder; only the separate reading page is reserved for texts that are read.
+a link to its folder. A text that is read or read in part also gets its own reading page in the
+same pull request (`docs/_dorffler.py` is the model for a keyed reading: one `PAGES` entry per
+folder, built from the folder's own files).
 `tests/test_site_index.py` fails if a folder has no row.
 
     uv run pytest -q && uv run python docs/_build_site.py
 
+## Sending a result to Cyphersolver
+
+Only after the pull request here is merged and the repository owner asks. Start from their current
+`main` and reread their `CONTRIBUTING.md` and pull-request template each time. The count is
+already theirs (`CONVENTIONS.md` section 7), so the figures must match. One folder per target
+under `targets/`, laid out like an accepted one (`NOTES.md` with `## Transcription doubts`,
+`## Remaining gaps` with a blocker word on each line, `## Escalation`; `VERIFY.md`; `decode.py`;
+`profile.json`; the working files under `work/`). Run `docs/_check_profile.py`,
+`docs/_check_writeup.py` and `docs/_check_reading.py` on the folder and paste the real last line
+of the third; do not re-punctuate a reading to move it. Do not edit their `catalogue.json`,
+`research/leads.json` or generated site files, and leave `reading_review` to their reviewer. Link
+the upstream pull request from the README here, and if their review changes a count, change it
+here too.
+
 ## House rules
+
+Agents open pull requests; the repository owner merges them.
 
 Do not commit images from DECODE or the British Library, or any image whose licence does not
 allow it. DECODE downloads stay in `decode-private/` (gitignored); `tests/test_decode_tool.py`

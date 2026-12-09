@@ -67,3 +67,31 @@ versions of the page or narrate the withdrawal or correction of absent claims.
 Keep revision history in audit files and Git. Preserve relevant provenance,
 competing interpretations, independent prior work, and experimental controls.
 See `AGENTS.md` for the site-wide editorial and regeneration rule.
+
+## 7. Counting what is read
+
+One count, made once, by the rule [dbourdeau/cyphersolver](https://github.com/dbourdeau/cyphersolver/blob/main/CONTRIBUTING.md)
+uses (read there on 9 Dec 2026), so that a reading has the same figure here and there. If their
+rule changes, change this section and recount; do not keep a second, looser count.
+
+- **Unit.** Words of the cipher text. Clear words on the page are not counted. A code group that
+  stands for several words counts as that many (Dörffler's 295, *E. K. Mt.*, is three).
+- **Read.** A word the key gives as it stands, as a word of the language in its place in the
+  sentence.
+- **Hole.** Any word that needs a letter or group supplied, dropped or exchanged to read; any word
+  resting on a digit that cannot be seen (binding fold, blot); any word that is not a word. A hole
+  is shown as the key gives it.
+- **One-digit slip.** With a surviving key, a group one digit from the value the sense wants (same
+  number of digits) counts as read only when it sits inside a word whose other groups the key reads
+  and the corrected groups spell the whole word. A group that is a whole word by itself does not
+  qualify: 123 for 223 (*wie*) is a hole, 112 for 212 (*vor*) inside *vorgekommen* is read. Slips
+  are listed, marked in the reading, and never applied to the transcription.
+- **Bar.** A text is `solved` in the tracker and "Deciphered" on the index at 95% of words read
+  or more. Under that it is `partial`; the index pill is "Substantially deciphered" when the
+  sense is continuous and "Partial" when only passages read. The README gives the count with
+  slips and without, and names anything the figure depends on (a key correction, a digit in a fold).
+- **What is mechanical.** `cipherkit/keyread.py` checks the frozen hash, every edit, that the words
+  are exactly the key output, the whole-word slip test, and the arithmetic. It cannot tell whether
+  an unmarked word is a real word or lacks a letter; that is what the independent review is for
+  (`AGENTS.md`, "Reading with a surviving key").
+

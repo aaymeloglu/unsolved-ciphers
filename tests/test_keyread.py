@@ -1,0 +1,67 @@
+import hashlib
+
+import pytest
+
+from cipherkit.keyread import Stale, check
+
+KEY = "code\tvalue\n10\td\n11\te\n12\tr\n13\tm\n20\twie\n21\tund\n30\tx\n31\tx\n"
+
+
+def folder(tmp_path, transcription, edits, words, corrections=None):
+    (tmp_path / "transcription.txt").write_text(transcription)
+    (tmp_path / "key.tsv").write_text(KEY)
+    (tmp_path / "edits.tsv").write_text(edits)
+    (tmp_path / "words.txt").write_text(words)
+    if corrections:
+        (tmp_path / "key-corrections.tsv").write_text(corrections)
+    return tmp_path, hashlib.sha256(transcription.encode()).hexdigest()
+
+
+def test_slip_inside_a_word_counts_as_read(tmp_path):
+    here, h = folder(tmp_path, "R01 | 10.31.12 21\n", "R01\t2\t31\t11\tslip\tx > e\n", "~der und\n")
+    _, counts = check(here, h)
+    assert (counts["cipher_words"], counts["holes"], counts["words_read_only_with_a_slip_edit"]) == (2, 0, 1)
+    assert counts["read_share_slips_counted_as_read"] == 1.0
+
+
+def test_whole_word_slip_is_refused(tmp_path):
+    here, h = folder(tmp_path, "R01 | 30.10.11.12\n", "R01\t1\t30\t20\tslip\tx > wie\n", "~wie der\n")
+    with pytest.raises(Stale, match="whole-word slip"):
+        check(here, h)
+
+
+def test_whole_word_group_inside_a_longer_word_is_allowed(tmp_path):
+    here, h = folder(tmp_path, "R01 | 30.10.11.12\n", "R01\t1\t30\t20\tslip\tx > wie\n", "~wieder\n")
+    _, counts = check(here, h)
+    assert counts["words_read_only_with_a_slip_edit"] == 1
+
+
+def test_tilde_word_needs_a_slip_and_a_slip_needs_a_mark(tmp_path):
+    here, h = folder(tmp_path, "R01 | 10.11.12 21\n", "", "~der und\n")
+    with pytest.raises(Stale, match="holds no slip edit"):
+        check(here, h)
+    here, h = folder(tmp_path, "R01 | 10.31.12 21\n", "R01\t2\t31\t11\tslip\tx > e\n", "der und\n")
+    with pytest.raises(Stale, match="neither"):
+        check(here, h)
+
+
+def test_a_hole_is_shown_as_the_key_gives_it(tmp_path):
+    here, h = folder(tmp_path, "R01 | 30 10.11.12\n", "", "?x der\n")
+    _, counts = check(here, h)
+    assert (counts["holes"], counts["read_share_slips_counted_as_read"]) == (1, 0.5)
+
+
+def test_key_corrections_must_name_the_value_they_replace(tmp_path):
+    here, h = folder(tmp_path, "R01 | 20\n", "", "und\n", "20\tund\twie\treason\n")
+    assert check(here, h)[1]["cipher_words"] == 1
+    here, h = folder(tmp_path, "R01 | 20\n", "", "und\n", "20\tund\twir\treason\n")
+    with pytest.raises(Stale, match="key-corrections"):
+        check(here, h)
+
+
+def test_frozen_text_and_edit_rules(tmp_path):
+    here, h = folder(tmp_path, "R01 | 10.11/30.12\n", "R01\t2\t11\t13\talt\tnot offered\n", "dmr\n")
+    with pytest.raises(Stale, match="not a reader's alternative"):
+        check(here, h)
+    with pytest.raises(Stale, match="frozen"):
+        check(here, "0" * 64)

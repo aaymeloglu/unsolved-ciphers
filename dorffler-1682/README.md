@@ -49,7 +49,7 @@ The men: Johann Christoph Zierowsky, Imperial resident in Poland; Gabriel Oxenst
 
 6. A person then read 15 places from crops (`tools/sign_check.py`). He read 96 and 346 where the decode takes them (*Kra-ka-u*, *Wien*), and read `87.92.59.131.26` and `88.34.60` as frozen, so `gehestall` and `gitt` are what the ink has. At three slips he read the frozen digits (34, 63, 34): the slip is on the page, not in the transcription. He read 45 at the start of R20, so 215 *und* is not taken and that word is a hole. He could not see a digit before the 3 at the start of R19, so 231 *eine* rests on reader D alone. At R02 he read 63.59 (as reader D did) where the frozen text has 62.59; neither gives a word.
 
-`python3 dorffler-1682/verify.py` checks the hash, every edit, that `words.txt` is exactly what the key gives, and the counts in `counts.json`.
+`uv run python dorffler-1682/verify.py` checks the hash, every edit, that `words.txt` is exactly what the key gives, and the counts in `counts.json`.
 
 ## Files
 

@@ -50,7 +50,7 @@ Who "he" is stands on an earlier page of the despatch, not read here. Villa Nova
 5. Four groups give the word only with one digit changed against what the readers saw (kind `slip`): *Clausul*, *Littawer*, *Geschrey*, *dem*. Mike German's one-pass transcription of the page, which agrees with this one on 343 of 352 groups, has 130 and 77 at the first and last, so those two may be the readers' misreadings and not the writer's slips; the word is the same either way.
 6. The readers also wrote down the clerk's line above the numbers, so they were not blind to the German; the freeze shows only that no digit was changed afterwards.
 
-`python3 dorffler-1683/verify.py` checks the hash, every edit, that the letters of `words.txt` are exactly what the key gives, that the number of words marked as slips equals the number of slip edits, and the counts in `counts.json`. Whether a word is marked as a hole is a judgement it cannot check.
+`uv run python dorffler-1683/verify.py` checks the hash, every edit, that the letters of `words.txt` are exactly what the key gives, that the number of words marked as slips equals the number of slip edits, and the counts in `counts.json`. Whether a word is marked as a hole is a judgement it cannot check.
 
 ## Files
 
