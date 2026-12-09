@@ -1,5 +1,5 @@
 # key.tsv applied to transcription.txt after edits.tsv; {words} are clear words on the page
-R01 | enseinenorthgestelle
+R01 | anseinenorthgestelle
 R02 | tsewslasse {übermahsch? weiter}
 R03 | nichtsnuretuntersuchenochverlange
 R04 | alsdassekmtvondersachenbewantnus

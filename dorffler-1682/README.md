@@ -6,12 +6,12 @@ The cipher is Dörffler's numeric code. Its original key survives (Riksarkivet, 
 
 ## Result
 
-Deciphered: 116 of 122 cipher words (95.1%). 110 read as the key gives them, 6 read only after changing one digit against the ink, 6 do not read as they stand.
+Deciphered: 116 of 122 cipher words (95.1%). 109 read as the key gives them, 7 read only after changing one digit against the ink, 6 do not read as they stand.
 
 | | words | share |
 |---|---|---|
-| read, counting the six one-digit slips as read | 116 of 122 | 95.1% |
-| read with no digit changed | 110 of 122 | 90.2% |
+| read, counting the seven one-digit slips as read | 116 of 122 | 95.1% |
+| read with no digit changed | 109 of 122 | 89.3% |
 
 Cyphersolver counts a one-digit slip against a surviving key as read, and entered the page at 116 of 122 ([review, 9 Dec 2026](https://github.com/dbourdeau/cyphersolver/pull/1561#issuecomment-7554927442)). Its reviewers compared the reading with the Stockholm clerk's decipherment between the lines of the page and found that it agrees. The clerk has *seyn*, *und* and *weit* at three of the six holes.
 
@@ -21,9 +21,9 @@ The transcription is by AI sessions. Andrew Aymeloglu read 15 doubted places fro
 
 Clear words on the page are in italics; those are loosely read and not part of the count. [Square brackets] mark what is not given by the cipher as written.
 
-> ... [a]n seinen Or[t]h gestellet **sews** lasse. *Unterdeßen weiter* nichts **nur et** untersuche noch verlange, als daß E. K. Mt. von der Sachen Bewantnus **fl** hier in Pohlen allemahl klaren und grundlichen Unterricht haben mögen.
+> ... [a]n seinen O[r]th gestellet **sews** lasse. *Unterdeßen weiter* nichts **nur et** untersuche noch verlange, als daß E. K. Mt. von der Sachen Bewantnus **fl** hier in Pohlen allemahl klaren und grundlichen Unterricht haben mögen.
 >
-> *Allso kan* hierbey auch nicht verhalten, welcher Gestalt mir nicht wenig Nachdenckens giebet, daß *Mr Zierowsky die* Tractirung einer Alliance mit Pohlen so secrete **gehestall**, *da aber Hr* E. K. Mt. Plenipo[t]entiarius am Kayserlichen Hofe, Herr Graf Oxenstiern, mich berichtet, *eben damahls als* der Brandenburgsche Envoye Monsieur Krakau zu Wien gewesen, *die* Kayserliche Ministri fre[y] und of[fe]ntlich debitirt gehabt, daß eine triple Alliance zwischen dem Kayser, E. K. Mt. **b** Pohlen geschlossen und so **gitt** als klar und richtig ware. *Also durch der* Frantzösche Ministe[r] Sebbeuille allarmirt und bewogen [w]orden, seine Apprehension gegen den Herrn Grafen mercken zu lassen.
+> *Allso kan* hierbey auch nicht verhalten, welcher Gestalt mir nicht wenig Nachdenckens giebet, daß *Mr Zierowsky die* Tractirung einer Alliance mit Pohlen so secrete **gehestall**, *da aber Hr* E. K. Mt. Pleni[po]tentiarius am Kayserlichen Hofe, Herr Graf Oxenstiern, mich berichtet, *eben damahls als* der Brandenburgsche Envoye Monsieur Krakau zu Wien gewesen, *die* Kayserliche Ministri fre[y] und of[fe]ntlich debitirt gehabt, daß eine triple Alliance zwischen dem Kayser, E. K. Mt. **b** Pohlen geschlossen und so **gitt** als klar und richtig ware. *Also durch der* Frantzösche Ministe[r] Sebbeuille allarmirt und bewogen [w]orden, seine Apprehension gegen den Herrn Grafen mercken zu lassen.
 >
 > *Eben diese Maniere* zu agiren mercke ich auch bey diesem Ho[fe] ...
 
@@ -43,9 +43,9 @@ The men: Johann Christoph Zierowsky, Imperial resident in Poland; Gabriel Oxenst
 
 1. Two AI sessions each transcribed the whole page from the image alone, with no key and no other file. They agreed on 332 of 352 groups. A third read the 15 lines where they differed.
 2. The rule was fixed before decoding: the first reading of a group is the one most readers gave first, and every other reading any reader gave is kept after a slash. That text was frozen: `transcription.txt`, SHA-256 `0db5df31312b4eb20e38278a38bb9c20d4f967fdfdf4c50240731eb129c74875`.
-3. `key.tsv` was applied. Where the first reading gave no word and a reader's other reading did, that one was taken (8 places, `edits.tsv`, kind `alt`).
+3. `key.tsv` was applied. Where a reader's other reading gave the word the sentence needs and the first reading did not, that one was taken. Two first readings were words that do not fit (192 *mit*, 340 *Strasburg*), and at R12 the reading taken (102) was no reader's first choice (8 places, `edits.tsv`, kind `alt`).
 4. The crop the first three readers had was cut at the binding. A fourth session read the line starts and twelve lines again on a wider crop, still without key or decode. It saw a pale first digit at the fold on R19 (kind `later`: 231 *eine*) and offered 215 as a second choice for the first group of R20.
-5. Six groups give the word only with one digit changed against what all readers saw (kind `slip`). In four of them the Stockholm clerk's interlinear decipherment on the page has the expected word (Plenipotenti..., frey, offentlich, Minister).
+5. Seven groups give the word only with one digit changed against what all readers saw (kind `slip`). In five of them the Stockholm clerk's interlinear decipherment on the page has the expected word (an, Plenipotenti..., frey, offentlich, Minister).
 
 6. A person then read 15 places from crops (`tools/sign_check.py`). He read 96 and 346 where the decode takes them (*Kra-ka-u*, *Wien*), and read `87.92.59.131.26` and `88.34.60` as frozen, so `gehestall` and `gitt` are what the ink has. At three slips he read the frozen digits (34, 63, 34): the slip is on the page, not in the transcription. He read 45 at the start of R20, so 215 *und* is not taken and that word is a hole. He could not see a digit before the 3 at the start of R19, so 231 *eine* rests on reader D alone. At R02 he read 63.59 (as reader D did) where the frozen text has 62.59; neither gives a word.
 
@@ -57,6 +57,6 @@ The men: Johann Christoph Zierowsky, Imperial resident in Poland; Gabriel Oxenst
 
 ## Open
 
-- The six holes. Three of them are confirmed as written, so they are the writer's or the key's, not the transcription's.
+- The six holes. A person read two of them (`gehestall`, `gitt`) as transcribed, so those are the writer's or the key's, not the transcription's. At the other four he read a digit differently or could not read one; none of his readings gives a word.
 - The left-hand pages of images 303 and 304 belong to the same despatch. Their line ends run into the binding.
 - Image 302 has more cipher from the earlier part of the despatch and was not read. Where the despatch begins was not established.

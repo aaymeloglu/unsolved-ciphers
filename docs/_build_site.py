@@ -18,6 +18,7 @@ import json
 import re
 from pathlib import Path
 
+from _dorffler import build as build_dorffler
 from _ferdinand import build as build_ferdinand
 from _lorenzana import build as build_lorenzana
 from _milan1494 import build as build_milan1494
@@ -355,10 +356,10 @@ def index():
       </tr>
       <tr class="solved">
         <td class="yr">1682</td>
-        <td class="name"><a href="{REPO}/tree/main/dorffler-1682">A Swedish resident’s despatch from Kraków</a><span class="where">Simon Dörffler to Charles XI, 6 December 1682 · Riksarkivet, Diplomatica Polonica 19/100, image 303 right</span></td>
+        <td class="name"><a href="dorffler-reading.html">A Swedish resident’s despatch from Kraków</a><span class="where">Simon Dörffler to Charles XI, 6 December 1682 · Riksarkivet, Diplomatica Polonica 19/100, image 303 right</span></td>
         <td class="st"><span class="pill solved">Deciphered</span><span class="note">116 of 122 cipher words</span></td>
         <td class="sum">One page of a despatch in a numeric code whose original key survives in Stockholm. Dörffler reports that the Imperial ministers at Vienna openly gave out a triple alliance of the Emperor, Sweden and Poland as concluded, alarming the French minister Sébeville, while the Imperial resident kept the Polish talks secret. Six words do not read as written.</td>
-        <td class="links"><a href="{REPO}/tree/main/dorffler-1682">Reading, translation, transcription, key, verifier</a>.</td>
+        <td class="links"><a href="dorffler-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1682">Write-up, transcription, key, verifier</a>.</td>
       </tr>
       <tr class="substantial">
         <td class="yr">1513</td>
@@ -511,6 +512,7 @@ if __name__ == "__main__":
     build_vandeperre(ROOT, DOCS, page, CRUMBS, REPO)
     build_lorenzana(ROOT, DOCS, page, CRUMBS, REPO)
     build_milan1494(ROOT, DOCS, page, CRUMBS, REPO)
+    build_dorffler(ROOT, DOCS, page, CRUMBS, REPO)
     index()
     (DOCS / ".nojekyll").write_text("")
     print("built", ", ".join(sorted(p.name for p in DOCS.glob("*.html"))))

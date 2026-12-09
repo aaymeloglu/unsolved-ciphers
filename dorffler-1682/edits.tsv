@@ -1,6 +1,7 @@
 # line	group	frozen	taken	kind	note
 # kind: alt = a reading one of the three blind readers gave before the freeze, not the first; later = a reading given by the fourth blind reader (D), who read after the first decode on a wider crop that shows the binding gutter, without the key or the decode; slip = one digit changed against the ink as all readers have it, because the key then gives the word
-R01	8	34	32	slip	Ortth > Orth
+R01	1	18	14	slip	en > an; the clerk's line reads an
+R01	8	34	32	slip	Otth > Orth
 R03	10	192	197	alt	noch (reader A)
 R03	12	191	101	alt	ver-la-nge (reader B)
 R12	5	149	119	slip	Pleni-auch-tentiarius > Plenipotentiarius; the clerk's line above reads Plenipotenti...

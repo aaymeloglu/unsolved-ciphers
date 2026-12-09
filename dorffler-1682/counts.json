@@ -3,10 +3,10 @@
  "groups_with_reader_alternatives": 57,
  "edits_alt": 8,
  "edits_later": 1,
- "edits_slip": 6,
+ "edits_slip": 7,
  "cipher_words": 122,
  "holes": 6,
- "words_read_only_with_a_slip_edit": 6,
+ "words_read_only_with_a_slip_edit": 7,
  "read_share_slips_counted_as_read": 0.951,
- "read_share_slips_counted_as_holes": 0.902
+ "read_share_slips_counted_as_holes": 0.893
 }
