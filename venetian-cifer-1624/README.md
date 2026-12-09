@@ -15,13 +15,13 @@ recipient unknown. Here both are transcribed group by group, decoded through, id
 | Calendared (English summary) | CSP Venetian xviii, no. 590 | CSP Venetian xviii, no. 507 |
 | Groups under the reading | 490 | 108 |
 | Cipher words | 213 | 53 |
-| sure | 161 (75.6%) | 27 (50.9%) |
-| probable | 47 | 23 |
+| sure | 173 (81.2%) | 28 (52.8%) |
+| probable | 35 | 22 |
 | open | 5 | 3 |
 
 `python3 venetian-cifer-1624/verify.py` rebuilds every cipher word from the transcription and the key and recounts.
-A word is sure only if all three blind readers gave every digit under it without an alternative and the codebreaker
-himself wrote every value. Nothing here has been checked by a person against the images.
+A word is sure only if the codebreaker himself wrote every value under it and every digit was either given by all
+three blind readers without an alternative or read the same by a person.
 
 ## What the letters say
 
@@ -104,6 +104,12 @@ decoded afterwards. The frozen text kept the majority digit and, against its own
 a single reader gave; they are listed in [doubts.tsv](doubts.tsv). Five later departures are in
 [edits.tsv](edits.tsv). A word over a doubted digit or an edit counts as probable.
 
+Andrew Aymeloglu then read the 34 doubted places from crops that showed each group with its neighbours and no
+candidate reading ([human.tsv](human.tsv)). He gave the reading taken here at 19, his legible figures agree at 9
+more, and he differs at one: line 22, where a 3 is written over a 9 and the decode keeps the 9 (*servirci*). The 19
+are counted as settled. The five edited places stay probable; at the blot in U11 he read 553, the reading the edit
+takes, and at line 42 he could not read the first figure.
+
 The codebreaker's grid (f. 125) has a tally under each group from 136 to 565. A fourth blind reader took the tallies
 off the image; they equal this transcription's counts for the Senate's letter in 112 of 150 cells, and they sum to
 417 where the transcription has 319 groups in that range, so he counted more text than these sheets hold. They are a
@@ -120,8 +126,8 @@ The readers' files are in [blind/](blind/). The images are DECODE's and are not 
   fit), and two words with a letter supplied. “Mas” is all the cipher gives of Mansfeld's name.
 - Weak values: 233 *ha* and 234 *he* (his glosses read *havea*, *have*), 466 *quando* (*quanto* also fits), 521 *sia*
   (*sie* also fits), 121 *armi* (or *arme*), 268 *l'* (or *li*), 176 *col* (or *con*).
-- The 47 and 23 probable words rest on inferred values, on digits a reader doubted, on edits, or on a word group
-  with no raised ending. A person's check of the doubted digits, or the clear text in Venice, would settle most.
+- The 35 and 22 probable words rest on inferred values, on edits, on a word group with no raised ending, or on a
+  digit that is still in doubt. The clear text in Venice would settle most.
 - The Italian in clear on the sheets is given in the first blind reader's spelling and was not edited.
 
 ## Sources

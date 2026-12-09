@@ -8,7 +8,8 @@ Checks: the frozen transcription's hash; that every cipher word of reading-*.txt
 the key gives for the groups under it; and the word counts. A cipher word is
   open      if it holds a group with no value or a supplied letter,
   probable  if any group under it has a grade I, P or U value, a digit any blind reader doubted
-            (braces in the transcription, or doubts.tsv), an edit, or a word stem with no raised
+            (braces in the transcription, or doubts.tsv) and a person has not read the same
+            (human.tsv), an edit, or a word stem with no raised
             ending, or the word is read otherwise than the cipher gives ({X>y}),
   sure      otherwise (every group read alike by the blind readers, value written by the codebreaker).
 Standard library only.
@@ -70,7 +71,20 @@ def load_doubts():
     return d
 
 
+def load_person():
+    """Places where a person's full reading equals the reading taken: the digit doubt is settled there."""
+    same = set()
+    for l in (HERE / "human.tsv").read_text().splitlines():
+        if l.startswith("#") or l.startswith("letter"):
+            continue
+        letter, line, tok, _, _, _, verdict = l.split("\t")
+        if verdict == "same":
+            same.add((letter, line, int(tok)))
+    return same
+
+
 DOUBTS = load_doubts()
+PERSON = load_person()
 
 
 def groups(letter, rows, edits, key):
@@ -91,6 +105,8 @@ def groups(letter, rows, edits, key):
             if "{" in base:
                 flags.add("doubt")
                 base = re.sub(r"\{([^/}]*)[^}]*\}", r"\1", base)
+            if (letter, line, i) in PERSON:
+                flags.discard("doubt")
             if len(base) == 2:                      # a number written as a number (the date 26; #26 in the reading)
                 yield line, t, "#" + base, flags
                 continue
