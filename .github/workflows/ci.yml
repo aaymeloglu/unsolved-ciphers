@@ -28,6 +28,7 @@ jobs:
       - run: uv run python venetian-cifer-1624/verify.py
       - run: uv run python dorffler-1682/verify.py
       - run: uv run python dorffler-1689/verify.py
+      - run: uv run python dorffler-1683/verify.py
       - run: uv run python venetian-cifer-1624/blind/make_doubts.py --check
       - run: uv run python gonzaga-1545/decode.py --check
       - run: uv run python gonzaga-1545/decode.py > /dev/null

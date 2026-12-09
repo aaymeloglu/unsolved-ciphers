@@ -16,6 +16,16 @@ PAGES = {
         sources='The image is public domain at Riksarkivet and is linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0). The right-hand page of image 304, later in the same despatch, was read by minimumnz for <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/dorffler1682">Cyphersolver</a> (catalogue 1772). The transcription here is by AI sessions; Andrew Aymeloglu read 15 doubted places from crops.',
         title="Dörffler to Charles XI, 1682",
         desc="One page of the Swedish resident Simon Dörffler's despatch from Kraków, 6 December 1682, read with the surviving original key: the Imperial ministers at Vienna give out a triple alliance of the Emperor, Sweden and Poland as concluded."),
+    "dorffler-1683": dict(
+        out="dorffler1683-reading.html", paragraphs=(1, 2),
+        eyebrow="Deciphered · {read} of {words} cipher words · 9 December 2026",
+        h1="Simon Dörffler to Charles XI, Warsaw, 18 June 1683",
+        standfirst='The closing page of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100, <a href="https://sok.riksarkivet.se/bildvisning/R0003594_00386">image 386</a>, right-hand page: 19 cipher lines, {groups} code groups. Two values of the transcribed key, 223 and 225, are exchanged.',
+        legend="The four words in bold do not read as the cipher is written; they are shown as the key gives them.",
+        after_slips="",
+        sources='The image is public domain at Riksarkivet and is linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), with 223 read as wie and 225 as wir. His list of the coded pages of these volumes led to this page. The transcription here is by AI sessions; no person has compared it with the image.',
+        title="Dörffler to Charles XI, 1683",
+        desc="The closing page of the Swedish resident Simon Dörffler's despatch from Warsaw, 18 June 1683, read with the surviving original key: a plan to bring Swedish troops through Lithuania on the pretext of helping Poland against the Turk, and then turn them on Prussia."),
     "dorffler-1689": dict(
         out="dorffler1689-reading.html", paragraphs=(2, 3),
         eyebrow="Deciphered, at the bar · {read} of {words} cipher words · 9 December 2026",
