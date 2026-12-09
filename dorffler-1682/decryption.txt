@@ -18,7 +18,7 @@ R16 | urkrakauzuwiengewesen {die}
 R17 | kayserlicheministrifreyundof
 R18 | fentlichdebitirtgehabtdass
 R19 | einetriplealliancezwischendemkayserekmt
-R20 | undpohlengeschlossenundsogitt
+R20 | bpohlengeschlossenundsogitt
 R21 | alsklarundrichtigware {also}
 R22 | {dieß? aber} frantzöscheministersebbe
 R23 | uilleallarmirtundbewogen
