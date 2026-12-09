@@ -396,6 +396,13 @@ def index():
         <td class="links"><a href="starhemberg-reading.html">Cipher rows, German and English</a> · With graded source output, a separate repair ledger and reproducible checks. <a href="{REPO}/tree/main/starhemberg-1758">Write-up, keys, scripts and audit</a>.</td>
       </tr>
       <tr class="substantial">
+        <td class="yr">1682</td>
+        <td class="name"><a href="{REPO}/tree/main/dorffler-1682">A Swedish resident’s despatch from Kraków</a><span class="where">Simon Dörffler to Charles XI, 6 December 1682 · Riksarkivet, Diplomatica Polonica 19/100, image 303 right</span></td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">116 of 122 cipher words, six of them with a one-digit slip</span></td>
+        <td class="sum">One page of a despatch in a numeric code whose original key survives in Stockholm. Dörffler reports that the Imperial ministers at Vienna openly gave out a triple alliance of the Emperor, Sweden and Poland as concluded, alarming the French minister Sébeville, while the Imperial resident kept the Polish talks secret. Six words do not read as written.</td>
+        <td class="links"><a href="{REPO}/tree/main/dorffler-1682">Reading, translation, transcription, key, verifier</a>.</td>
+      </tr>
+      <tr class="substantial">
         <td class="yr">1624</td>
         <td class="name"><a href="{REPO}/tree/main/venetian-cifer-1624">Venetian letters on a codebreaker’s desk</a><span class="where">The Senate to Contarini at The Hague, [27 September 1624]; Valaresso, London, 19 July 1624 · TNA SP 106/10 ff. 167–169, 139–140</span></td>
         <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">sure words: 81.2% and 52.8%</span></td>
