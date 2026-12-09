@@ -329,7 +329,7 @@ def index():
 </header>
 
 <section class="ledger">
-  <p class="legend"><span class="pill solved">Deciphered</span> 4 <span class="pill substantial">Substantially deciphered</span> 7 <span class="pill partial">Partial</span> 3 <span class="pill open">Open</span> 2</p>
+  <p class="legend"><span class="pill solved">Deciphered</span> 5 <span class="pill substantial">Substantially deciphered</span> 7 <span class="pill partial">Partial</span> 3 <span class="pill open">Open</span> 2</p>
   <table class="ciphers">
     <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
@@ -360,6 +360,13 @@ def index():
         <td class="st"><span class="pill solved">Deciphered</span><span class="note">116 of 122 cipher words</span></td>
         <td class="sum">One page of a despatch in a numeric code whose original key survives in Stockholm. Dörffler reports that the Imperial ministers at Vienna openly gave out a triple alliance of the Emperor, Sweden and Poland as concluded, alarming the French minister Sébeville, while the Imperial resident kept the Polish talks secret. Six words do not read as written.</td>
         <td class="links"><a href="dorffler-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1682">Write-up, transcription, key, verifier</a>.</td>
+      </tr>
+      <tr class="solved">
+        <td class="yr">1689</td>
+        <td class="name"><a href="dorffler1689-reading.html">Brandenburg, Prussia and the treaty of Altona</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 22 July 1689 · Riksarkivet, Diplomatica Polonica 19/102, images 540 right and 541 left</span></td>
+        <td class="st"><span class="pill solved">Deciphered</span><span class="note">115 of 121 cipher words, at the 95% bar</span></td>
+        <td class="sum">All the cipher of a despatch in the same code as the page of 1682, read with the surviving key. Dörffler is to go carefully in what touches the Elector of Brandenburg at the Polish court; the lords and the King have declared themselves on the security of Ducal Prussia; and the distrust over Brandenburg’s conduct in the Holstein affair is lifted by the treaty of Altona. Five words are garbled in the cipher itself.</td>
+        <td class="links"><a href="dorffler1689-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1689">Write-up, transcription, key, verifier</a>.</td>
       </tr>
       <tr class="substantial">
         <td class="yr">1513</td>

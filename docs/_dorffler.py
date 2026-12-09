@@ -5,8 +5,36 @@ import json
 import re
 
 
+PAGES = {
+    "dorffler-1682": dict(
+        out="dorffler-reading.html", paragraphs=(3, 4),
+        eyebrow="Deciphered · {read} of {words} cipher words · 9 December 2026",
+        h1="Simon Dörffler to Charles XI, Kraków, 6 December 1682",
+        standfirst='One page of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100, <a href="https://sok.riksarkivet.se/bildvisning/R0003594_00303">image 303</a>, right-hand page: 27 lines, {groups} code groups. The key is applied unchanged.',
+        legend="The six words in bold do not read as the cipher is written.",
+        after_slips='<p>Cyphersolver\'s reviewers compared the reading with the Stockholm clerk\'s decipherment between the lines and found that it agrees (<a href="https://github.com/dbourdeau/cyphersolver/pull/1561#issuecomment-7554927442">review, 9 December 2026</a>). The clerk has <em>seyn</em>, <em>und</em> and <em>weit</em> at three of the six holes.</p>',
+        sources='The image is public domain at Riksarkivet and is linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0). The right-hand page of image 304, later in the same despatch, was read by minimumnz for <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/dorffler1682">Cyphersolver</a> (catalogue 1772). The transcription here is by AI sessions; Andrew Aymeloglu read 15 doubted places from crops.',
+        title="Dörffler to Charles XI, 1682",
+        desc="One page of the Swedish resident Simon Dörffler's despatch from Kraków, 6 December 1682, read with the surviving original key: the Imperial ministers at Vienna give out a triple alliance of the Emperor, Sweden and Poland as concluded."),
+    "dorffler-1689": dict(
+        out="dorffler1689-reading.html", paragraphs=(2, 3),
+        eyebrow="Deciphered, at the bar · {read} of {words} cipher words · 9 December 2026",
+        h1="Simon Dörffler to Charles XI, Warsaw, 22 July 1689",
+        standfirst='All the cipher of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102, images <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00540">540</a> right and <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00541">541</a> left: 25 lines, {groups} code groups. Two values of the transcribed key, 223 and 225, are exchanged. Six words are garbled in the cipher itself and one has a digit in the binding fold, which leaves the reading just under the 95% bar.',
+        legend="The six words in bold do not read as the cipher is written; they are shown as the key gives them.",
+        after_slips="",
+        sources='The images are public domain at Riksarkivet and are linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), whose list of the coded pages of these volumes led to this despatch. The transcription here is by AI sessions; no person has compared it with the images.',
+        title="Dörffler to Charles XI, 1689",
+        desc="The cipher of the Swedish resident Simon Dörffler's despatch from Warsaw, 22 July 1689, read with the surviving original key: Brandenburg's interest at the Polish court, the security of Ducal Prussia, and distrust lifted by the treaty of Altona."),
+}
+
+
 def build(root, docs, page, crumbs, repo):
-    folder = root / "dorffler-1682"
+    for name, cfg in PAGES.items():
+        build_one(root / name, name, cfg, docs, page, crumbs, repo)
+
+
+def build_one(folder, name, cfg, docs, page, crumbs, repo):
     rows = lambda name: [l for l in (folder / name).read_text().splitlines() if l and not l.startswith("#")]
     edits = {}
     for line in rows("edits.tsv"):
@@ -53,21 +81,21 @@ def build(root, docs, page, crumbs, repo):
     section = lambda name: readme.split(f"## {name}\n", 1)[1].split("\n## ", 1)[0]
     german = [md(p[2:]) for p in section("Reading").splitlines() if p.startswith("> ") and p[2:].strip()]
     english = [md(p) for p in section("Translation").split("\n\n") if p.strip()]
-    assert len(german) == 3 and len(english) == 4, (len(german), len(english))
+    assert (len(german), len(english)) == cfg["paragraphs"], (name, len(german), len(english))
     slips = "".join(
         f"<tr><td>{tag}, group {n}</td><td>{frozen}</td><td>{taken}</td><td>{md(note)}</td></tr>"
-        for (tag, n), (frozen, taken, kind, note) in sorted(edits.items()) if kind == "slip")
+        for (tag, n), (frozen, taken, kind, note) in sorted(edits.items(), key=lambda e: (e[0][0][0] != "R", e[0])) if kind == "slip")
     open_items = re.findall(r"^- (.*)$", section("Open"), re.M)
 
-    body = f"""{crumbs.format(f'<a href="{repo}/tree/main/dorffler-1682">write-up and files</a>')}
+    body = f"""{crumbs.format(f'<a href="{repo}/tree/main/{name}">write-up and files</a>')}
 <header class="masthead">
-  <p class="eyebrow">Deciphered · {read} of {counts['cipher_words']} cipher words · 9 December 2026</p>
-  <h1>Simon Dörffler to Charles XI, Kraków, 6 December 1682</h1>
-  <p class="standfirst">One page of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100, <a href="https://sok.riksarkivet.se/bildvisning/R0003594_00303">image 303</a>, right-hand page: 27 lines, {counts['groups']} code groups. The key is applied unchanged.</p>
+  <p class="eyebrow">{cfg['eyebrow'].format(read=read, words=counts['cipher_words'])}</p>
+  <h1>{cfg['h1']}</h1>
+  <p class="standfirst">{cfg['standfirst'].format(groups=counts['groups'])}</p>
 </header>
 <section>
   <h2>German and English</h2>
-  <p>Words in italics stand in clear on the page. The six words in bold do not read as the cipher is written. Square brackets mark letters the cipher as written does not give.</p>
+  <p>Words in italics stand in clear on the page. {cfg['legend']} Square brackets mark letters the cipher as written does not give.</p>
   {''.join(f'<blockquote>{p}</blockquote>' for p in german)}
   {''.join(f'<p>{p}</p>' for p in english)}
 </section>
@@ -80,7 +108,7 @@ def build(root, docs, page, crumbs, repo):
   <h2>One-digit slips</h2>
   <p>At these {counts['edits_slip']} groups the word comes out only with one digit changed against the ink. {counts['cipher_words'] - counts['holes'] - counts['edits_slip']} of the {counts['cipher_words']} cipher words read with no digit changed.</p>
   <table class="key"><thead><tr><th>Place</th><th>On the page</th><th>Taken</th><th>Word</th></tr></thead><tbody>{slips}</tbody></table>
-  <p>Cyphersolver's reviewers compared the reading with the Stockholm clerk's decipherment between the lines and found that it agrees (<a href="https://github.com/dbourdeau/cyphersolver/pull/1561#issuecomment-7554927442">review, 9 December 2026</a>). The clerk has <em>seyn</em>, <em>und</em> and <em>weit</em> at three of the six holes.</p>
+  {cfg['after_slips']}
 </section>
 <section>
   <h2>Open points</h2>
@@ -88,9 +116,8 @@ def build(root, docs, page, crumbs, repo):
 </section>
 <section>
   <h2>Sources and files</h2>
-  <p>The image is public domain at Riksarkivet and is linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0). The right-hand page of image 304, later in the same despatch, was read by minimumnz for <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/dorffler1682">Cyphersolver</a> (catalogue 1772). The transcription here is by AI sessions; Andrew Aymeloglu read 15 doubted places from crops. <a href="{repo}/tree/main/dorffler-1682">Transcription, readers' files, key, edits and verifier</a>.</p>
+  <p>{cfg['sources']} <a href="{repo}/tree/main/{name}">Transcription, readers' files, key, edits and verifier</a>.</p>
 </section>"""
-    (docs / "dorffler-reading.html").write_text(page(
-        "Dörffler to Charles XI, 1682",
-        "One page of the Swedish resident Simon Dörffler's despatch from Kraków, 6 December 1682, read with the surviving original key: the Imperial ministers at Vienna give out a triple alliance of the Emperor, Sweden and Poland as concluded.",
+    (docs / cfg["out"]).write_text(page(
+        cfg["title"], cfg["desc"],
         body))
