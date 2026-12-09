@@ -4,6 +4,7 @@
     python3 dorffler-1689/verify.py            # exits non-zero if anything is stale
     python3 dorffler-1689/verify.py --write    # rewrite decryption.txt and counts.json
 
+key.tsv is Mike German's transcription, unchanged; key-corrections.tsv exchanges two of its values.
 Checks: the hash of transcription.txt; that every edit in edits.tsv starts from the frozen first
 reading and, if kind alt, takes a reading a blind reader gave; that words.txt, joined, is exactly
 what key.tsv gives for the groups; and the word counts. Standard library only.
@@ -21,6 +22,12 @@ def main():
     for l in (HERE / "key.tsv").read_text().splitlines():
         if l and not l.startswith("#") and not l.startswith("code\t"):
             p = l.split("\t"); key[p[0].strip()] = p[1].strip()
+    for l in (HERE / "key-corrections.tsv").read_text().splitlines():
+        if l and not l.startswith("#"):
+            code, value, was, _ = l.split("\t")
+            if key[code] != was:
+                sys.exit(f"key-corrections.tsv: {code} is {key[code]} in key.tsv, not {was}")
+            key[code] = value
     edits = {}
     for l in (HERE / "edits.tsv").read_text().splitlines():
         if l and not l.startswith("#"):

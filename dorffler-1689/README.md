@@ -2,35 +2,37 @@
 
 Riksarkivet, Stockholm, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), [image 540](https://sok.riksarkivet.se/bildvisning/R0003596_00540) right-hand page and [image 541](https://sok.riksarkivet.se/bildvisning/R0003596_00541) left-hand page: all the cipher of this despatch, 25 lines, 340 code groups. Cyphersolver catalogue 1773. The images are public domain at Riksarkivet and are linked, not kept here.
 
-The cipher is Dörffler's numeric code. Its original key survives (Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German, CC BY 4.0) and is applied here unchanged, as for [the page of 6 December 1682](../dorffler-1682/).
+The cipher is Dörffler's numeric code. Its original key survives (Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German, CC BY 4.0) and is applied here with two of its values exchanged (223 and 225, see below), as for [the page of 6 December 1682](../dorffler-1682/).
 
 ## Result
 
-Read in part: 114 of 121 cipher words (94.2%), under the 95% bar. 105 read as the key gives them, 9 read only after changing one digit against the ink, 7 do not read as they stand. E. K. Mt. is one code group and counts as three words, as in the other Dörffler readings.
+Deciphered, at the bar: 115 of 121 cipher words (95.0%). 105 read as the key gives them, 10 read only after changing one digit against the ink, 6 do not read as they stand. E. K. Mt. is one code group and counts as three words, as in the other Dörffler readings.
 
 | | words | share |
 |---|---|---|
-| read, counting the nine one-digit slips as read | 114 of 121 | 94.2% |
+| read, counting the ten one-digit slips as read | 115 of 121 | 95.0% |
 | read with no digit changed | 105 of 121 | 86.8% |
-| if the last digit of *Holstein*, half hidden in the binding fold, is taken as 4 | 115 of 121 | 95.0% |
+| if the last digit of *Holstein*, half hidden in the binding fold, is taken as 4 | 116 of 121 | 95.9% |
+| with the key as transcribed (223 *wir*, 225 *wie*) | 114 of 121 | 94.2% |
 
-The sense is continuous, and the Stockholm clerk's decipherment between the lines has the word wanted at six of the seven holes. Six of the holes are the writer's errors; the seventh, *Holstein*, is a digit in the binding fold. Two blind readers agreed on 332 of the 340 groups. The transcription is by AI sessions; no person has compared it with the images.
+**223 and 225.** Mike German's transcription of the key has 223 *wir* and 225 *wie*. The word list around them is alphabetical (222 *wer*, 224 *will*, 226 *wür*), which puts *wie* at 223 and *wir* at 225, and Dörffler uses them that way: 223.156 is *wieder* about 30 times in German's rough transcription of the four volumes and 225.17 is *wird*, each time with the Stockholm clerk writing that word above ([the page of 18 June 1683](../dorffler-1683/) has four of them). The two values are exchanged in `key-corrections.tsv`; `key.tsv` itself is German's file, untouched. Neither of us holds an image of the key, so the exchange is an inference from order and use. It decides this despatch: the word *wie* is written 123, one digit from 223 and two from 225.
+
+The sense is continuous, and the Stockholm clerk's decipherment between the lines has the word wanted at five of the six holes. Five of the holes are the writer's errors; the sixth, *Holstein*, is a digit in the binding fold. Two blind readers agreed on 332 of the 340 groups. The transcription is by AI sessions; no person has compared it with the images.
 
 ## Reading
 
-Clear words on the page are in italics; those are loosely read and not part of the count. [Square brackets] mark letters the cipher as written does not give. The seven words in bold are the holes, shown as the key gives them.
+Clear words on the page are in italics; those are loosely read and not part of the count. [Square brackets] mark letters the cipher as written does not give. The six words in bold are the holes, shown as the key gives them.
 
-> *... allergnädigst erinnern daß* ich in dehnen Sachen, die dess Churfürsten zu Brandenburg Interesse bey diesem Hofe concerniren, fortan behutsam gehen, *und mit dehm, waß* ich vor diesem auf E. K. Mt. Ordre zu dess[s]en Faveur ge[s]prochen, biss auf ferneren Bescheid an mich halten soll, *werde ich mit schuldigster Treue zu menagiren mir angelegen seyn lassen; gestalten ich auch ohne dehm* hievon weiter zu s[p]rechen für unnöthig erachtet, *nach dehm ich vernommen,* wessen sich die hiesige Proceres, **ri** auch der [König] **zwischenst** i[n] puncto securitatis dess Hertzogthumbs Preussen gegen die bey dem **letxrn** Reichstage allhier erschienene Churfürstliche Ministros erkläret haben.
+> *... allergnädigst erinnern daß* ich in dehnen Sachen, die dess Churfürsten zu Brandenburg Interesse bey diesem Hofe concerniren, fortan behutsam gehen, *und mit dehm, waß* ich vor diesem auf E. K. Mt. Ordre zu dess[s]en Faveur ge[s]prochen, biss auf ferneren Bescheid an mich halten soll, *werde ich mit schuldigster Treue zu menagiren mir angelegen seyn lassen; gestalten ich auch ohne dehm* hievon weiter zu s[p]rechen für unnöthig erachtet, *nach dehm ich vernommen,* wessen sich die hiesige Proceres, [wie] auch der [König] **zwischenst** i[n] puncto securitatis dess Hertzogthumbs Preussen gegen die bey dem **letxrn** Reichstage allhier erschienene Churfürstliche Ministros erkläret haben.
 >
 > *Es hatt auch schon für 6. Wochen* der Kayserliche **Minirte** an E. K. Mt. Hofe, Graf von Nostiz, gegen dem Baron Zi[e]rowski etwas gedacht, dass die Churfürst[liche] Brandenburg[ische] Conduite in der **q**schen Sache E. K. Mt. verdächtig [vor]gekommen. *Wornach ich auch sofort meine mesures genommen. Gott aber sey Lob und Danck gesagt daß* diese Diffidenz und zu besorgende Weit[r]ung entlich einmah[l] durch die zu Altona g[lü]cklich vollzogene **tgctaten** ist **gehodan** worden. *Womit in tiefster devotion verbleibe ...*
 
-What the holes should be, from the clerk's line, except *selbst*, which the clerk left out and which rests on the key (203) alone: *wie* (`ri`), *selbst* (`zwischenst`), *letzten* (`letxrn`), *Minister* (`minirte`), *Holsteinschen* (`q`schen), *Tractaten* (`tgctaten`), *gehoben* (`gehodan`). None is one digit from the ink:
+What the holes should be, from the clerk's line, except *selbst*, which the clerk left out and which rests on the key (203) alone: *selbst* (`zwischenst`), *letzten* (`letxrn`), *Minister* (`minirte`), *Holsteinschen* (`q`schen), *Tractaten* (`tgctaten`), *gehoben* (`gehodan`). None is one digit from the ink:
 
 - `zwischenst`: 230 (*zwischen*) stands where 203 (*selb*) is wanted, two digits exchanged.
 - `gehodan`: 76 (*da*) for 67 (*be*), two digits exchanged.
 - `tgctaten`: 21 (*g*) for 121 (*ra*), a digit dropped; the slip rule here takes only a changed digit, not an added one.
 - `letxrn`: 37 (*x*) for 39 (*z*) and 32 (*r*) for 132 (*te*), two errors in one word.
-- `ri`: 123 for 225 (*wie*).
 - `minirte`: 58 (*r*) where *s* is wanted, and the final *r* is missing.
 - `q`: the group is 31 followed by part of a stroke at the binding fold, and 31 alone gives *q*. 314 is *Holstein*. All three readers saw the stroke and none named the digit; an independent reviewer (Codex) read it as a probable 4.
 
@@ -47,18 +49,19 @@ The men and the treaty: Johann Christoph Zierowsky, Imperial resident in Poland;
 1. The despatch was chosen from Mike German's list of the 136 coded pages of the four volumes because all its cipher is on two pages and the hand is clean. Nothing was decoded before the freeze.
 2. Two AI sessions each transcribed both pages from the images alone, with no key and no other file. They agreed on 332 of 340 groups. A third read the six lines where they differed.
 3. The rule was fixed before decoding: the first reading of a group is the one most readers gave first (reader A's where no two agree), and every other reading any reader gave is kept after a slash. That text was frozen: `transcription.txt`, SHA-256 `e6ab1b1bd24dac5d831785804a7f785457f49544a27dfa428774b7b464b70bbe`.
-4. `key.tsv` was applied. Where a reader's other reading gave the word the sentence needs and the first reading did not, that one was taken (8 places, `edits.tsv`, kind `alt`).
-5. Nine groups give the word only with one digit changed against what the readers saw (kind `slip`). The clerk's line has the expected word at each, by the reviewers' reading of it; the readers' own records of the clerk's line are rougher (`blind/`). The least sure is 56 for 58 in *Weitrung*.
+4. `key.tsv` was applied, with the two values of `key-corrections.tsv` exchanged. Where a reader's other reading gave the word the sentence needs and the first reading did not, that one was taken (8 places, `edits.tsv`, kind `alt`).
+5. Ten groups give the word only with one digit changed against what the readers saw (kind `slip`). The clerk's line has the expected word at each, by the reviewers' reading of it; the readers' own records of the clerk's line are rougher (`blind/`). The least sure is 56 for 58 in *Weitrung*.
 6. Two independent reviews (Codex, and Gemini 4 Neon through Antigravity) read the files against the images. One found that a tenth slip I had made, *beyden* for the key's *bey dem*, was wrong: the cipher as written is right (*die bey dem letzten Reichstage allhier erschienene Ministros*). The clear words in the reading above are the editor's; `transcription.txt` keeps reader A's.
 
 `python3 dorffler-1689/verify.py` checks the hash, every edit, that `words.txt` is exactly what the key gives, that the number of words marked as slips equals the number of slip edits, and the counts in `counts.json`.
 
 ## Files
 
-`transcription.txt` frozen text; `blind/A.txt`, `B.txt`, `C.txt` the readers' files, with their readings of the clerk's line; `blind/consensus.py` the majority rule; `key.tsv` the key (Mike German's transcription); `edits.tsv`; `words.txt`; `decryption.txt`; `counts.json`; `verify.py`.
+`transcription.txt` frozen text; `blind/A.txt`, `B.txt`, `C.txt` the readers' files, with their readings of the clerk's line; `blind/consensus.py` the majority rule; `key.tsv` the key (Mike German's transcription); `key-corrections.tsv` the two exchanged values; `edits.tsv`; `words.txt`; `decryption.txt`; `counts.json`; `verify.py`.
 
 ## Open
 
-- The seven holes, and above all the fold digit of *Holstein*: with it the reading stands at 95.0%, without it at 94.2%.
+- The six holes, and the fold digit of *Holstein*.
+- The exchange of 223 and 225 against an image of the key.
 - No person has checked the transcription against the images.
 - Two web searches found no printed edition of the despatch. Printed sources were not searched.

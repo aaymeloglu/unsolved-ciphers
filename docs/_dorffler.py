@@ -18,14 +18,14 @@ PAGES = {
         desc="One page of the Swedish resident Simon Dörffler's despatch from Kraków, 6 December 1682, read with the surviving original key: the Imperial ministers at Vienna give out a triple alliance of the Emperor, Sweden and Poland as concluded."),
     "dorffler-1689": dict(
         out="dorffler1689-reading.html", paragraphs=(2, 3),
-        eyebrow="Read in part · {read} of {words} cipher words · 9 December 2026",
+        eyebrow="Deciphered, at the bar · {read} of {words} cipher words · 9 December 2026",
         h1="Simon Dörffler to Charles XI, Warsaw, 22 July 1689",
-        standfirst='All the cipher of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102, images <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00540">540</a> right and <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00541">541</a> left: 25 lines, {groups} code groups. The key is applied unchanged. Six words are garbled in the cipher itself and one has a digit in the binding fold, which leaves the reading just under the 95% bar.',
-        legend="The seven words in bold do not read as the cipher is written; they are shown as the key gives them.",
+        standfirst='All the cipher of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102, images <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00540">540</a> right and <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00541">541</a> left: 25 lines, {groups} code groups. Two values of the transcribed key, 223 and 225, are exchanged. Six words are garbled in the cipher itself and one has a digit in the binding fold, which leaves the reading just under the 95% bar.',
+        legend="The six words in bold do not read as the cipher is written; they are shown as the key gives them.",
         after_slips="",
         sources='The images are public domain at Riksarkivet and are linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), whose list of the coded pages of these volumes led to this despatch. The transcription here is by AI sessions; no person has compared it with the images.',
         title="Dörffler to Charles XI, 1689",
-        desc="The cipher of the Swedish resident Simon Dörffler's despatch from Warsaw, 22 July 1689, read in part with the surviving original key: Brandenburg's interest at the Polish court, the security of Ducal Prussia, and distrust lifted by the treaty of Altona."),
+        desc="The cipher of the Swedish resident Simon Dörffler's despatch from Warsaw, 22 July 1689, read with the surviving original key: Brandenburg's interest at the Polish court, the security of Ducal Prussia, and distrust lifted by the treaty of Altona."),
 }
 
 

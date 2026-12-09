@@ -9,7 +9,7 @@ R07 | heidanmichhaltensoll {werde ich mit schul-}
 R08 | {auch ohne dehm} hievonweiterzuspreche
 R09 | nfürunnothigerachtet {nach dehm ich vernom-}
 R10 | {men,} wessensichdiehiesigeproceres
-R11 | riauchderkönigzwischenstinpunctosecuri
+R11 | wieauchderkönigzwischenstinpunctosecuri
 R12 | tatisdesshertzogthumbspreussengegendiebeyde
 R13 | mletxrnreichstageallhierers
 R14 | chienenechurfürstlicheministroserk
