@@ -53,7 +53,7 @@ The men and the treaty: Johann Christoph Zierowsky, Imperial resident in Poland;
 5. Eight groups give the word only with one digit changed against what the readers saw (kind `slip`). The clerk's line has the expected word at each, by the reviewers' reading of it; the readers' own records of the clerk's line are rougher (`blind/`). The least sure is 56 for 58 in *Weitrung*.
 6. Two independent reviews (Codex, and Gemini 4 Neon through Antigravity) read the files against the images. One found that a slip I had made, *beyden* for the key's *bey dem*, was wrong: the cipher as written is right (*die bey dem letzten Reichstage allhier erschienene Ministros*). The clear words in the reading above are the editor's; `transcription.txt` keeps reader A's.
 
-`python3 dorffler-1689/verify.py` checks the hash, every edit, that `words.txt` is exactly what the key gives, that the number of words marked as slips equals the number of slip edits, and the counts in `counts.json`.
+`uv run python dorffler-1689/verify.py` checks the hash, every edit, that `words.txt` is exactly what the key gives, that the number of words marked as slips equals the number of slip edits, and the counts in `counts.json`.
 
 ## Files
 
