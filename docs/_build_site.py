@@ -329,7 +329,7 @@ def index():
 </header>
 
 <section class="ledger">
-  <p class="legend"><span class="pill solved">Deciphered</span> 4 <span class="pill substantial">Substantially deciphered</span> 7 <span class="pill partial">Partial</span> 3 <span class="pill open">Open</span> 2</p>
+  <p class="legend"><span class="pill solved">Deciphered</span> 4 <span class="pill substantial">Substantially deciphered</span> 8 <span class="pill partial">Partial</span> 3 <span class="pill open">Open</span> 2</p>
   <table class="ciphers">
     <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
@@ -402,6 +402,13 @@ def index():
         <td class="st"><span class="pill substantial">Substantially deciphered</span></td>
         <td class="sum">A complete proposed reading of a substantially deciphered letter about bringing Spain into the Seven Years’ War. The 1752 key identifies Farinelli’s statement to the recipient alongside Wall’s statement to the French ambassador. Photographs support 1,726 manuscript digits; eleven conjectural repair sites and several uncertain words remain explicit.</td>
         <td class="links"><a href="starhemberg-reading.html">Cipher rows, German and English</a> · With graded source output, a separate repair ledger and reproducible checks. <a href="{REPO}/tree/main/starhemberg-1758">Write-up, keys, scripts and audit</a>.</td>
+      </tr>
+      <tr class="substantial">
+        <td class="yr">1689</td>
+        <td class="name"><a href="dorffler1689-reading.html">Brandenburg, Prussia and the treaty of Altona</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 22 July 1689 · Riksarkivet, Diplomatica Polonica 19/102, images 540 right and 541 left</span></td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">113 of 120 cipher words, short of the 95% bar</span></td>
+        <td class="sum">All the cipher of a despatch in the same code as the page of 1682, read with the surviving key. Dörffler is to go carefully in what touches the Elector of Brandenburg at the Polish court; the lords and the King have declared themselves on the security of Ducal Prussia; and the distrust over Brandenburg’s conduct in the Holstein affair is lifted by the treaty of Altona. Seven words are garbled in the cipher itself.</td>
+        <td class="links"><a href="dorffler1689-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1689">Write-up, transcription, key, verifier</a>.</td>
       </tr>
       <tr class="substantial">
         <td class="yr">1624</td>

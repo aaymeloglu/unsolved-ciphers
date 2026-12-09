@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dörffler to Charles XI, 1689</title>
+<meta name="description" content="The cipher of the Swedish resident Simon Dörffler&#x27;s despatch from Warsaw, 22 July 1689, read in part with the surviving original key: Brandenburg&#x27;s interest at the Polish court, the security of Ducal Prussia, and distrust lifted by the treaty of Altona.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --paper:#ece9e1; --surface:#f6f4ee; --ink:#26221c; --muted:#6c655a; --rule:#d3cdc0; --accent:#933a2c; --link:#2e6270; --code:#e4e0d6;
+  --serif:"EB Garamond", Garamond, "Times New Roman", serif;
+  --sans:"IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono:"IBM Plex Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper:#1a1916; --surface:#23211d; --ink:#e7e2d7; --muted:#a69e90; --rule:#3b3730; --accent:#d78a76; --link:#86bcc6; --code:#2c2924; } }
+:root[data-theme="dark"] {
+  --paper:#1a1916; --surface:#23211d; --ink:#e7e2d7; --muted:#a69e90; --rule:#3b3730; --accent:#d78a76; --link:#86bcc6; --code:#2c2924; }
+* { box-sizing:border-box; }
+body { background:var(--paper); color:var(--ink); font-family:var(--sans); font-size:15.5px; line-height:1.55; padding-inline:clamp(16px,3vw,40px); padding-block:0 64px; }
+a { color:var(--link); text-decoration-thickness:1px; text-underline-offset:2px; }
+h1,h2,h3,h4 { font-family:var(--serif); font-weight:500; margin:0; text-wrap:balance; }
+.masthead { max-width:1400px; margin:0 auto; padding-block:40px 24px; border-bottom:1px solid var(--rule); }
+.eyebrow { font-family:var(--sans); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); margin:0 0 10px; }
+.masthead h1 { font-size:clamp(34px,5vw,58px); line-height:1.02; font-style:italic; font-weight:400; }
+.standfirst { font-family:var(--serif); font-size:clamp(18px,2vw,22px); line-height:1.4; max-width:62ch; margin:18px 0 0; }
+.lede { display:grid; grid-template-columns:1fr 1fr; gap:32px; max-width:1400px; margin:0 auto; padding-block:24px; border-bottom:1px solid var(--rule); }
+.lede p { margin:0 0 12px; max-width:62ch; }
+.lede h3 { font-size:20px; margin-bottom:8px; }
+.callout { border-left:3px solid var(--accent); padding-left:16px; }
+.legend { font-size:14px; color:var(--muted); }
+.legend code, .apparatus code { font-family:var(--mono); font-size:.9em; background:var(--code); padding:1px 4px; border-radius:3px; }
+nav.folios { position:sticky; top:env(safe-area-inset-top,0px); z-index:5; background:var(--paper); border-bottom:1px solid var(--rule); max-width:1400px; margin:0 auto; display:flex; gap:4px; overflow-x:auto; padding-block:8px; font-family:var(--serif); font-size:17px; }
+nav.folios a { text-decoration:none; padding:4px 10px; border-radius:4px; color:var(--ink); white-space:nowrap; }
+nav.folios a:hover, nav.folios a:focus-visible { background:var(--surface); outline:none; box-shadow:0 0 0 2px var(--accent); }
+.folio { max-width:1400px; margin:0 auto; padding-block:40px; border-bottom:1px solid var(--rule); scroll-margin-top:56px; }
+.folio-head { display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; margin-bottom:18px; }
+.folio-head h2 { font-size:30px; color:var(--accent); font-style:italic; }
+.folio-head p { margin:0; color:var(--muted); font-size:15px; }
+.cols { display:grid; grid-template-columns:minmax(260px,1fr) minmax(280px,1.15fr) minmax(280px,1.15fr); gap:32px; align-items:start; }
+.scan { margin:0; position:sticky; top:56px; }
+.scan .zoom { display:block; width:100%; padding:0; border:1px solid var(--rule); background:var(--surface); cursor:zoom-in; border-radius:2px; }
+.scan .zoom:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.scan img { display:block; width:100%; height:auto; }
+.scan figcaption { font-size:12.5px; color:var(--muted); margin-top:6px; letter-spacing:.02em; }
+.col h3 { font-size:13px; font-family:var(--sans); font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+.col p { margin:0 0 14px; }
+.col.it p { font-family:var(--serif); font-size:19px; line-height:1.45; }
+.col.en p { font-size:15.5px; line-height:1.6; }
+p.hand { font-family:var(--sans) !important; font-size:12px !important; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); margin:18px 0 6px !important; line-height:1.3 !important; }
+p.hand:first-child { margin-top:0 !important; }
+.apparatus { margin-top:28px; padding-top:18px; border-top:1px dashed var(--rule); }
+.apparatus h4 { font-family:var(--sans); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600; margin-bottom:8px; }
+.apparatus ul { margin:0; padding-left:18px; max-width:90ch; color:var(--ink); font-size:14.5px; }
+.apparatus li { margin-bottom:6px; }
+details.groups { margin-top:16px; }
+details.groups summary { cursor:pointer; color:var(--link); font-size:14.5px; }
+.scroll { overflow-x:auto; margin-top:10px; border:1px solid var(--rule); border-radius:3px; background:var(--surface); }
+table { border-collapse:collapse; font-size:13px; min-width:900px; }
+th, td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+th { font-family:var(--sans); font-weight:600; font-size:11.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+td.ln { font-variant-numeric:tabular-nums; color:var(--muted); }
+td.tok, td.lit { font-family:var(--mono); white-space:nowrap; }
+td.lit { color:var(--muted); }
+td.rd { font-family:var(--serif); font-size:15px; white-space:nowrap; }
+.fn { font-size:13px; color:var(--muted); margin:8px 0 0; }
+footer.colophon { max-width:1400px; margin:0 auto; padding-block:36px 0; display:grid; grid-template-columns:1fr 1fr; gap:32px; font-size:14px; color:var(--muted); }
+footer p { margin:0 0 10px; max-width:64ch; }
+footer h3 { font-size:18px; color:var(--ink); margin-bottom:8px; }
+dialog.lightbox { border:0; padding:0; background:var(--paper); color:var(--ink); width:min(100vw,1200px); max-width:100vw; height:100vh; max-height:100vh; margin:auto; }
+dialog.lightbox::backdrop { background:rgba(0,0,0,.72); }
+.lb-bar { display:flex; justify-content:space-between; align-items:center; padding:10px 16px; border-bottom:1px solid var(--rule); font-family:var(--serif); font-size:18px; position:sticky; top:0; background:var(--paper); }
+.lb-bar button { font:inherit; font-family:var(--sans); font-size:14px; background:var(--surface); color:var(--ink); border:1px solid var(--rule); padding:6px 12px; border-radius:4px; cursor:pointer; }
+.lb-bar button:focus-visible { outline:2px solid var(--accent); }
+.lb-body { overflow:auto; height:calc(100vh - 50px); }
+.lb-body img { display:block; width:100%; height:auto; }
+@media screen and (max-width: 1000px) { .cols { grid-template-columns:1fr 1fr; } .scan { grid-column:1 / -1; position:static; max-width:560px; } }
+@media screen and (max-width: 680px) { .cols, .lede, footer.colophon { grid-template-columns:1fr; } .scan { max-width:100%; } .col.it p { font-size:18px; } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior:smooth; } }
+@media print {
+  .screen-only { display:none; }
+  @page { size: 11in 8.5in; margin: 0.45in 0.5in; }
+  body { background:#fff; color:#111; font-size:10.5px; padding-inline:0; padding-block:0; }
+  :root { --paper:#fff; --surface:#f5f5f2; --ink:#111; --muted:#555; --rule:#bbb; --accent:#7a2f24; --link:#1f4f5c; --code:#eee; }
+  nav.folios, dialog.lightbox, details.groups { display:none !important; }
+  a { color:inherit; text-decoration:none; }
+  .masthead { padding-block:0 12px; }
+  .masthead h1 { font-size:34px; }
+  .standfirst { font-size:14px; }
+  .lede { padding-block:12px; gap:24px; page-break-after:always; }
+  .lede h3 { font-size:14px; }
+  .folio { page-break-before:always; padding-block:0 12px; border-bottom:0; }
+  .folio-head { margin-bottom:8px; }
+  .folio-head h2 { font-size:22px; }
+  .cols { grid-template-columns:2.9in 1fr 1fr; gap:18px; }
+  .scan { position:static; max-width:none; }
+  .scan .zoom { break-inside:avoid; }
+  .scan .zoom { border:1px solid #ccc; }
+  .scan figcaption { font-size:9px; }
+  .col.it p { font-size:12.5px; line-height:1.35; }
+  .col.en p { font-size:10.5px; line-height:1.45; }
+  p.hand { font-size:8.5px !important; margin:10px 0 3px !important; }
+  .apparatus { margin-top:10px; padding-top:8px; }
+  .apparatus ul { font-size:9.5px; }
+  footer.colophon { page-break-before:always; padding-block:0; font-size:10px; }
+}
+
+.crumbs { max-width:1400px; margin:0 auto; padding-top:16px; font-size:14px; color:var(--muted); }
+.cipher p { font-family:var(--mono); font-size:13.5px; line-height:1.75; margin:0 0 14px; word-spacing:.15em; }
+.cipher p.clear { font-family:var(--serif); font-size:18px; font-style:italic; line-height:1.45; word-spacing:normal; }
+.cipher mark, td.tok mark { background:none; color:var(--accent); font-weight:500; border-bottom:1px solid var(--accent); }
+.col.it p.clear { font-style:italic; color:var(--muted); }
+.keytable { min-width:0; width:100%; }
+.entries { max-width:1400px; margin:0 auto; display:grid; grid-template-columns:repeat(3,1fr); gap:32px; padding-block:32px; border-bottom:1px solid var(--rule); }
+.entry h2 { font-size:30px; font-style:italic; color:var(--accent); margin-bottom:4px; }
+.entry .where { color:var(--muted); font-size:14px; margin:0 0 12px; }
+.entry p { margin:0 0 12px; max-width:62ch; }
+.entry .go { font-family:var(--serif); font-size:20px; }
+.ledger { max-width:1400px; margin:0 auto; padding-block:28px 32px; border-bottom:1px solid var(--rule); }
+.legend { font-size:13px; color:var(--muted); margin:0 0 16px; display:flex; flex-wrap:wrap; gap:6px 10px; align-items:center; }
+.legend .pill { margin-left:8px; }
+.legend .pill:first-child { margin-left:0; }
+table.ciphers { width:100%; min-width:0; border-collapse:collapse; font-size:14.5px; }
+table.ciphers th { text-align:left; font-family:var(--sans); font-weight:600; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); padding:8px 12px; border-bottom:1px solid var(--rule); }
+table.ciphers td { vertical-align:top; padding:14px 12px; border-bottom:1px solid var(--rule); }
+table.ciphers th button.sort { all:unset; cursor:pointer; color:inherit; font:inherit; letter-spacing:inherit; text-transform:inherit; white-space:nowrap; }
+table.ciphers th button.sort:focus-visible { outline:2px solid var(--link); outline-offset:3px; border-radius:2px; }
+table.ciphers th button.sort::after { content:"↕"; margin-left:5px; opacity:.45; }
+table.ciphers th[aria-sort="ascending"] button.sort::after { content:"↑"; opacity:1; }
+table.ciphers th[aria-sort="descending"] button.sort::after { content:"↓"; opacity:1; }
+table.ciphers th[aria-sort] { color:var(--ink); }
+table.ciphers tr { border-left:4px solid transparent; }
+table.ciphers tr.solved { border-left-color:var(--ok-ink); }
+table.ciphers tr.substantial { border-left-color:var(--sub-ink); }
+table.ciphers tr.partial { border-left-color:var(--part-ink); }
+table.ciphers tr.open { border-left-color:var(--open-ink); }
+table.ciphers td.yr { font-family:var(--serif); font-size:20px; font-variant-numeric:tabular-nums; color:var(--muted); white-space:nowrap; }
+table.ciphers td.name { width:22%; }
+table.ciphers td.name a { font-family:var(--serif); font-size:21px; font-style:italic; line-height:1.15; }
+table.ciphers td.name .where { display:block; color:var(--muted); font-size:13px; margin-top:6px; line-height:1.4; }
+table.ciphers td.st { width:12%; }
+table.ciphers td.st .note { display:block; font-size:12.5px; color:var(--muted); margin-top:6px; }
+table.ciphers td.sum { line-height:1.5; }
+table.ciphers td.links { width:16%; font-size:14px; }
+.pill { display:inline-block; font-size:11px; font-weight:600; letter-spacing:.07em; text-transform:uppercase; padding:3px 9px; border-radius:999px; white-space:nowrap; }
+.pill.solved { background:var(--ok-bg); color:var(--ok-ink); }
+.pill.substantial { background:var(--sub-bg); color:var(--sub-ink); }
+.pill.partial { background:var(--part-bg); color:var(--part-ink); }
+.pill.open { background:var(--open-bg); color:var(--open-ink); }
+:root { --ok-bg:#d9e8d2; --ok-ink:#2f5d2a; --sub-bg:#d5e5e8; --sub-ink:#245560; --part-bg:#f2e1bf; --part-ink:#7d5410; --open-bg:#e2ddd2; --open-ink:#6c655a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; } }
+:root[data-theme="dark"] { --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; }
+@media screen and (max-width: 900px) {
+  table.ciphers, table.ciphers tbody, table.ciphers tr, table.ciphers td { display:block; width:auto; }
+  table.ciphers thead { display:block; }
+  table.ciphers thead tr { display:flex; gap:20px; align-items:baseline; padding:0 0 8px; border-left:0; border-bottom:1px solid var(--rule); }
+  table.ciphers thead tr::before { content:"Sort by"; font-family:var(--sans); font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+  table.ciphers thead th { display:none; padding:0; border:0; }
+  table.ciphers thead th.sortable { display:block; }
+  table.ciphers tr { padding:14px 0 14px 14px; border-bottom:1px solid var(--rule); }
+  table.ciphers td { border:0; padding:4px 0; }
+  table.ciphers td.name, table.ciphers td.st, table.ciphers td.links { width:auto; }
+  table.ciphers td.st .note { display:inline; margin:0 0 0 8px; }
+  table.ciphers td.yr { font-size:15px; }
+}
+.more { max-width:1400px; margin:0 auto; padding-block:28px; border-bottom:1px solid var(--rule); }
+.more h3 { font-size:20px; margin-bottom:8px; }
+.more ul { margin:0; padding-left:18px; max-width:90ch; }
+.more li { margin-bottom:6px; }
+.entry .status { display:inline-block; margin:0 0 10px; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; }
+.masthead .status { display:inline-block; margin-top:16px; font-size:12px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:4px 10px; border-radius:3px; }
+.rows { border:1px solid var(--rule); background:var(--surface); border-radius:2px; padding:12px 14px; font-family:var(--mono); font-size:12.5px; line-height:1.5; color:var(--ink); }
+.rows p { margin:0 0 6px; word-break:break-word; }
+.rows p:last-child { margin-bottom:0; }
+.rows .rn { display:inline-block; min-width:2.2em; color:var(--muted); font-variant-numeric:tabular-nums; }
+td.lit b { color:var(--accent); font-weight:500; }
+td.lit i { color:var(--accent); }
+.wide { max-width:1400px; margin:0 auto; padding-block:40px; border-bottom:1px solid var(--rule); scroll-margin-top:56px; }
+.wide h2 { font-size:30px; color:var(--accent); font-style:italic; margin-bottom:18px; }
+.wide .two { display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:start; }
+.wide p { margin:0 0 12px; max-width:68ch; }
+.wide h3 { font-size:13px; font-family:var(--sans); font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+.wide ul { margin:0 0 14px; padding-left:18px; max-width:70ch; font-size:14.5px; }
+.wide li { margin-bottom:6px; }
+.checks { width:100%; font-size:14px; min-width:0; }
+.checks td:first-child { white-space:nowrap; font-variant-numeric:tabular-nums; }
+.checks td.ok { color:#3d6b3a; font-weight:500; white-space:nowrap; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .checks td.ok { color:#8fc48a; } }
+.repairs td.tok { white-space:nowrap; }
+.wide .scroll table { min-width:0; width:100%; }
+footer.colophon ul { margin:0 0 10px; padding-left:18px; }
+footer.colophon li { margin-bottom:4px; }
+@media screen and (max-width: 1000px) { .entries { grid-template-columns:1fr 1fr; } }
+@media screen and (max-width: 680px) { .entries, .wide .two { grid-template-columns:1fr; } }
+@media print { .wide { page-break-before:always; padding-block:0 12px; border-bottom:0; } .wide h2 { font-size:22px; } .rows { font-size:8.5px; } }
+</style>
+</head>
+<body>
+<p class="crumbs screen-only"><a href="index.html">Unsolved ciphers</a> / <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1689">write-up and files</a></p>
+<header class="masthead">
+  <p class="eyebrow">Read in part · 113 of 120 cipher words · 9 December 2026</p>
+  <h1>Simon Dörffler to Charles XI, Warsaw, 22 July 1689</h1>
+  <p class="standfirst">All the cipher of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102, images <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00540">540</a> right and <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00541">541</a> left: 25 lines, 340 code groups. The key is applied unchanged. Seven words are garbled in the cipher itself, which leaves the reading just under the 95% bar.</p>
+</header>
+<section>
+  <h2>German and English</h2>
+  <p>Words in italics stand in clear on the page. The seven words in bold do not read as the cipher is written; they are shown as the key gives them. Square brackets mark letters the cipher as written does not give.</p>
+  <blockquote><em>... allergnädigst erinnern daß</em> ich in dehnen Sachen, die dess Churfürsten zu Brandenburg Interesse bey diesem Hofe concerniren, fortan behutsam gehen, <em>und mit dehm, daß</em> ich vor diesem auf E. K. Mt. Ordre zu dessen Faveur ge[s]prochen, biss auf ferneren Bescheid an mich halten soll, <em>werde ich mit schul[digster ... zu menagiren mir angelegen seyn lassen; gestalten ich] auch ohne dehm</em> hievon weiter zu s[p]rechen für unnöthig erachtet, <em>nach dehm ich vernommen,</em> wessen sich die hiesige Proceres, <strong>ri</strong> auch der [König] <strong>zwischenst</strong> i[n] puncto securitatis dess Hertzogthumbs Preussen gegen die beyde[n] <strong>letxrn</strong> Reichstage allhier erschienene Churfürstliche Ministros erkläret haben.</blockquote><blockquote><em>Es hatt auch schon für 6. Wochen</em> der Kayserliche <strong>Minirte</strong> an E. K. Mt. Hofe, Graf von Nostiz, gegen dem Baron Zi[e]rowski etwas gedacht, dass die Churfürst[liche] Brandenburg[ische] Conduite in der <strong>q</strong>schen Sache E. K. Mt. verdächtig [vor]gekommen. <em>Wornach ich auch sofort meine mesures genommen. Gott aber sey Lob und Danck gesagt daß</em> diese Diffidenz und zu besorgende Weit[r]ung entlich einmah[l] durch die zu Altona g[lü]cklich vollzogene <strong>tgctaten</strong> ist <strong>gehodan</strong> worden. <em>Womit in tiefster devotion verbleibe ...</em></blockquote>
+  <p>... [Your Majesty&#x27;s rescript] most graciously reminds me that I should henceforth go carefully in the matters that concern the Elector of Brandenburg&#x27;s interest at this court, and that I should hold back what I have said before now in his favour on Your Royal Majesty&#x27;s order, until further instruction. I shall make it my care to manage this most dutifully; as it is, I had already thought it unnecessary to say more of it, after I learned what the lords here, as also the King himself, declared on the point of the security of the Duchy of Prussia to the Elector&#x27;s ministers who appeared at the two last diets here.</p><p>Six weeks ago the Imperial minister at Your Royal Majesty&#x27;s court, Count Nostitz, also let fall to Baron Zierowsky that the Elector of Brandenburg&#x27;s conduct in the Holstein affair had seemed suspect to Your Royal Majesty. I took my measures at once accordingly. God be praised and thanked that this distrust, and the trouble that was to be feared from it, has at last been lifted by the treaty happily concluded at Altona. With which I remain in deepest devotion ...</p><p>The men and the treaty: Johann Christoph Zierowsky, Imperial resident in Poland; Count Nostitz, Imperial envoy at Stockholm; the Altona settlement of June 1689 restored the Duke of Holstein-Gottorp. These identifications are mine, from the offices named in the text.</p>
+</section>
+<section>
+  <h2>The page, line by line</h2>
+  <p>The numbers as read from the image, and what the key gives for them. Bold numbers are the one-digit slips; underlined numbers are places where a second reader's reading was taken. Words in italics are in clear on the page.</p>
+  <table class="reading"><thead><tr><th></th><th>Code groups</th><th>Key output</th></tr></thead><tbody><tr><th>R01</th><td class="ct"><em>allergnädigst erinnern daß</em> 177.23.54.77.22.112.28.126.16.92</td><td><em>allergnädigst erinnern daß</em> ichindehnensache</td></tr><tr><th>R02</th><td class="ct">54.159.158.269.18.54.145.261.49.<u>28</u>.34.165.166.127.152</td><td>ndiedesschurfürstenzubrandenburginteressebey</td></tr><tr><th>R03</th><td class="ct">159.127.53.94.82.74.54.72.32.113.122.54.84.32.60.14.54</td><td>diesemhofeconcernirenfortan</td></tr><tr><th>R04</th><td class="ct">67.95.34.126.53.87.92.28 <em>und mit dehm, daß</em> 177.212.159</td><td>behutsamgehen <em>und mit dehm, daß</em> ichvordie</td></tr><tr><th>R05</th><td class="ct">127.53.150.295.29.58.17.122.145.158.<u>127</u>.28.81.61.168.87</td><td>semaufekmtordrezudesssenfaueurge</td></tr><tr><th>R06</th><td class="ct"><strong>33</strong>.56.124.42.<u>92</u>.54.153.150.82.58.112.122.28.67.33.42</td><td>sprochenbissauffernerenbesc</td></tr><tr><th>R07</th><td class="ct">92.49.17.14.54.191.91.25.132.28.129.52 <em>werde ich mit schul-</em></td><td>heidanmichhaltensoll <em>werde ich mit schul-</em></td></tr><tr><th>R08</th><td class="ct"><em>auch ohne dehm</em> 93.18.211.137.23.132.58.<u>145</u>.33.<strong>56</strong>.122.16.92</td><td><em>auch ohne dehm</em> hievonweiterzuspreche</td></tr><tr><th>R09</th><td class="ct">28.169.35.28.114.60.93.21.165.239.167 <em>nach dehm ich vernom-</em></td><td>nfürunnothigerachtet <em>nach dehm ich vernom-</em></td></tr><tr><th>R10</th><td class="ct"><em>men,</em> 137.33.127.28.204.159.93.18.128.87.30.124.72.122.33</td><td><em>men,</em> wessensichdiehiesigeproceres</td></tr><tr><th>R11</th><td class="ct">123.149.156.<strong>317</strong>.230.33.60.23.<strong>54</strong>.120.54.42.134.127.75.123</td><td>riauchderkönigzwischenstinpunctosecuri</td></tr><tr><th>R12</th><td class="ct">131.133.<u>59</u>.158.312.34.22.214.33.332.87.87.54.159.152.77</td><td>tatisdesshertzogthumbspreussengegendiebeyde</td></tr><tr><th>R13</th><td class="ct"><strong>28</strong>.102.60.37.32.28.122.177.33.131.87.40.52.93.165.165.<u>33</u></td><td>nletxrnreichstageallhierers</td></tr><tr><th>R14</th><td class="ct">16.93.44.112.28.18.269.188.44.108.113.59.34.124.59.165.<u>24</u></td><td>chienenechurfürstlicheministroserk</td></tr><tr><th>R15</th><td class="ct">101.122.60.91.67.54 <em>Es hatt auch schon für 6. Wochen</em> 156.316.188</td><td>larethaben <em>Es hatt auch schon für 6. Wochen</em> derkayserlich</td></tr><tr><th>R16</th><td class="ct">18.108.113.58.132.40.54.295.94.82.47.121.20.211.114.33.133</td><td>eminirteanekmthofegrafvonnosti</td></tr><tr><th>L01</th><td class="ct">39.170.77.53.66.124.28.143.<strong>18</strong>.124.36.33.98.167.219.87.76</td><td>zgegendembaronzierowskietwasgeda</td></tr><tr><th>L02</th><td class="ct">42.48.<u>34</u>.154.159.269.261.74.54.80.23.132.23.54.156.31</td><td>chtdassdiechurfürstbrandenburgconduiteinderq</td></tr><tr><th>L03</th><td class="ct">33.16.92.54.126.42.92.295.209.76.16.22.133.21.<strong>212</strong>.87.99</td><td>schensacheekmtverdachtigvorgeko</td></tr><tr><th>L04</th><td class="ct">27.107.54 <em>Wornach ich auch sofort meine mesures genommen.</em></td><td>mmen <em>Wornach ich auch sofort meine mesures genommen.</em></td></tr><tr><th>L05</th><td class="ct"><em>Gott aber sey Lob und Danck gesagt daß</em> 159.127.78.19.83.77</td><td><em>Gott aber sey Lob und Danck gesagt daß</em> diesediffide</td></tr><tr><th>L06</th><td class="ct">28.65.215.145.67.129.58.87.28.77.137.23.60.<strong>58</strong>.216.164</td><td>nzundzubesorgendeweitrungent</td></tr><tr><th>L07</th><td class="ct">188.231.106.22.<strong>51</strong>.162.159.145.40.51.134.111.21.<strong>105</strong>.16.24</td><td>licheinmahldurchdiezualtonagluck</td></tr><tr><th>L08</th><td class="ct">188.61.29.26.144.87.112.34.21.16.131.132.28.179.87.94</td><td>lichuollzogenetgctatenistgeho</td></tr><tr><th>L09</th><td class="ct">76.28.139.58.157 <em>Womit in tiefster devotion verbleibe</em></td><td>danworden <em>Womit in tiefster devotion verbleibe</em></td></tr></tbody></table>
+</section>
+<section>
+  <h2>One-digit slips</h2>
+  <p>At these 10 groups the word comes out only with one digit changed against the ink. 103 of the 120 cipher words read with no digit changed.</p>
+  <table class="key"><thead><tr><th>Place</th><th>On the page</th><th>Taken</th><th>Word</th></tr></thead><tbody><tr><td>R06, group 1</td><td>36</td><td>33</td><td>ge-w-p-ro-c-he-n &gt; gesprochen; the clerk&#x27;s line reads gesprochen</td></tr><tr><td>R08, group 10</td><td>57</td><td>56</td><td>s-q-re-c-he-n &gt; sprechen; the clerk&#x27;s line reads sprechen</td></tr><tr><td>R11, group 4</td><td>117</td><td>317</td><td>pe &gt; König; the clerk&#x27;s line reads König</td></tr><tr><td>R11, group 9</td><td>84</td><td>54</td><td>i-fo &gt; in; the clerk&#x27;s line reads in</td></tr><tr><td>R13, group 1</td><td>27</td><td>28</td><td>bey-de-m &gt; beyden; the clerk&#x27;s line reads beyden</td></tr><tr><td>L01, group 9</td><td>16</td><td>18</td><td>Zi-c-ro-w-s-ki &gt; Zierowski; the clerk&#x27;s line reads Zierowsky</td></tr><tr><td>L03, group 15</td><td>112</td><td>212</td><td>ne-ge-ko-m-me-n &gt; vorgekommen; the clerk&#x27;s line reads vorgekommen</td></tr><tr><td>L06, group 14</td><td>56</td><td>58</td><td>we-i-t-p-ung &gt; Weitrung</td></tr><tr><td>L07, group 5</td><td>54</td><td>51</td><td>ein-ma-h-n &gt; einmahl; the clerk&#x27;s line reads einmahl</td></tr><tr><td>L07, group 14</td><td>165</td><td>105</td><td>g-er-c-k-lich &gt; glücklich; the clerk&#x27;s line reads glücklich</td></tr></tbody></table>
+  
+</section>
+<section>
+  <h2>Open points</h2>
+  <ul><li>The seven holes.</li><li>No person has checked the transcription against the images.</li><li>A printed edition of the despatch was not searched for.</li></ul>
+</section>
+<section>
+  <h2>Sources and files</h2>
+  <p>The images are public domain at Riksarkivet and are linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), whose list of the coded pages of these volumes led to this despatch. The transcription here is by AI sessions; no person has compared it with the images. <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1689">Transcription, readers' files, key, edits and verifier</a>.</p>
+</section>
+</body>
+</html>
