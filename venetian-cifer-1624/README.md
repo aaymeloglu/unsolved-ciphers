@@ -1,0 +1,120 @@
+# Two Venetian letters on an English codebreaker's desk, 1624
+
+Two sets of worksheets in The National Archives, SP 106/10: ff. 167–169 (DECODE R664) and ff. 139–140 (DECODE R660).
+An English codebreaker copied the ciphered lines of two intercepted Italian letters, numbered the lines, and wrote
+his syllables above the three-figure groups. DECODE lists both as anonymous, undated and partly decrypted;
+[Cyphersolver](https://cyphersolver.com/sp106box10.html) rebuilt his table and decoded three phrases, with sender and
+recipient unknown. Here both are transcribed group by group, decoded through, identified and translated.
+
+**Status, 9 Dec 2026: substantially deciphered.** Italian: [reading-r664.txt](reading-r664.txt),
+[reading-r660.txt](reading-r660.txt). English: [translation-en.md](translation-en.md).
+
+| | ff. 167–169 (R664) | ff. 139–140 (R660) |
+|---|---|---|
+| Letter | the Senate to Alvise Contarini, ambassador at The Hague, [27 September 1624] | Alvise Valaresso, ambassador in England, to the Doge and Senate, London, 19 July 1624 |
+| Calendared (English summary) | CSP Venetian xviii, no. 590 | CSP Venetian xviii, no. 507 |
+| Groups read | 491 | 108 |
+| Cipher words | 214 | 53 |
+| sure | 173 (80.8%) | 34 (64.2%) |
+| probable | 35 | 16 |
+| open | 6 | 3 |
+
+`python3 venetian-cifer-1624/verify.py` rebuilds every cipher word from the transcription and the key and recounts.
+
+## What the letters say
+
+**The Senate to Contarini.** Venice is pleased that Captain Scot set out at the first order and wants the same of the
+two colonels Thinen and Ver: they are to come at once if they value the Republic's favour, and Contarini may say so to
+the Prince (Maurice of Orange). No one in the Dutch army will do as head of the Venetian militia, but he is to ask in
+the camp for a colonel fit to command a regiment of some thousands of foot, and report the man's terms. The last
+paragraph is about the post. Contarini has been sending his dispatches “in pacheto grande soto a nome suposito”, in a
+large packet under a false name, and it works: his letters of 26 August, 2 and 9 September arrived “senza che siano
+state aperte, quello che non è sucesso da molti mesi in qua”. He is to go on, changing the false names now and then.
+The copy on which this is read was made from that letter after it was intercepted.
+
+**Valaresso.** The codebreaker copied only the ciphered lines of a long dispatch on the French marriage: the French
+want the marriage before any other league, the English press for an offensive and defensive league with it; the
+French ambassador says the Pope's dispensation is granted and that the English Catholics are “imutabilmente
+Spagnoli”; Mansfeld's secretary wants to know what becomes of his master if France goes to war with Spain without him.
+
+## Identification
+
+Neither sheet has a date, a signature or an address. The reading gives them.
+
+- R664 names “Capitan Scot” and “li duoi coloneli Thinen et Ver” and answers letters of the 26th of last month and the
+  2nd and 9th of this. Contarini's two dispatches from The Hague of 2 September 1624 (CSP Venetian xviii, nos. 564,
+  565) open with “Lieutenants-Colonels Tinen and Vere” and Captain “Scoth”; the Senate's letter to him of 27 September
+  (no. 590) is, sentence for sentence, the first two paragraphs here. Hinds's summary leaves out the paragraphs on the
+  regiment and on the post. The date is the calendar's; the sheet has none.
+- R660 follows no. 507 phrase by phrase (“the pope's dispensation was granted, upon conditions…”, “He insists upon
+  knowing what they will do with his master if France makes war on Spain without employing him”). The calendar marks
+  those parts as deciphered from cipher in the original.
+
+The calendar gives English summaries only. The Italian of neither letter is in print as far as a search of the two
+calendar volumes and a short web search could tell; the registers in Venice (Senato, Secreta, Deliberazioni and
+Dispacci Inghilterra) hold the clear texts and were not seen.
+
+**The codebreaker** is probably Thomas Phelippes. On 24 January 1625 the Venetian ambassador Pesaro reported that
+Phelippes “showed a copy apparently of a letter of your Serenity to the Hague in the last cipher, of which he is
+trying to find the key … Philips said he had had the letters a month and a half” (CSP Venetian xviii, no. 840).
+Phelippes wrote from the King's Bench prison on 23 February that he had been asked “to decipher a letter, which
+proved to be from the Seignory of Venice to their Ambassador in the Low Countries” and was “deprived of his papers”
+(CSP Domestic 1623–25, p. 480). The match of those reports with this sheet is an inference; the hands have not been
+compared.
+
+## The cipher
+
+One three-figure group for a letter, a syllable or a word. Syllables run in fives, a e i o u, with the consonants in
+alphabetical order across the hundreds (x51–x55: r, s, sc, sp, st; x24–x28: f in the 200s, g in the 400s). A word
+group takes its ending from a small raised letter (369ᵉ nostre). [key.tsv](key.tsv) has 151 values:
+
+| grade | meaning | values |
+|---|---|---|
+| H | written by the codebreaker on his grid and word list (f. 125, R658) or his worksheet f. 182 | from Cyphersolver's table of the grid, with the word list's 238, 349, 411, 430, 467, 540, 568 and 465, 553 added |
+| C | his gloss above the group on these sheets, found there by both blind readers | |
+| P | predicted by the layout only | |
+| I | inferred here from layout and sense | 121, 133, 134, 147, 225, 227, 233, 234, 310, 312, 367, 451, 466, 521, 558 |
+
+Three values differ from the codebreaker's: 451 is read *spa* (dispaci), where his grid has *stra*; 526 *gni*
+(bisogni), which he wrote on f. 167 though an earlier worksheet has *mo*; 465 *qual*, as on his grid.
+
+Valaresso's dispatch is in a table that differs: 315, 316, 317 are *da, de, di* there, where the Senate's letter has
+*ca, ce, ci* at those numbers and *da, de, di* at 515–517. The digits are clear on the image and the codebreaker
+glossed them so. [key-r660.tsv](key-r660.tsv) holds the ten values that differ or occur only there. Whether London
+and The Hague had different tables, or the cipher gave *d* two rows, these sheets do not settle.
+
+## Transcription
+
+Three blind passes on the DECODE images (Claude agents, each shown only the pages): two of the whole text, which
+agreed on 570 of 611 groups, and a third of the 27 lines where they differed. The rule was fixed before decoding: a
+digit stands if two readers give it first, and `{a/b}` keeps any alternative a reader gave.
+[transcription.txt](transcription.txt) was frozen at that point (SHA-256 `3337dee4…64f5d`, 9 Dec 2026 03:32 UTC) and
+decoded afterwards. Four later departures are in [edits.tsv](edits.tsv). A word over a doubtful digit or an edit
+counts as probable, not sure: no person has checked the shapes.
+
+The images are DECODE's and are not redistributed; the transcription is ours.
+
+## What is open
+
+- Six code groups in the Senate's letter: 213 (its first word), 447, 429 (the codebreaker wrote *altri*; the calendar
+  has “present needs”), 110 (a conjunction, “so that”), and the two numbers 179 and 278 before “mile fanti”.
+- In Valaresso's: 469ⁱ (the calendar has “Spanish interests”, but 540ⁱ is Spagnoli in the same letter), and two words
+  with a letter supplied.
+- The 35 and 16 probable words: fifteen inferred values and twelve doubtful digits. A blind check of those digits by
+  a person, or the clear text in Venice, would settle most of them.
+- The Italian in clear on the sheets is given in the first blind reader's spelling and was not edited.
+
+## Sources
+
+- The National Archives, SP 106/10 ff. 139–140, 167–169, 125, via DECODE records
+  [R660](https://de-crypt.org/decrypt-web/RecordsView/660), [R664](https://de-crypt.org/decrypt-web/RecordsView/664),
+  [R658](https://de-crypt.org/decrypt-web/RecordsView/658) (login needed for images).
+- *Calendar of State Papers, Venice*, vol. 18 (1623–25), ed. A. B. Hinds (1912), on British History Online: nos.
+  [507](https://www.british-history.ac.uk/cal-state-papers/venice/vol18/pp381-397),
+  [564, 565, 590](https://www.british-history.ac.uk/cal-state-papers/venice/vol18/pp428-448),
+  [839, 840](https://www.british-history.ac.uk/cal-state-papers/venice/vol18/pp596-613).
+- *Calendar of State Papers, Domestic, 1623–25*, p. 480 (SP 14/184 no. 34).
+- Cyphersolver, [targets/sp106box10](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sp106box10): the
+  rebuilt table (`cat62/venetian_code.tsv`) that this key starts from.
+
+The transcription passes, the decoding and this write-up were made by Claude (Fable 5.2) for Andrew Aymeloglu.

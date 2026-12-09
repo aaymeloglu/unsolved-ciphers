@@ -1,0 +1,156 @@
+# The Venetian cipher of the Senate's letter to The Hague (SP 106/10 ff. 167-169), as far as these letters use it.
+# grade H: written by the codebreaker on his grid or word list (f. 125, DECODE R658) or his worksheet f. 182;
+# C: his gloss above the group on ff. 167-169 or 139-140; P: predicted by the table's layout only; I: inferred here from layout and sense.
+# A value ending in - is a word stem that takes its ending from a raised letter (369^e nostre).
+group	value	grade	basis
+111	al	H	R664 gloss (sp106box10 notes)
+115	ba	C	gloss L24; b row 115-118
+116	be	C	gloss U11, R660 L8
+117	bi	C	gloss L14, L18
+118	bo	C	gloss L25
+121	armi	I	context in both letters; calendar no. 507 "makes war on Spain"
+133	gra	I	grande L35, gratia U10; row with 134 gre
+134	gre	I	segretari, R660 L13
+142	na	C	gloss U8; R658 row pattern
+143	ne	H	R658; R702 "i co lo ne li"
+144	ni	C	gloss L17; R658 row pattern
+145	no	C	gloss L22, L25, L28, L45, U9; R658 row pattern
+146	nu	H	R664 gloss
+147	capit	I	calendar no. 590 "Captain Scot"
+151	ra	H	R658
+152	re	H	R658; R664
+153	ri	H	R658 (written pri, struck)
+154	ro	H	R658; R702 "della loro"
+155	ru	P	pattern
+156	a	H	R658 column head; R702
+157	b	H	R658
+158	c	H	R658
+159	d	H	R658
+165	che	H	R658; R702
+167	con	H	R702 "conservarsi"
+210	dal	C	gloss L26; R660 L8
+211	del	C	gloss, eight places
+224	fa	C	gloss L17, U1
+225	fe	I	row 224-227; ofesiva, difesiva R660 L3
+226	fi	C	gloss L12
+227	fo	I	row 224-227; informationi, fosse L27 (gloss po)
+233	ha	I	h row with 234; gloss "havea"
+234	he	I	h row; gloss "have"
+238	esser	H	R658 word list
+240	et	C	gloss, seven places
+242	pa	H	R658
+243	pe	H	R658
+244	pi	H	R658
+245	po	H	R658; R702 "possi"
+246	pu	H	R658 column head
+251	sa	H	R658
+252	se	H	R658; R702; R664
+253	si	H	R658; R702; R664
+254	so	H	R658
+255	su	H	R658
+256	e	H	R658 column head
+257	f	H	R658
+258	g	H	R658
+259	h	C	gloss U6; R658 (sign unclear)
+260	ta	H	R658; R702 "capitate", "in tanto" (notes of 2026-09-20 had "mento": corrected)
+261	te	H	R658; R702 "capitate", "prometter"
+262	ti	H	R658 (notes had "to": corrected)
+263	to	H	R658; R702 "in tanto" (notes had "ti": corrected)
+264	tu	H	R658
+310	han	I	hanno U9
+312	have	I	havendo L38, haveressimo U5
+315	ca	C	gloss L12, L21, L24, L26, U8, U9; pattern (notes had 316 "ta")
+316	ce	P	pattern
+317	ci	C	gloss L16, L21, L22, L35; pattern
+318	co	H	R702 "i colonelli", "come", "col"
+319	cu	H	R664
+320	in	C	gloss L27, L35, L37
+321	il	C	gloss L17
+339	liga	H	R658 (word)
+340	lettere	H	R658 (word); R664
+341	del	H	R702 "della loro"
+349	ment-	H	R658 word list "349 o miento"
+351	sca	H	R658
+352	sce	H	R658
+353	sci	P	pattern
+354	sco	H	R658
+355	scu	H	R658
+356	i	H	R658; R702 "i colonelli"
+357	l	H	R658; R664
+358	m	H	R658
+359	n	H	R658; R702 "sendosi", "in tanto"
+360	tra	H	R658
+361	tre	H	R658
+362	tri	H	R658
+363	tro	H	R658
+364	tru	H	R658
+366	per	C	gloss U4, U6
+367	nel	I	nella settimana L38
+368	non	C	gloss L24, L42
+369	nostr-	H	R658 word list
+411	oni	H	R658 word list "411 oni"
+424	ga	C	gloss L13, U9
+425	ge	C	gloss L25
+426	gi	C	gloss L29
+427	go	C	gloss L29
+430	passat-	H	R658 word list
+433	la	H	R664; R702 "della"
+434	le	H	R664
+435	li	H	R702 "colonelli"
+436	lo	H	R658; R702
+437	lu	H	R658
+439	per	H	R658 (word)
+442	pra	H	R658 (written pla)
+443	pre	H	R658
+444	pri	H	R658
+445	pro	H	R658; R702 "prometter"
+446	pru	H	R658 column head
+451	spa	I	dispaci L34; row order r, s, sc, sp, st (grid: "stra")
+452	stre	P	pattern
+453	stri	P	pattern
+454	stro	P	pattern
+456	o	H	R658 column head; R664
+457	p	H	R658
+458	q	H	R658
+459	r	H	R658; R702 "conservarsi", "prometter" (notes had "v": corrected)
+460	va	H	R658
+461	ve	H	R658; R664
+462	vi	H	R658
+463	vo	H	R658
+465	qual	H	R658 "qual" over 465
+466	quand-	I	calendar no. 590 "if they desire"; ending o
+467	quest-	H	R658 word list
+468	quel	C	gloss L41, L42
+475	pli	C	gloss U8
+477	u	C	gloss "v" L29, L28
+515	da	H	R664
+516	de	H	R664; R702
+517	di	C	gloss L17, L21, L31, L34, U1, U3, U8; pattern
+518	do	H	R664; R702 "sendosi"
+519	du	C	gloss L22, U6; pattern
+521	sia	I	siano state L42 (gloss "ha")
+526	gni	C	gloss L14 "bisogni" (R702 "mo" not followed)
+533	ma	C	gloss L27; pattern
+534	me	H	R702 "come", "prometter"
+535	mi	H	R664
+536	mo	H	R658; R702 "temo"
+537	mu	H	R658; R664
+540	Spagn-	H	R658 word list "Spagn"
+542	qua	H	R658; R664
+543	que	H	R658
+544	qui	H	R658
+545	quo	H	R658
+551	sta	H	R658
+552	ste	H	R658
+553	sti	H	R658
+554	sto	H	R658
+555	stu	H	R658
+556	s	H	R702 "possi" (R658 column head unclear)
+557	t	C	gloss "T" U6; Scot U2; row b f l p t
+558	u	I	row c g m q u; divulga, in uno R660
+560	za	H	R658; R664 "senza"
+561	ze	H	R658
+562	zi	H	R658
+563	zo	H	R658
+564	zu	H	R658
+568	vostr-	H	R658 word list
