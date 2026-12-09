@@ -6,8 +6,6 @@ R06	1	36	33	slip	ge-w-p-ro-c-he-n > gesprochen; the clerk's line reads gesproche
 R06	5	97	92	alt	c-he (reader C)
 R08	8	948	145	alt	zu (reader C; the first glyph is under a clerk's stroke)
 R08	10	57	56	slip	s-q-re-c-he-n > sprechen; the clerk's line reads sprechen
-R11	1	123	223	slip	ri auch der König > wie auch der König (223 is wie, see key-corrections.tsv); the clerk's line reads wie
-R11	4	117	317	slip	pe > König; the clerk's line reads König
 R11	9	84	54	slip	i-fo > in; the clerk's line reads in
 R12	3	159	59	alt	securitati-s (readers A, B, C second reading; a blot stands before the 5)
 R13	17	83	33	alt	er-s-c-hi-e-ne-n-e (reader A's second reading)
