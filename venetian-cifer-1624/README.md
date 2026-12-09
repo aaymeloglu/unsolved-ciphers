@@ -105,7 +105,8 @@ a single reader gave; they are listed in [doubts.tsv](doubts.tsv). Five later de
 [edits.tsv](edits.tsv). A word over a doubted digit or an edit counts as probable.
 
 The codebreaker's grid (f. 125) has a tally under each group from 136 to 565. A fourth blind reader took the tallies
-off the image; they equal this transcription's counts for the Senate's letter in 106 of 139 cells, so they are a
+off the image; they equal this transcription's counts for the Senate's letter in 112 of 150 cells, and they sum to
+417 where the transcription has 319 groups in that range, so he counted more text than these sheets hold. They are a
 rough check only. For line 42 they lean towards the edit: the grid has 451 once and 551 four times, the frozen text
 has each twice, and the edit makes it one and three.
 
