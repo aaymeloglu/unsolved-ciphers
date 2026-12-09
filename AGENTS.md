@@ -89,6 +89,29 @@ anonymous crops and no prior labels. `cipherkit.transcribe compare` and `consens
 passes. And source audits: one agent per printed edition or archive catalogue, since they are
 independent.
 
+**6a. A person, for the signs the machines doubt.** When blind passes disagree about a sign, or one
+gives an alternative, a person can settle many of the cases in a few minutes. `tools/sign_check.py`
+puts each doubted place in front of them with no candidate reading and records the answers:
+
+    python3 tools/sign_check.py build boxes.json --images decode-private/<work> --out decode-private/<work>/check
+    python3 tools/sign_check.py record answers.txt places.tsv -o <target>/human.tsv --by "Name" --date YYYY-MM-DD
+
+1. List the doubted places from the frozen transcription and the blind passes (every `{a/b}`, every
+   alternative a single reader gave, every edit made after the freeze).
+2. Have an agent find each one on the page images and write `boxes.json` (crop box and the sign's
+   extent, in page pixels). It must look at every crop it makes; a tick under the wrong group is
+   worse than no check. Notes may say which mark is meant ("the struck group"), never what it reads.
+3. `build` makes one local page with the crops embedded. Give the person its path; do not open a
+   window on them and do not publish it, since the crops are the archive's images.
+4. `record` compares the pasted answers with the reading the decode uses. Only `same` (a full
+   reading equal to it) settles a place. `partial` and `edit` settle nothing, and `differs` is
+   evidence to weigh: decode both ways and report it, never overwrite the person or the decode.
+5. Commit `human.tsv`, have `verify.py` read it, and say in the README who read what.
+
+Expect less than the count of places suggests: a word can sit on several, and words that are
+probable for an inferred value stay probable. In `venetian-cifer-1624`, 34 places gave 19 settled
+and moved 13 of 266 cipher words to sure.
+
 **7. A second model for review.** Overclaiming is the characteristic failure here, and the model
 that wrote a reading does not catch it in its own work. The forms it takes: word-like output from
 an annealer presented as plaintext (shuffled Gun Wa ciphertext also yields convincing fragments),
