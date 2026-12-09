@@ -29,15 +29,15 @@ group	value	grade	basis
 165	che	H	R658; R702
 167	con	H	R702 "conservarsi"
 210	dal	C	gloss L26; R660 L8
-211	del	C	gloss, eight places
-224	fa	C	gloss L17, U1
+211	del	C	gloss L23, L38, L40, U1, U2, U11 (both readers); gloss, eight places
+224	fa	C	gloss L30, U1 (both readers)
 225	fe	I	row 224-227; ofesiva, difesiva R660 L3
 226	fi	C	gloss L12
 227	fo	I	row 224-227; informationi, fosse L27 (gloss po)
 233	ha	I	h row with 234; gloss "havea"
 234	he	I	h row; gloss "have"
 238	esser	H	R658 word list
-240	et	C	gloss, seven places
+240	et	C	gloss L37, L40, L41, U7, U10 (both readers); gloss, seven places
 242	pa	H	R658
 243	pe	H	R658
 244	pi	H	R658
@@ -64,7 +64,7 @@ group	value	grade	basis
 317	ci	C	gloss L16, L21, L22, L35; pattern
 318	co	H	R702 "i colonelli", "come", "col"
 319	cu	H	R664
-320	in	C	gloss L27, L35, L37
+320	in	C	gloss L27, L35, L37, L43 (both readers)
 321	il	C	gloss L17
 339	liga	H	R658 (word)
 340	lettere	H	R658 (word); R664
@@ -86,7 +86,7 @@ group	value	grade	basis
 364	tru	H	R658
 366	per	C	gloss U4, U6
 367	nel	I	nella settimana L38
-368	non	C	gloss L24, L42
+368	non	C	gloss L19, L42 (both readers)
 369	nostr-	H	R658 word list
 411	oni	H	R658 word list "411 oni"
 424	ga	C	gloss L13, U9
@@ -122,7 +122,7 @@ group	value	grade	basis
 467	quest-	H	R658 word list
 468	quel	C	gloss L41, L42
 475	pli	C	gloss U8
-477	u	C	gloss "v" L29, L28
+477	u	C	gloss "v" L29 (both readers; u and v are one letter in this hand)
 515	da	H	R664
 516	de	H	R664; R702
 517	di	C	gloss L17, L21, L31, L34, U1, U3, U8; pattern
@@ -146,7 +146,7 @@ group	value	grade	basis
 554	sto	H	R658
 555	stu	H	R658
 556	s	H	R702 "possi" (R658 column head unclear)
-557	t	C	gloss "T" U6; Scot U2; row b f l p t
+557	t	C	gloss U2, U6 (both readers); Scot U2; row b f l p t
 558	u	I	row c g m q u; divulga, in uno R660
 560	za	H	R658; R664 "senza"
 561	ze	H	R658

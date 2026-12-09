@@ -1,20 +1,20 @@
 {
  "r664": {
-  "groups": 491,
-  "cipher_words": 214,
-  "sure": 173,
-  "probable": 35,
-  "open": 6,
-  "sure_share": 0.808,
-  "sure_or_probable_share": 0.972
+  "groups_under_the_reading": 490,
+  "cipher_words": 213,
+  "sure": 161,
+  "probable": 47,
+  "open": 5,
+  "sure_share": 0.756,
+  "sure_or_probable_share": 0.977
  },
  "r660": {
-  "groups": 108,
+  "groups_under_the_reading": 108,
   "cipher_words": 53,
-  "sure": 34,
-  "probable": 16,
+  "sure": 29,
+  "probable": 21,
   "open": 3,
-  "sure_share": 0.642,
+  "sure_share": 0.547,
   "sure_or_probable_share": 0.943
  }
 }
