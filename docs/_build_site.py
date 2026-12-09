@@ -398,8 +398,8 @@ def index():
       <tr class="substantial">
         <td class="yr">1624</td>
         <td class="name"><a href="{REPO}/tree/main/venetian-cifer-1624">Venetian letters on a codebreaker’s desk</a><span class="where">The Senate to Contarini at The Hague, [27 September 1624]; Valaresso, London, 19 July 1624 · TNA SP 106/10 ff. 167–169, 139–140</span></td>
-        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">sure words: 80.8% and 64.2%</span></td>
-        <td class="sum">An English codebreaker’s working copies of two intercepted letters in a three-figure syllabic cipher, anonymous and undated on the sheets. Read through, they are the Senate’s orders about Captain Scot and the colonels Thinen and Ver, and Valaresso’s report on the French marriage; the Calendar of State Papers, Venice, has English summaries of both. The Senate adds that Contarini’s dispatches, sent in a large packet under a false name, now arrive unopened. Six code groups are open and 35 words rest on inferred values or doubtful digits.</td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">sure words: 75.6% and 54.7%</span></td>
+        <td class="sum">An English codebreaker’s working copies of two intercepted letters in a three-figure syllabic cipher, anonymous and undated on the sheets. Read through, they are the Senate’s orders about Captain Scot and the colonels Thinen and Ver, and Valaresso’s report on the French marriage; the Calendar of State Papers, Venice, has English summaries of both. The Senate adds that Contarini’s dispatches, sent in a large packet under a false name, now arrive unopened. Five code groups are open and 47 words rest on inferred values or doubted digits.</td>
         <td class="links"><a href="{REPO}/blob/main/venetian-cifer-1624/reading-r664.txt">Italian</a> · <a href="{REPO}/blob/main/venetian-cifer-1624/translation-en.md">English</a> · <a href="{REPO}/tree/main/venetian-cifer-1624">Write-up, transcription, key, verifier</a>.</td>
       </tr>
       <tr class="partial">
