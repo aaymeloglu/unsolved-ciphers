@@ -1,6 +1,6 @@
 # The cipher text of the page as the key gives it (after edits.tsv), cut into words. One word per token; ekmt is the key's group for "E. K. Mt." and counts as three words.
 # ? before a word: it does not read as German as it stands (a hole). ~ before a word: it reads only with a slip edit.
-en seinen ~orth gestellet ?sews lasse
+~an seinen ~orth gestellet ?sews lasse
 nichts ?nuret untersuche noch verlange als dass ekmt von der sachen bewantnus ?flhier in pohlen allemahl klaren und grundlichen unterricht haben mögen
 hierbey auch nicht verhalten welcher gestalt mir nicht wenig nachdenckens giebet dass
 tractirung einer alliance mit pohlen so secrete ?gehestall

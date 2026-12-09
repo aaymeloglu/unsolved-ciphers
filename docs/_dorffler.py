@@ -73,12 +73,12 @@ def build(root, docs, page, crumbs, repo):
 </section>
 <section>
   <h2>The page, line by line</h2>
-  <p>The numbers as read from the image, and what the key gives for them. Bold numbers are the six one-digit slips; underlined numbers are places where a second reader's reading was taken. Words in italics are in clear on the page.</p>
+  <p>The numbers as read from the image, and what the key gives for them. Bold numbers are the one-digit slips; underlined numbers are places where a second reader's reading was taken. Words in italics are in clear on the page.</p>
   <table class="reading"><thead><tr><th></th><th>Code groups</th><th>Key output</th></tr></thead><tbody>{table}</tbody></table>
 </section>
 <section>
-  <h2>Six one-digit slips</h2>
-  <p>At these six groups the word comes out only with one digit changed against the ink. {counts['cipher_words'] - counts['holes'] - counts['edits_slip']} of the {counts['cipher_words']} cipher words read with no digit changed.</p>
+  <h2>One-digit slips</h2>
+  <p>At these {counts['edits_slip']} groups the word comes out only with one digit changed against the ink. {counts['cipher_words'] - counts['holes'] - counts['edits_slip']} of the {counts['cipher_words']} cipher words read with no digit changed.</p>
   <table class="key"><thead><tr><th>Place</th><th>On the page</th><th>Taken</th><th>Word</th></tr></thead><tbody>{slips}</tbody></table>
   <p>Cyphersolver's reviewers compared the reading with the Stockholm clerk's decipherment between the lines and found that it agrees (<a href="https://github.com/dbourdeau/cyphersolver/pull/1561#issuecomment-7554927442">review, 9 December 2026</a>). The clerk has <em>seyn</em>, <em>und</em> and <em>weit</em> at three of the six holes.</p>
 </section>
