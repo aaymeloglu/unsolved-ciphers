@@ -328,7 +328,7 @@ def index():
 </header>
 
 <section class="ledger">
-  <p class="legend"><span class="pill solved">Deciphered</span> 3 <span class="pill substantial">Substantially deciphered</span> 6 <span class="pill partial">Partial</span> 3 <span class="pill open">Open</span> 2</p>
+  <p class="legend"><span class="pill solved">Deciphered</span> 3 <span class="pill substantial">Substantially deciphered</span> 7 <span class="pill partial">Partial</span> 3 <span class="pill open">Open</span> 2</p>
   <table class="ciphers">
     <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
@@ -394,6 +394,13 @@ def index():
         <td class="st"><span class="pill substantial">Substantially deciphered</span></td>
         <td class="sum">A complete proposed reading of a substantially deciphered letter about bringing Spain into the Seven Years’ War. The 1752 key identifies Farinelli’s statement to the recipient alongside Wall’s statement to the French ambassador. Photographs support 1,726 manuscript digits; eleven conjectural repair sites and several uncertain words remain explicit.</td>
         <td class="links"><a href="starhemberg-reading.html">Cipher rows, German and English</a> · With graded source output, a separate repair ledger and reproducible checks. <a href="{REPO}/tree/main/starhemberg-1758">Write-up, keys, scripts and audit</a>.</td>
+      </tr>
+      <tr class="substantial">
+        <td class="yr">1624</td>
+        <td class="name"><a href="{REPO}/tree/main/venetian-cifer-1624">Venetian letters on a codebreaker’s desk</a><span class="where">The Senate to Contarini at The Hague, [27 September 1624]; Valaresso, London, 19 July 1624 · TNA SP 106/10 ff. 167–169, 139–140</span></td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">sure words: 81.2% and 52.8%</span></td>
+        <td class="sum">An English codebreaker’s working copies of two intercepted letters in a three-figure syllabic cipher, anonymous and undated on the sheets. Read through, they are the Senate’s orders about Captain Scot and the colonels Thinen and Ver, and Valaresso’s report on the French marriage; the Calendar of State Papers, Venice, has English summaries of both. The Senate adds that Contarini’s dispatches, sent in a large packet under a false name, now arrive unopened. Five code groups are open and 35 words rest on inferred values, edits or doubted digits.</td>
+        <td class="links"><a href="{REPO}/blob/main/venetian-cifer-1624/reading-r664.txt">Italian</a> · <a href="{REPO}/blob/main/venetian-cifer-1624/translation-en.md">English</a> · <a href="{REPO}/tree/main/venetian-cifer-1624">Write-up, transcription, key, verifier</a>.</td>
       </tr>
       <tr class="partial">
         <td class="yr">1492</td>
