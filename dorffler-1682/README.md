@@ -55,4 +55,4 @@ The men: Johann Christoph Zierowsky, Imperial resident in Poland; Gabriel Oxenst
 
 - The five holes, and the six slips, need a person's eye on the image. `tools/sign_check.py` can build the check page.
 - The left-hand pages of images 303 and 304 belong to the same despatch. Their line ends run into the binding.
-- Image 302 is the start of the despatch and was not read.
+- Image 302 has more cipher from the earlier part of the despatch and was not read. Where the despatch begins was not established.
