@@ -6,12 +6,14 @@ The cipher is Dörffler's numeric code. Its original key survives (Riksarkivet, 
 
 ## Result
 
-122 cipher words. 110 read as the key gives them, 6 read only after changing one digit against the ink, 6 do not read as they stand.
+Deciphered: 116 of 122 cipher words (95.1%). 110 read as the key gives them, 6 read only after changing one digit against the ink, 6 do not read as they stand.
 
 | | words | share |
 |---|---|---|
-| read, counting the six one-digit slips as read (the way the two Dörffler targets in Cyphersolver were counted) | 116 of 122 | 95.1% |
-| read, counting them as holes | 110 of 122 | 90.2% |
+| read, counting the six one-digit slips as read | 116 of 122 | 95.1% |
+| read with no digit changed | 110 of 122 | 90.2% |
+
+Cyphersolver counts a one-digit slip against a surviving key as read, and entered the page at 116 of 122 ([review, 9 Dec 2026](https://github.com/dbourdeau/cyphersolver/pull/1561#issuecomment-7554927442)). Its reviewers compared the reading with the Stockholm clerk's decipherment between the lines of the page and found that it agrees. The clerk has *seyn*, *und* and *weit* at three of the six holes.
 
 The transcription is by AI sessions. Andrew Aymeloglu read 15 doubted places from crops with no candidate readings (`human.tsv`, 9 Dec 2026); the rest of the 352 groups no person has compared with the image.
 
@@ -25,13 +27,13 @@ Clear words on the page are in italics; those are loosely read and not part of t
 >
 > *Eben diese Maniere* zu agiren mercke ich auch bey diesem Ho[fe] ...
 
-The six words in bold are the holes. From the sense, `sews` should be *seyn*, `gitt` *gut*, `b` *und* (215, and the clerk's line has *undt*), and `gehestall` a verb such as *gehalten*; none of these is one digit from the ink, so they are left open.
+The six words in bold are the holes. The clerk's line has *seyn* for `sews`, *undt* for `b` (215) and, as Cyphersolver's reviewers read it, *weit* for `gitt`. From the sense `gehestall` should be a verb such as *gehalten*. None of these is one digit from the ink, so they stay holes.
 
 ## Translation
 
 ... let it rest in its place. Meanwhile I neither look into nor ask for anything further (?) than that Your Royal Majesty may always have clear and thorough information on how the matter stands here in Poland.
 
-So I cannot keep back here that it gives me no little to think about that Mr Zierowsky [keeps] the negotiation of an alliance with Poland so secret, whereas Your Royal Majesty's plenipotentiary at the Imperial court, Count Oxenstierna, reports to me that just when the Brandenburg envoy Monsieur Krockow was in Vienna, the Imperial ministers gave it out freely and openly that a triple alliance between the Emperor, Your Royal Majesty and Poland had been concluded and was as good as clear and settled. By this the French minister Sébeville was alarmed and moved to let the Count see his apprehension.
+So I cannot keep back here that it gives me no little to think about that Mr Zierowsky [keeps] the negotiation of an alliance with Poland so secret, whereas Your Royal Majesty's plenipotentiary at the Imperial court, Count Oxenstierna, reports to me that just when the Brandenburg envoy Monsieur Krockow was in Vienna, the Imperial ministers gave it out freely and openly that a triple alliance between the Emperor, Your Royal Majesty and Poland had been concluded and was as good as clear and settled (the clerk: *so weit als klar und richtig*). By this the French minister Sébeville was alarmed and moved to let the Count see his apprehension.
 
 I notice this same way of acting at this court too ...
 
