@@ -11,10 +11,10 @@
  "r660": {
   "groups_under_the_reading": 108,
   "cipher_words": 53,
-  "sure": 29,
-  "probable": 21,
+  "sure": 27,
+  "probable": 23,
   "open": 3,
-  "sure_share": 0.547,
+  "sure_share": 0.509,
   "sure_or_probable_share": 0.943
  }
 }

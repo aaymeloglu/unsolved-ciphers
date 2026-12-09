@@ -15,8 +15,8 @@ recipient unknown. Here both are transcribed group by group, decoded through, id
 | Calendared (English summary) | CSP Venetian xviii, no. 590 | CSP Venetian xviii, no. 507 |
 | Groups under the reading | 490 | 108 |
 | Cipher words | 213 | 53 |
-| sure | 161 (75.6%) | 29 (54.7%) |
-| probable | 47 | 21 |
+| sure | 161 (75.6%) | 27 (50.9%) |
+| probable | 47 | 23 |
 | open | 5 | 3 |
 
 `python3 venetian-cifer-1624/verify.py` rebuilds every cipher word from the transcription and the key and recounts.
@@ -52,8 +52,7 @@ Neither sheet has a date, a signature or an address. The reading gives them.
   Prince. Hinds's summary is shorter than the letter even there and has nothing on the regiment or the post. The date
   is the calendar's; the sheet has none.
 - R660 follows no. 507 phrase by phrase (“the pope's dispensation was granted, upon conditions…”, “He insists upon
-  knowing what they will do with his master if France makes war on Spain without employing him”). The calendar marks
-  those parts as deciphered from cipher in the original.
+  knowing what they will do with his master if France makes war on Spain without employing him”).
 
 The calendar gives English summaries only. No Italian edition of either letter was found in the two calendar volumes
 or a short web search. The clear texts should be in Venice (Senato, Secreta, Deliberazioni; Dispacci Inghilterra);
@@ -72,19 +71,23 @@ be matched to this sheet, and neither mentions Valaresso's dispatch. The hands h
 
 One three-figure group for a letter, a syllable or a word. Syllables run in fives, a e i o u, with the consonants in
 alphabetical order across the hundreds (x51–x55: r, s, sc, sp, st; x24–x28: f in the 200s, g in the 400s). A word
-group takes its ending from a small raised letter (369ᵉ nostre). [key.tsv](key.tsv) has 151 values:
+group takes its ending from a small raised letter (369ᵉ nostre). [key.tsv](key.tsv) has 148 values:
 
 | grade | meaning | values |
 |---|---|---|
-| H | written by the codebreaker on his grid and word list (f. 125, R658) or his worksheet f. 182 | from Cyphersolver's table of the grid, with the word list's 238, 349, 411, 430, 467, 540, 568 and 465, 553 added |
-| C | his gloss above the group on these sheets, found there by both blind readers | |
-| P | predicted by the layout only | |
+| H | on the codebreaker's grid or word list (f. 125, R658), as a blind reader of the grid gave it | 81 |
+| C | his gloss above the group on ff. 167–169, read so by both full blind readers | 46 |
+| U | from Cyphersolver's table or our own reading of the grid, not confirmed by a blind reading | 341, 442, 540 |
+| P | predicted by the layout only | 155, 316, 353 |
 | I | inferred here from layout and sense | 121, 133, 134, 147, 225, 227, 233, 234, 310, 312, 367, 451, 466, 521, 558 |
 
-Three values differ from the codebreaker's: 451 is read *spa* (dispaci), where his grid has *stra*; 526 *gni*
+Only H and C make a word sure. The table starts from Cyphersolver's rebuilt one.
+
+Three values differ from the codebreaker's or from Cyphersolver's table: 451 is read *spa* (dispaci), where his grid has *stra*; 526 *gni*
 (bisogni), which he wrote on f. 167 though an earlier worksheet has *mo*; 465 *qual*, as on his grid.
 
-Valaresso's dispatch does not fit that table at 315–317, where the Senate's letter has *ca, ce, ci*. The digits are
+Valaresso's dispatch does not fit that table at 315–317, where the Senate's letter has *ca, ce, ci*, though 318 *co*
+and 319 *cu* keep their values in the same dispatch (*acordata* is 318 315 260), so the row is mixed there. The digits are
 clear on the image and the codebreaker glossed all three as d-syllables: *da* over 315 and 316, *de* over 317. They
 are read here as *da, de, di* (acordata, arti de, difesiva) on the pattern of the table; his own glosses would give
 *arti da Spagnoli* and *defesiva*. [key-r660.tsv](key-r660.tsv) holds the ten values that differ or occur only
@@ -106,7 +109,7 @@ off the image; they equal this transcription's counts for the Senate's letter in
 rough check only. For line 42 they lean towards the edit: the grid has 451 once and 551 four times, the frozen text
 has each twice, and the edit makes it one and three.
 
-The images are DECODE's and are not redistributed; the transcription is ours.
+The readers' files are in [blind/](blind/). The images are DECODE's and are not redistributed; the transcription is ours.
 
 ## What is open
 
@@ -116,7 +119,7 @@ The images are DECODE's and are not redistributed; the transcription is ours.
   fit), and two words with a letter supplied. “Mas” is all the cipher gives of Mansfeld's name.
 - Weak values: 233 *ha* and 234 *he* (his glosses read *havea*, *have*), 466 *quando* (*quanto* also fits), 521 *sia*
   (*sie* also fits), 121 *armi* (or *arme*), 268 *l'* (or *li*), 176 *col* (or *con*).
-- The 47 and 21 probable words rest on inferred values, on digits a reader doubted, on edits, or on a word group
+- The 47 and 23 probable words rest on inferred values, on digits a reader doubted, on edits, or on a word group
   with no raised ending. A person's check of the doubted digits, or the clear text in Venice, would settle most.
 - The Italian in clear on the sheets is given in the first blind reader's spelling and was not edited.
 

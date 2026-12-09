@@ -7,7 +7,7 @@
 Checks: the frozen transcription's hash; that every cipher word of reading-*.txt is exactly what
 the key gives for the groups under it; and the word counts. A cipher word is
   open      if it holds a group with no value or a supplied letter,
-  probable  if any group under it has a grade I or P value, a digit any blind reader doubted
+  probable  if any group under it has a grade I, P or U value, a digit any blind reader doubted
             (braces in the transcription, or doubts.tsv), an edit, or a word stem with no raised
             ending, or the word is read otherwise than the cipher gives ({X>y}),
   sure      otherwise (every group read alike by the blind readers, value written by the codebreaker).
@@ -103,7 +103,7 @@ def groups(letter, rows, edits, key):
                 v = v[:-1] + e.get(sup, sup if sup else e.get("", ""))
                 if not sup:
                     flags.add("ending")                # no raised letter: the ending is ours
-            if grade in "IP":
+            if grade in "IPU":
                 flags.add("inferred")
             yield line, t, v.upper(), flags
 
