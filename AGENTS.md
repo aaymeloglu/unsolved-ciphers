@@ -148,7 +148,7 @@ there is a result to report.
 ## Reading with a surviving key
 
 This is the route that has produced complete readings, and it is a procedure, not a search. The
-four Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechanical part.
+five Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechanical part.
 
 1. **Pick a sibling of something already read.** A document in the same hand and key as one a
    project has accepted as read, where the key that read it is published. Check how the neighbour
@@ -165,6 +165,10 @@ four Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechani
    same passage on the same day, `dorffler-1684/`), write down before any reading which copy is
    counted, and give the other to separate readers as a witness. It can show that a doubtful
    group was a reader's misreading; it cannot repair a group the counted copy has wrong.
+   If groups stand outside the lines (a marginal addition, `dorffler-1690/`), have the readers
+   give them their own row and describe the signs in the ink that could place them, without
+   being told there are any. Write down beforehand where they go if no sign is found and what
+   that costs in words; the sense of the plaintext is not a ground for moving them.
 3. **Fix the rule, then freeze.** Before decoding: the first reading of a group is the one most
    readers gave first, and every other reading any reader gave is kept after a slash. Write
    `transcription.txt`, hash it, and put the hash in `verify.py`. Nothing in it changes afterwards.

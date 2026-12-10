@@ -31,6 +31,8 @@ jobs:
       - run: uv run python dorffler-1683/verify.py
       - run: uv run python dorffler-1684/verify.py
       - run: uv run python dorffler-1684/witness-206/compare.py
+      - run: uv run python dorffler-1690/verify.py
+      - run: uv run python dorffler-1690/margin_as_written.py
       - run: uv run python venetian-cifer-1624/blind/make_doubts.py --check
       - run: uv run python gonzaga-1545/decode.py --check
       - run: uv run python gonzaga-1545/decode.py > /dev/null

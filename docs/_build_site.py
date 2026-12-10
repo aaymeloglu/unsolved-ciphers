@@ -375,6 +375,13 @@ def index():
         <td class="sum">The one cipher passage of a despatch in the same code, read with the surviving key. The Polish court has moved the Lemberg post from Wednesday to Monday, and Dörffler reports why it is thought to have done so: to delay the letters of the foreign ministers there, because the court no longer likes what is done at Jaworów or Żółkiew to come out in Vienna at once. The despatch to the Chancellor of the same day carries the same passage, group for group.</td>
         <td class="links"><a href="dorffler1684-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1684">Write-up, transcription, key, verifier</a>.</td>
       </tr>
+      <tr class="solved">
+        <td class="yr">1690</td>
+        <td class="name"><a href="dorffler1690-reading.html">Who is breaking the Diet</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 14 February 1690 · Riksarkivet, Diplomatica Polonica 19/103, image 17 right</span></td>
+        <td class="st"><span class="pill solved">Deciphered</span><span class="note">50 of 50 cipher words</span></td>
+        <td class="sum">The one cipher passage of a despatch in the same code, read with the surviving key. Dörffler names those he says are working together against the Diet: the Crown Hetman with the Sapiehas, the Crown Marshal, the Voivodes of Posen and Płock and others. It will be a great wonder, he writes, if the King can thwart them all and bring the Diet to its end. Four groups stand in the margin and are placed by a sign above the line; the count rests on that placing.</td>
+        <td class="links"><a href="dorffler1690-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1690">Write-up, transcription, key, verifier</a>.</td>
+      </tr>
       <tr class="substantial">
         <td class="yr">1689</td>
         <td class="name"><a href="dorffler1689-reading.html">Brandenburg, Prussia and the treaty of Altona</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 22 July 1689 · Riksarkivet, Diplomatica Polonica 19/102, images 540 right and 541 left</span></td>
