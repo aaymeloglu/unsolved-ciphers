@@ -58,6 +58,8 @@ It was fixed before any reading that image 209 is the counted text and image 206
 
 `transcription.txt` frozen text of image 209; `blind/A.txt`, `B.txt` the readers' files; `blind/consensus.py` the majority rule; `key.tsv` the key (Mike German's transcription); `key-corrections.tsv` the two exchanged values; `edits.tsv` (empty); `words.txt`; `decryption.txt`; `counts.json`; `verify.py`. `witness-206/` holds the same for image 206: `transcription.txt`, `blind/`, `compare.py`.
 
+Sent to Cyphersolver as [pull request #1734](https://github.com/dbourdeau/cyphersolver/pull/1734).
+
 ## Open
 
 - The one hole, *Correspondence*, which both originals write 58 and 172.
