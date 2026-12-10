@@ -62,6 +62,8 @@ And as long as the Volhynians do not give up the limiting of the hetmans' powers
 
 `transcription.txt` frozen text; `blind/A.txt`, `B.txt` the readers' files; `blind/consensus.py` the majority rule and the place of the marginal groups; `key.tsv` the key (Mike German's transcription); `key-corrections.tsv` the two exchanged values; `edits.tsv` (empty); `words.txt`; `decryption.txt`; `counts.json`; `verify.py`; `margin_as_written.py` the count in the order of the page.
 
+Sent to Cyphersolver as [pull request #1750](https://github.com/dbourdeau/cyphersolver/pull/1750).
+
 ## Open
 
 - Whether the hash sign above the third line refers to the marginal groups, and whose it is. A person looking at the image can judge the first.

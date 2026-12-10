@@ -139,6 +139,10 @@ headless:
 A finding that changes a count is applied before the pull request, and the README says which
 reviewer found what.
 
+What a reviewer says it sees in the image is its observation, not yours. Before it goes into the
+README as a plain statement, look at the image yourself; otherwise attribute it to the reviewer
+or leave it out.
+
 ## What you do not need
 
 No paid databases, no archive visits, no OCR or image-processing libraries beyond Pillow (the
@@ -168,7 +172,9 @@ five Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechani
    If groups stand outside the lines (a marginal addition, `dorffler-1690/`), have the readers
    give them their own row and describe the signs in the ink that could place them, without
    being told there are any. Write down beforehand where they go if no sign is found and what
-   that costs in words; the sense of the plaintext is not a ground for moving them.
+   that costs in words; the sense of the plaintext is not a ground for moving them. Count that
+   cost by the rule's own wording: a word moved out of its place in the sentence is not read, so
+   the displaced words are holes along with the word they split.
 3. **Fix the rule, then freeze.** Before decoding: the first reading of a group is the one most
    readers gave first, and every other reading any reader gave is kept after a slash. Write
    `transcription.txt`, hash it, and put the hash in `verify.py`. Nothing in it changes afterwards.
