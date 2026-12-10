@@ -162,7 +162,7 @@ four Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechani
    crops no candidate reading. If the readers also see a contemporary decipherment on the page,
    say so: they were then not blind to the plaintext.
    If the same passage stands in a second copy (Dörffler sent the King and the Chancellor the
-   same text on the same day, `dorffler-1684/`), write down before any reading which copy is
+   same passage on the same day, `dorffler-1684/`), write down before any reading which copy is
    counted, and give the other to separate readers as a witness. It can show that a doubtful
    group was a reader's misreading; it cannot repair a group the counted copy has wrong.
 3. **Fix the rule, then freeze.** Before decoding: the first reading of a group is the one most
