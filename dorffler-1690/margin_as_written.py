@@ -32,4 +32,4 @@ assert "".join(w.lstrip("?") for w in as_written) == stream, "the word list does
 holes = sum(w.startswith("?") for w in as_written)
 n = len(as_written)
 print(f"margin as written: {n - holes} of {n} words ({(n - holes) / n:.1%}), {holes} holes: " + " ".join(as_written[i - 3:i + 6]))
-print(f"if von and posen, out of their place, are counted as unread too: {n - holes - 2} of {n} ({(n - holes - 2) / n:.1%})")
+print(f"with von and posen, out of their place in the sentence, not counted as read (CONVENTIONS.md section 7): {n - holes - 2} of {n} ({(n - holes - 2) / n:.1%})")

@@ -52,6 +52,8 @@ PAGES = {
         h1="Simon Dörffler to Charles XI, Warsaw, 14 February 1690",
         standfirst='The cipher passage of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/103, <a href="https://sok.riksarkivet.se/bildvisning/R0003597_00017">image 17</a>, right-hand page: 7 cipher lines, {groups} code groups, four of them written in the margin and placed by a sign above the third line.',
         legend="Every cipher word reads as the key gives it.",
+        brackets="Square brackets mark letters hidden in the binding.",
+        table_note_extra=" The third line is given with the four marginal groups (211.119.127.28) after 157, where a hash sign stands above the line. On the page they stand in the margin, before 53.",
         after_slips="",
         sources='The images are public domain at Riksarkivet and are linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), with 223 read as wie and 225 as wir. His list of the coded pages of these volumes led to this page, and the clear text follows his rough transcription. The transcription of the cipher is by AI sessions; no person has compared it with the image.',
         title="Dörffler to Charles XI, 1690",
@@ -133,13 +135,13 @@ def build_one(folder, name, cfg, docs, page, crumbs, repo):
 </header>
 <section>
   <h2>German and English</h2>
-  <p>Words in italics stand in clear on the page. {cfg['legend']} Square brackets mark letters the cipher as written does not give.</p>
+  <p>Words in italics stand in clear on the page. {cfg['legend']} {cfg.get('brackets', 'Square brackets mark letters the cipher as written does not give.')}</p>
   {''.join(f'<blockquote>{p}</blockquote>' for p in german)}
   {''.join(f'<p>{p}</p>' for p in english)}
 </section>
 <section>
   <h2>The page, line by line</h2>
-  <p>{table_note}</p>
+  <p>{table_note}{cfg.get('table_note_extra', '')}</p>
   <table class="reading"><thead><tr><th></th><th>Code groups</th><th>Key output</th></tr></thead><tbody>{table}</tbody></table>
 </section>
 {slip_section}
