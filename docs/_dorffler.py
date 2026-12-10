@@ -1,5 +1,5 @@
-"""Build the Dörffler 1682 page from dorffler-1682/: the frozen transcription,
-the edits, the key output and the reading and translation in its README."""
+"""Build the Dörffler pages from their folders: the frozen transcription,
+the edits, the key output and the reading and translation in each README."""
 import html
 import json
 import re
@@ -36,6 +36,16 @@ PAGES = {
         sources='The images are public domain at Riksarkivet and are linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), whose list of the coded pages of these volumes led to this despatch. The transcription here is by AI sessions; no person has compared it with the images.',
         title="Dörffler to Charles XI, 1689",
         desc="The cipher of the Swedish resident Simon Dörffler's despatch from Warsaw, 22 July 1689, read in part with the surviving original key: Brandenburg's interest at the Polish court, the security of Ducal Prussia, and distrust lifted by the treaty of Altona."),
+    "dorffler-1684": dict(
+        out="dorffler1684-reading.html", paragraphs=(1, 2),
+        eyebrow="Deciphered · {read} of {words} cipher words · 10 December 2026",
+        h1="Simon Dörffler to Charles XI, Kraków, 9 December 1684",
+        standfirst='The cipher passage of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/101, <a href="https://sok.riksarkivet.se/bildvisning/R0003595_00209">image 209</a>, right-hand page: 7 cipher lines, {groups} code groups. The same passage stands in the despatch of the same day to the Chancellor (<a href="https://sok.riksarkivet.se/bildvisning/R0003595_00206">image 206</a>), read separately, with the same {groups} groups.',
+        legend="The word in bold does not read as the cipher is written; it is shown as the key gives it.",
+        after_slips="",
+        sources='The images are public domain at Riksarkivet and are linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), with 223 read as wie and 225 as wir. His list of the coded pages of these volumes led to this page, and the clear text follows his rough transcription. The transcription of the cipher is by AI sessions; no person has compared it with the images.',
+        title="Dörffler to Charles XI, 1684",
+        desc="The cipher passage of the Swedish resident Simon Dörffler's despatch from Kraków, 9 December 1684, read with the surviving original key: the Polish court has moved the post day at Lemberg so that the foreign ministers' letters are delayed and the court has the advantage."),
 }
 
 
@@ -97,6 +107,14 @@ def build_one(folder, name, cfg, docs, page, crumbs, repo):
         for (tag, n), (frozen, taken, kind, note) in sorted(edits.items(), key=lambda e: (e[0][0][0] != "R", e[0])) if kind == "slip")
     open_items = re.findall(r"^- (.*)$", section("Open"), re.M)
 
+    table_note = ("The numbers as read from the image, and what the key gives for them. Bold numbers are the one-digit slips; underlined numbers are places where a second reader's reading was taken. Words in italics are in clear on the page."
+                  if edits else "The numbers as read from the image, and what the key gives for them. No number was changed and no second reading taken. Words in italics are in clear on the page.")
+    slip_section = f"""<section>
+  <h2>One-digit slips</h2>
+  <p>At these {counts['edits_slip']} groups the word comes out only with one digit changed against the ink. {counts['cipher_words'] - counts['holes'] - counts['edits_slip']} of the {counts['cipher_words']} cipher words read with no digit changed.</p>
+  <table class="key"><thead><tr><th>Place</th><th>On the page</th><th>Taken</th><th>Word</th></tr></thead><tbody>{slips}</tbody></table>
+  {cfg['after_slips']}
+</section>""" if counts["edits_slip"] else ""
     body = f"""{crumbs.format(f'<a href="{repo}/tree/main/{name}">write-up and files</a>')}
 <header class="masthead">
   <p class="eyebrow">{cfg['eyebrow'].format(read=read, words=counts['cipher_words'])}</p>
@@ -111,15 +129,10 @@ def build_one(folder, name, cfg, docs, page, crumbs, repo):
 </section>
 <section>
   <h2>The page, line by line</h2>
-  <p>The numbers as read from the image, and what the key gives for them. Bold numbers are the one-digit slips; underlined numbers are places where a second reader's reading was taken. Words in italics are in clear on the page.</p>
+  <p>{table_note}</p>
   <table class="reading"><thead><tr><th></th><th>Code groups</th><th>Key output</th></tr></thead><tbody>{table}</tbody></table>
 </section>
-<section>
-  <h2>One-digit slips</h2>
-  <p>At these {counts['edits_slip']} groups the word comes out only with one digit changed against the ink. {counts['cipher_words'] - counts['holes'] - counts['edits_slip']} of the {counts['cipher_words']} cipher words read with no digit changed.</p>
-  <table class="key"><thead><tr><th>Place</th><th>On the page</th><th>Taken</th><th>Word</th></tr></thead><tbody>{slips}</tbody></table>
-  {cfg['after_slips']}
-</section>
+{slip_section}
 <section>
   <h2>Open points</h2>
   <ul>{''.join(f'<li>{md(i)}</li>' for i in open_items)}</ul>

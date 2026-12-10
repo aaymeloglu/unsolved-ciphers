@@ -148,17 +148,23 @@ there is a result to report.
 ## Reading with a surviving key
 
 This is the route that has produced complete readings, and it is a procedure, not a search. The
-three Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechanical part.
+four Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechanical part.
 
 1. **Pick a sibling of something already read.** A document in the same hand and key as one a
    project has accepted as read, where the key that read it is published. Check how the neighbour
    was read and that its key applies. Prefer right-hand pages (left-hand line ends run into the
-   binding) and a text that is all on the pages you take. A rough hole forecast from someone
-   else's transcription does not predict the result; the writer's own error rate decides it.
+   binding) and a text that is all on the pages you take. Look at the gutter of the page image
+   before you commit to it: a list of coded pages does not show which line ends are lost. A
+   rough hole forecast from someone else's transcription does not predict the result; the
+   writer's own error rate decides it.
 2. **Transcribe blind, twice.** Two agents, each with the page image and nothing else: no key, no
    decode, no other file, its own folder. A third reads only the lines where they differ. Give
    crops no candidate reading. If the readers also see a contemporary decipherment on the page,
    say so: they were then not blind to the plaintext.
+   If the same passage stands in a second copy (Dörffler sent the King and the Chancellor the
+   same passage on the same day, `dorffler-1684/`), write down before any reading which copy is
+   counted, and give the other to separate readers as a witness. It can show that a doubtful
+   group was a reader's misreading; it cannot repair a group the counted copy has wrong.
 3. **Fix the rule, then freeze.** Before decoding: the first reading of a group is the one most
    readers gave first, and every other reading any reader gave is kept after a slash. Write
    `transcription.txt`, hash it, and put the hash in `verify.py`. Nothing in it changes afterwards.
