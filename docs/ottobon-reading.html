@@ -130,6 +130,7 @@ table.ciphers th[aria-sort="descending"] button.sort::after { content:"↓"; opa
 table.ciphers th[aria-sort] { color:var(--ink); }
 table.ciphers tr { border-left:4px solid transparent; }
 table.ciphers tr.solved { border-left-color:var(--ok-ink); }
+table.ciphers tr.verified { border-left-color:var(--ver-ink); }
 table.ciphers tr.substantial { border-left-color:var(--sub-ink); }
 table.ciphers tr.partial { border-left-color:var(--part-ink); }
 table.ciphers tr.open { border-left-color:var(--open-ink); }
@@ -143,12 +144,13 @@ table.ciphers td.sum { line-height:1.5; }
 table.ciphers td.links { width:16%; font-size:14px; }
 .pill { display:inline-block; font-size:11px; font-weight:600; letter-spacing:.07em; text-transform:uppercase; padding:3px 9px; border-radius:999px; white-space:nowrap; }
 .pill.solved { background:var(--ok-bg); color:var(--ok-ink); }
+.pill.verified { background:var(--ver-bg); color:var(--ver-ink); }
 .pill.substantial { background:var(--sub-bg); color:var(--sub-ink); }
 .pill.partial { background:var(--part-bg); color:var(--part-ink); }
 .pill.open { background:var(--open-bg); color:var(--open-ink); }
-:root { --ok-bg:#d9e8d2; --ok-ink:#2f5d2a; --sub-bg:#d5e5e8; --sub-ink:#245560; --part-bg:#f2e1bf; --part-ink:#7d5410; --open-bg:#e2ddd2; --open-ink:#6c655a; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; } }
-:root[data-theme="dark"] { --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; }
+:root { --ver-bg:#e4dcec; --ver-ink:#55397a; --ok-bg:#d9e8d2; --ok-ink:#2f5d2a; --sub-bg:#d5e5e8; --sub-ink:#245560; --part-bg:#f2e1bf; --part-ink:#7d5410; --open-bg:#e2ddd2; --open-ink:#6c655a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; } }
+:root[data-theme="dark"] { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; }
 @media screen and (max-width: 900px) {
   table.ciphers, table.ciphers tbody, table.ciphers tr, table.ciphers td { display:block; width:auto; }
   table.ciphers thead { display:block; }

@@ -90,6 +90,13 @@ rule changes, change this section and recount; do not keep a second, looser coun
   or more. Under that it is `partial`; the index pill is "Substantially deciphered" when the
   sense is continuous and "Partial" when only passages read. The README gives the count with
   slips and without, and names anything the figure depends on (a key correction, a digit in a fold).
+- **Verified, not deciphered.** If a decipherment of the same text already existed (the
+  recipient's clerk between the lines, a printed edition, another project), the tracker says
+  `verified` and the index "Verified", whatever the count, and the row names whose decipherment
+  it was. "Deciphered" is kept for a text of which no reading was known. A key or a gloss
+  found on a different letter does not make the target verified; a decipherment of the target
+  itself does. This is this repository's label; Cyphersolver records the same thing in a
+  profile as `plaintext.location`.
 - **What is mechanical.** `cipherkit/keyread.py` checks the frozen hash, every edit, that the words
   are exactly the key output, the whole-word slip test, and the arithmetic. It cannot tell whether
   an unmarked word is a real word or lacks a letter; that is what the independent review is for

@@ -6,7 +6,7 @@ The cipher is Dörffler's numeric code. Its original key survives (Riksarkivet, 
 
 ## Result
 
-Deciphered: 50 of 50 cipher words. No digit of the transcription is changed, no reader's second reading is taken, and no word is left that does not read. The count follows Cyphersolver's rule ([CONVENTIONS.md](../CONVENTIONS.md) section 7).
+Verified: 50 of 50 cipher words. No digit of the transcription is changed, no reader's second reading is taken, and no word is left that does not read. The count follows Cyphersolver's rule ([CONVENTIONS.md](../CONVENTIONS.md) section 7). The Stockholm clerk's decipherment stands between the lines of the page, so the text was not unknown: what is new here is the transcription, the count, and the places where the cipher as written departs from his.
 
 Two things the figure rests on:
 

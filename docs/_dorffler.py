@@ -8,7 +8,7 @@ import re
 PAGES = {
     "dorffler-1682": dict(
         out="dorffler-reading.html", paragraphs=(3, 4),
-        eyebrow="Deciphered · {read} of {words} cipher words · 9 December 2026",
+        eyebrow="Verified against the clerk’s decipherment · {read} of {words} cipher words · 9 December 2026",
         h1="Simon Dörffler to Charles XI, Kraków, 6 December 1682",
         standfirst='One page of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100, <a href="https://sok.riksarkivet.se/bildvisning/R0003594_00303">image 303</a>, right-hand page: 27 lines, {groups} code groups. The key is applied unchanged.',
         legend="The six words in bold do not read as the cipher is written.",
@@ -18,7 +18,7 @@ PAGES = {
         desc="One page of the Swedish resident Simon Dörffler's despatch from Kraków, 6 December 1682, read with the surviving original key: the Imperial ministers at Vienna give out a triple alliance of the Emperor, Sweden and Poland as concluded."),
     "dorffler-1683-03": dict(
         out="dorffler1683-03-reading.html", paragraphs=(1, 2),
-        eyebrow="Deciphered · {read} of {words} cipher words · 10 December 2026",
+        eyebrow="Verified against the clerk’s decipherment · {read} of {words} cipher words · 10 December 2026",
         h1="Simon Dörffler to Charles XI, Warsaw, 5 March 1683",
         standfirst='One page from the middle of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100, <a href="https://sok.riksarkivet.se/bildvisning/R0003594_00326">image 326</a>, right-hand page: 27 cipher lines, {groups} code groups. The page begins and ends inside a word. Two values of the transcribed key, 223 and 225, are exchanged.',
         legend="The five words in bold do not read as the cipher is written; they are shown as the key gives them.",
@@ -28,7 +28,7 @@ PAGES = {
         desc="One page of the Swedish resident Simon Dörffler's despatch from Warsaw, 5 March 1683, read with the surviving original key: the Crown Treasurer's wife says she burned the cipher the King asked for three weeks ago, and has no answer when told the letter is fourteen days old."),
     "dorffler-1683": dict(
         out="dorffler1683-reading.html", paragraphs=(1, 2),
-        eyebrow="Deciphered · {read} of {words} cipher words · 9 December 2026",
+        eyebrow="Verified against the clerk’s decipherment · {read} of {words} cipher words · 9 December 2026",
         h1="Simon Dörffler to Charles XI, Warsaw, 18 June 1683",
         standfirst='The closing page of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100, <a href="https://sok.riksarkivet.se/bildvisning/R0003594_00386">image 386</a>, right-hand page: 19 cipher lines, {groups} code groups. Two values of the transcribed key, 223 and 225, are exchanged.',
         legend="The five words in bold do not read as the cipher is written; they are shown as the key gives them.",
@@ -38,7 +38,7 @@ PAGES = {
         desc="The closing page of the Swedish resident Simon Dörffler's despatch from Warsaw, 18 June 1683, read with the surviving original key: a plan to bring Swedish troops through Lithuania on the pretext of helping Poland against the Turk, and then turn them on Prussia."),
     "dorffler-1689": dict(
         out="dorffler1689-reading.html", paragraphs=(2, 3),
-        eyebrow="Read in part · {read} of {words} cipher words · 9 December 2026",
+        eyebrow="Verified in part against the clerk’s decipherment · {read} of {words} cipher words · 9 December 2026",
         h1="Simon Dörffler to Charles XI, Warsaw, 22 July 1689",
         standfirst='All the cipher of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102, images <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00540">540</a> right and <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00541">541</a> left: 25 lines, {groups} code groups. Two values of the transcribed key, 223 and 225, are exchanged. Six words are garbled in the cipher itself and one has a digit in the binding fold, which leaves the reading just under the 95% bar.',
         legend="The eight words in bold do not read as the cipher is written; they are shown as the key gives them.",
@@ -48,7 +48,7 @@ PAGES = {
         desc="The cipher of the Swedish resident Simon Dörffler's despatch from Warsaw, 22 July 1689, read in part with the surviving original key: Brandenburg's interest at the Polish court, the security of Ducal Prussia, and distrust lifted by the treaty of Altona."),
     "dorffler-1684": dict(
         out="dorffler1684-reading.html", paragraphs=(1, 2),
-        eyebrow="Deciphered · {read} of {words} cipher words · 10 December 2026",
+        eyebrow="Verified against the clerk’s decipherment · {read} of {words} cipher words · 10 December 2026",
         h1="Simon Dörffler to Charles XI, Kraków, 9 December 1684",
         standfirst='The cipher passage of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/101, <a href="https://sok.riksarkivet.se/bildvisning/R0003595_00209">image 209</a>, right-hand page: 7 cipher lines, {groups} code groups. The same passage stands in the despatch of the same day to the Chancellor (<a href="https://sok.riksarkivet.se/bildvisning/R0003595_00206">image 206</a>), read separately, with the same {groups} groups.',
         legend="The word in bold does not read as the cipher is written; it is shown as the key gives it.",
@@ -58,7 +58,7 @@ PAGES = {
         desc="The cipher passage of the Swedish resident Simon Dörffler's despatch from Kraków, 9 December 1684, read with the surviving original key: the Polish court has moved the post day at Lemberg so that the foreign ministers' letters are delayed and the court has the advantage."),
     "dorffler-1690": dict(
         out="dorffler1690-reading.html", paragraphs=(1, 2),
-        eyebrow="Deciphered · {read} of {words} cipher words · 10 December 2026",
+        eyebrow="Verified against the clerk’s decipherment · {read} of {words} cipher words · 10 December 2026",
         h1="Simon Dörffler to Charles XI, Warsaw, 14 February 1690",
         standfirst='The cipher passage of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/103, <a href="https://sok.riksarkivet.se/bildvisning/R0003597_00017">image 17</a>, right-hand page: 7 cipher lines, {groups} code groups, four of them written in the margin and placed by a sign above the third line.',
         legend="Every cipher word reads as the key gives it.",

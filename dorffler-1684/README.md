@@ -6,7 +6,7 @@ The cipher is Dörffler's numeric code. Its original key survives (Riksarkivet, 
 
 ## Result
 
-Deciphered: 45 of 46 cipher words (97.8%). No digit of the transcription is changed and no reader's second reading is taken: 44 words read as Mike German's key file gives them, and the 45th, *wird* (225, 17), with 225 read as *wir*. One word does not read as it stands. The count follows Cyphersolver's rule ([CONVENTIONS.md](../CONVENTIONS.md) section 7).
+Verified: 45 of 46 cipher words (97.8%). No digit of the transcription is changed and no reader's second reading is taken: 44 words read as Mike German's key file gives them, and the 45th, *wird* (225, 17), with 225 read as *wir*. One word does not read as it stands. The count follows Cyphersolver's rule ([CONVENTIONS.md](../CONVENTIONS.md) section 7). The Stockholm clerk's decipherment stands between the lines of the page, so the text was not unknown: what is new here is the transcription, the count, and the places where the cipher as written departs from his.
 
 | | words | share |
 |---|---|---|

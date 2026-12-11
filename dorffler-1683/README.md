@@ -6,7 +6,7 @@ The cipher is Dörffler's numeric code. Its original key survives (Riksarkivet, 
 
 ## Result
 
-Deciphered: 118 of 123 cipher words (95.9%). 114 read as the key gives them, 4 read only after changing one digit inside a word, 5 do not read as they stand. Cyphersolver's rule is followed: a one-digit slip counts as read only inside a word whose other groups the key reads; a group that is a whole word does not. E. K. Mt. is one code group and counts as three words, as in the other Dörffler readings.
+Verified: 118 of 123 cipher words (95.9%). 114 read as the key gives them, 4 read only after changing one digit inside a word, 5 do not read as they stand. Cyphersolver's rule is followed: a one-digit slip counts as read only inside a word whose other groups the key reads; a group that is a whole word does not. E. K. Mt. is one code group and counts as three words, as in the other Dörffler readings. The Stockholm clerk's decipherment stands between the lines of the page, so the text was not unknown: what is new here is the transcription, the count, and the places where the cipher as written departs from his.
 
 | | words | share |
 |---|---|---|
