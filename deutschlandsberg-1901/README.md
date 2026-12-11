@@ -22,7 +22,7 @@ The six words that do not count: *bitte nur*, *bitte* and *Kutt* each follow a m
 
 ## Reading
 
-Line by line. `[mark]` is a sign outside the alphabet (below). Square brackets inside a word are letters the card does not give.
+Line by line. `[mark]` is a sign outside the alphabet (below). Square brackets inside a word are letters the card does not give. `[?Kuss]` is the word the sense wants where the card has *Kutt*.
 
 | | |
 |---|---|
