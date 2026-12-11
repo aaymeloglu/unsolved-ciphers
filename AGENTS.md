@@ -152,7 +152,7 @@ there is a result to report.
 ## Reading with a surviving key
 
 This is the route that has produced complete readings, and it is a procedure, not a search. The
-five Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechanical part.
+six Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechanical part.
 
 1. **Pick a sibling of something already read.** A document in the same hand and key as one a
    project has accepted as read, where the key that read it is published. Check how the neighbour
@@ -175,6 +175,12 @@ five Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechani
    that costs in words; the sense of the plaintext is not a ground for moving them. Count that
    cost by the rule's own wording: a word moved out of its place in the sentence is not read, so
    the displaced words are holes along with the word they split.
+   If the page begins or ends inside a word (`dorffler-1683-03/`), have the same readers read
+   the groups that carry its other half, on the facing page or the next, as rows of their own,
+   and freeze those rows with the page in a file of their own whose hash a script checks. Write
+   down beforehand that the split word counts as read only if both readers give the same
+   completing groups, whole: a group with a digit in the binding fold makes the word a hole,
+   whatever the sense wants there. Give the count with each split word as a hole as well.
 3. **Fix the rule, then freeze.** Before decoding: the first reading of a group is the one most
    readers gave first, and every other reading any reader gave is kept after a slash. Write
    `transcription.txt`, hash it, and put the hash in `verify.py`. Nothing in it changes afterwards.
@@ -184,6 +190,10 @@ five Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechani
    test it against every use of those codes you can find, and say what the count is without it.
 5. **Cut the output into words** in `words.txt`, `?` for a hole and `~` for a word read with a
    slip, by the rule in `CONVENTIONS.md` section 7. Run the verifier with `--write`.
+   Before an odd spelling is left unmarked, show that it is the writer's or the period's:
+   count his uses of it in whatever transcription of his other pages exists, or cite print of
+   the time. A form found once and attested nowhere is a hole. Name these words in the README
+   beside the figure, and give the count with them as holes.
 6. **Compare with any independent transcription** of the same page, group by group, and report
    the agreement and what it has at each edit. Where it already has the corrected digit, the
    "slip" is probably a reader's misreading.
