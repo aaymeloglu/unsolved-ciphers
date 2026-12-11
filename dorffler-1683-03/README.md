@@ -91,6 +91,8 @@ Who was to fetch the cipher stands on the facing page, not read here. *Ihm nicht
 
 `uv run python dorffler-1683-03/verify.py` checks the hash, every edit, that the letters of `words.txt` are exactly what the key gives, the whole-word slip test, and the counts in `counts.json`. `variants.py` checks the hash of `edges.txt` and prints the table above. Whether a word is marked as a hole is a judgement neither can check.
 
+Not checked: Morsztyn as Crown Treasurer and Wielopolski as Crown Grand Chancellor in March 1683 are from general knowledge and were not looked up in a reference work. "A bad conscience" for *ihm nichts Gutes bewust seyn* is the translator's rendering.
+
 ## Files
 
 `transcription.txt` frozen text; `edges.txt` the frozen groups either side of the page; `blind/A.txt`, `B.txt`, `C.txt` the readers' files, with their readings of the hand between the lines; `blind/consensus.py` the majority rule; `key.tsv` the key (Mike German's transcription); `key-corrections.tsv` the two exchanged values; `edits.tsv`; `words.txt`; `decryption.txt`; `counts.json`; `verify.py`; `variants.py`.

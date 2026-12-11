@@ -52,6 +52,8 @@ Who "he" is stands on an earlier page of the despatch, not read here. Villa Nova
 
 `uv run python dorffler-1683/verify.py` checks the hash, every edit, that the letters of `words.txt` are exactly what the key gives, that the number of words marked as slips equals the number of slip edits, and the counts in `counts.json`. Whether a word is marked as a hole is a judgement it cannot check.
 
+Not checked: Villa Nova as Wilanów is from general knowledge and was not looked up. One web search was made for a printed edition of the despatch; printed sources were not searched.
+
 ## Files
 
 `transcription.txt` frozen text; `blind/A.txt`, `B.txt`, `C.txt` the readers' files, with their readings of the clerk's line; `blind/consensus.py` the majority rule; `key.tsv` the key (Mike German's transcription); `key-corrections.tsv` the two exchanged values; `edits.tsv`; `words.txt`; `decryption.txt`; `counts.json`; `verify.py`.

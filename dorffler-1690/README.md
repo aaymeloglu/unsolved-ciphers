@@ -58,6 +58,8 @@ And as long as the Volhynians do not give up the limiting of the hetmans' powers
 
 `uv run python dorffler-1690/verify.py` checks the hash, that the letters of `words.txt` are exactly what the key gives, and the counts in `counts.json`. Whether a word is marked as a hole is a judgement it cannot check.
 
+Not checked: Prince James as Jakub Sobieski is from general knowledge and was not looked up. The renderings of *unter der Decke liegen* and *einem durch den Sinn fahren* are the translator's.
+
 ## Files
 
 `transcription.txt` frozen text; `blind/A.txt`, `B.txt` the readers' files; `blind/consensus.py` the majority rule and the place of the marginal groups; `key.tsv` the key (Mike German's transcription); `key-corrections.tsv` the two exchanged values; `edits.tsv` (empty); `words.txt`; `decryption.txt`; `counts.json`; `verify.py`; `margin_as_written.py` the count in the order of the page.
