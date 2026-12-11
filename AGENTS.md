@@ -223,9 +223,10 @@ six Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechanic
    per key or cipher system, so a further letter in a key they already hold adds a passage to
    that row and no row of its own (the Paets letters of 1673 to 1675, the Dörffler despatches).
    If the aim is a complete read, count the holes the text can afford before starting: the bar
-   is 95% of cipher words, so N words allow N/20 holes, and every slip of the writer's is a
-   hole however sure the sense. A handwritten private message of 30 words allows one (the
-   Deutschlandsberg postcard had six, all the writer's own). Prefer printed ciphertext, a
+   is 95% of cipher words, so N words allow N/20 holes (two for any text under 40 words), and
+   every slip of the writer's is a hole however sure the sense, and so is every word that
+   reads only by a reader's second reading of a sign. A handwritten private message of 30
+   words allows two (the Deutschlandsberg postcard had nine). Prefer printed ciphertext, a
    practised clerk, or a text long enough that a few slips leave it over the bar.
 2. **Look for a key or a crib.** DECODE key records for the same correspondents and years, drafts
    in clear (Ferdinand's came from DECODE R954), contemporary glosses in the printed edition

@@ -6,19 +6,19 @@ Scans: Wikimedia Commons, [picture side](https://commons.wikimedia.org/wiki/File
 
 ## Result
 
-**Substantially deciphered: the whole message is understood and the key is complete, but 24 of 30 cipher words read by the counting rule, short of the 95% bar.** The key is recovered from the ciphertext alone: the alphabet written in order, two letters to a cell, over nine cells of a grid and four wedges (a pigpen alphabet). No reading of this card was found in print or on the web.
+**Substantially deciphered: the whole message is understood and the key is complete, but 21 of 30 cipher words read by the counting rule, short of the 95% bar.** The key is recovered from the ciphertext alone: the alphabet written in order, two letters to a cell, over nine cells of a grid and four wedges (a pigpen alphabet). No reading of this card was found in print or on the web.
 
-The count follows `CONVENTIONS.md` section 7 and the rules written down before the text was frozen (`DESIGN.md`). `python3 verify.py` prints each step:
+The count follows `CONVENTIONS.md` section 7: a word counts when the key gives it from the frozen text, with no reader's second reading taken. Three more words are probable: each reads when one sign is taken in a second reading the blind readers gave, and no person has checked those shapes. The rules written down before the text was frozen (`DESIGN.md`) let such a word count; section 7 does not, and section 7 decides. `python3 verify.py` prints each step:
 
 | | words | |
 |---|---|---|
-| As the frozen transcription stands, no alternative used | 21 of 30 | 70.0% |
-| **With the blind readers' alternatives that the cut-outs support (the count)** | **24 of 30** | **80.0%** |
+| **As the frozen transcription stands, no alternative used (the count)** | **21 of 30** | **70.0%** |
+| With the three probable words, *lieb*, *schreibst* and *Geheim* | 24 of 30 | 80.0% |
 | If *herzhaften* is allowed: three readers gave its t as an alternative, but the cut-out shows no dot | 25 of 30 | 83.3% |
 | If the three marks that are not letters are also set aside | 27 of 30 | 90.0% |
 | If *schreibe* is also allowed: the writer drew b where h belongs and struck out a false start after it | 28 of 30 | 93.3% |
 
-The six words that do not count: *bitte nur*, *bitte* and *Kutt* each follow a mark no reader could classify; *schreibe* needs one sign exchanged and one dropped; *one* stands for *ohne* (the h is not there); *herzhaften* is written *herzhafsen*. *Kutt* is also not the word the sense wants: *Kuss* needs both of its last wedges without their dots, and both dots are clear. s and t share a cell and differ only by the dot, and in these two neighbouring words the dot is wrong on all three wedges: missing on the t of *herzhaften*, present on both s of *Kuss*.
+The six words that do not read from the signs as drawn: *bitte nur*, *bitte* and *Kutt* each follow a mark no reader could classify; *schreibe* needs one sign exchanged and one dropped; *one* stands for *ohne* (the h is not there); *herzhaften* is written *herzhafsen*. *Kutt* is also not the word the sense wants: *Kuss* needs both of its last wedges without their dots, and both dots are clear. s and t share a cell and differ only by the dot, and in these two neighbouring words the dot is wrong on all three wedges: missing on the t of *herzhaften*, present on both s of *Kuss*.
 
 ## Reading
 

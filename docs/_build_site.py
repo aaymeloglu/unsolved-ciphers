@@ -450,7 +450,7 @@ def index():
       <tr class="substantial">
         <td class="yr">1901</td>
         <td class="name"><a href="{REPO}/tree/main/deutschlandsberg-1901#reading">Only cards without secret writing</a><span class="where">Malci (Amalia Lang) to Henry B., an artist in Vienna, Deutsch-Landsberg, 29 July 1901 · picture postcard, Wikimedia Commons</span></td>
-        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">24 of 30 cipher words; the key is complete</span></td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">21 of 30 cipher words; the key is complete</span></td>
         <td class="sum">Four lines of a pigpen alphabet up the margin of a view of the town, read from the ciphertext alone. She asks him not to write, or to send only cards without secret writing, and says she will soon be back in Vienna. The sense is complete; six words do not count as read, three for a mark outside the alphabet and three for the writer’s spelling.</td>
         <td class="links"><a href="{REPO}/tree/main/deutschlandsberg-1901#reading">German and English</a> · <a href="{REPO}/tree/main/deutschlandsberg-1901">Write-up, transcription, key, verifier</a>.</td>
       </tr>

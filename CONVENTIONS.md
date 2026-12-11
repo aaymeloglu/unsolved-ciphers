@@ -71,7 +71,7 @@ See `AGENTS.md` for the site-wide editorial and regeneration rule.
 ## 7. Counting what is read
 
 One count, made once, by the rule [dbourdeau/cyphersolver](https://github.com/dbourdeau/cyphersolver/blob/main/CONTRIBUTING.md)
-uses (read there on 9 Dec 2026), so that a reading has the same figure here and there. If their
+uses (read there on 11 Dec 2026), so that a reading has the same figure here and there. If their
 rule changes, change this section and recount; do not keep a second, looser count.
 
 - **Unit.** Words of the cipher text. Clear words on the page are not counted. A code group that
@@ -81,13 +81,19 @@ rule changes, change this section and recount; do not keep a second, looser coun
 - **Hole.** Any word that needs a letter or group supplied, dropped or exchanged to read; any word
   resting on a digit that cannot be seen (binding fold, blot); any word that is not a word. A hole
   is shown as the key gives it.
+- **Probable.** A word that reads only when a sign is taken in a second reading (a look-alike
+  shape, a dot that may be a blot) is probable and counts as a hole, however many AI readers
+  gave that second reading. Only a person's blind call on the shape moves it to read
+  (`tools/sign_check.py`). The README gives the count without the probable words and says
+  how many there are.
 - **One-digit slip.** With a surviving key, a group one digit from the value the sense wants (same
   number of digits) counts as read only when it sits inside a word whose other groups the key reads
   and the corrected groups spell the whole word. A group that is a whole word by itself does not
   qualify: 123 for 223 (*wie*) is a hole, 112 for 212 (*vor*) inside *vorgekommen* is read. Slips
   are listed, marked in the reading, and never applied to the transcription.
 - **Bar.** A text is `solved` in the tracker and "Deciphered" on the index at 95% of words read
-  or more. Under that it is `partial`; the index pill is "Substantially deciphered" when the
+  or more. A text of fewer than 40 cipher words meets the bar with at most two holes, and the
+  README says the floor was used. Under that it is `partial`; the index pill is "Substantially deciphered" when the
   sense is continuous and "Partial" when only passages read. The README gives the count with
   slips and without, and names anything the figure depends on (a key correction, a digit in a fold).
 - **Verified, not deciphered.** If a decipherment of the same text already existed (the

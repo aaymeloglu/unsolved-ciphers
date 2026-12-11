@@ -79,8 +79,8 @@ if bad:
     print("FAIL"); [print(" -", b) for b in bad]; sys.exit(1)
 a = counts["read"]; b = a + counts["alt"]; b2 = b + counts["sense"]; c = b2 + counts["mark"]; d = c + counts["slip"]
 print(f"{total} cipher words, {len(rows)} signs")
-print(f"  as frozen, no alternative used:            {a} of {total} ({100*a/total:.1f}%)")
-print(f"  with alternatives the cut-outs support:    {b} of {total} ({100*b/total:.1f}%)   <- the count")
+print(f"  as frozen, no alternative used:            {a} of {total} ({100*a/total:.1f}%)   <- the count")
+print(f"  with the three probable words:             {b} of {total} ({100*b/total:.1f}%)")
 print(f"  if herzhaften is allowed (no dot at 4.11): {b2} of {total} ({100*b2/total:.1f}%)   <- most DESIGN.md allows")
 print(f"  if the three marks are not letters:        {c} of {total} ({100*c/total:.1f}%)")
 print(f"  if schreibe (b for h, a struck sign) too:  {d} of {total} ({100*d/total:.1f}%)")
