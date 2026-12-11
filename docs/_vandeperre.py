@@ -118,7 +118,7 @@ def build(root, docs, page, crumbs, repo):
 {STYLE}
 <section>
   <h2>What is enciphered</h2>
-  <p>Vande Perre wrote in Dutch and put only the sensitive phrases in cipher, a few words at a time. Five of his letters in Birch contain twenty ciphered runs, 322 printed groups in all, including the continuation on p. 523. The longest is 70 symbols, one Dutch sentence (P500.2); most are one to five words. The alphabet reads most of them; two short strings are unread.</p>
+  <p>Vande Perre wrote in Dutch and put only the sensitive phrases in cipher, a few words at a time. Twenty ciphered runs were found in five of his letters in Birch, 322 printed groups in all, including the continuation on p. 523. The longest is 70 symbols, one Dutch sentence (P500.2); most are one to five words. The alphabet reads most of them; two short strings are unread.</p>
   <p>Below, each run as it stands on Birch’s page, then what the key gives, the Dutch and an English translation. In the decoded line <code>[..]</code> marks a proposed repair or inferred value; in the Dutch and English, square brackets hold editorial supplements. English labels in braces give the meaning of a word code whose Dutch wording is not known. The small English words over some runs are glosses Birch printed from the contemporary translations, so those passages had already been read in 1653. Each image links to the full page on the Internet Archive.</p>
 </section>
 <section>
@@ -132,7 +132,7 @@ def build(root, docs, page, crumbs, repo):
   {keyrow}
   <p>The five word codes are 617, the article <em>de</em> or <em>die</em>; 115, Yarmouth (the Dutch spelling <em>Jarmuyen</em> is supplied); 109, Major-General Harrison; 76, Denmark; and 52, the queen of Sweden. The p. 523 letter says Harrison and the Anabaptists are losing influence, and that Colonel Wurts, claiming to act for Denmark, receives a Swedish pension.</p>
   <p>The printed 77 reads <em>ee</em>, but an intentional digraph and joined <code>7.7</code> are both possible. The singleton 57 is read as <em>ee</em> by inference. In P523.2, <code>43</code> is left unknown in the key and provisionally read <em>ba</em> in <em>ana[ba]ptisten</em>; splitting it into <code>4.3</code> gives those letters, while a syllable code is another possibility. <code>frac</code> denotes the fraction-like printed sort read as <em>ij</em>.</p>
-  <p>Against 1,000 random reassignments of the same letters, the key's Dutch scores 18 standard deviations above the mean, and an automatic search on the digits alone, without the glosses, recovers 17 or 18 of the 22 letter values. The <a href="{repo}/blob/main/vande-perre-1653/README.md#method-and-what-the-controls-say">method notes</a> have the details.</p>
+  <p>Against 1,000 random reassignments of the same letters, the key's Dutch scores 18 standard deviations above the mean, and an automatic search on the digits alone, without the glosses, recovers 17 or 18 of the 22 letter values in its best runs. The <a href="{repo}/blob/main/vande-perre-1653/README.md#method-and-what-the-controls-say">method notes</a> have the details.</p>
 </section>
 <section>
   <h2>Proposed repairs</h2>

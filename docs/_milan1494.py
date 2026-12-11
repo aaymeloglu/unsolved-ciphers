@@ -148,7 +148,7 @@ def build(root, docs, page, crumbs, repo):
 </section>
 <section>
   <h2>Cipher, word by word</h2>
-  <p>Each sign has a label, listed in the key below; <code>label=value</code> gives the value chosen for a sign that has more than one, <code>{{…}}</code> other possible readings of the shape, a trailing <code>?</code> a poorly seen sign, <code>^</code> a raised sign. Clear text is in brackets. In the reading, ᶠ marks a word where only one choice of values gives a word, ˡ one chosen for sense, by a language model or by hand, ⁇ a doubtful one. The subscript letter says where the least secure sign value in the word comes from (H key sheet, C contemporary gloss, S fitted to the text, M uncertain, I inferred). Hover over a word for what the key gives.</p>
+  <p>Each sign has a label, listed in the key below; <code>label=value</code> gives the value chosen for a sign that has more than one, <code>{{…}}</code> other possible readings of the shape, a trailing <code>?</code> a poorly seen sign, <code>^</code> a raised sign. Clear text is in brackets. In the reading, ᶠ marks a word where only one choice of values gives a word, ˡ one chosen for sense, by a language model or by hand, ⁇ a doubtful one. The subscript letter grades the word: H if every sign value is on the key sheet, C if one rests on a contemporary gloss, S if one is fitted to the text or only one choice gives a word, M if the word is chosen for sense or doubtful, I if it depends on an inferred sign. Hover over a word for what the key gives.</p>
   <table class="reading"><thead><tr><th></th><th>Transcription</th><th>Reading</th><th>Notes</th></tr></thead><tbody>{table(rows, gen[letter])}</tbody></table>
 </section>
 <section>

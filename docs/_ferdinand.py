@@ -122,7 +122,7 @@ def build(root, docs, page, crumbs, repo):
                 dict(id="close1635", h="The answer, and the date", nav="Close 1635", first="P1.L26", last="P2.L07", latin=[4, 5, 6], english=[4, 5],
                      hand="Cipher rows P2.2–4, clear to the end"),
             ],
-            source_note="The rows are <a href='{repo}/blob/main/ferdinand-1635-1640/transcriptions/R1889-working.txt'>XZ's transcription</a> for DECODE (January 2021), checked in places against the photographs and corrected in row 15. Braces are clear writing, unexpanded; spaces separate cipher units; a caret marks a sign written above the line.",
+            source_note="The rows are <a href='{repo}/blob/main/ferdinand-1635-1640/transcriptions/R1889-working.txt'>the DECODE transcription</a>, signed XZ (January 2021), checked in places against the photographs and corrected in row 15. Braces are clear writing, unexpanded; spaces separate cipher units; a caret marks a sign written above the line.",
         ),
         dict(
             year="1640", record="R1890", title="Recruitment in Westphalia and 100,000 florins",
@@ -143,7 +143,7 @@ def build(root, docs, page, crumbs, repo):
                 dict(id="close1640", h="Closing, date and signature", nav="Close 1640", first=None, last=None, latin=[5, 6, 7], english=[5, 6, 7],
                      hand="In clear"),
             ],
-            source_note="The rows are <a href='{repo}/blob/main/ferdinand-1635-1640/transcriptions/R1890-reviewed.txt'>XZ's transcription</a> for DECODE, with sixteen signs amended after checking the photographs (<a href='{repo}/blob/main/ferdinand-1635-1640/transcriptions/R1890-review.tsv'>list</a>).",
+            source_note="The rows are <a href='{repo}/blob/main/ferdinand-1635-1640/transcriptions/R1890-reviewed.txt'>XZ's DECODE transcription</a>, with sixteen signs amended after checking the photographs (<a href='{repo}/blob/main/ferdinand-1635-1640/transcriptions/R1890-review.tsv'>list</a>).",
         ),
     ]
 
@@ -242,7 +242,7 @@ def build(root, docs, page, crumbs, repo):
     <p>The 1635 letter answers one of 14 October in which the King had asked for winter quarters for the imperial army, then advancing on the Saar, in the archbishopric and city of Trier. The Cardinal-Infante would gladly oblige, but Trier has stood under the King of Spain's protection for two hundred years and has been garrisoned by his troops whenever necessary, as when the French seized it; the garrison and the Elector, whose upkeep has hitherto come from the Spanish treasury, need the city and its surroundings. Imperial troops can only with difficulty be quartered there, and he trusts the King will take that in good part.</p>
     <p>The 1640 letter, from Vienna, says the Spanish ambassador, the Marquis of Castañeda, will explain the new levies begun in the Westphalian Circle by the Elector of Cologne and the estates, and the harm the Emperor fears from them. The only remedy is to raise a larger force there at once, so that the Circle does not fall under another's control; Count Hatzfeld has been ordered to Cologne. Lacking the money, the Emperor asks again, most urgently, that the hundred thousand florins previously requested be paid to his commissioners at Cologne, to be spent only on his express order or on Hatzfeld's assignment.</p>
     <h3>How they were read</h3>
-    <p>The 1634 cipher was worked out from repeated phrases, from families of syllable signs that keep the vowel, and from the clear Latin around the cipher. Its last words are repeated in clear straight after the cipher, which confirms them. No key or draft of this letter is known. The <a href="{repo}/tree/main/ferdinand-1634">1634 folder</a> has the full edition.</p>
+    <p>The 1634 cipher was worked out from repeated phrases, from families of syllable signs that keep the vowel, and from the clear Latin around the cipher. Its last words are repeated in clear straight after the cipher, which confirms them. No key or draft of this letter has been found. The <a href="{repo}/tree/main/ferdinand-1634">1634 folder</a> has the full edition.</p>
     <p>DECODE catalogues R954, a partly ciphered draft of the 1635 letter with its Latin in clear, beside R1889, the cipher copy. Setting the two side by side gave a 42-symbol alphabet from the first cipher paragraph. Applied without change to the next paragraph, it gave 87 of 95 letters as the draft has them; with the transcription corrected from the photograph and values added from that paragraph, 93 of 95. Applied unchanged to the 1640 letter, the alphabet covers 416 of 779 units. The rest fell to a syllabary found in the 1640 text itself: sixty values in regular families (<code>pla ple pli plo plu</code> for <em>ta te ti to tu</em>, <code>41–54</code> for <em>le li lo lu na ne ni no nu ra re ri ro ru</em>), with all fifty-one values of the 1635 alphabet kept. The work was done on 18 September 2026 with OpenAI Codex; the <a href="{repo}/tree/main/ferdinand-1635-1640">repository</a> has the files and a script that reruns the reading.</p>
   </div>
   <div>
@@ -250,7 +250,7 @@ def build(root, docs, page, crumbs, repo):
       <h3>What is not settled</h3>
       <p>In 1634, several sign values are uncertain. Of 474 groups, thirteen have no value, seven are treated as nulls without proof, and some words the key does give need a letter changed to make Latin. Three readings in the gaps are conjectures, shown in brackets.</p>
       <p>In 1635, one sign gives <em>e</em> where four words need <em>m</em>, and a 7 gives <em>c</em> where <em>civitas</em> needs <em>a</em>. On the photograph the signs are what the transcription says they are, so the slips are the copyist's; each is bracketed in the Latin. The draft and the copy differ in wording at several points. In 1640 there is no draft: the reading rests on the alphabet carrying over and on the syllabary making sustained Latin sense across both pages. One sign at an obscured line end and the symbol <code>14</code> in Hatzfeld's name have no value; <em>igitua</em>, <em>materi</em> and <em>expredse</em> are apparent copying errors.</p>
-      <p>DECODE's catalogue records that R954 is the draft of R1889. No earlier reading of these letters was found, but the Belgian archive lists nineteenth-century copies of the correspondence that have not been seen. No original key is known.</p>
+      <p>DECODE's catalogue records that R954 is the draft of R1889. No earlier reading of these letters was found, but the Belgian archive lists nineteenth-century copies of the correspondence that have not been seen. No original key has been found.</p>
     </div>
     <h3>Reading the columns</h3>
     <p class="legend">Left: the cipher rows as transcribed, braces for clear writing. Middle: the Latin, with the editor's word division, capitals and punctuation; square brackets mark a reading supplied or repaired with the draft's help, superscript numbers point to the apparatus. Right: an English translation of that Latin, restorations included. The fold-out under each passage gives what the key yields, row by row, with no repairs; double brackets there mark a unit the key has no value for.</p>
@@ -268,7 +268,7 @@ def build(root, docs, page, crumbs, repo):
   <h2>The 1635/1640 key as reconstructed</h2>
   <div class="two">
     <div>
-      <p>The signs are shown by label; no original key survives. The 1635 alphabet has two to five signs per letter: forty-two values come from the first cipher paragraph and nine from the later ones. Plaintext <em>u</em> and <em>v</em> are one letter. The 1640 letter keeps all fifty-one and adds sixty syllable values; <code>b</code> is <em>m</em> there, which bears on the <em>e</em>/<em>m</em> slips of 1635 without settling them.</p>
+      <p>The signs are shown by label, and the table is a reconstruction; no original key has been found. The 1635 alphabet has two to five signs per letter: forty-two values come from the first cipher paragraph and nine from the later ones. Plaintext <em>u</em> and <em>v</em> are one letter. The 1640 letter keeps all fifty-one and adds sixty syllable values; <code>b</code> is <em>m</em> there, which bears on the <em>e</em>/<em>m</em> slips of 1635 without settling them.</p>
       <div class="scroll"><table class="checks"><thead><tr><th>Plain</th><th>Cipher signs (1635)</th></tr></thead><tbody>{alpha_rows}</tbody></table></div>
     </div>
     <div>
