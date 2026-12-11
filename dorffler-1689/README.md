@@ -55,6 +55,8 @@ The men and the treaty: Johann Christoph Zierowsky, Imperial resident in Poland;
 
 `uv run python dorffler-1689/verify.py` checks the hash, every edit, that `words.txt` is exactly what the key gives, that the number of words marked as slips equals the number of slip edits, and the counts in `counts.json`.
 
+Not checked: Zierowsky as Imperial resident and the Altona settlement of 1689 are from general knowledge and were not looked up; Nostitz is from the linked instruction. Two web searches were made for a printed edition of the despatch; printed sources were not searched.
+
 ## Files
 
 `transcription.txt` frozen text; `blind/A.txt`, `B.txt`, `C.txt` the readers' files, with their readings of the clerk's line; `blind/consensus.py` the majority rule; `key.tsv` the key (Mike German's transcription); `key-corrections.tsv` the two exchanged values; `edits.tsv`; `words.txt`; `decryption.txt`; `counts.json`; `verify.py`.

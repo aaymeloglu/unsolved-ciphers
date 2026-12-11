@@ -54,6 +54,8 @@ It was fixed before any reading that image 209 is the counted text and image 206
 
 `uv run python dorffler-1684/verify.py` checks the hash, that the letters of `words.txt` are exactly what the key gives, and the counts in `counts.json`. Whether a word is marked as a hole is a judgement it cannot check.
 
+Not checked: Jaworów and Żółkiew as Sobieski's residences and Lemberg as Lwów are from general knowledge and were not looked up in a reference work.
+
 ## Files
 
 `transcription.txt` frozen text of image 209; `blind/A.txt`, `B.txt` the readers' files; `blind/consensus.py` the majority rule; `key.tsv` the key (Mike German's transcription); `key-corrections.tsv` the two exchanged values; `edits.tsv` (empty); `words.txt`; `decryption.txt`; `counts.json`; `verify.py`. `witness-206/` holds the same for image 206: `transcription.txt`, `blind/`, `compare.py`.

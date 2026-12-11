@@ -349,7 +349,9 @@ published, read every sentence on it and cut or reword:
 Shortening must not strengthen a claim: an unread word stays unread and a conjecture stays a
 conjecture. Notes in data files that a page prints (`apparatus.json`, `repairs.json`,
 `passages.json`, transcription TSV notes, key `basis` strings, README sections a generator
-reads) are page text and follow the same rule. Link labels name what the reader gets ("Key and
+reads) are page text and follow the same rule. When such a note also records something the next person working on the
+cipher needs (a fact that was not checked, a search that was not made, a value that must not go
+into the key), move it to a part of the folder README the page does not print. Do not delete it. Link labels name what the reader gets ("Key and
 method"), not the file.
 
 When updating a reading, audit all public pages for this rule. Edit the source generators

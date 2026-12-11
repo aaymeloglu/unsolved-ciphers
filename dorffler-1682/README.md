@@ -51,6 +51,8 @@ The men: Johann Christoph Zierowsky, Imperial resident in Poland; Gabriel Oxenst
 
 `uv run python dorffler-1682/verify.py` checks the hash, every edit, that `words.txt` is exactly what the key gives, and the counts in `counts.json`.
 
+Not checked: the four men in the translation note (Zierowsky, Oxenstierna, Krockow, Sébeville) are identified from the offices the text names, from general knowledge, and were not looked up in a reference work.
+
 ## Files
 
 `transcription.txt` frozen text; `blind/A.txt` to `D.txt` the readers' files, with their readings of the clerk's line; `blind/consensus.py` the majority rule; `key.tsv` the key (Mike German's transcription); `edits.tsv`; `words.txt`; `decryption.txt`; `counts.json`; `places.tsv` and `human.tsv` the person's check; `verify.py`.
