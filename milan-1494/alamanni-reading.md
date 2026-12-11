@@ -1,15 +1,15 @@
 # Alamanni to Piero de' Medici, Vigevano, 26 April 1494: reading
 
-Piero Alamanni, Florentine orator at Lodovico Sforza's court, to Piero di Lorenzo de' Medici, Archivio di Stato di Firenze, Mediceo avanti il Principato (MAP) LXXIV doc. 96, cc. 220-221. Clear letter with cipher passages on 220v, 221r and 221v. Key: the Milan embassy key sheet MAP LXXII 183, the same key Ridolfi used in October 1494 (see [README.md](README.md) and [key.json](key.json)).
+Piero Alamanni, Florentine orator at Lodovico Sforza's court, to Piero di Lorenzo de' Medici, Archivio di Stato di Firenze, Mediceo avanti il Principato (MAP) LXXIV doc. 96, cc. 220-221. Clear letter with cipher passages on 220v, 221r and 221v. Key: the Milan embassy key sheet MAP LXXII 183, the same key Ridolfi used in October 1494.
 
-This is a partial reading: 82 of the 91 cipher words counted in [alamanni-transcription.tsv](alamanni-transcription.tsv) have a proposed reading (two of them doubtful), 9 are unread, and the word count is itself provisional where the word division of an unread run is unknown. More than half the words are free of a choice between sign values, now that the ÷ sign is told apart as n or c by its dots (14 November 2026; see [held-out-114](held-out-114/README.md)). The best-supported parts are the words graded H or C in [reading.txt](reading.txt), whose sign values come from the key sheet or a contemporary gloss; a sign can still have been misread.
+This is a partial reading: 82 of the 91 cipher words have a proposed reading (two of them doubtful) and 9 are unread. The count of words is approximate where an unread run cannot be divided. More than half the words read without a choice between two values of a sign. The most secure are those whose sign values all come from the key sheet or a contemporary gloss (H and C in the table below); even there a sign can have been misread.
 
 How to read the text below:
 
-- Cipher passages are in *italics*; everything else is the clear hand. *la salute* before *del re Alfonso* is clear text, not cipher.
+- Cipher passages are in *italics*; everything else is the clear hand.
 - Spelling of the cipher passages is normalized for u/v and for doubled consonants. Letters that no cipher sign stands for are in [brackets] (*n[ost]ra*, *travagl[i]o*, *[in]dugarlo*, where the "in" is taken from a preceding m-like mark). **[?]** is an unread group or sign; (?) marks a doubtful reading, in the cipher or in the clear hand.
-- **Name number 22.** The key sheet gives 22 as "S. di Pesaro" (and S. Lodovico as 15). Ridolfi's letter LXXIV 107, c. 241r, in the same key, has the contemporary gloss "S. Lco" written over a 22, and the three passages here concern Lodovico's intentions. So 22 is probably Lodovico in this correspondence, but that rests on one gloss in another man's letter: it is rendered *[22: probably S. Lodovico; cf. Ridolfi 107 gloss; sheet: S. di Pesaro]* at the first occurrence and *[22]* after.
-- The clear text was read from 1272 px images in one pass and has not been collated; its (?) and [...] places are real gaps.
+- **Name number 22.** The key sheet gives 22 as "S. di Pesaro" (and S. Lodovico as 15). Ridolfi's letter LXXIV 107, c. 241r, in the same key, has the contemporary gloss "S. Lco" written over a 22, and the three passages here concern Lodovico's intentions. So 22 is probably Lodovico in this correspondence, on the strength of one gloss in another man's letter. It is shown as *[22: Lodovico?]* at the first occurrence and *[22]* after.
+- The clear text is a first transcription from the online images and has not been checked a second time; (?) marks a doubtful word and [...] one not read.
 
 ## Italian (whole letter)
 
@@ -33,7 +33,7 @@ che questo Monsignor di [...] li ha decto, che di qua da [...], e già tre [...]
 raccolto tutti questi suoi andamenti: et visto e' provedimenti fa a Genova dell'armata: et quest'altro(?) [non] se che dire. Et
 considerato el capitolo che mi mandi *da Napoli* di quello che dice *el re* intorno alla cosa del *voltare Genova* [...](?). Mi confermo,
 se ben per la mia precedente fui un poco temperato, che questa sarebbe l'unica medicina alla salute di *tutto questo male*: et che se
-e' ricercho(?) alchuno a [tentare?] *[22: probably S. Lodovico; cf. Ridolfi 107 gloss; sheet: S. di Pesaro]* *[?] [?] [?]* et consigli buono in bocha(?): a riparare a tutti e' damni: questo
+e' ricercho(?) alchuno a [tentare?] *[22: Lodovico?]* *[?] [?] [?]* et consigli buono in bocha(?): a riparare a tutti e' damni: questo
 sia unico et epso. Ma che uno fussi da *[in]dugarlo*, perché forse poi si vorrà *farlo a tempo*, non si potrà. Et bisognerà che già non
 vi siamo incorsi(?). Ma ben ti ricordarei con affectione, che lo intrare in una cosa di questa natura, richiede andarvi con tali
 preparationi: et antivederla in modo vinta, che si *andassi(?) a manifesta vittoria*: et molto mi piacerebbe, che *tu qui(?) tu havessi(?)
@@ -76,7 +76,7 @@ You will see, my Piero, from the enclosed what twistings these are of Signor Lod
 morning he told the king's [Neapolitan] envoys the same about the galleys being made at Genoa [...]. So that, putting together all
 these movements of his, and seeing the provision he makes at Genoa for the fleet, [I do not] know what to say. And considering the
 chapter you send me *from Naples* of what *the King* says about the matter of *turning Genoa* [...], I am confirmed - though in my
-last I was a little restrained - that this would be the one medicine for the cure of *all this trouble*; and that [*[22, probably Signor Lodovico]* followed by three unread groups] ... to repair all the harms, this is the one and only thing. But that anyone should be for *delaying
+last I was a little restrained - that this would be the one medicine for the cure of *all this trouble*; and that [*[22: Lodovico?]* followed by three unread groups] ... to repair all the harms, this is the one and only thing. But that anyone should be for *delaying
 it* [I do not hold], because perhaps later one will want *to do it in time* and will not be able. [...] But I would remind you with
 affection that to enter upon a thing of this nature requires going into it with such preparations, and foreseeing it so far won,
 that one *went(?) to manifest victory*; and I should much like that *you [here?] should(?) have to come into the open* for every good

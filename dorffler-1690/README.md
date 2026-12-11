@@ -41,7 +41,7 @@ Clear words on the page are in italics; they follow Mike German's rough transcri
 
 And as long as the Volhynians do not give up the limiting of the hetmans' powers that they demand, there is little hope that this Diet will come to a conclusion. Here the Crown Hetman is now in league with the Sapiehas, the Crown Marshal, the Voivode of Posen and the Voivode of Płock, and with others besides. It will be a great wonder if the King can thwart them all and bring the Diet to its end. In that case the marriage of Prince James might fall through as well.
 
-*Unter der Decke liegen* (to lie under one blanket) is to act in secret concert, and *einem durch den Sinn fahren* is to cross someone's purpose; both renderings are mine. Posen is Poznań and Plotzk is Płock. Prince James is the King's son Jakub Sobieski; that identification is mine.
+*Unter der Decke liegen* (to lie under one blanket) is to act in secret concert, and *einem durch den Sinn fahren* is to cross someone's purpose. Posen is Poznań and Plotzk is Płock. Prince James is the King's son Jakub Sobieski.
 
 ## How it was read
 
@@ -66,9 +66,9 @@ Sent to Cyphersolver as [pull request #1750](https://github.com/dbourdeau/cypher
 
 ## Open
 
-- Whether the hash sign above the third line refers to the marginal groups, and whose it is. A person looking at the image can judge the first.
-- No person has checked the transcription against the image.
-- A thin stroke after the last group of the first line, at the edge of the page, is left out by both readers. As a 1 it would be a null.
+- Whether the hash sign above the third line refers to the marginal groups, and whose it is.
+- Nobody has yet proofread the transcription against the image.
+- A thin stroke after the last group of the first line, at the edge of the page, is left out of the transcription. As a 1 it would be a null.
 - The rest of the despatch is in clear and is not transcribed here.
-- The exchange of 223 and 225 against an image of the key.
+- Whether the key sheet itself has 223 as *wie* and 225 as *wir*. Only a transcription of it was used.
 - The other cipher pages of volume 19/103 (images 33 to 36).

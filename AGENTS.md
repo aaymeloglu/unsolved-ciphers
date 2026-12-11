@@ -324,6 +324,34 @@ historical events, independent prior work, and experimental controls are substan
 not page revision history; keep them when useful and explain them without assuming an earlier
 page.
 
+### Public pages are written for a reader, not for the rules
+
+A page on the site says what the text is, what it means, how sure the reading is and what is
+still open, in the words a historian would use. The rules the work was done under, and the fact
+that they were followed, stay in the folder README and its audit files. Before a page is
+published, read every sentence on it and cut or reword:
+
+- protocol terms: "held-out", "frozen", "the 95% bar", "set beforehand", "matched control",
+  grade letters used without their meaning, "forced", "lenient". Say what was done and what it
+  showed: "tried on a letter whose text is in print, the method agreed with it at 84%".
+- denials of claims nobody made: "coverage is not verified accuracy", "no claim of a first
+  decipherment", "not a complete translation" repeated under every passage, "is not adopted".
+  State the limit once, as a fact.
+- instructions to an editor that ended up in a note: "Mark restorations.", "Retain...", "Do not
+  add...", "no null is invented".
+- how the page or the work was produced: "this page is generated from", file names in running
+  text (`reading.txt`, `verify.py`, `key.json`), verifier and hash talk, "independently
+  reviewed", which agent did which pass, image sizes, pasted script output.
+- who vouches for a sentence: "that identification is mine", "from my own knowledge and not
+  checked". Either state the fact or mark it as uncertain.
+- the same caption or caveat under every section. Give it once.
+
+Shortening must not strengthen a claim: an unread word stays unread and a conjecture stays a
+conjecture. Notes in data files that a page prints (`apparatus.json`, `repairs.json`,
+`passages.json`, transcription TSV notes, key `basis` strings, README sections a generator
+reads) are page text and follow the same rule. Link labels name what the reader gets ("Key and
+method"), not the file.
+
 When updating a reading, audit all public pages for this rule. Edit the source generators
 (`docs/_build_site.py` and the per-target `docs/_*.py` modules) or the Ottobon source
 (`ottobon-1589/reading.html`), then regenerate with `python3 docs/_build_site.py`. Check generated

@@ -28,7 +28,7 @@
     "literal": "comunisaugistisimenostredomis",
     "proposed": "communis Augustissimae nostrae domus",
     "status": "emendation",
-    "note": "Title vowel and domus vowel remain source-ambiguous; ae and doubling normalized.",
+    "note": "The vowel in the title and the vowel in domus can each be read two ways in the manuscript; ae and doubled letters are regularized.",
     "edits": [
       {
         "operation": "insert",
@@ -98,7 +98,7 @@
     "literal": "salutisstabilienderatio",
     "proposed": "salutis stabiliendae ratio",
     "status": "normalization",
-    "note": "ae/e only.",
+    "note": "Spelling only: ae for e.",
     "edits": [
       {
         "operation": "insert",
@@ -121,7 +121,7 @@
     "literal": "",
     "proposed": null,
     "status": "terminal",
-    "note": "Two signs assigned empty by v4; this is inherited, not independently proved.",
+    "note": "Two signs treated as nulls, without proof.",
     "edits": []
   },
   {
@@ -161,7 +161,7 @@
     "literal": "a??sq?s",
     "proposed": null,
     "status": "unresolved",
-    "note": "Noun and following relative unresolved. ausus quos is not adopted.",
+    "note": "The noun and the relative after it are not read; ausus quos is one possibility.",
     "edits": []
   },
   {
@@ -239,7 +239,7 @@
     "literal": "coneiecerurint",
     "proposed": "coniecerint",
     "status": "emendation",
-    "note": "Deletes visible e and ru material; neither deletion is a secure null assignment.",
+    "note": "The reading drops an e and a ru that are on the page; neither is shown to be a null.",
     "edits": [
       {
         "operation": "delete",
@@ -312,7 +312,7 @@
     "literal": "uirtenbergicoetdurlacensi",
     "proposed": "Wirtenbergico et Durlacensi",
     "status": "normalization",
-    "note": "Initial u rendered W for the name; cipher nulls retain their separate rows.",
+    "note": "Initial u written W for the name.",
     "edits": [
       {
         "operation": "replace",
@@ -349,7 +349,7 @@
     "literal": "profuturosesecrediderit",
     "proposed": "profuturos esse crediderit",
     "status": "normalization",
-    "note": "Single s normalized to ss.",
+    "note": "Single s written ss.",
     "edits": [
       {
         "operation": "insert",
@@ -377,7 +377,7 @@
     "literal": "intermisurim",
     "proposed": "intermissurum",
     "status": "conjecture",
-    "note": "Probable ib rereading supplies mi; tin must still change to tun; ss normalization.",
+    "note": "A probable rereading of one sign as ib gives mi; tin must still be changed to tun; s written ss.",
     "edits": [
       {
         "operation": "insert",
@@ -412,7 +412,7 @@
     "literal": "equnntus",
     "proposed": null,
     "status": "unresolved",
-    "note": "eq unntus remains; quantus is not adopted.",
+    "note": "The key gives eq unntus; quantus is one possibility.",
     "edits": []
   },
   {
@@ -430,7 +430,7 @@
     "literal": "ueroinde",
     "proposed": "vero inde",
     "status": "normalization",
-    "note": "u/v only.",
+    "note": "Spelling only: v for u.",
     "edits": [
       {
         "operation": "replace",
@@ -457,7 +457,7 @@
     "literal": "crisdus",
     "proposed": null,
     "status": "unresolved",
-    "note": "crisdus remains unresolved.",
+    "note": "The key gives crisdus, which is not a word.",
     "edits": []
   },
   {
@@ -495,7 +495,7 @@
     "literal": "nonminoresemolumentiueldetrimentirebus",
     "proposed": "non minoris emolumenti vel detrimenti rebus",
     "status": "emendation",
-    "note": "ten gives re where minoris needs ri; u/v normalized.",
+    "note": "ten gives re where minoris needs ri; v for u.",
     "edits": [
       {
         "operation": "replace",
@@ -536,7 +536,7 @@
     "literal": "dilectionesuestre",
     "proposed": "Dilectionis Vestrae",
     "status": "emendation",
-    "note": "ed gives ne where Dilectionis needs ni; ae and u/v normalized.",
+    "note": "ed gives ne where Dilectionis needs ni; ae for e and v for u.",
     "edits": [
       {
         "operation": "replace",
@@ -581,7 +581,7 @@
     "literal": "quasmeispartes",
     "proposed": null,
     "status": "unresolved",
-    "note": "Literal quas meis partes retained; comparative syntax not repaired.",
+    "note": "The key gives quas meis partes; the comparison does not construe.",
     "edits": []
   },
   {
@@ -643,7 +643,7 @@
     "literal": "quautuminmeest",
     "proposed": "quantum in me est",
     "status": "emendation",
-    "note": "Visible Z=u changed to n in quantum, not a confirmed source correction.",
+    "note": "Z, which is u, is changed to n to give quantum; nothing on the page shows a correction.",
     "edits": [
       {
         "operation": "replace",
@@ -674,7 +674,7 @@
     "literal": "suutuertendis",
     "proposed": "subvertendis",
     "status": "conjecture",
-    "note": "Probable tus plus confirmed final #; requires joining 10+8 as new 108=b. Not adopted into key.",
+    "note": "Probable tus and a certain final #; needs 10 and 8 joined as a new sign 108 = b.",
     "edits": [
       {
         "operation": "replace",
@@ -723,7 +723,7 @@
     "literal": "hiscecomunisnostredomushostiumconatibus",
     "proposed": "hisce communis nostrae domus hostium conatibus",
     "status": "normalization",
-    "note": "Doubling and ae normalized; explicitly marked null signs retain their rows.",
+    "note": "Doubled letters and ae regularized.",
     "edits": [
       {
         "operation": "insert",
@@ -762,7 +762,7 @@
     "literal": "intengerenondesinam",
     "proposed": "intendere non desinam",
     "status": "emendation",
-    "note": "hes yields ge in v4; proposed de remains editorial.",
+    "note": "hes gives ge; de is an editorial change.",
     "edits": [
       {
         "operation": "replace",
@@ -794,7 +794,7 @@
     "literal": "utmediantealiquo",
     "proposed": "ut mediante aliquo",
     "status": "literal",
-    "note": "Source S-to-Ft relabel does not change t value.",
+    "note": "One sign is relabelled from S to Ft; its value, t, is the same.",
     "edits": []
   },
   {
@@ -838,7 +838,7 @@
     "literal": "quidistractisillorunindiuersaspartesanimis",
     "proposed": "qui distractis illorum in diversas partes animis",
     "status": "emendation",
-    "note": "Visible n-sign in illorun changed to m; u/v normalized.",
+    "note": "The n sign in illorun is changed to m; v for u.",
     "edits": [
       {
         "operation": "replace",
@@ -874,7 +874,7 @@
     "literal": "?aci?usmihi",
     "proposed": "facilius mihi",
     "status": "conjecture",
-    "note": "Requires O_bar=f and completion of clipped p? to pin=li. ib and G rereadings are probable, not certain.",
+    "note": "Needs the flat oval to be f and the cut-off p? completed as pin = li. The rereadings as ib and G are probable.",
     "edits": [
       {
         "operation": "replace",
@@ -916,7 +916,7 @@
     "literal": "adperagendumhunc",
     "proposed": "ad peragendum hunc",
     "status": "literal",
-    "note": "hunc is retained despite unresolved agreement with the later neuter negotium.",
+    "note": "hunc stands, though it does not agree with the neuter negotium that follows.",
     "edits": []
   },
   {
@@ -937,7 +937,7 @@
     "literal": "ipsorumque",
     "proposed": "ipsorumque",
     "status": "literal",
-    "note": "Compound F91=m remains inherited and uncertain.",
+    "note": "The compound sign F91 = m is uncertain.",
     "edits": []
   },
   {
@@ -966,7 +966,7 @@
     "literal": "smi?ntirisstisre?at?",
     "proposed": null,
     "status": "unresolved",
-    "note": "Rare compounds and repeated 4-like signs remain undeciphered; no grammatical filler.",
+    "note": "Rare compound signs and repeated signs like a 4 are not read.",
     "edits": []
   },
   {
@@ -993,7 +993,7 @@
     "literal": "negociumarmorumquorum",
     "proposed": "negotium armorum quorum",
     "status": "normalization",
-    "note": "negocium rendered negotium; records c/t change explicitly.",
+    "note": "negocium written negotium.",
     "edits": [
       {
         "operation": "replace",
@@ -1029,7 +1029,7 @@
     "literal": "motietdiuersionecomine",
     "proposed": "motu et diversione commune",
     "status": "emendation",
-    "note": "xir=ti changed to tu; co-mi-ne needs co-mu-ne and consonant doubling.",
+    "note": "xir = ti changed to tu; co-mi-ne needs co-mu-ne and a doubled consonant.",
     "edits": [
       {
         "operation": "replace",
@@ -1080,7 +1080,7 @@
     "literal": "quoduterquepretendimus",
     "proposed": "quod uterque praetendimus",
     "status": "normalization",
-    "note": "ae/e. cal=que remains inherited contextual assignment.",
+    "note": "ae for e. cal = que rests on context.",
     "edits": [
       {
         "operation": "insert",
@@ -1122,7 +1122,7 @@
     "literal": "predicteaugustisimenostredomus",
     "proposed": "praedictae Augustissimae nostrae domus",
     "status": "normalization",
-    "note": "ae and doubling normalized; elected ub has ib/16 source alternatives.",
+    "note": "ae and doubled letters regularized; the sign read ub could also be ib or 16.",
     "edits": [
       {
         "operation": "insert",
@@ -1188,7 +1188,7 @@
     "literal": "comuodusno?minorquamel",
     "proposed": null,
     "status": "unresolved",
-    "note": "Literal comuodus no?minor quamel remains. Neither non minori nor ea is adopted.",
+    "note": "The key gives comuodus no?minor quamel; non minori and ea are possibilities.",
     "edits": []
   },
   {
@@ -1203,7 +1203,7 @@
     "literal": "??",
     "proposed": null,
     "status": "terminal",
-    "note": "V Q unresolved; not silently declared null.",
+    "note": "V and Q are not read.",
     "edits": []
   },
   {
@@ -1233,7 +1233,7 @@
     "literal": "promouerehauddedignetur",
     "proposed": "promovere haud dedignetur",
     "status": "normalization",
-    "note": "u/v only; directly checked against following cleartext.",
+    "note": "v for u; the same words follow in clear.",
     "edits": [
       {
         "operation": "replace",
@@ -1257,7 +1257,7 @@
     "literal": "q??",
     "proposed": null,
     "status": "terminal",
-    "note": "R=q plus V/Gs unresolved. Terminal position alone does not establish null values.",
+    "note": "R = q, then V or Gs, not read. Standing at the end does not make them nulls.",
     "edits": []
   }
 ]

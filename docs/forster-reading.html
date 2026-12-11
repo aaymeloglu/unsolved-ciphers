@@ -213,9 +213,9 @@ footer.colophon li { margin-bottom:4px; }
 <div class="lede">
   <div>
     <h3>What the passage says</h3>
-    <p>Forster wrote from France in May 1644. The plaintext names no person, place or title, so the addressee is inferred, not established. Karen Britland's abstract says Henrietta Maria, at Exeter, ill, pregnant, and deciding whether to flee to France, made a related request a few days later, which makes her a plausible addressee, not a certain one. Whether Forster composed the counsel or relayed a confessor's is open.</p>
+    <p>Forster wrote from France in May 1644. The plaintext names no person, place or title. Karen Britland's abstract says Henrietta Maria, at Exeter, ill, pregnant, and deciding whether to flee to France, made a related request a few days later, which makes her a plausible addressee. Whether Forster composed the counsel or relayed a confessor's is open.</p>
     <h3>How it was read</h3>
-    <p>The cipher is a mixed letter-and-number homophonic substitution: 34 symbols over 207 tokens, in 37 comma-separated words. Character n-gram hill climbing went nowhere at that length. A beam search over a French lexicon with 17th-century spellings, constrained only by same-symbol-same-letter, produced most of the key in one run; a dozen symbols were then fixed by hand. The 16 letter-symbols map to 16 distinct plaintext letters, and the 18 number-symbols to 16. A Codex agent re-applied the key mechanically and reproduced the reading. Everything is reproducible from the <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/forster-1644">published files</a>.</p>
+    <p>The cipher is a mixed letter-and-number homophonic substitution: 34 symbols over 207 tokens, in 37 comma-separated words. A search over a French word list with 17th-century spellings, requiring only that each symbol always stand for the same letter, produced most of the key; a dozen symbols were then fixed by hand. The 16 letter-symbols map to 16 distinct plaintext letters, and the 18 number-symbols to 16.</p>
   </div>
   <div>
     <div class="callout">
@@ -259,11 +259,11 @@ footer.colophon li { margin-bottom:4px; }
   <div>
     <h3>Sources</h3>
     <p>Karen Britland, “Reading between the lines: royalist letters and encryption in the English civil wars”, <em>Critical Quarterly</em> 55/4 (2013), which prints the passage. Satoshi Tomokiyo, <a href="https://cryptiana.web.fc2.com/code/unsolved.htm">Unsolved Historical Ciphers</a>, and his 2021 transcription. Robert Pitt, <a href="https://github.com/robertpitt/forster-cipher">forster-cipher</a>, which reports Britland's account of the Lasry and Biermann decipherments.</p>
-    <p>The manuscript is in the fonds of the English Benedictine nuns of Pontoise, whose first abbess was Forster's daughter. It is not digitised and has not been checked.</p>
+    <p>The manuscript is in the fonds of the English Benedictine nuns of Pontoise, whose first abbess was Forster's daughter. It is not digitised, and the reading has not been compared with it.</p>
   </div>
   <div>
     <h3>About this page</h3>
-    <p>Read 14 September 2026 with Claude Code; independently checked by a Codex agent the same day. This page is generated from <code>ct.txt</code>, <code>mapping.json</code> and <code>verification.json</code> in the <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/forster-1644">repository</a>, where the README has the method, the failure log and the manuscript location.</p>
+    <p>Read on 14 September 2026 with Claude Code. The <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/forster-1644">repository</a> has the ciphertext, the key and the method.</p>
   </div>
 </footer>
 </body>

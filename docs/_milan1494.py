@@ -25,7 +25,7 @@ LETTERS = {
         title="Alamanni to Piero de' Medici, 26 April 1494",
         short="Alamanni, Vigevano, 1494",
         eyebrow="Partial · nine words unread · 14 November 2026",
-        standfirst="A letter of Piero Alamanni, Florentine orator at Lodovico Sforza's court, to Piero de' Medici, Vigevano, 26 April 1494 (ASF, Mediceo avanti il Principato LXXIV doc. 96), with cipher passages urging the Neapolitan stroke against Genoa. Read with the same key sheet as Ridolfi's letters, MAP LXXII 183.",
+        standfirst="A letter of Piero Alamanni, Florentine orator at Lodovico Sforza's court, to Piero de' Medici, Vigevano, 26 April 1494 (ASF, Mediceo avanti il Principato LXXIV doc. 96, cc. 220-221), with cipher passages on 220v, 221r and 221v urging the Neapolitan stroke against Genoa. Read with the same key sheet as Ridolfi's letters, MAP LXXII 183.",
         desc="Alamanni's cipher passages from Vigevano, April 1494, read in part with the surviving Florentine key sheet: the plan to turn Genoa as the one remedy, done in time and under cover.",
     ),
 }
@@ -82,10 +82,15 @@ def generated(folder):
 
 
 def summary(folder, letter):
+    """The word counts of reading.txt's summary line, as a sentence."""
     for line in (folder / "reading.txt").read_text().splitlines():
         if line.startswith(f"{letter}: "):
-            return line
-    return ""
+            n = lambda pat: int(re.search(pat, line).group(1))
+            words, strict, forced, lenient = n(r": (\d+) cipher words"), n(r"strict (\d+)"), n(r"\+forced (\d+)"), n(r"\+lenient (\d+)")
+            return (f"Of {words} cipher words, {strict} read with no choice between two values of a sign, "
+                    f"{forced - strict} more allow only one choice that gives a word, {lenient - forced} are chosen by sense, "
+                    f"{n(r'doubtful (\d+)')} are doubtful and {n(r'unread (\d+)')} unread.")
+    raise SystemExit(f"reading.txt has no summary line for {letter}")
 
 
 def table(rows, gen):
@@ -125,7 +130,8 @@ def build(root, docs, page, crumbs, repo):
     for letter, cfg in LETTERS.items():
         rows = load(folder, cfg["tsv"])
         md = (folder / cfg["md"]).read_text()
-        intro = md.split("\n## ", 1)[0].split("\n", 1)[1]
+        # The file's first paragraph repeats the standfirst; the page starts at the second.
+        intro = md.split("\n## ", 1)[0].split("\n", 1)[1].strip().split("\n\n", 1)[1]
         rest = "## " + md.split("\n## ", 1)[1]
         body = f"""{crumbs.format(f'<a href="{repo}/tree/main/milan-1494">write-up and files</a>')}
 <header class="masthead">
@@ -135,23 +141,23 @@ def build(root, docs, page, crumbs, repo):
 </header>
 <section>
   {md_blocks(intro)}
-  <p class="legend">Counts from <code>verify.py</code>: {html.escape(summary(folder, letter))}.</p>
+  <p class="legend">{html.escape(summary(folder, letter))}</p>
 </section>
 <section>
   {md_blocks(rest)}
 </section>
 <section>
   <h2>Cipher, word by word</h2>
-  <p>Sign labels as in <a href="{repo}/blob/main/milan-1494/key.json">key.json</a>; <code>label=value</code> gives the value chosen for an ambiguous sign, <code>{{…}}</code> other shape readings, a trailing <code>?</code> a poorly seen sign, <code>^</code> a raised sign. Clear text in brackets. In the reading, ᶠ marks a forced word (only one choice of values gives a word), ˡ a lenient one (chosen by sense or a language model), ⁇ a doubtful one; the subscript is the grade (H key sheet, C contemporary gloss, S fitted to the text, M uncertain, I inferred). Hover a word for the literal key output.</p>
+  <p>Each sign has a label, listed in the key below; <code>label=value</code> gives the value chosen for a sign that has more than one, <code>{{…}}</code> other possible readings of the shape, a trailing <code>?</code> a poorly seen sign, <code>^</code> a raised sign. Clear text is in brackets. In the reading, ᶠ marks a word where only one choice of values gives a word, ˡ one chosen for sense, by a language model or by hand, ⁇ a doubtful one. The subscript letter says where the least secure sign value in the word comes from (H key sheet, C contemporary gloss, S fitted to the text, M uncertain, I inferred). Hover over a word for what the key gives.</p>
   <table class="reading"><thead><tr><th></th><th>Transcription</th><th>Reading</th><th>Notes</th></tr></thead><tbody>{table(rows, gen[letter])}</tbody></table>
 </section>
 <section>
   <h2>The key</h2>
-  <p>The Milan embassy key sheet, ASF MAP LXXII 183 (verso endorsed "Cifra con Paulantonio Soderini"), with the signs the letters use beyond it. The grade is the provenance of the value. The <a href="{repo}/blob/main/milan-1494/README.md">write-up</a> gives the controls, the blind calibration and the open points; <a href="{repo}/blob/main/milan-1494/AUDIT.md">AUDIT.md</a> records how the reading was made and independently reviewed.</p>
+  <p>The Milan embassy key sheet, ASF MAP LXXII 183 (verso endorsed "Cifra con Paulantonio Soderini"), with the signs the letters use beyond it. The grade says where a value comes from, with the letters used above. Docs. 112 to 115 are Ridolfi's letters of October 1494, and doc. 114, of 22 October, has a contemporary decipherment between its lines. The <a href="{repo}/blob/main/milan-1494/README.md">write-up</a> has the tests and the open points.</p>
   <table class="key"><thead><tr><th>Label</th><th>Shape</th><th>Values</th><th>Grade</th><th>Basis</th></tr></thead><tbody>{keyrows}</tbody></table>
 </section>
 <section>
   <h2>Sources</h2>
-  <p>Archivio di Stato di Firenze, Mediceo avanti il Principato, online images (not redistributed here; on 13 November 2026 the server answered only from Italy, on 14 November from the US as well). Daniel Bourdeau, <a href="https://github.com/dbourdeau/cyphersolver">cyphersolver</a>, catalogue entries 2381 and 2382. This page is generated from the transcriptions, <code>reading.txt</code>, <code>key.json</code> and the reading file in the <a href="{repo}/tree/main/milan-1494">repository</a>.</p>
+  <p>Archivio di Stato di Firenze, Mediceo avanti il Principato, online images (not reproduced here). Daniel Bourdeau, <a href="https://github.com/dbourdeau/cyphersolver">cyphersolver</a>, catalogue entries 2381 and 2382. The <a href="{repo}/tree/main/milan-1494">repository</a> has the transcriptions and the key.</p>
 </section>"""
         (docs / cfg["page"]).write_text(page(cfg["short"], cfg["desc"], body))

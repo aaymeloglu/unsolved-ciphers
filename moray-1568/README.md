@@ -146,19 +146,17 @@ glyphs either.
 - **haom thair**: the glyphs are in the order h-a-o-m; read as *hame* (home) with a transposed
   letter, or an unrecognised spelling.
 - **la??is**: doubled `Zz`, also opening L4. Both *lattis* and *lakkis* are attested
-  in DOST. Of eight raw corpus hits for *lattis*, six are hyphenated fragments
-  of *prelattis*. The two genuine verb hits cannot exclude k.
+  in DOST.
 - **s(p)il**: `s` occurs once; *spil* (spoil, ruin) by sense.
 - **haill e?**: the t-shaped sign at L3.26 is unresolved. *Es* is an attested spelling
   of *as*, making e+s possible; *haille* followed by a word-sign *as* is another
-  unproved division.
-- **Line 4**: seven visible signs. Visual comparison favours `?nau?is`; the first
-  sign remains k/t, and the fifth sign's identification as ordinary o is disputed.
-  Contextual k with o at the fifth sign gives *knauois*. *Knauis* (knows) requires
-  omitting the fifth sign; *knawis* requires a different unproved deletion and
-  value. No cancellation, null or compound w has been demonstrated. A
-  negative DOST headword search for `??a?ois` depends on identifying the fifth
-  sign as o; it does not eliminate alternatives to that transcription.
+  possible division.
+- **Line 4**: seven visible signs. By shape they are `?nau?is`; the first
+  sign is k or t, and the fifth may or may not be an ordinary o.
+  With k and o the word is *knauois*, and DOST has no headword of that form.
+  *Knauis* (knows) needs the fifth sign left out; *knawis* needs a different
+  sign dropped and a new value. Nothing shows a cancellation, a null or a
+  compound w.
 - The person-signs `4̄` and `Ē`, and the lone dotted o read as *and*.
 
 ## Failure log

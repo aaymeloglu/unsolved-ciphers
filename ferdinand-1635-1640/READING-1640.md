@@ -48,16 +48,16 @@ Word spaces, capitalization, punctuation, u/v and expansions of cleartext abbrev
 
 | Location | Literal evidence | Editorial treatment |
 |---|---|---|
-| P1.C01 | `op fu 47 ap tis 34` → `comunicabit`; `fu` occurs only here. | Single m retained. `fu=mu` is provisional; `mmu` would also fit classical spelling. No extra m inserted into decoder output. |
-| P1.C01 end | `... f 50 plo ?` → `orato⟦?⟧`; right edge is obscured. | Supply `[r]`. No value assigned to `?`. |
-| P1.C02–03 | `ap 31 pla / 16 46 pli` → `castagneti`. | Retain this Latin title spelling, without replacing it by a modern Spanish spelling. The ambassador is plausibly the Marquis of Castañeda; that historical identification was not needed to select the syllabary. |
-| P1.C10 | `12 17 24 plu t` → `igitua`. | `[igitur]`. Final `t` produces a, unlike expected r. No t/r key switch. |
-| P1.C20 | XZ's `ple/i?`, visually closer to `pli`, yields `quatinus`. | Retain variant *quatinus*. Review is logged and context-assisted. |
-| P1.C21; P2.C11 | `ga 14 me 19 hi 35 31` / `ga 14 me 18 hi 12` → `ha⟦14⟧feldius/ii`. | `[Hatzfeldius/ii]`, probable name identification. 14 remains unassigned: z versus tz, a spelling variant, or another glyph requires better evidence. Two occurrences of the same name are not independent lexical evidence. |
-| P2.C02–03 | `... ca ple 52 / hi...` → `materi / di...`. | `[materia]` supplies absent final a; no invisible token inserted. |
-| P2.C08–09 | `p 39 g 51 3 / en` → `expred/se`. Last sign is at dark right edge. | `[expresse]`; final visible 3 may conceal a following 1, which would yield 31=s. Retain source 3 until that reading is established. |
-| P1.C12; P2.C07 | `lx=oc` in *occurrat*, `li=xi` in *existentium*. | Contextual singleton group values, provisional. Source labels preserved; these are not claims that both glyph labels are palaeographically final. |
-| Various | 16 documented review amendments; notably looped `l/z?`→`z`, joined `c/1?o/0?`→`co`. | Original imported token stream remains unchanged. The reviewed stream and its literal output are separate. Some choices use plaintext context and must not be counted as independent validation. |
+| P1.C01 | `op fu 47 ap tis 34` → `comunicabit`; `fu` occurs only here. | Left with one m. `fu` = *mu* is provisional; *mmu* would fit the classical spelling. |
+| P1.C01 end | `... f 50 plo ?` → `orato⟦?⟧`; the right edge is obscured. | `[r]` supplied. |
+| P1.C02–03 | `ap 31 pla / 16 46 pli` → `castagneti`. | The Latin spelling is kept. The ambassador is probably the Marquis of Castañeda. |
+| P1.C10 | `12 17 24 plu t` → `igitua`. | `[igitur]`. The final `t` gives *a* where *r* is expected. |
+| P1.C20 | XZ's `ple/i?` looks more like `pli`, which gives `quatinus`. | The variant *quatinus* is kept. The choice of `pli` was helped by the context. |
+| P1.C21; P2.C11 | `ga 14 me 19 hi 35 31` / `ga 14 me 18 hi 12` → `ha⟦14⟧feldius/ii`. | `[Hatzfeldius/ii]`, probably the name. 14 has no value: it could be *z*, *tz*, a variant spelling or a misread sign. It occurs only in this name, twice. |
+| P2.C02–03 | `... ca ple 52 / hi...` → `materi / di...`. | `[materia]`, with the final *a* supplied. |
+| P2.C08–09 | `p 39 g 51 3 / en` → `expred/se`. The last sign is at the dark right edge. | `[expresse]`. A 1 may be hidden after the 3, which would make 31 = *s*. |
+| P1.C12; P2.C07 | `lx=oc` in *occurrat*, `li=xi` in *existentium*. | Each value rests on a single word and is provisional, as are the readings of the two signs. |
+| Various | Sixteen signs of XZ's transcription are amended from the photographs, notably a looped `l/z?` read as `z` and a joined `c/1?o/0?` read as `co`. | Some of these choices were guided by the sense. |
 
 The cipher has no demonstrated nulls in this reading. The 41–54 sequence gives *le li lo lu na ne ni no nu ra re ri ro ru*; the unused presumed 40 cell is not assigned. Families such as `pla/ple/pli/plo/plu`→*ta/te/ti/to/tu* and `ap/ep/ip/op/up`→*ca/ce/ci/co/cu* explain repeated groups without splitting them into alphabetic symbols.
 

@@ -33,7 +33,7 @@ The hole: `correrpondenhabe` is *Correspondence*. The groups are 74 *co*, 32 *r*
 
 As the posts from Vienna and from Lemberg in Ruthenia have until now come in here very irregularly, so this latter, which should have been here a week ago, arrived two days late. The cause is that the court has made a new arrangement and moved the despatch of the ordinary post from there, which used to leave on Wednesday, to Monday; so that one now needs 14 days in place of 8 to get an answer to a letter; which causes no little confusion and hindrance in the correspondence. It is held that this is done so that the [correspondence] of the foreign ministers staying at Lemberg may be somewhat delayed and the court may have the advantage in it, because they are by now unwilling to see that whatever is done and transacted at Jaworów or Żółkiew comes out in Vienna at once. Letters that came in from Lemberg with the said post report ...
 
-Jaworów and Żółkiew were residences of John III Sobieski in Ruthenia, and Lemberg is Lwów; those identifications are mine. Place and date are from the close of the despatch on image 211.
+Jaworów and Żółkiew were residences of John III Sobieski in Ruthenia, and Lemberg is Lwów. Place and date are from the close of the despatch on image 211.
 
 ## The despatch to the Chancellor
 
@@ -62,9 +62,9 @@ Sent to Cyphersolver as [pull request #1734](https://github.com/dbourdeau/cypher
 
 ## Open
 
-- The one hole, *Correspondence*, which both originals write 58 and 172.
-- No person has checked the transcription against the images.
+- The one word that does not read, *Correspondence*, which both originals write 58 and 172.
+- Nobody has yet proofread the transcription against the images.
 - The rest of both despatches is in clear and is not transcribed or compared here.
 - Who wrote the decipherment between the lines, and where.
-- The exchange of 223 and 225 against an image of the key.
+- Whether the key sheet itself has 223 as *wie* and 225 as *wir*. Only a transcription of it was used.
 - The other cipher pages of volume 19/101. On the left-hand pages looked at (images 219 and 223) the last group of many lines is in the binding.

@@ -78,7 +78,7 @@
    ],
    "grade": "H",
    "shape": "dash with a dot below only, the dash usually arched",
-   "basis": "key sheet MAP LXXII 183, cells enlarged: under c the dash has a dot below only; under n the two forms have a dot above, one of them with a second dot below; every word-forced value in letters 112, 113, 115 agrees (20 signs); in the gloss of doc. 114 dot-below signs stand over c in 14 of 21, the gloss mask having hidden most dots there"
+   "basis": "key sheet MAP LXXII 183, cells enlarged: under c the dash has a dot below only; under n the two forms have a dot above, one of them with a second dot below; every word-forced value in letters 112, 113, 115 agrees (20 signs); in the gloss of doc. 114 dot-below signs stand over c in 14 of 21 (most dots there were hidden when the gloss was covered for transcription)"
   },
   "/": {
    "values": [
@@ -167,7 +167,7 @@
    ],
    "grade": "H",
    "shape": "Alamanni: S-curve with no foot",
-   "basis": "key sheet MAP LXXII 183; separated from his l-form on a contact sheet of every d/l sign"
+   "basis": "key sheet MAP LXXII 183; told apart from his l-form by setting every d and l sign side by side"
   },
   "Zx": {
    "values": [
@@ -203,7 +203,7 @@
    ],
    "grade": "H",
    "shape": "plain b, no cross",
-   "basis": "key sheet MAP LXXII 183 lists b under l and z; p admitted because the reader confused plain and flagged b in calibration"
+   "basis": "key sheet MAP LXXII 183 lists b under l and z; p allowed because plain and flagged b are hard to tell apart"
   },
   "3": {
    "values": [
@@ -281,7 +281,7 @@
    ],
    "grade": "H",
    "shape": "⊥ (stem on a base stroke)",
-   "basis": "key sheet MAP LXXII 183 gives h; s admitted because the reader confused it with L in calibration"
+   "basis": "key sheet MAP LXXII 183 gives h; s allowed because ⊥ and L are hard to tell apart"
   },
   "8": {
    "values": [
@@ -440,7 +440,7 @@
    ],
    "grade": "H",
    "shape": "L",
-   "basis": "key sheet MAP LXXII 183 gives s; h admitted because the reader confused it with ⊥ in calibration"
+   "basis": "key sheet MAP LXXII 183 gives s; h allowed because L and ⊥ are hard to tell apart"
   },
   "s": {
    "values": [
@@ -562,7 +562,7 @@
    "sheet": [],
    "grade": "C",
    "shape": "cross with dots",
-   "basis": "doc. 114 gloss (LXXIV 114): gioverebbe, harebbe, passerebbe, sarebbe (4 of 4), the two b's visible in the ink at giouerebbe (c. 258v line 20) and passerebbe (c. 259v line 19); before that fitted from habbiate, habbia"
+   "basis": "doc. 114 gloss (LXXIV 114): gioverebbe, harebbe, passerebbe, sarebbe (4 of 4), the two b's visible in the ink at giouerebbe (c. 258v line 20) and passerebbe (c. 259v line 19); it also fits habbiate, habbia"
   },
   "CC": {
    "values": [

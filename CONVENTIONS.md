@@ -66,7 +66,9 @@ reader. State current beliefs and uncertainty directly; do not refer to earlier
 versions of the page or narrate the withdrawal or correction of absent claims.
 Keep revision history in audit files and Git. Preserve relevant provenance,
 competing interpretations, independent prior work, and experimental controls.
-See `AGENTS.md` for the site-wide editorial and regeneration rule.
+Write for a reader, not for these rules: protocol terms, grade letters without their
+meaning, file names, and statements that a rule was followed belong in the folder
+README, not on the page. See `AGENTS.md` for the site-wide editorial and regeneration rules.
 
 ## 7. Counting what is read
 

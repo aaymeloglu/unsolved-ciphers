@@ -12,8 +12,8 @@ PAGES = {
         h1="Simon Dörffler to Charles XI, Kraków, 6 December 1682",
         standfirst='One page of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100, <a href="https://sok.riksarkivet.se/bildvisning/R0003594_00303">image 303</a>, right-hand page: 27 lines, {groups} code groups. The key is applied unchanged.',
         legend="The six words in bold do not read as the cipher is written.",
-        after_slips='<p>Cyphersolver\'s reviewers compared the reading with the Stockholm clerk\'s decipherment between the lines and found that it agrees (<a href="https://github.com/dbourdeau/cyphersolver/pull/1561#issuecomment-7554927442">review, 9 December 2026</a>). The clerk has <em>seyn</em>, <em>und</em> and <em>weit</em> at three of the six holes.</p>',
-        sources='The image is public domain at Riksarkivet and is linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0). The right-hand page of image 304, later in the same despatch, was read by minimumnz for <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/dorffler1682">Cyphersolver</a> (catalogue 1772). The transcription here is by AI sessions; Andrew Aymeloglu read 15 doubted places from crops.',
+        after_slips='<p>Cyphersolver\'s reviewers compared the reading with the Stockholm clerk\'s decipherment between the lines and found that it agrees (<a href="https://github.com/dbourdeau/cyphersolver/pull/1561#issuecomment-7554927442">review, 9 December 2026</a>). The clerk has <em>seyn</em>, <em>und</em> and <em>weit</em> at three of the six words that do not read.</p>',
+        sources='The image is public domain at Riksarkivet. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0). The right-hand page of image 304, later in the same despatch, was read by minimumnz for <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/dorffler1682">Cyphersolver</a> (catalogue 1772). The transcription was made by AI; Andrew Aymeloglu read 15 doubted places from crops.',
         title="Dörffler to Charles XI, 1682",
         desc="One page of the Swedish resident Simon Dörffler's despatch from Kraków, 6 December 1682, read with the surviving original key: the Imperial ministers at Vienna give out a triple alliance of the Emperor, Sweden and Poland as concluded."),
     "dorffler-1683-03": dict(
@@ -23,7 +23,7 @@ PAGES = {
         standfirst='One page from the middle of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100, <a href="https://sok.riksarkivet.se/bildvisning/R0003594_00326">image 326</a>, right-hand page: 27 cipher lines, {groups} code groups. The page begins and ends inside a word. Two values of the transcribed key, 223 and 225, are exchanged.',
         legend="The five words in bold do not read as the cipher is written; they are shown as the key gives them.",
         after_slips="",
-        sources='The image is public domain at Riksarkivet and is linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), with 223 read as wie and 225 as wir. His list of the coded pages of these volumes led to this page. The transcription here is by AI sessions; no person has compared it with the image.',
+        sources='The image is public domain at Riksarkivet. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), with 223 read as wie and 225 as wir. His list of the coded pages of these volumes led to this page. The transcription was made by AI.',
         title="Dörffler to Charles XI, March 1683",
         desc="One page of the Swedish resident Simon Dörffler's despatch from Warsaw, 5 March 1683, read with the surviving original key: the Crown Treasurer's wife says she burned the cipher the King asked for three weeks ago, and has no answer when told the letter is fourteen days old."),
     "dorffler-1683": dict(
@@ -33,17 +33,17 @@ PAGES = {
         standfirst='The closing page of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100, <a href="https://sok.riksarkivet.se/bildvisning/R0003594_00386">image 386</a>, right-hand page: 19 cipher lines, {groups} code groups. Two values of the transcribed key, 223 and 225, are exchanged.',
         legend="The five words in bold do not read as the cipher is written; they are shown as the key gives them.",
         after_slips="",
-        sources='The image is public domain at Riksarkivet and is linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), with 223 read as wie and 225 as wir. His list of the coded pages of these volumes led to this page. The transcription here is by AI sessions; no person has compared it with the image.',
+        sources='The image is public domain at Riksarkivet. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), with 223 read as wie and 225 as wir. His list of the coded pages of these volumes led to this page. The transcription was made by AI.',
         title="Dörffler to Charles XI, 1683",
         desc="The closing page of the Swedish resident Simon Dörffler's despatch from Warsaw, 18 June 1683, read with the surviving original key: a plan to bring Swedish troops through Lithuania on the pretext of helping Poland against the Turk, and then turn them on Prussia."),
     "dorffler-1689": dict(
         out="dorffler1689-reading.html", paragraphs=(2, 3),
         eyebrow="Verified in part against the clerk’s decipherment · {read} of {words} cipher words · 9 December 2026",
         h1="Simon Dörffler to Charles XI, Warsaw, 22 July 1689",
-        standfirst='All the cipher of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102, images <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00540">540</a> right and <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00541">541</a> left: 25 lines, {groups} code groups. Two values of the transcribed key, 223 and 225, are exchanged. Six words are garbled in the cipher itself and one has a digit in the binding fold, which leaves the reading just under the 95% bar.',
+        standfirst='All the cipher of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102, images <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00540">540</a> right and <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00541">541</a> left: 25 lines, {groups} code groups. Two values of the transcribed key, 223 and 225, are exchanged. Six words are garbled in the cipher itself and one has a digit in the binding fold.',
         legend="The eight words in bold do not read as the cipher is written; they are shown as the key gives them.",
         after_slips="",
-        sources='The images are public domain at Riksarkivet and are linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), whose list of the coded pages of these volumes led to this despatch. The transcription here is by AI sessions; no person has compared it with the images.',
+        sources='The images are public domain at Riksarkivet. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), whose list of the coded pages of these volumes led to this despatch. The transcription was made by AI.',
         title="Dörffler to Charles XI, 1689",
         desc="The cipher of the Swedish resident Simon Dörffler's despatch from Warsaw, 22 July 1689, read in part with the surviving original key: Brandenburg's interest at the Polish court, the security of Ducal Prussia, and distrust lifted by the treaty of Altona."),
     "dorffler-1684": dict(
@@ -53,7 +53,7 @@ PAGES = {
         standfirst='The cipher passage of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/101, <a href="https://sok.riksarkivet.se/bildvisning/R0003595_00209">image 209</a>, right-hand page: 7 cipher lines, {groups} code groups. The same passage stands in the despatch of the same day to the Chancellor (<a href="https://sok.riksarkivet.se/bildvisning/R0003595_00206">image 206</a>), read separately, with the same {groups} groups.',
         legend="The word in bold does not read as the cipher is written; it is shown as the key gives it.",
         after_slips="",
-        sources='The images are public domain at Riksarkivet and are linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), with 223 read as wie and 225 as wir. His list of the coded pages of these volumes led to this page, and the clear text follows his rough transcription. The transcription of the cipher is by AI sessions; no person has compared it with the images.',
+        sources='The images are public domain at Riksarkivet. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), with 223 read as wie and 225 as wir. His list of the coded pages of these volumes led to this page, and the clear text follows his rough transcription. The transcription of the cipher was made by AI.',
         title="Dörffler to Charles XI, 1684",
         desc="The cipher passage of the Swedish resident Simon Dörffler's despatch from Kraków, 9 December 1684, read with the surviving original key: the Polish court has moved the post day at Lemberg so that the foreign ministers' letters are delayed and the court has the advantage."),
     "dorffler-1690": dict(
@@ -65,7 +65,7 @@ PAGES = {
         brackets="Square brackets mark letters hidden in the binding.",
         table_note_extra=" The third line is given with the four marginal groups (211.119.127.28) after 157, where a hash sign stands above the line. On the page they stand in the margin, before 53.",
         after_slips="",
-        sources='The images are public domain at Riksarkivet and are linked, not copied. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), with 223 read as wie and 225 as wir. His list of the coded pages of these volumes led to this page, and the clear text follows his rough transcription. The transcription of the cipher is by AI sessions; no person has compared it with the image.',
+        sources='The images are public domain at Riksarkivet. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), with 223 read as wie and 225 as wir. His list of the coded pages of these volumes led to this page, and the clear text follows his rough transcription. The transcription of the cipher was made by AI.',
         title="Dörffler to Charles XI, 1690",
         desc="The cipher passage of the Swedish resident Simon Dörffler's despatch from Warsaw, 14 February 1690, read with the surviving original key: the Crown Hetman is in league with the Sapiehas and others, and it will be a wonder if the King brings the Diet to its end."),
 }
@@ -117,6 +117,7 @@ def build_one(folder, name, cfg, docs, page, crumbs, repo):
         s = html.escape(s.strip().replace("\n", " "))
         s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
         s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+        s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', s)
         return re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
 
     readme = (folder / "README.md").read_text()
@@ -129,8 +130,8 @@ def build_one(folder, name, cfg, docs, page, crumbs, repo):
         for (tag, n), (frozen, taken, kind, note) in sorted(edits.items(), key=lambda e: (e[0][0][0] != "R", e[0])) if kind == "slip")
     open_items = re.findall(r"^- (.*)$", section("Open"), re.M)
 
-    table_note = ("The numbers as read from the image, and what the key gives for them. Bold numbers are the one-digit slips; underlined numbers are places where a second reader's reading was taken. Words in italics are in clear on the page."
-                  if edits else "The numbers as read from the image, and what the key gives for them. No number was changed and no second reading taken. Words in italics are in clear on the page.")
+    table_note = ("The numbers as read from the image, and what the key gives for them. Bold numbers are the one-digit slips; underlined numbers are doubtful digits read the second way. Words in italics are in clear on the page."
+                  if edits else "The numbers as read from the image, and what the key gives for them. Words in italics are in clear on the page.")
     slip_section = f"""<section>
   <h2>One-digit slips</h2>
   <p>At these {counts['edits_slip']} groups the word comes out only with one digit changed against the ink. {counts['cipher_words'] - counts['holes'] - counts['edits_slip']} of the {counts['cipher_words']} cipher words read with no digit changed.</p>
@@ -161,7 +162,7 @@ def build_one(folder, name, cfg, docs, page, crumbs, repo):
 </section>
 <section>
   <h2>Sources and files</h2>
-  <p>{cfg['sources']} <a href="{repo}/tree/main/{name}">Transcription, readers' files, key, edits and verifier</a>.</p>
+  <p>{cfg['sources']} <a href="{repo}/tree/main/{name}">Transcription, key and scripts</a>.</p>
 </section>"""
     (docs / cfg["out"]).write_text(page(
         cfg["title"], cfg["desc"],

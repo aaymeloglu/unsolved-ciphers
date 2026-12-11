@@ -70,24 +70,24 @@ def build(root, docs, page, crumbs, repo):
 </header>
 <section>
   <h2>Cipher and partial reading</h2>
-  <p>The reading shows the current manuscript assessment, with unresolved signs left as question marks. At L4.5 the transcribed Z2 label is uncertain and its value is left open. Glyph labels as in <code>transcription.txt</code>; <code>|</code> is a gap the scribe left; <code>[..]</code> a word-sign; <code>(..)</code> a glyph graded uncertain.</p>
-  <table class="reading"><thead><tr><th></th><th>Transcription</th><th>Reading with uncertain values marked</th></tr></thead><tbody>{rows}</tbody></table>
+  <p>Unread signs are left as question marks, among them the fifth sign of line 4, which may or may not be an o. Each sign has a label (<code>Zh</code>, <code>xd</code> and so on); <code>|</code> is a gap the scribe left; <code>[..]</code> a word-sign; <code>(..)</code> an uncertain sign.</p>
+  <table class="reading"><thead><tr><th></th><th>Transcription</th><th>Reading</th></tr></thead><tbody>{rows}</tbody></table>
   <blockquote>{q(scots)}</blockquote>
   <blockquote>{q(english)}</blockquote>
   <p>Mary was moved from Carlisle to Bolton on 13–15 July 1568, the date of the letter; Lord Fleming was back in Scotland in arms by 21 August. The two person-signs are read as the Queen from context only.</p>
 </section>
 <section>
-  <h2>A proposed ending, still unproved</h2>
+  <h2>A possible ending</h2>
   <blockquote>{html.escape(proposed_quotes[0])}</blockquote>
   <blockquote>{html.escape(proposed_quotes[1])}</blockquote>
-  <p>Visual comparison favours <code>?nau?is</code>. With contextual k and o assigned to the fifth sign, the literal result is <strong>knauois</strong>, not <em>knauis</em> (knows). The fifth sign differs from ordinary o-signs, but reading <em>knauis</em> requires omitting it without a demonstrated cancellation or null. Reading <em>es</em> (as) also requires an unproved value for the preceding singleton.</p>
-  <p>The corpus has two genuine verb uses of <em>lattis</em>; six other hits are fragments of <em>prelattis</em> (prelates) split across lines. DOST attests both <a href="https://dsl.ac.uk/entry/dost/lat_v_2">lattis</a> and <a href="https://dsl.ac.uk/entry/dost/lak_v">lakkis</a>, as well as <a href="https://dsl.ac.uk/entry/dost/as_adv_conj">es</a> and <a href="https://dsl.ac.uk/entry/dost21033">knauis</a>; these establish possible words, not this reading.</p>
-  <p>The <a href="{repo}/blob/main/moray-1568/FRESH-MANUSCRIPT-REVIEW.md">full manuscript review</a> records the glyph comparisons and alternatives, with <a href="{repo}/blob/main/moray-1568/review-evidence.json">saved OCR evidence</a> and <a href="{repo}/blob/main/moray-1568/fresh-review-results.json">reproducible conditional readings</a>. The <a href="{repo}/blob/main/moray-1568/ONLINE-SOURCES.md">archive search</a> found no matching key or additional same-key ciphertext. NRAS217 Box 45 is a specific location lead whose relevance remains unproved.</p>
+  <p>By shape the last word is <code>?nau?is</code>. With k for the first sign and o for the fifth it comes out <strong>knauois</strong>. <em>Knauis</em> (knows) needs the fifth sign left out, and nothing shows that it was cancelled or is a null, though it does differ from the ordinary o-signs. Reading <em>es</em> (as) needs a value for a sign that occurs only once.</p>
+  <p>The Dictionary of the Older Scottish Tongue attests both <a href="https://dsl.ac.uk/entry/dost/lat_v_2">lattis</a> and <a href="https://dsl.ac.uk/entry/dost/lak_v">lakkis</a>, as well as <a href="https://dsl.ac.uk/entry/dost/as_adv_conj">es</a> and <a href="https://dsl.ac.uk/entry/dost21033">knauis</a>, so each is a possible word here.</p>
+  <p>The <a href="{repo}/blob/main/moray-1568/FRESH-MANUSCRIPT-REVIEW.md">manuscript review</a> compares the signs one by one. An <a href="{repo}/blob/main/moray-1568/ONLINE-SOURCES.md">archive search</a> found no key and no other text in this cipher. The Earl of Moray's papers (NRAS217) include cipher keys described in the Historical Manuscripts Commission's Sixth Report, p. 638; they have not been seen, and Box 45 is the place to start.</p>
 </section>
 <section>
   <h2>Glyph values and uncertainties</h2>
-  <p>The displayed reading has {counts['S']} of 134 glyphs S (cryptanalytic assignments), {counts['M']} M (uncertain), and {counts['I']} I (inferred). L4.5 is graded uncertain because its identity as an o-sign is unproved. Statistical controls for the cryptanalytic reconstruction are documented in the <a href="{repo}/blob/main/moray-1568/README.md#method-and-what-the-controls-say">method notes</a>; they do not resolve the handwriting or establish the conjectural ending. No matching key or contemporary decipherment has been identified. The John Wood → Cecil line on the decipherer's specimen sheet Add MS 4136 f. 33 uses the same glyph repertoire in a different key.</p>
-  <table class="key"><thead><tr><th>Glyph</th><th>Value</th><th>Grade</th><th>Evidence and qualifications</th></tr></thead><tbody>{keyrows}</tbody></table>
+  <p>Of the 134 signs in the reading, {counts['S']} have values fixed by the cipher text itself (S in the table), {counts['M']} are uncertain (M) and {counts['I']} is inferred (I). No key or contemporary decipherment is known. The John Wood → Cecil line on the decipherer's specimen sheet Add MS 4136 f. 33 uses the same signs with a different key. The <a href="{repo}/blob/main/moray-1568/README.md#method-and-what-the-controls-say">method notes</a> give the statistical tests.</p>
+  <table class="key"><thead><tr><th>Glyph</th><th>Value</th><th>Grade</th><th>Evidence</th></tr></thead><tbody>{keyrows}</tbody></table>
 </section>
 <section>
   <h2>Open points</h2>
@@ -95,7 +95,7 @@ def build(root, docs, page, crumbs, repo):
 </section>
 <section>
   <h2>Sources and files</h2>
-  <p>British Library, Add MS 32091 ff. 213–214 (images not public domain, not redistributed). DECODE <a href="https://de-crypt.org/decrypt-web/RecordsView/8345">R8345</a>. Satoshi Tomokiyo, <a href="https://cryptiana.web.fc2.com/code/unsolved.htm">Unsolved Historical Ciphers</a>, "Moray-Wood Cipher (1568)". Joseph Bain, <em>Calendar of the State Papers relating to Scotland and Mary, Queen of Scots</em>, vol. ii (1900), for the Wood → Cecil crib (no. 804) and Fleming's movements (no. 775). This page is generated from <code>transcription.txt</code>, <code>key.json</code>, <code>README.md</code> and the manuscript assessment in <code>FRESH-MANUSCRIPT-REVIEW.md</code> in the <a href="{repo}/tree/main/moray-1568">repository</a>, where the README has the method, the controls and the failure log.</p>
+  <p>British Library, Add MS 32091 ff. 213–214 (images not in the public domain, so not shown here). DECODE <a href="https://de-crypt.org/decrypt-web/RecordsView/8345">R8345</a>. Satoshi Tomokiyo, <a href="https://cryptiana.web.fc2.com/code/unsolved.htm">Unsolved Historical Ciphers</a>, "Moray-Wood Cipher (1568)". Joseph Bain, <em>Calendar of the State Papers relating to Scotland and Mary, Queen of Scots</em>, vol. ii (1900), for the Wood → Cecil crib (no. 804) and Fleming's movements (no. 775). The <a href="{repo}/tree/main/moray-1568">repository</a> has the transcription, the key and the method.</p>
 </section>"""
     (docs / "moray-reading.html").write_text(page(
         "Moray to Wood, 1568",

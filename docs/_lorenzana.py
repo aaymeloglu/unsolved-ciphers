@@ -37,5 +37,5 @@ The table shows the literal key output with proposed word divisions. The Italian
 <div class="scroll"><table><thead><tr><th>Line</th><th>Cipher signs</th><th>Literal reading</th></tr></thead>
 <tbody>{rows}</tbody></table></div>
 <p><a href="https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=6242">Manuscript recto</a> ·
-<a href="{source}">Key, evidence grades and verification</a></p></section></main>"""
+<a href="{source}">Key and verification</a></p></section></main>"""
     (docs / "lorenzana-reading.html").write_text(page(title, desc, body))
