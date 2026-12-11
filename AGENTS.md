@@ -214,6 +214,14 @@ six Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechanic
    r/codes. Two other projects sweep the same lists:
    [dbourdeau/cyphersolver](https://github.com/dbourdeau/cyphersolver) and Robert Pitt's
    repositories. Check both. Six targets on the tracker turned out to be `found-solved`.
+   Cyphersolver's `catalogue.json` is not that check: an entry stays listed as open, with no
+   pointer to its target, long after the target is solved (the Kronauer album, catalogue
+   2836, has `targets/kronauer1784` and `kronauer1784b`). Grep the whole repository for the name, the shelfmark and
+   the catalogue number (`git grep -l -i <term> origin/main`, with no `head`) and look through
+   the folder names under `targets/`. A hit under `targets/` or `docs/people/` means it is taken.
+   If the aim is a new row in Cyphersolver's results, check the key as well: they keep one row
+   per key or cipher system, so a further letter in a key they already hold adds a passage to
+   that row and no row of its own (the Paets letters of 1673 to 1675, the Dörffler despatches).
 2. **Look for a key or a crib.** DECODE key records for the same correspondents and years, drafts
    in clear (Ferdinand's came from DECODE R954), contemporary glosses in the printed edition
    (Vande Perre), printed decipherments of other letters in the same key (Royalist 1646 via
@@ -235,6 +243,7 @@ six Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechanic
 | HathiTrust 403 | Same; a browser gets the page. |
 | PARES TLS error | Incomplete certificate chain; curl gets through. The "Ver Imágenes" flag in results lists is unreliable; count pages in the viewer instead. |
 | archive.org `_djvu.txt` 404 on a filename with spaces | The space has to be double-encoded as `%2520`. |
+| `cipherkit.corpora.fetch` fails with `CERTIFICATE_VERIFY_FAILED` | The uv-managed Python does not use the system certificate store on some machines. Fetch the same URLs with curl (`corpora._download` can be replaced by a function that shells out to it). |
 | A period corpus is garbage | Fraktur OCR (Arneth) is unusable. `clean_ocr` drops lines by language markers; check `describe(lang)` before trusting a model. |
 | Archivio di Stato di Firenze (`archiviodistatofirenze.cultura.gov.it`, `cultura.gov.it`) times out | Some days it answers only Italian IP addresses (13 and 15 Nov 2026), other days anyone (14 Nov). Use an Italian exit: a VPN, or a rootless WireGuard-to-SOCKS proxy (e.g. wireproxy with a WireGuard config from a VPN provider) so only the fetch goes abroad, then `curl --socks5-hostname` or `FETCH_PROXY=socks5h://... python3 milan-1494/fetch_images.py`. Python urllib cannot use SOCKS. Its images are natively 1272 px wide; there is no larger version to find. |
 | `transcribe layout` finds no lines | Photographs with a dark frame or a curled sheet. Try `--crop auto --flatten --slabs 4`; Ferdinand's R1889 needed all three. |

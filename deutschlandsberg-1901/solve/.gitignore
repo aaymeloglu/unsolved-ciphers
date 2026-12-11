@@ -1,0 +1,4 @@
+seg/raw_blobs.json
+seg/*.png
+corpus/
+__pycache__/
