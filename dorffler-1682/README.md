@@ -6,7 +6,7 @@ The cipher is Dörffler's numeric code. Its original key survives (Riksarkivet, 
 
 ## Result
 
-Deciphered: 116 of 122 cipher words (95.1%). 109 read as the key gives them, 7 read only after changing one digit against the ink, 6 do not read as they stand.
+Verified: 116 of 122 cipher words (95.1%). 109 read as the key gives them, 7 read only after changing one digit against the ink, 6 do not read as they stand. The Stockholm clerk's decipherment stands between the lines of the page, so the text was not unknown: what is new here is the transcription, the count, and the places where the cipher as written departs from his.
 
 | | words | share |
 |---|---|---|

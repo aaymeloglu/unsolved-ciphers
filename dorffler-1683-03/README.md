@@ -6,7 +6,7 @@ The cipher is Dörffler's numeric code. Its original key survives (Riksarkivet, 
 
 ## Result
 
-Deciphered: 197 of 202 cipher words (97.5%). 193 read as the key gives them, 4 read only after changing one digit inside a word, 5 do not read as they stand. The count follows Cyphersolver's rule ([CONVENTIONS.md](../CONVENTIONS.md) section 7): a one-digit slip counts as read only inside a word whose other groups the key reads.
+Verified: 197 of 202 cipher words (97.5%). 193 read as the key gives them, 4 read only after changing one digit inside a word, 5 do not read as they stand. The count follows Cyphersolver's rule ([CONVENTIONS.md](../CONVENTIONS.md) section 7): a one-digit slip counts as read only inside a word whose other groups the key reads. The Stockholm clerk's decipherment stands between the lines of the page, so the text was not unknown: what is new here is the transcription, the count, and the places where the cipher as written departs from his.
 
 What the figure rests on (`variants.py`):
 

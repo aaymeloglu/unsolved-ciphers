@@ -136,6 +136,7 @@ table.ciphers th[aria-sort="descending"] button.sort::after { content:"↓"; opa
 table.ciphers th[aria-sort] { color:var(--ink); }
 table.ciphers tr { border-left:4px solid transparent; }
 table.ciphers tr.solved { border-left-color:var(--ok-ink); }
+table.ciphers tr.verified { border-left-color:var(--ver-ink); }
 table.ciphers tr.substantial { border-left-color:var(--sub-ink); }
 table.ciphers tr.partial { border-left-color:var(--part-ink); }
 table.ciphers tr.open { border-left-color:var(--open-ink); }
@@ -149,12 +150,13 @@ table.ciphers td.sum { line-height:1.5; }
 table.ciphers td.links { width:16%; font-size:14px; }
 .pill { display:inline-block; font-size:11px; font-weight:600; letter-spacing:.07em; text-transform:uppercase; padding:3px 9px; border-radius:999px; white-space:nowrap; }
 .pill.solved { background:var(--ok-bg); color:var(--ok-ink); }
+.pill.verified { background:var(--ver-bg); color:var(--ver-ink); }
 .pill.substantial { background:var(--sub-bg); color:var(--sub-ink); }
 .pill.partial { background:var(--part-bg); color:var(--part-ink); }
 .pill.open { background:var(--open-bg); color:var(--open-ink); }
-:root { --ok-bg:#d9e8d2; --ok-ink:#2f5d2a; --sub-bg:#d5e5e8; --sub-ink:#245560; --part-bg:#f2e1bf; --part-ink:#7d5410; --open-bg:#e2ddd2; --open-ink:#6c655a; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; } }
-:root[data-theme="dark"] { --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; }
+:root { --ver-bg:#e4dcec; --ver-ink:#55397a; --ok-bg:#d9e8d2; --ok-ink:#2f5d2a; --sub-bg:#d5e5e8; --sub-ink:#245560; --part-bg:#f2e1bf; --part-ink:#7d5410; --open-bg:#e2ddd2; --open-ink:#6c655a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; } }
+:root[data-theme="dark"] { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; }
 @media screen and (max-width: 900px) {
   table.ciphers, table.ciphers tbody, table.ciphers tr, table.ciphers td { display:block; width:auto; }
   table.ciphers thead { display:block; }
@@ -208,7 +210,7 @@ footer.colophon li { margin-bottom:4px; }
 </header>
 
 <section class="ledger">
-  <p class="legend"><span class="pill solved">Deciphered</span> 8 <span class="pill substantial">Substantially deciphered</span> 8 <span class="pill partial">Partial</span> 3 <span class="pill open">Open</span> 2</p>
+  <p class="legend"><span class="pill solved">Deciphered</span> 2 <span class="pill verified">Verified</span> 7 <span class="pill substantial">Substantially deciphered</span> 7 <span class="pill partial">Partial</span> 3 <span class="pill open">Open</span> 2</p>
   <table class="ciphers">
     <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
@@ -219,10 +221,10 @@ footer.colophon li { margin-bottom:4px; }
         <td class="sum">Ordered to dismantle five castles, Bernardo questions whether Chianni can be relieved and whether his soldiers are really to plunder the inhabitants. A glossed December letter supplies values for 294 of the 339 cipher signs.</td>
         <td class="links"><a href="lorenzana-reading.html">Italian, English and cipher signs</a> · <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/lorenzana-1432">Key and verification</a>.</td>
       </tr>
-      <tr class="solved">
+      <tr class="verified">
         <td class="yr">1644</td>
         <td class="name"><a href="forster-reading.html">Les voyes de prudence</a><span class="where">Sir Richard Forster, 13 May 1644 · AD Val-d'Oise, 68 H 8</span></td>
-        <td class="st"><span class="pill solved">Deciphered</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">read earlier by Lasry and by Biermann</span></td>
         <td class="sum">A ciphered passage in a letter by the treasurer of Henrietta Maria's household: counsel that preserving one's life is no failing before God. Mixed letter-and-number homophonic substitution, 207 symbols, three repairs. George Lasry and Norbert Biermann had read it earlier, and Robert Pitt published a key on 14 September 2026.</td>
         <td class="links"><a href="forster-reading.html">Ciphertext, French and English</a> · With the 37 cipher words and the key. <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/forster-1644">Write-up, solver and verification</a>.</td>
       </tr>
@@ -233,45 +235,45 @@ footer.colophon li { margin-bottom:4px; }
         <td class="sum">Paulus van de Perre’s twenty ciphered runs, left as numbers in the intercepted English translations: a reasonable disposition to negotiate, the government awaiting orders with impatience, Harrison and the Anabaptists losing influence, the new Council of State “reckoned to our advantage”, ten ships run, want of masts. A 22-letter alphabetical substitution recovered from the printed digits; Birch’s English glosses agree, and they supply five code meanings. In the earliest letter: “a character to open a lockt chest, <em>ick segghe een cijffer</em>”, I mean a cipher.</td>
         <td class="links"><a href="vandeperre-reading.html">Digits, Dutch and English</a> · <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/vande-perre-1653">Write-up, transcription, key, verification</a>.</td>
       </tr>
-      <tr class="solved">
+      <tr class="verified">
         <td class="yr">1682</td>
         <td class="name"><a href="dorffler-reading.html">A Swedish resident’s despatch from Kraków</a><span class="where">Simon Dörffler to Charles XI, 6 December 1682 · Riksarkivet, Diplomatica Polonica 19/100, image 303 right</span></td>
-        <td class="st"><span class="pill solved">Deciphered</span><span class="note">116 of 122 cipher words</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">116 of 122 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
         <td class="sum">One page of a despatch in a numeric code whose original key survives in Stockholm. Dörffler reports that the Imperial ministers at Vienna openly gave out a triple alliance of the Emperor, Sweden and Poland as concluded, alarming the French minister Sébeville, while the Imperial resident kept the Polish talks secret. Six words do not read as written.</td>
         <td class="links"><a href="dorffler-reading.html">Code groups, German and English</a> · <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1682">Write-up, transcription, key, verifier</a>.</td>
       </tr>
-      <tr class="solved">
+      <tr class="verified">
         <td class="yr">1683</td>
         <td class="name"><a href="dorffler1683-03-reading.html">The Treasurer’s wife and the burned cipher</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 5 March 1683 · Riksarkivet, Diplomatica Polonica 19/100, image 326 right</span></td>
-        <td class="st"><span class="pill solved">Deciphered</span><span class="note">197 of 202 cipher words</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">197 of 202 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
         <td class="sum">One page from the middle of a despatch in the same code, read with the surviving key. The Crown Treasurer’s wife drives to the Grand Chancellor and says she threw the cipher that was asked for into the fire with other papers three weeks ago; told that the letter is only fourteen days old, she has no answer. The Imperial ambassador concludes that the King must have the key to the letter. The talk Dörffler reports is that the Treasurer wrote that the King would hardly live two more years and that France should think in time of someone who would depend on it. Five words do not read, one of them begun in the binding fold of the facing page.</td>
         <td class="links"><a href="dorffler1683-03-reading.html">Code groups, German and English</a> · <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1683-03">Write-up, transcription, key, verifier</a>.</td>
       </tr>
-      <tr class="solved">
+      <tr class="verified">
         <td class="yr">1683</td>
         <td class="name"><a href="dorffler1683-reading.html">Swedish troops through Lithuania, on a pretext</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 18 June 1683 · Riksarkivet, Diplomatica Polonica 19/100, image 386 right</span></td>
-        <td class="st"><span class="pill solved">Deciphered</span><span class="note">118 of 123 cipher words</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">118 of 123 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
         <td class="sum">The closing page of a despatch in the same code, read with the surviving key. Sapieha has signed with a clause refusing Swedish troops passage through Lithuania. The advice Dörffler reports: let Sweden give out that it is coming to help Poland against the Turk, and once the troops are in Poland, say they must turn back against Brandenburg and Denmark, so that the expedition to Prussia can go forward.</td>
         <td class="links"><a href="dorffler1683-reading.html">Code groups, German and English</a> · <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1683">Write-up, transcription, key, verifier</a>.</td>
       </tr>
-      <tr class="solved">
+      <tr class="verified">
         <td class="yr">1684</td>
         <td class="name"><a href="dorffler1684-reading.html">The post day moved at Lemberg</a><span class="where">Simon Dörffler to Charles XI, Kraków, 9 December 1684 · Riksarkivet, Diplomatica Polonica 19/101, image 209 right</span></td>
-        <td class="st"><span class="pill solved">Deciphered</span><span class="note">45 of 46 cipher words</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">45 of 46 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
         <td class="sum">The one cipher passage of a despatch in the same code, read with the surviving key. The Polish court has moved the Lemberg post from Wednesday to Monday, and Dörffler reports why it is thought to have done so: to delay the letters of the foreign ministers there, because the court no longer likes what is done at Jaworów or Żółkiew to come out in Vienna at once. The despatch to the Chancellor of the same day carries the same passage, group for group.</td>
         <td class="links"><a href="dorffler1684-reading.html">Code groups, German and English</a> · <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1684">Write-up, transcription, key, verifier</a>.</td>
       </tr>
-      <tr class="solved">
+      <tr class="verified">
         <td class="yr">1690</td>
         <td class="name"><a href="dorffler1690-reading.html">Who is breaking the Diet</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 14 February 1690 · Riksarkivet, Diplomatica Polonica 19/103, image 17 right</span></td>
-        <td class="st"><span class="pill solved">Deciphered</span><span class="note">50 of 50 cipher words</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">50 of 50 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
         <td class="sum">The one cipher passage of a despatch in the same code, read with the surviving key. Dörffler names those he says are working together against the Diet: the Crown Hetman with the Sapiehas, the Crown Marshal, the Voivodes of Posen and Płock and others. It will be a great wonder, he writes, if the King can thwart them all and bring the Diet to its end. Four groups stand in the margin and are placed by a sign above the line; the count rests on that placing.</td>
         <td class="links"><a href="dorffler1690-reading.html">Code groups, German and English</a> · <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1690">Write-up, transcription, key, verifier</a>.</td>
       </tr>
-      <tr class="substantial">
+      <tr class="verified">
         <td class="yr">1689</td>
         <td class="name"><a href="dorffler1689-reading.html">Brandenburg, Prussia and the treaty of Altona</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 22 July 1689 · Riksarkivet, Diplomatica Polonica 19/102, images 540 right and 541 left</span></td>
-        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">113 of 121 cipher words, short of the 95% bar</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">113 of 121 cipher words, short of the 95% bar; the Stockholm clerk’s decipherment stands between the lines</span></td>
         <td class="sum">All the cipher of a despatch in the same code as the page of 1682, read with the surviving key. Dörffler is to go carefully in what touches the Elector of Brandenburg at the Polish court; the lords and the King have declared themselves on the security of Ducal Prussia; and the distrust over Brandenburg’s conduct in the Holstein affair is lifted by the treaty of Altona. Five words are garbled in the cipher itself.</td>
         <td class="links"><a href="dorffler1689-reading.html">Code groups, German and English</a> · <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1689">Write-up, transcription, key, verifier</a>.</td>
       </tr>
@@ -365,7 +367,7 @@ footer.colophon li { margin-bottom:4px; }
 <script>
 (function () {
   // Status sorts by how far a cipher is read; year breaks ties, and status breaks ties when sorting by year.
-  var RANK = { solved: 0, substantial: 1, partial: 2, open: 3 };
+  var RANK = { solved: 0, verified: 1, substantial: 2, partial: 3, open: 4 };
   var table = document.querySelector("table.ciphers");
   var body = table.tBodies[0];
   var rows = Array.prototype.slice.call(body.rows);

@@ -155,7 +155,10 @@ This is the route that has produced complete readings, and it is a procedure, no
 six Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechanical part.
 
 1. **Pick a sibling of something already read.** A document in the same hand and key as one a
-   project has accepted as read, where the key that read it is published. Check how the neighbour
+   project has accepted as read, where the key that read it is published. Look at the page
+   for a decipherment between the lines first: if one is there the result is `verified`, not
+   deciphered (`CONVENTIONS.md` section 7), it adds a passage to an existing Cyphersolver row
+   and moves none of their counts. Say so to the person before starting. Check how the neighbour
    was read and that its key applies. Prefer right-hand pages (left-hand line ends run into the
    binding) and a text that is all on the pages you take. Look at the gutter of the page image
    before you commit to it: a list of coded pages does not show which line ends are lost. A
