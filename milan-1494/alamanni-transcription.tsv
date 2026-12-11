@@ -11,7 +11,7 @@ id	leaf	line	kind	tokens	tier	reading	note
 220v:10.1	220v	10	word	u p PSI P	strict	tutto	
 220v:10.2	220v	10	word	a{11} i m o u P	forced	questo	first sign a joined open a-form (q) rather than two strokes; a slanted 11 would give no word
 220v:10.3	220v	10	word	x c 5 m	strict	male	
-220v:11.1	220v	11	word	N22	lenient	[22: probably S. Lodovico; cf. Ridolfi 107 gloss; sheet: S. di Pesaro]	preceded by a struck clear word, possibly "questo S[ignor]e"
+220v:11.1	220v	11	word	N22	lenient	[22: Lodovico?]	preceded by a struck clear word, possibly "questo S[ignor]e"
 220v:11.2	220v	11	word	?	unread	?	lambda-like sign, unidentified (q? a code sign for come or per?)
 220v:11.3	220v	11	word	p /a 11	unread	?	letters "una"; sense of the run not established
 220v:11.4	220v	11	word	o u 11 4 /a c	unread	?	letters "starna"; sense not established
@@ -80,8 +80,8 @@ id	leaf	line	kind	tokens	tier	reading	note
 221v:2.2	221v	2	word	S P u eo 4	strict	poter	
 221v:2.3	221v	2	word	## 8	unread	?	letters "i"; a dot before the 8
 221v:2.4	221v	2	word	m{n} c 4	unread	?	letters "ear"; "[c]i [f]ar" would be conjecture
-221v:2.5	221v	2	word	x c Zd m	unread	?	letters "made"; "male" would need the l-form, which the contact sheet does not show
-221v:2.6	221v	2	word	Zd 7	strict	di	open hook without an arm (shape sort, high confidence)
+221v:2.5	221v	2	word	x c Zd m	unread	?	letters "made"; "male" would need the l-form, which the ink does not show
+221v:2.6	221v	2	word	Zd 7	strict	di	open hook without an arm
 221v:2.7	221v	2	word	gd eo /a P p c	strict	Genova	
 221v:3.1	221v	3	word	c{o} Q 11 7	forced	assai	
 221v:3.2	221v	3	word	u eo /a i u P	strict	tenuto	

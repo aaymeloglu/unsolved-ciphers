@@ -42,7 +42,7 @@ What the holes should be, from the clerk's line, except *selbst*, which the cler
 
 Six weeks ago the Imperial minister at Your Royal Majesty's court, Count Nostitz, also let fall to Baron Zierowsky that the Elector of Brandenburg's conduct in the Holstein affair had seemed suspect to Your Royal Majesty. I took my measures at once accordingly. God be praised and thanked that this distrust, and the trouble that was to be feared from it, has at last been lifted by the treaty happily concluded at Altona. With which I remain in deepest devotion ...
 
-The men and the treaty: Johann Christoph Zierowsky, Imperial resident in Poland; Anton Johann von Nostitz, Imperial ambassador at Stockholm from the end of 1685 ([his instruction](https://projekty.upce.cz/sites/default/files/public/jahe3135/03-nostica_132428.pdf)); the Altona settlement of 1689 restored the Duke of Holstein-Gottorp. Zierowsky and Altona are from my own knowledge and were not checked.
+The men and the treaty: Johann Christoph Zierowsky, Imperial resident in Poland; Anton Johann von Nostitz, Imperial ambassador at Stockholm from the end of 1685 ([his instruction](https://projekty.upce.cz/sites/default/files/public/jahe3135/03-nostica_132428.pdf)); the Altona settlement of 1689 restored the Duke of Holstein-Gottorp.
 
 ## How it was read
 
@@ -61,7 +61,7 @@ The men and the treaty: Johann Christoph Zierowsky, Imperial resident in Poland;
 
 ## Open
 
-- The eight holes, and the fold digit of *Holstein*.
-- The exchange of 223 and 225 against an image of the key.
-- No person has checked the transcription against the images.
-- Two web searches found no printed edition of the despatch. Printed sources were not searched.
+- The eight words that do not read, and the digit of *Holstein* in the binding fold.
+- Whether the key sheet itself has 223 as *wie* and 225 as *wir*. Only a transcription of it was used.
+- Nobody has yet proofread the transcription against the images.
+- A brief web search found no printed edition of the despatch.

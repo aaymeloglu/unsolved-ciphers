@@ -11,7 +11,7 @@ This is a partial decipherment. Literal strings are mechanical output from the e
 Literal: `comunisaugistisimenostredomis`  
 Reading: communis Augustissimae nostrae domus
 
-Title vowel and domus vowel remain source-ambiguous; ae and doubling normalized.
+The vowel in the title and the vowel in domus can each be read two ways in the manuscript; ae and doubled letters are regularized.
 
 Letter changes (zero-based offsets in literal string): 2:2 `∅` → `m`; 10:11 `i` → `u`; 15:15 `∅` → `s`; 17:17 `∅` → `a`; 23:23 `∅` → `a`; 27:28 `i` → `u`.
 
@@ -20,7 +20,7 @@ Letter changes (zero-based offsets in literal string): 2:2 `∅` → `m`; 10:11 
 Literal: `salutisstabilienderatio`  
 Reading: salutis stabiliendae ratio
 
-ae/e only.
+Spelling only: ae for e.
 
 Letter changes (zero-based offsets in literal string): 17:17 `∅` → `a`.
 
@@ -29,7 +29,7 @@ Letter changes (zero-based offsets in literal string): 17:17 `∅` → `a`.
 Literal: `∅`  
 Reading: [assigned-empty terminal signs]
 
-Two signs assigned empty by v4; this is inherited, not independently proved.
+Two signs treated as nulls, without proof.
 
 ## Passage 2
 
@@ -43,7 +43,7 @@ Reading: ipsum nullos
 Literal: `a??sq?s`  
 Reading: a??sq?s
 
-Noun and following relative unresolved. ausus quos is not adopted.
+The noun and the relative after it are not read; ausus quos is one possibility.
 
 **A06 · s1t014–s1t024 · literal**
 
@@ -60,7 +60,7 @@ Reading: qui in fidem ac tutelam ipsius se
 Literal: `coneiecerurint`  
 Reading: coniecerint
 
-Deletes visible e and ru material; neither deletion is a secure null assignment.
+The reading drops an e and a ru that are on the page; neither is shown to be a null.
 
 Letter changes (zero-based offsets in literal string): 3:4 `e` → `∅`; 9:11 `ur` → `∅`.
 
@@ -74,7 +74,7 @@ Reading: principibus in primis
 Literal: `uirtenbergicoetdurlacensi`  
 Reading: Wirtenbergico et Durlacensi
 
-Initial u rendered W for the name; cipher nulls retain their separate rows.
+Initial u written W for the name.
 
 Letter changes (zero-based offsets in literal string): 0:1 `u` → `w`.
 
@@ -83,7 +83,7 @@ Letter changes (zero-based offsets in literal string): 0:1 `u` → `w`.
 Literal: `profuturosesecrediderit`  
 Reading: profuturos esse crediderit
 
-Single s normalized to ss.
+Single s written ss.
 
 Letter changes (zero-based offsets in literal string): 12:12 `∅` → `s`.
 
@@ -92,7 +92,7 @@ Letter changes (zero-based offsets in literal string): 12:12 `∅` → `s`.
 Literal: `intermisurim`  
 Reading: [intermissurum?]
 
-Probable ib rereading supplies mi; tin must still change to tun; ss normalization.
+A probable rereading of one sign as ib gives mi; tin must still be changed to tun; s written ss.
 
 Letter changes (zero-based offsets in literal string): 8:8 `∅` → `s`; 10:11 `i` → `u`.
 
@@ -101,14 +101,14 @@ Letter changes (zero-based offsets in literal string): 8:8 `∅` → `s`; 10:11 
 Literal: `equnntus`  
 Reading: equnntus
 
-eq unntus remains; quantus is not adopted.
+The key gives eq unntus; quantus is one possibility.
 
 **A14 · s1t115–s1t119 · normalization**
 
 Literal: `ueroinde`  
 Reading: vero inde
 
-u/v only.
+Spelling only: v for u.
 
 Letter changes (zero-based offsets in literal string): 0:1 `u` → `v`.
 
@@ -117,14 +117,14 @@ Letter changes (zero-based offsets in literal string): 0:1 `u` → `v`.
 Literal: `crisdus`  
 Reading: crisdus
 
-crisdus remains unresolved.
+The key gives crisdus, which is not a word.
 
 **A16 · s1t126–s1t150 · emendation**
 
 Literal: `nonminoresemolumentiueldetrimentirebus`  
 Reading: non minoris emolumenti vel detrimenti rebus
 
-ten gives re where minoris needs ri; u/v normalized.
+ten gives re where minoris needs ri; v for u.
 
 Letter changes (zero-based offsets in literal string): 8:9 `e` → `i`; 20:21 `u` → `v`.
 
@@ -133,7 +133,7 @@ Letter changes (zero-based offsets in literal string): 8:9 `e` → `i`; 20:21 `u
 Literal: `dilectionesuestre`  
 Reading: Dilectionis Vestrae
 
-ed gives ne where Dilectionis needs ni; ae and u/v normalized.
+ed gives ne where Dilectionis needs ni; ae for e and v for u.
 
 Letter changes (zero-based offsets in literal string): 9:10 `e` → `i`; 11:12 `u` → `v`; 16:16 `∅` → `a`.
 
@@ -142,7 +142,7 @@ Letter changes (zero-based offsets in literal string): 9:10 `e` → `i`; 11:12 `
 Literal: `quasmeispartes`  
 Reading: quasmeispartes
 
-Literal quas meis partes retained; comparative syntax not repaired.
+The key gives quas meis partes; the comparison does not construe.
 
 **A19 · s1t174–s1t181 · literal**
 
@@ -159,7 +159,7 @@ Reading: ideo cum
 Literal: `quautuminmeest`  
 Reading: quantum in me est
 
-Visible Z=u changed to n in quantum, not a confirmed source correction.
+Z, which is u, is changed to n to give quantum; nothing on the page shows a correction.
 
 Letter changes (zero-based offsets in literal string): 3:4 `u` → `n`.
 
@@ -168,7 +168,7 @@ Letter changes (zero-based offsets in literal string): 3:4 `u` → `n`.
 Literal: `suutuertendis`  
 Reading: [subvertendis?]
 
-Probable tus plus confirmed final #; requires joining 10+8 as new 108=b. Not adopted into key.
+Probable tus and a certain final #; needs 10 and 8 joined as a new sign 108 = b.
 
 Letter changes (zero-based offsets in literal string): 2:5 `utu` → `bv`.
 
@@ -177,7 +177,7 @@ Letter changes (zero-based offsets in literal string): 2:5 `utu` → `bv`.
 Literal: `hiscecomunisnostredomushostiumconatibus`  
 Reading: hisce communis nostrae domus hostium conatibus
 
-Doubling and ae normalized; explicitly marked null signs retain their rows.
+Doubled letters and ae regularized.
 
 Letter changes (zero-based offsets in literal string): 7:7 `∅` → `m`; 17:17 `∅` → `a`.
 
@@ -186,7 +186,7 @@ Letter changes (zero-based offsets in literal string): 7:7 `∅` → `m`; 17:17 
 Literal: `intengerenondesinam`  
 Reading: intendere non desinam
 
-hes yields ge in v4; proposed de remains editorial.
+hes gives ge; de is an editorial change.
 
 Letter changes (zero-based offsets in literal string): 5:6 `g` → `d`.
 
@@ -197,14 +197,14 @@ Letter changes (zero-based offsets in literal string): 5:6 `g` → `d`.
 Literal: `utmediantealiquo`  
 Reading: ut mediante aliquo
 
-Source S-to-Ft relabel does not change t value.
+One sign is relabelled from S to Ft; its value, t, is the same.
 
 **A26 · s2t011–s2t041 · emendation**
 
 Literal: `quidistractisillorunindiuersaspartesanimis`  
 Reading: qui distractis illorum in diversas partes animis
 
-Visible n-sign in illorun changed to m; u/v normalized.
+The n sign in illorun is changed to m; v for u.
 
 Letter changes (zero-based offsets in literal string): 19:20 `n` → `m`; 24:25 `u` → `v`.
 
@@ -213,7 +213,7 @@ Letter changes (zero-based offsets in literal string): 19:20 `n` → `m`; 24:25 
 Literal: `?aci?usmihi`  
 Reading: [facilius mihi?]
 
-Requires O_bar=f and completion of clipped p? to pin=li. ib and G rereadings are probable, not certain.
+Needs the flat oval to be f and the cut-off p? completed as pin = li. The rereadings as ib and G are probable.
 
 Letter changes (zero-based offsets in literal string): 0:1 `?` → `f`; 4:5 `?` → `li`.
 
@@ -222,28 +222,28 @@ Letter changes (zero-based offsets in literal string): 0:1 `?` → `f`; 4:5 `?` 
 Literal: `adperagendumhunc`  
 Reading: ad peragendum hunc
 
-hunc is retained despite unresolved agreement with the later neuter negotium.
+hunc stands, though it does not agree with the neuter negotium that follows.
 
 **A29 · s2t063–s2t070 · literal**
 
 Literal: `ipsorumque`  
 Reading: ipsorumque
 
-Compound F91=m remains inherited and uncertain.
+The compound sign F91 = m is uncertain.
 
 **A30 · s2t071–s2t086 · unresolved**
 
 Literal: `smi?ntirisstisre?at?`  
 Reading: smi?ntirisstisre?at?
 
-Rare compounds and repeated 4-like signs remain undeciphered; no grammatical filler.
+Rare compound signs and repeated signs like a 4 are not read.
 
 **A31 · s2t087–s2t100 · normalization**
 
 Literal: `negociumarmorumquorum`  
 Reading: negotium armorum quorum
 
-negocium rendered negotium; records c/t change explicitly.
+negocium written negotium.
 
 Letter changes (zero-based offsets in literal string): 4:5 `c` → `t`.
 
@@ -252,7 +252,7 @@ Letter changes (zero-based offsets in literal string): 4:5 `c` → `t`.
 Literal: `motietdiuersionecomine`  
 Reading: motu et diversione commune
 
-xir=ti changed to tu; co-mi-ne needs co-mu-ne and consonant doubling.
+xir = ti changed to tu; co-mi-ne needs co-mu-ne and a doubled consonant.
 
 Letter changes (zero-based offsets in literal string): 3:4 `i` → `u`; 8:9 `u` → `v`; 19:20 `i` → `mu`.
 
@@ -261,7 +261,7 @@ Letter changes (zero-based offsets in literal string): 3:4 `i` → `u`; 8:9 `u` 
 Literal: `quoduterquepretendimus`  
 Reading: quod uterque praetendimus
 
-ae/e. cal=que remains inherited contextual assignment.
+ae for e. cal = que rests on context.
 
 Letter changes (zero-based offsets in literal string): 13:13 `∅` → `a`.
 
@@ -270,7 +270,7 @@ Letter changes (zero-based offsets in literal string): 13:13 `∅` → `a`.
 Literal: `predicteaugustisimenostredomus`  
 Reading: praedictae Augustissimae nostrae domus
 
-ae and doubling normalized; elected ub has ib/16 source alternatives.
+ae and doubled letters regularized; the sign read ub could also be ib or 16.
 
 Letter changes (zero-based offsets in literal string): 2:2 `∅` → `a`; 7:7 `∅` → `a`; 16:16 `∅` → `s`; 18:18 `∅` → `a`; 24:24 `∅` → `a`.
 
@@ -279,14 +279,14 @@ Letter changes (zero-based offsets in literal string): 2:2 `∅` → `a`; 7:7 `�
 Literal: `comuodusno?minorquamel`  
 Reading: comuodusno?minorquamel
 
-Literal comuodus no?minor quamel remains. Neither non minori nor ea is adopted.
+The key gives comuodus no?minor quamel; non minori and ea are possibilities.
 
 **A36 · s2t170–s2t171 · terminal**
 
 Literal: `??`  
 Reading: ??
 
-V Q unresolved; not silently declared null.
+V and Q are not read.
 
 ## Passage 4
 
@@ -295,7 +295,7 @@ V Q unresolved; not silently declared null.
 Literal: `promouerehauddedignetur`  
 Reading: promovere haud dedignetur
 
-u/v only; directly checked against following cleartext.
+v for u; the same words follow in clear.
 
 Letter changes (zero-based offsets in literal string): 5:6 `u` → `v`.
 
@@ -304,5 +304,5 @@ Letter changes (zero-based offsets in literal string): 5:6 `u` → `v`.
 Literal: `q??`  
 Reading: q??
 
-R=q plus V/Gs unresolved. Terminal position alone does not establish null values.
+R = q, then V or Gs, not read. Standing at the end does not make them nulls.
 

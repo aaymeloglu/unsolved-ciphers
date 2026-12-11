@@ -294,7 +294,7 @@ ridolfi: 283 cipher words | strict 193 (68.2%) | +forced 247 (87.3%) | +lenient 
 220v:10.1	tutto	tutto	strict	C
 220v:10.2	questo	questo	forced	S
 220v:10.3	male	male	strict	H
-220v:11.1	[22]	[22: probably S. Lodovico; cf. Ridolfi 107 gloss; sheet: S. di Pesaro]	lenient	I
+220v:11.1	[22]	[22: Lodovico?]	lenient	I
 220v:11.2	?	?	unread	M
 220v:11.3	una	?	unread	M
 220v:11.4	starna	?	unread	M

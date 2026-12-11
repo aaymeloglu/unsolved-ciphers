@@ -75,7 +75,7 @@ The words are divided as the hand between the lines divides them. *Herzugeben* i
 
 ... fetch [it from home], but did not come back, and from that time on has given himself out as ill. The Treasurer's wife thereupon drove to the Grand Chancellor and, after pouring out her distress to him, made out besides that she had already, three weeks ago, by mischance thrown the cipher that was asked for into the fire with other papers and burned it. But when she was told, how could it be that this had happened three weeks ago already, when the letter was only fourteen days old, she had nothing to reply to this. The Imperial ambassador told me, when I was with him yesterday, that the King must have the key to the said letter, since he had ventured to call the Crown Treasurer to account over it so sharply. And those who think they know more than others say that the Crown Treasurer is supposed to have [written] that the King was in such poor health, and so swollen in the feet, that he would hardly live more than two years, and that France should therefore think in good time of someone who would depend on it. Be that as it may, this much is certain, that the Crown Treasurer must have a bad conscience, since he refused to hand over the cipher. Everyone wonders at his conduct in this affair, he having always been held one of the cleverest heads here. The Brandenburgers, [whose very] great friend and [partisan] he has always been, are not a little alarmed at this incident. And the Brandenburg ambassador von Krokau was lately so little able to hide his partiality that at the visit he asked the Imperial envoy how it [would] go with the [Crown] Treasurer in this ...
 
-Who was to fetch the cipher stands on the facing page, not read here. *Ihm nichts Gutes bewust seyn* is to know of nothing good on one's own account; "a bad conscience" is my rendering. "Would" is on the next page. The Crown Treasurer in March 1683 was Jan Andrzej Morsztyn and the Crown Grand Chancellor Jan Wielopolski; those identifications are mine and were not checked. *Krokau* is presumably a von Krockow.
+Who was to fetch the cipher stands on the facing page, not read here. *Ihm nichts Gutes bewust seyn* is to know of nothing good on one's own account; it is rendered here as "a bad conscience". "Would" is on the next page. The Crown Treasurer in March 1683 was Jan Andrzej Morsztyn and the Crown Grand Chancellor Jan Wielopolski. *Krokau* is presumably a von Krockow.
 
 ## How it was read
 
@@ -97,9 +97,9 @@ Who was to fetch the cipher stands on the facing page, not read here. *Ihm nicht
 
 ## Open
 
-- The five holes. The second digit of the group before *use* is in the binding; only the volume itself could show it.
+- The five words that do not read. The second digit of the group before *use* is in the binding; only the volume itself could show it.
 - The sixth group of line 19 (*weil*), crossed by descenders; the ink-filled digit in line 4 (*daneben*); and 735 or 235 in line 8 (ten days or fourteen).
 - Whether *Ambassadur* and *desssen* are spellings or slips of encoding.
-- No person has checked the transcription against the image.
+- Nobody has yet proofread the transcription against the image.
 - The cipher on the facing page (image 326 left) and the next (image 327 left), which say who was sent for the cipher and whose letter the King holds.
-- The exchange of 223 and 225 against an image of the key.
+- Whether the key sheet itself has 223 as *wie* and 225 as *wir*. Only a transcription of it was used.

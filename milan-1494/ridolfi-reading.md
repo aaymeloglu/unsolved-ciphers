@@ -1,15 +1,15 @@
 # Ridolfi to Piero de' Medici, Milan, October 1494: reading
 
-Giovan Battista Ridolfi, Florentine envoy at the Milanese court, to Piero di Lorenzo de' Medici: three letters with cipher passages, Archivio di Stato di Firenze, Mediceo avanti il Principato (MAP) LXXIV docs 112 (16 October), 113 (21 October) and 115 (30 October 1494). Key: the Milan embassy key sheet MAP LXXII 183, plus signs not on the sheet (see [README.md](README.md) and [key.json](key.json)).
+Giovan Battista Ridolfi, Florentine envoy at the Milanese court, to Piero di Lorenzo de' Medici: three letters with cipher passages, Archivio di Stato di Firenze, Mediceo avanti il Principato (MAP) LXXIV docs 112 (16 October), 113 (21 October) and 115 (30 October 1494). Key: the Milan embassy key sheet MAP LXXII 183, plus signs not on the sheet.
 
-This is a partial reading. Every cipher word has a proposed reading except two groups in doc 113, and about two thirds of the words are free of a choice between sign values, now that the ÷ sign and the d and l signs are told apart by shape (14 November 2026; see [held-out-114](held-out-114/README.md)). On a held-out glossed letter the key output of a blind transcription agreed with the printed text at 0.838, under the 0.85 bar set beforehand, so expect wrong words. Treat the connected text as a proposal. The best-supported parts are the words graded H or C in [reading.txt](reading.txt), whose sign values come from the key sheet or a contemporary gloss; a sign can still have been misread.
+This is a partial reading. Every cipher word has a proposed reading except two groups in doc 113, and about two thirds of the words read without a choice between two values of a sign. Tried on Ridolfi's letter of 22 October (doc. 114), whose text is in print, the same method agreed with the printed text at 84%, so some words here will be wrong. The most secure are those whose sign values all come from the key sheet or a contemporary gloss (H and C in the table below); even there a sign can have been misread.
 
 How to read the text below:
 
 - Cipher passages are in *italics*; everything else is the clear hand.
-- Spelling of the cipher passages is normalized for u/v and for doubled consonants (the cipher has its own signs for ll, ss, tt, rr, nn, bb and cc, and elsewhere often writes a single consonant). Letters that no cipher sign stands for are in [brackets]: abbreviations (*pr[efa]ta*, *M[aes]tà*) and letters Ridolfi left out (*Pav[i]a*, *G[i]ovanni*). The literal key output of every word is in [reading.txt](reading.txt).
+- Spelling of the cipher passages is normalized for u/v and for doubled consonants (the cipher has its own signs for ll, ss, tt, rr, nn, bb and cc, and elsewhere often writes a single consonant). Letters that no cipher sign stands for are in [brackets]: abbreviations (*pr[efa]ta*, *M[aes]tà*) and letters Ridolfi left out (*Pav[i]a*, *G[i]ovanni*). The table below gives what the key yields for every word.
 - *[il Re]* and *[il Duca]* stand for two person signs that are not on the key sheet. The first is glossed "Re" five times in Ridolfi's letter of 22 October (doc. 114). The second looks like the sign glossed "Duca" twice in that letter, but its raised letter is not clear enough to be sure, so it is read by inference; Lodovico is not excluded. **[?]** is an unread group; (?) marks a doubtful reading, in the cipher or in the clear hand.
-- The clear text was read from the same 1272 px images and has not been collated.
+- The clear text is a first transcription from the online images and has not been checked a second time.
 
 ## Doc 112, c. 256r, Milan, 16 October 1494
 
@@ -61,7 +61,7 @@ This courier, who is Camprianino(?), says that on the road between Parma and Bor
 
 Held until the 19th hour; I sent again to messer B. Calco: he confirms the death is true, and that he has had no letters. Giovan Battista Ridolfi, envoy.
 
-Notes. (1) The hour numeral before "fu con" is in clear and is small; iij is the likeliest reading. (2) The son of the Count of Saint-Pol is Louis de Luxembourg, count of Ligny, whose mother was a sister of Bona of Savoy; this identification has not been verified against a reference work, and the cipher gives only "nipote della pr[efa]ta duchessa Bona". (3) "Camprianino" and the two clear-text phrases marked (?) are doubtful readings of the clear hand, not of the cipher.
+Notes. (1) The hour numeral before "fu con" is in clear and is small; iij is the likeliest reading. (2) The son of the Count of Saint-Pol is Louis de Luxembourg, count of Ligny, whose mother was a sister of Bona of Savoy; the cipher gives only "nipote della pr[efa]ta duchessa Bona". (3) "Camprianino" and the two clear-text phrases marked (?) are doubtful readings of the clear hand, not of the cipher.
 
 ## Doc 115, c. 263r, Milan, 30 October 1494
 

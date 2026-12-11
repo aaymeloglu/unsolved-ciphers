@@ -37,7 +37,7 @@ So I cannot keep back here that it gives me no little to think about that Mr Zie
 
 I notice this same way of acting at this court too ...
 
-The men: Johann Christoph Zierowsky, Imperial resident in Poland; Gabriel Oxenstierna, Swedish envoy at Vienna; Lorenz Georg von Krockow, Brandenburg envoy at Vienna (the cipher spells Kra-ka-u); the marquis de Sébeville, French envoy at Vienna. These identifications are mine, from the offices named in the text.
+The men: Johann Christoph Zierowsky, Imperial resident in Poland; Gabriel Oxenstierna, Swedish envoy at Vienna; Lorenz Georg von Krockow, Brandenburg envoy at Vienna (the cipher spells Kra-ka-u); the marquis de Sébeville, French envoy at Vienna. The names are identified from the offices given in the text.
 
 ## How it was read
 
@@ -57,6 +57,6 @@ The men: Johann Christoph Zierowsky, Imperial resident in Poland; Gabriel Oxenst
 
 ## Open
 
-- The six holes. A person read two of them (`gehestall`, `gitt`) as transcribed, so those are the writer's or the key's, not the transcription's. At the other four he read a digit differently or could not read one; none of his readings gives a word.
+- The six words that do not read. Andrew Aymeloglu read two of them (`gehestall`, `gitt`) from the image as transcribed, so the fault there is the writer's or the key's. At the other four he read a digit differently or could not read one, and none of his readings gives a word.
 - The left-hand pages of images 303 and 304 belong to the same despatch. Their line ends run into the binding.
 - Image 302 has more cipher from the earlier part of the despatch and was not read. Where the despatch begins was not established.

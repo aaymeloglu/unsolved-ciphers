@@ -4,7 +4,7 @@
     "de": "Hochgebohrner Herr Graf!\n\nEw. Hochgebohrn letztere an den Hof erstattete Bericht-Schreiben durch die Post, und jenes, so Dieselbe durch einen aus Cadix gekommenen französischen Courier abgehen lassen, habe richtig erhalten, und an des Herrn Hof-Canzlers Excellenz gehörig eingeschickt, und zumahlen das letztere noch den nämlichen Tag, als ich es überkommen, durch einen eben zur Abreise fertig gestandenen Courier ohne Verzug weiters expediert.",
     "en": "High-born Count,\n\nI have duly received Your Lordship's latest reports to the court sent by post, and the one you sent through a French courier who had come from Cadiz. I forwarded them to His Excellency the Court Chancellor. In particular, I sent the latter onward without delay on the very day I received it, through a courier who was already ready to depart.",
     "rows": [],
-    "note": "Lightly normalized manuscript prose. The word gehörig and some endings remain less secure; these are not decoded cipher groups."
+    "note": "Lightly normalized. The word gehörig and some endings are uncertain."
   },
   {
     "title": "The memorandum to Wall",
@@ -20,7 +20,7 @@
       "R7",
       "V1"
     ],
-    "note": "The first cipher paragraph ends partway through V1. † marks the defective 119 at the recto/verso join. Deleting it and restoring an encoded en have equal edit cost; no extra substantive word is claimed."
+    "note": "The first cipher paragraph ends partway through V1. † marks a defective group, 119, where the recto ends. It is either a stray group or a miswritten en; neither adds a word."
   },
   {
     "title": "Farinelli, Wall and Minorca",
@@ -36,7 +36,7 @@
       "V7",
       "V8"
     ],
-    "note": "The paragraph begins within V1 and ends within V8, so these boundary lines appear in adjacent sections. Farinelli and no are both explicit values of Secunda 31183. The longer ge-variants remain tentative. Schon is rendered as indeed; the passage expresses hope, not an unconditional Spanish promise."
+    "note": "The paragraph begins within V1 and ends within V8. The key gives both Farinelli and no for Secunda 31183. Gegen rests on handwritten variants in the key and is tentative. Schon is rendered as indeed; Starhemberg is voicing a hope, and no Spanish promise is reported."
   },
   {
     "title": "The courier and further negotiations",
@@ -51,13 +51,13 @@
       "V13",
       "V14"
     ],
-    "note": "Verlangen remains uncertain. The two digits 31 at the end of V9 are visible. Ziner is normalized to Zinner; the code 99 keeps its ordinary Secunda value er here. Other occurrences interpreted as g are explicit inferences."
+    "note": "Verlangen is uncertain. The two digits 31 at the end of V9 are visible in the photograph. Ziner is normalized to Zinner; here 99 has its ordinary Secunda value er."
   },
   {
     "title": "Cleartext closing",
     "de": "Ich beharre mit aller Hochachtung\n\nEw. Hochgebohrn\n\ngehorsamster Diener\n\nGeorg Graf und Herr von Starhemberg\n\nParis den 23ten May 1758.",
     "en": "I remain, with the greatest respect, Your Lordship's most obedient servant,\n\nGeorg, Count and Lord of Starhemberg\n\nParis, 23 May 1758.",
     "rows": [],
-    "note": "Signature and date are visible. The recipient’s personal name is not supplied by the letter; Rosenberg remains a contextual identification."
+    "note": "The signature and date are legible. The letter does not name its recipient; Rosenberg is inferred from context."
   }
 ]

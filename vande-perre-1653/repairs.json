@@ -83,7 +83,7 @@
    "pos": 4,
    "printed": "43",
    "value": "ba",
-   "why": "Splitting printed 43 into 4.3 gives ba under the existing alphabet and completes anabaptisten, agreeing with the English gloss. A dedicated ba group is an alternative; neither mechanism is established from this singleton. Do not add b or ba as a secure cryptanalytic key value."
+   "why": "Splitting printed 43 into 4.3 gives ba under the existing alphabet and completes anabaptisten, agreeing with the English gloss. A dedicated ba group is an alternative, and one occurrence cannot decide between them."
   }
  ]
 }
