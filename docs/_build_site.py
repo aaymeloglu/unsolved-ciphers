@@ -23,6 +23,7 @@ from _ferdinand import build as build_ferdinand
 from _lorenzana import build as build_lorenzana
 from _milan1494 import build as build_milan1494
 from _moray import build as build_moray
+from _parts import CRUMBS, SKIP, region
 from _vandeperre import build as build_vandeperre
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -35,6 +36,9 @@ HEAD_LINKS = re.search(r'(<link rel="preconnect".*?)<style>', OTTOBON, re.S).gro
 STYLE = re.search(r"<style>(.*?)</style>", OTTOBON, re.S).group(1)
 
 EXTRA_STYLE = """
+.scroll.plain { margin-top:0; border:0; border-radius:0; background:none; }
+h2.sub { font-size:1.17em; }
+h3.sub { font-size:1em; }
 .crumbs { max-width:1400px; margin:0 auto; padding-top:16px; font-size:14px; color:var(--muted); }
 .cipher p { font-family:var(--mono); font-size:13.5px; line-height:1.75; margin:0 0 14px; word-spacing:.15em; }
 .cipher p.clear { font-family:var(--serif); font-size:18px; font-style:italic; line-height:1.45; word-spacing:normal; }
@@ -79,7 +83,7 @@ table.ciphers td.links { width:16%; font-size:14px; }
 .pill.substantial { background:var(--sub-bg); color:var(--sub-ink); }
 .pill.partial { background:var(--part-bg); color:var(--part-ink); }
 .pill.open { background:var(--open-bg); color:var(--open-ink); }
-:root { --ver-bg:#e4dcec; --ver-ink:#55397a; --ok-bg:#d9e8d2; --ok-ink:#2f5d2a; --sub-bg:#d5e5e8; --sub-ink:#245560; --part-bg:#f2e1bf; --part-ink:#7d5410; --open-bg:#e2ddd2; --open-ink:#6c655a; }
+:root { --ver-bg:#e4dcec; --ver-ink:#55397a; --ok-bg:#d9e8d2; --ok-ink:#2f5d2a; --sub-bg:#d5e5e8; --sub-ink:#245560; --part-bg:#f2e1bf; --part-ink:#7d5410; --open-bg:#e2ddd2; --open-ink:#655e53; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; } }
 :root[data-theme="dark"] { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; }
 @media screen and (max-width: 900px) {
@@ -96,7 +100,7 @@ table.ciphers td.links { width:16%; font-size:14px; }
   table.ciphers td.yr { font-size:15px; }
 }
 .more { max-width:1400px; margin:0 auto; padding-block:28px; border-bottom:1px solid var(--rule); }
-.more h3 { font-size:20px; margin-bottom:8px; }
+.more h2 { font-size:20px; margin-bottom:8px; }
 .more ul { margin:0; padding-left:18px; max-width:90ch; }
 .more li { margin-bottom:6px; }
 .entry .status { display:inline-block; margin:0 0 10px; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; }
@@ -110,6 +114,7 @@ td.lit i { color:var(--accent); }
 .wide { max-width:1400px; margin:0 auto; padding-block:40px; border-bottom:1px solid var(--rule); scroll-margin-top:56px; }
 .wide h2 { font-size:30px; color:var(--accent); font-style:italic; margin-bottom:18px; }
 .wide .two { display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:start; }
+.wide .two > * { min-width:0; }
 .wide p { margin:0 0 12px; max-width:68ch; }
 .wide h3 { font-size:13px; font-family:var(--sans); font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
 .wide ul { margin:0 0 14px; padding-left:18px; max-width:70ch; font-size:14.5px; }
@@ -128,6 +133,16 @@ footer.colophon li { margin-bottom:4px; }
 """
 
 
+def landmarks(body):
+    """The breadcrumb, then everything down to the colophon as the main landmark, then the colophon."""
+    crumbs = re.match(r'<nav class="crumbs.*?</nav>\n?', body)
+    rest = body[crumbs.end():] if crumbs else body
+    foot = rest.rfind('<footer class="colophon">')
+    foot = len(rest) if foot < 0 else foot
+    return (f'{SKIP}\n{crumbs.group(0) if crumbs else ""}<main id="main" tabindex="-1">\n'
+            f'{rest[:foot].rstrip()}\n</main>\n{rest[foot:]}')
+
+
 def page(title, desc, body):
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -139,7 +154,7 @@ def page(title, desc, body):
 {ICON_LINKS}{HEAD_LINKS}<style>{STYLE}{EXTRA_STYLE}</style>
 </head>
 <body>
-{body}
+{landmarks(body)}
 </body>
 </html>
 """
@@ -151,9 +166,6 @@ ICON_LINKS = (
     '<link rel="apple-touch-icon" href="apple-touch-icon.png">\n'
 )
 
-CRUMBS = '<p class="crumbs screen-only"><a href="index.html">Unsolved ciphers</a> / {}</p>'
-
-
 # ---------------------------------------------------------------- Ottobon
 
 def ottobon_reading():
@@ -161,7 +173,7 @@ def ottobon_reading():
     src = src.replace("</style>", EXTRA_STYLE + "</style>", 1)
     src = src.replace('<link rel="preconnect"', ICON_LINKS + '<link rel="preconnect"', 1)
     crumbs = CRUMBS.format(f'<a href="{REPO}/tree/main/ottobon-1589">write-up and files</a>')
-    src = src.replace('<header class="masthead">', crumbs + '\n<header class="masthead">', 1)
+    src = src.replace('<main id="main"', crumbs + '\n<main id="main"', 1)
     (DOCS / "ottobon-reading.html").write_text(src)
 
 
@@ -209,7 +221,7 @@ def forster_reading():
         if not part.strip():
             continue
         if part.startswith("["):
-            left.append(f'<p class="clear">{html.escape(part[1:-1])}</p>')
+            left.append(f'<p class="clear" lang="fr">{html.escape(part[1:-1])}</p>')
             continue
         out = []
         for tok in re.findall(r"[a-z]+|\d+|,|\n", part):
@@ -232,7 +244,7 @@ def forster_reading():
             lit.append(key[t])
             rd.append(f'[{r["proposed_value"]}]' if r else key[t])
         rows.append(f'<tr><td class="ln">{gi}</td><td class="tok">{" ".join(toks)}</td>'
-                    f'<td class="lit">{"".join(lit)}</td><td class="rd">{"".join(rd)}</td></tr>')
+                    f'<td class="lit">{"".join(lit)}</td><td class="rd" lang="fr">{"".join(rd)}</td></tr>')
 
     by_plain = {}
     for sym, p in key.items():
@@ -242,29 +254,29 @@ def forster_reading():
         f'{", ".join(sorted(s, key=lambda x: (x.isdigit(), int(x) if x.isdigit() else 0, x)))}</td></tr>'
         for p, s in sorted(by_plain.items()))
 
-    french = "".join(f'<p class="{k}">{html.escape(t)}</p>' if k else f"<p>{html.escape(t)}</p>" for k, t in F_FRENCH)
+    french = "".join(f'<p class="{k}" lang="fr">{html.escape(t)}</p>' if k else f'<p lang="fr">{html.escape(t)}</p>' for k, t in F_FRENCH)
     english = "".join(f"<p>{html.escape(t)}</p>" for t in F_ENGLISH)
 
     body = f"""{CRUMBS.format(f'<a href="{REPO}/tree/main/forster-1644">write-up and files</a>')}
 <header class="masthead">
   <p class="eyebrow">Archives départementales du Val-d'Oise, 68 H 8 · France, 13 May 1644</p>
-  <h1>Les voyes de prudence</h1>
+  <h1 lang="fr">Les voyes de prudence</h1>
   <p class="standfirst">A ciphered passage in a letter in the hand of Sir Richard Forster, treasurer of Henrietta Maria's household: spiritual counsel to someone in danger, that preserving one's life is no failing before God.</p>
 </header>
 
 <div class="lede">
   <div>
-    <h3>What the passage says</h3>
+    <h2>What the passage says</h2>
     <p>Forster wrote from France in May 1644. The plaintext names no person, place or title. Karen Britland's abstract says Henrietta Maria, at Exeter, ill, pregnant, and deciding whether to flee to France, made a related request a few days later, which makes her a plausible addressee. Whether Forster composed the counsel or relayed a confessor's is open.</p>
-    <h3>How it was read</h3>
+    <h2>How it was read</h2>
     <p>The cipher is a mixed letter-and-number homophonic substitution: 34 symbols over 207 tokens, in 37 comma-separated words. A search over a French word list with 17th-century spellings, requiring only that each symbol always stand for the same letter, produced most of the key; a dozen symbols were then fixed by hand. The 16 letter-symbols map to 16 distinct plaintext letters, and the 18 number-symbols to 16.</p>
   </div>
   <div>
     <div class="callout">
-      <h3>Earlier readings</h3>
+      <h2>Earlier readings</h2>
       <p>According to Karen Britland's account to Robert Pitt, George Lasry supplied a decipherment after her 2013 article, and Norbert Biermann reached the same solution independently. Pitt published <a href="https://github.com/robertpitt/forster-cipher">his own key</a> a few hours before ours on 14 September 2026. Pitt's key and ours were reached separately and are identical; the earlier reading Britland passed on differs in a few words.</p>
     </div>
-    <h3>Reading the columns</h3>
+    <h2>Reading the columns</h2>
     <p class="legend">Left: the ciphertext in Tomokiyo's transcription of Britland's printed text; commas are word breaks, and the two passages Forster left in clear are in italic. Middle: the key's output in the letter's own spelling, then modernised. Right: an English translation. Square brackets mark the three places where the key's output needs repair; the symbols concerned are marked in the ciphertext. No image of the manuscript is online, so whether those slips are Forster's or a transcriber's is not known.</p>
   </div>
 </div>
@@ -273,7 +285,7 @@ def forster_reading():
   <header class="folio-head"><h2>The passage</h2><p>One page, one side; cipher with two clear passages and the date</p></header>
   <div class="cols">
     <div class="col cipher"><h3>Ciphertext</h3>{"".join(left)}</div>
-    <div class="col it"><h3>French</h3>{french}<p class="hand">Modernised</p><p>{html.escape(F_MODERN)}</p></div>
+    <div class="col it"><h3>French</h3>{french}<p class="hand">Modernised</p><p lang="fr">{html.escape(F_MODERN)}</p></div>
     <div class="col en"><h3>English</h3>{english}</div>
   </div>
   <div class="apparatus">
@@ -287,11 +299,11 @@ def forster_reading():
       <li>Word breaks inside cipher words are unmarked: <em>descrupule</em>, <em>manquera</em> (manquer a), <em>lesreigles</em>, <em>prenezseulement</em>, <em>lesvoyesde</em>, <em>enfaire</em>, <em>parla</em>, <em>lesalut</em>.</li>
     </ul>
     <details class="groups" open><summary>The 37 cipher words with the key's raw output</summary>
-      <div class="scroll"><table><thead><tr><th>Word</th><th>Cipher symbols</th><th>Key output</th><th>Reading</th></tr></thead>
+      <div class="scroll" {region("The 37 cipher words with the key's raw output")}><table><thead><tr><th>Word</th><th>Cipher symbols</th><th>Key output</th><th>Reading</th></tr></thead>
       <tbody>{"".join(rows)}</tbody></table></div>
     </details>
     <details class="groups"><summary>The key, by plaintext letter</summary>
-      <div class="scroll"><table class="keytable"><thead><tr><th>Plain</th><th>Cipher symbols</th></tr></thead><tbody>{keyrows}</tbody></table></div>
+      <div class="scroll" {region("The key, by plaintext letter")}><table class="keytable"><thead><tr><th>Plain</th><th>Cipher symbols</th></tr></thead><tbody>{keyrows}</tbody></table></div>
       <p class="fn">Some letters have only a number (e, q, z), some only a letter-symbol (b, m, o, y); e and t have two numbers each.</p>
     </details>
   </div>
@@ -344,7 +356,7 @@ def index():
       </tr>
       <tr class="verified">
         <td class="yr">1644</td>
-        <td class="name"><a href="forster-reading.html">Les voyes de prudence</a><span class="where">Sir Richard Forster, 13 May 1644 · AD Val-d'Oise, 68 H 8</span></td>
+        <td class="name"><a href="forster-reading.html" lang="fr">Les voyes de prudence</a><span class="where">Sir Richard Forster, 13 May 1644 · AD Val-d'Oise, 68 H 8</span></td>
         <td class="st"><span class="pill verified">Verified</span><span class="note">read earlier by Lasry and by Biermann</span></td>
         <td class="sum">A ciphered passage in a letter by the treasurer of Henrietta Maria's household: counsel that preserving one's life is no failing before God. Mixed letter-and-number homophonic substitution, 207 symbols, three repairs. George Lasry and Norbert Biermann had read it earlier, and Robert Pitt published a key on 14 September 2026.</td>
         <td class="links"><a href="forster-reading.html">Ciphertext, French and English</a> · With the 37 cipher words and the key. <a href="{REPO}/tree/main/forster-1644">Write-up, solver and verification</a>.</td>
@@ -353,7 +365,7 @@ def index():
         <td class="yr">1653</td>
         <td class="name"><a href="vandeperre-reading.html">Dutch cipher in Thurloe</a><span class="where">Vande Perre to de Bruyne, London, August–November 1653 · Birch, Thurloe State Papers i</span></td>
         <td class="st"><span class="pill solved">Deciphered</span><span class="note">two fragments open</span></td>
-        <td class="sum">Paulus van de Perre’s twenty ciphered runs, left as numbers in the intercepted English translations: a reasonable disposition to negotiate, the government awaiting orders with impatience, Harrison and the Anabaptists losing influence, the new Council of State “reckoned to our advantage”, ten ships run, want of masts. A 22-letter alphabetical substitution recovered from the printed digits; Birch’s English glosses agree, and they supply five code meanings. In the earliest letter: “a character to open a lockt chest, <em>ick segghe een cijffer</em>”, I mean a cipher.</td>
+        <td class="sum">Paulus van de Perre’s twenty ciphered runs, left as numbers in the intercepted English translations: a reasonable disposition to negotiate, the government awaiting orders with impatience, Harrison and the Anabaptists losing influence, the new Council of State “reckoned to our advantage”, ten ships run, want of masts. A 22-letter alphabetical substitution recovered from the printed digits; Birch’s English glosses agree, and they supply five code meanings. In the earliest letter: “a character to open a lockt chest, <em lang="nl">ick segghe een cijffer</em>”, I mean a cipher.</td>
         <td class="links"><a href="vandeperre-reading.html">Digits, Dutch and English</a> · <a href="{REPO}/tree/main/vande-perre-1653">Write-up, transcription, key, verification</a>.</td>
       </tr>
       <tr class="verified">
@@ -416,14 +428,14 @@ def index():
         <td class="yr">1568</td>
         <td class="name"><a href="moray-reading.html">The Regent's postscript</a><span class="where">Moray to John Wood, Edinburgh, 13 July 1568 · BL Add MS 32091 f. 213v</span></td>
         <td class="st"><span class="pill substantial">Substantially deciphered</span></td>
-        <td class="sum">Four ciphered lines at the foot of a letter to the Regent's agent at Elizabeth's court, on the day Mary was moved out of Carlisle: her being allowed to stay there, and the sending home of Lord Fleming, "hes done greit evil"; the warning about her return remains partly unread. The conjectural ending “as our friends know” requires an unexplained sign to be omitted. A simple substitution with homophones and word-signs, read from the page image; two person-signs and the last word open.</td>
+        <td class="sum">Four ciphered lines at the foot of a letter to the Regent's agent at Elizabeth's court, on the day Mary was moved out of Carlisle: her being allowed to stay there, and the sending home of Lord Fleming, <span lang="sco">"hes done greit evil"</span>; the warning about her return remains partly unread. The conjectural ending “as our friends know” requires an unexplained sign to be omitted. A simple substitution with homophones and word-signs, read from the page image; two person-signs and the last word open.</td>
         <td class="links"><a href="moray-reading.html">Cipher, Scots and English</a> · <a href="{REPO}/tree/main/moray-1568">Write-up, transcription, key, verification</a>.</td>
       </tr>
       <tr class="substantial">
         <td class="yr">1589</td>
-        <td class="name"><a href="ottobon-reading.html">Carta en cifra de Venecia</a><span class="where">Ottobon to Mocenigo, 27 April 1589 · BNE Mss/994, ff. 34–38</span></td>
+        <td class="name"><a href="ottobon-reading.html" lang="es">Carta en cifra de Venecia</a><span class="where">Ottobon to Mocenigo, 27 April 1589 · BNE Mss/994, ff. 34–38</span></td>
         <td class="st"><span class="pill substantial">Substantially deciphered</span></td>
-        <td class="sum">A Venetian dispatch to the ambassador in France, with the enclosed reply to Henri III's envoy Gondi, who had come to ask for aid and a league. The Republic's surviving key, <em>Ziffra prima</em>, reads all seven cipher pages. Intercepted in Savoy in 1589 and broken then by Philip II's cipher secretary, whose working was lost.</td>
+        <td class="sum">A Venetian dispatch to the ambassador in France, with the enclosed reply to Henri III's envoy Gondi, who had come to ask for aid and a league. The Republic's surviving key, <em lang="it">Ziffra prima</em>, reads all seven cipher pages. Intercepted in Savoy in 1589 and broken then by Philip II's cipher secretary, whose working was lost.</td>
         <td class="links"><a href="ottobon-reading.html">Page-by-page reading</a> · Manuscript images, Italian and English side by side. <a href="{REPO}/tree/main/ottobon-1589">Write-up, transcription, key excerpt and decoder</a>.</td>
       </tr>
       <tr class="substantial">
@@ -435,7 +447,7 @@ def index():
       </tr>
       <tr class="substantial">
         <td class="yr">1758</td>
-        <td class="name"><a href="starhemberg-reading.html">Chiffre aus Paris</a><span class="where">Starhemberg, Paris, 23 May 1758 · Manuscript collation</span></td>
+        <td class="name"><a href="starhemberg-reading.html" lang="de">Chiffre aus Paris</a><span class="where">Starhemberg, Paris, 23 May 1758 · Manuscript collation</span></td>
         <td class="st"><span class="pill substantial">Substantially deciphered</span></td>
         <td class="sum">A letter about bringing Spain into the Seven Years’ War, read from end to end with the surviving 1752 key. Farinelli’s statement to the recipient agrees with Wall’s to the French ambassador, and raises hopes that ceding Minorca would bring Spain in. Eleven places need a conjectural repair to the digits, and several words are uncertain.</td>
         <td class="links"><a href="starhemberg-reading.html">Cipher rows, German and English</a> · <a href="{REPO}/tree/main/starhemberg-1758">Write-up, keys, scripts and audit</a>.</td>
@@ -525,7 +537,7 @@ def index():
 </script>
 
 <div class="more">
-  <h3>Also in the repository</h3>
+  <h2>Also in the repository</h2>
   <ul>
     <li><a href="{REPO}/blob/main/SHORTLIST.md">Shortlist</a> of candidates.</li>
   </ul>

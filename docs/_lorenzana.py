@@ -2,6 +2,8 @@
 import csv
 from html import escape
 
+from _parts import region
+
 
 def paragraphs(path):
     return [escape(block) for block in path.read_text().strip().split("\n\n")
@@ -28,14 +30,14 @@ def build(root, docs, page, crumbs, repo):
     body = f"""{crumbs.format(f'<a href="{source}">Write-up and files</a>')}
 <header class="masthead"><p class="eyebrow">Lorenzana · 17 April 1432 · ASF MAP V, c. 208r</p>
 <h1>{title}</h1><p class="standfirst">{desc}</p></header>
-<main><section class="wide"><h2>The letter</h2>
+<section class="wide"><h2>The letter</h2>
 <p>Italian and English, paragraph by paragraph. Brackets mark uncertain words, gaps and editorial supplies.</p>
 <div class="two"><h3>Italian</h3><h3>English</h3></div>{reading}</section>
 <section class="wide"><h2>The cipher in manuscript order</h2>
 <p>Twenty sign values come from a glossed letter of 8 December 1431. Five more are inferred from this letter.
 The table shows the literal key output with proposed word divisions. The Italian above regularizes spelling.</p>
-<div class="scroll"><table><thead><tr><th>Line</th><th>Cipher signs</th><th>Literal reading</th></tr></thead>
+<div class="scroll" {region("Cipher signs and literal reading")}><table><thead><tr><th>Line</th><th>Cipher signs</th><th>Literal reading</th></tr></thead>
 <tbody>{rows}</tbody></table></div>
 <p><a href="https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=6242">Manuscript recto</a> ·
-<a href="{source}">Key and verification</a></p></section></main>"""
+<a href="{source}">Key and verification</a></p></section>"""
     (docs / "lorenzana-reading.html").write_text(page(title, desc, body))

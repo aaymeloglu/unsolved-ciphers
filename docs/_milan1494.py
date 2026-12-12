@@ -5,6 +5,8 @@ import html
 import json
 import re
 
+from _parts import scroll
+
 FILES = "https://github.com/aaymeloglu/unsolved-ciphers/blob/main/milan-1494/"
 TIER_MARK = {"strict": "", "forced": "ᶠ", "lenient": "ˡ", "doubt": "⁇", "unread": ""}
 LETTERS = {
@@ -40,7 +42,9 @@ def md_inline(s):
 
 
 def md_blocks(text):
-    out = []
+    """Markdown blocks to HTML. The Italian text stands under a heading that begins "Doc" or
+    "Italian"; its paragraphs are marked as Italian until the next heading."""
+    out, lang = [], ""
     for block in re.split(r"\n\s*\n", text.strip()):
         block = block.strip()
         if not block:
@@ -50,9 +54,11 @@ def md_blocks(text):
             out.append("<ul>" + "".join(f"<li>{md_inline(i.replace(chr(10), ' '))}</li>" for i in items) + "</ul>")
         elif block.startswith("#"):
             level = len(block) - len(block.lstrip("#"))
-            out.append(f"<h{level + 1}>{md_inline(block.lstrip('#').strip())}</h{level + 1}>")
+            heading = block.lstrip("#").strip()
+            lang = ' lang="it"' if heading.startswith(("Doc ", "Italian")) else ""
+            out.append(f'<h{level} class="sub">{md_inline(heading)}</h{level}>')
         else:
-            out.append(f"<p>{md_inline(block.replace(chr(10), ' '))}</p>")
+            out.append(f"<p{lang}>{md_inline(block.replace(chr(10), ' '))}</p>")
     return "\n".join(out)
 
 
@@ -102,8 +108,8 @@ def table(rows, gen):
         signs, words, notes = [], [], []
         for r in items:
             if r["kind"] == "clear":
-                signs.append(f'<span class="clear">[{html.escape(r["reading"])}]</span>')
-                words.append(f'<span class="clear">{html.escape(r["reading"])}</span>')
+                signs.append(f'<span class="clear" lang="it">[{html.escape(r["reading"])}]</span>')
+                words.append(f'<span class="clear" lang="it">{html.escape(r["reading"])}</span>')
                 continue
             signs.append(f"<code>{html.escape(r['tokens'])}</code>")
             if r["kind"] == "null":
@@ -112,10 +118,10 @@ def table(rows, gen):
             if tier == "unread":
                 words.append(f'<strong title="unread; key gives {html.escape(lit)}">[?]</strong>')
             else:
-                words.append(f'<em title="key gives {html.escape(lit)}; grade {g}">{html.escape(rd)}</em>{TIER_MARK[tier]}<sub>{g}</sub>')
+                words.append(f'<em lang="it" title="key gives {html.escape(lit)}; grade {g}">{html.escape(rd)}</em>{TIER_MARK[tier]}<sub>{g}</sub>')
             if r["note"]:
                 notes.append(f"<b>{html.escape(rd if tier != 'unread' else lit)}</b>: {html.escape(r['note'])}")
-        trs.append(f"<tr><th>{ln}</th><td class=\"ct\">{' · '.join(signs)}</td><td>{' '.join(words)}</td><td>{'; '.join(notes)}</td></tr>")
+        trs.append(f"<tr><th scope=\"row\">{ln}</th><td class=\"ct\">{' · '.join(signs)}</td><td>{' '.join(words)}</td><td>{'; '.join(notes)}</td></tr>")
     return "".join(trs)
 
 
@@ -149,12 +155,12 @@ def build(root, docs, page, crumbs, repo):
 <section>
   <h2>Cipher, word by word</h2>
   <p>Each sign has a label, listed in the key below; <code>label=value</code> gives the value chosen for a sign that has more than one, <code>{{…}}</code> other possible readings of the shape, a trailing <code>?</code> a poorly seen sign, <code>^</code> a raised sign. Clear text is in brackets. In the reading, ᶠ marks a word where only one choice of values gives a word, ˡ one chosen for sense, by a language model or by hand, ⁇ a doubtful one. The subscript letter grades the word: H if every sign value is on the key sheet, C if one rests on a contemporary gloss, S if one is fitted to the text or only one choice gives a word, M if the word is chosen for sense or doubtful, I if it depends on an inferred sign. Hover over a word for what the key gives.</p>
-  <table class="reading"><thead><tr><th></th><th>Transcription</th><th>Reading</th><th>Notes</th></tr></thead><tbody>{table(rows, gen[letter])}</tbody></table>
+  {scroll("Transcription, reading and notes", f'<table class="reading"><thead><tr><th scope="col"><span class="vh">Leaf and line</span></th><th>Transcription</th><th>Reading</th><th>Notes</th></tr></thead><tbody>{table(rows, gen[letter])}</tbody></table>')}
 </section>
 <section>
   <h2>The key</h2>
   <p>The Milan embassy key sheet, ASF MAP LXXII 183 (verso endorsed "Cifra con Paulantonio Soderini"), with the signs the letters use beyond it. The grade says where a value comes from, with the letters used above. Docs. 112 to 115 are Ridolfi's letters of October 1494, and doc. 114, of 22 October, has a contemporary decipherment between its lines. The <a href="{repo}/blob/main/milan-1494/README.md">write-up</a> has the tests and the open points.</p>
-  <table class="key"><thead><tr><th>Label</th><th>Shape</th><th>Values</th><th>Grade</th><th>Basis</th></tr></thead><tbody>{keyrows}</tbody></table>
+  {scroll("The key", f'<table class="key"><thead><tr><th>Label</th><th>Shape</th><th>Values</th><th>Grade</th><th>Basis</th></tr></thead><tbody>{keyrows}</tbody></table>')}
 </section>
 <section>
   <h2>Sources</h2>

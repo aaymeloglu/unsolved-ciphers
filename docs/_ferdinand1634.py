@@ -3,6 +3,8 @@ import csv
 import html
 import json
 
+from _parts import region
+
 
 def build_section(root, repo):
     folder = root / 'ferdinand-1634'
@@ -36,7 +38,7 @@ def build_section(root, repo):
             text = '[' + text + '?]'
         elif span['status'] == 'emendation':
             text += '<sup>†</sup>'
-        return f'<span title="{escape(span["id"] + ": " + span["note"], quote=True)}">{text}</span>'
+        return f'<span lang="la" title="{escape(span["id"] + ": " + span["note"], quote=True)}">{text}</span>'
 
     parts = [f'''
 <section class="wide" id="letter-1634">
@@ -70,7 +72,7 @@ def build_section(root, repo):
     <div class="col en"><h3>Sense</h3><p>{sense}</p></div>
   </div>
   <div class="apparatus"><details class="groups"><summary>Key output and notes</summary>
-    <div class="scroll"><table><thead><tr><th>Span</th><th>What the key gives</th><th>Proposed reading</th><th>Note</th></tr></thead><tbody>{''.join(notes)}</tbody></table></div>
+    <div class="scroll" {region(f"Key output and notes: {title}")}><table><thead><tr><th>Span</th><th>What the key gives</th><th>Proposed reading</th><th>Note</th></tr></thead><tbody>{''.join(notes)}</tbody></table></div>
   </details></div>
 </section>''')
     parts.append(f'''

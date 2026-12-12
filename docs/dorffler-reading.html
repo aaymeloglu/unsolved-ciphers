@@ -25,13 +25,19 @@
 body { background:var(--paper); color:var(--ink); font-family:var(--sans); font-size:15.5px; line-height:1.55; padding-inline:clamp(16px,3vw,40px); padding-block:0 64px; }
 a { color:var(--link); text-decoration-thickness:1px; text-underline-offset:2px; }
 h1,h2,h3,h4 { font-family:var(--serif); font-weight:500; margin:0; text-wrap:balance; }
+.skip { position:absolute; left:8px; top:8px; z-index:20; padding:8px 14px; background:var(--paper); color:var(--ink); border-radius:3px; outline:2px solid var(--link); transform:translateY(-200%); }
+.skip:focus { transform:none; }
+main:focus { outline:none; }
+/* A language tag must not swap letterforms: EB Garamond sets Latin u as v when the text is marked as Latin. */
+body [lang] { font-feature-settings:"locl" 0; }
+.vh { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
 .masthead { max-width:1400px; margin:0 auto; padding-block:40px 24px; border-bottom:1px solid var(--rule); }
 .eyebrow { font-family:var(--sans); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); margin:0 0 10px; }
 .masthead h1 { font-size:clamp(34px,5vw,58px); line-height:1.02; font-style:italic; font-weight:400; }
 .standfirst { font-family:var(--serif); font-size:clamp(18px,2vw,22px); line-height:1.4; max-width:62ch; margin:18px 0 0; }
 .lede { display:grid; grid-template-columns:1fr 1fr; gap:32px; max-width:1400px; margin:0 auto; padding-block:24px; border-bottom:1px solid var(--rule); }
 .lede p { margin:0 0 12px; max-width:62ch; }
-.lede h3 { font-size:20px; margin-bottom:8px; }
+.lede h2 { font-size:20px; margin-bottom:8px; }
 .callout { border-left:3px solid var(--accent); padding-left:16px; }
 .legend { font-size:14px; color:var(--muted); }
 .legend code, .apparatus code { font-family:var(--mono); font-size:.9em; background:var(--code); padding:1px 4px; border-radius:3px; }
@@ -83,7 +89,7 @@ dialog.lightbox::backdrop { background:rgba(0,0,0,.72); }
 @media screen and (max-width: 680px) { .cols, .lede, footer.colophon { grid-template-columns:1fr; } .scan { max-width:100%; } .col.it p { font-size:18px; } }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior:smooth; } }
 @media print {
-  .screen-only { display:none; }
+  .screen-only, .skip { display:none; }
   @page { size: 11in 8.5in; margin: 0.45in 0.5in; }
   body { background:#fff; color:#111; font-size:10.5px; padding-inline:0; padding-block:0; }
   :root { --paper:#fff; --surface:#f5f5f2; --ink:#111; --muted:#555; --rule:#bbb; --accent:#7a2f24; --link:#1f4f5c; --code:#eee; }
@@ -93,7 +99,7 @@ dialog.lightbox::backdrop { background:rgba(0,0,0,.72); }
   .masthead h1 { font-size:34px; }
   .standfirst { font-size:14px; }
   .lede { padding-block:12px; gap:24px; page-break-after:always; }
-  .lede h3 { font-size:14px; }
+  .lede h2 { font-size:14px; }
   .folio { page-break-before:always; padding-block:0 12px; border-bottom:0; }
   .folio-head { margin-bottom:8px; }
   .folio-head h2 { font-size:22px; }
@@ -110,6 +116,9 @@ dialog.lightbox::backdrop { background:rgba(0,0,0,.72); }
   footer.colophon { page-break-before:always; padding-block:0; font-size:10px; }
 }
 
+.scroll.plain { margin-top:0; border:0; border-radius:0; background:none; }
+h2.sub { font-size:1.17em; }
+h3.sub { font-size:1em; }
 .crumbs { max-width:1400px; margin:0 auto; padding-top:16px; font-size:14px; color:var(--muted); }
 .cipher p { font-family:var(--mono); font-size:13.5px; line-height:1.75; margin:0 0 14px; word-spacing:.15em; }
 .cipher p.clear { font-family:var(--serif); font-size:18px; font-style:italic; line-height:1.45; word-spacing:normal; }
@@ -154,7 +163,7 @@ table.ciphers td.links { width:16%; font-size:14px; }
 .pill.substantial { background:var(--sub-bg); color:var(--sub-ink); }
 .pill.partial { background:var(--part-bg); color:var(--part-ink); }
 .pill.open { background:var(--open-bg); color:var(--open-ink); }
-:root { --ver-bg:#e4dcec; --ver-ink:#55397a; --ok-bg:#d9e8d2; --ok-ink:#2f5d2a; --sub-bg:#d5e5e8; --sub-ink:#245560; --part-bg:#f2e1bf; --part-ink:#7d5410; --open-bg:#e2ddd2; --open-ink:#6c655a; }
+:root { --ver-bg:#e4dcec; --ver-ink:#55397a; --ok-bg:#d9e8d2; --ok-ink:#2f5d2a; --sub-bg:#d5e5e8; --sub-ink:#245560; --part-bg:#f2e1bf; --part-ink:#7d5410; --open-bg:#e2ddd2; --open-ink:#655e53; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; } }
 :root[data-theme="dark"] { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; }
 @media screen and (max-width: 900px) {
@@ -171,7 +180,7 @@ table.ciphers td.links { width:16%; font-size:14px; }
   table.ciphers td.yr { font-size:15px; }
 }
 .more { max-width:1400px; margin:0 auto; padding-block:28px; border-bottom:1px solid var(--rule); }
-.more h3 { font-size:20px; margin-bottom:8px; }
+.more h2 { font-size:20px; margin-bottom:8px; }
 .more ul { margin:0; padding-left:18px; max-width:90ch; }
 .more li { margin-bottom:6px; }
 .entry .status { display:inline-block; margin:0 0 10px; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; }
@@ -185,6 +194,7 @@ td.lit i { color:var(--accent); }
 .wide { max-width:1400px; margin:0 auto; padding-block:40px; border-bottom:1px solid var(--rule); scroll-margin-top:56px; }
 .wide h2 { font-size:30px; color:var(--accent); font-style:italic; margin-bottom:18px; }
 .wide .two { display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:start; }
+.wide .two > * { min-width:0; }
 .wide p { margin:0 0 12px; max-width:68ch; }
 .wide h3 { font-size:13px; font-family:var(--sans); font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
 .wide ul { margin:0 0 14px; padding-left:18px; max-width:70ch; font-size:14.5px; }
@@ -203,7 +213,9 @@ footer.colophon li { margin-bottom:4px; }
 </style>
 </head>
 <body>
-<p class="crumbs screen-only"><a href="index.html">Unsolved ciphers</a> / <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1682">write-up and files</a></p>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="crumbs screen-only" aria-label="Breadcrumb"><a href="index.html">Unsolved ciphers</a> / <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1682">write-up and files</a></nav>
+<main id="main" tabindex="-1">
 <header class="masthead">
   <p class="eyebrow">Verified against the clerk’s decipherment · 116 of 122 cipher words · 9 December 2026</p>
   <h1>Simon Dörffler to Charles XI, Kraków, 6 December 1682</h1>
@@ -212,18 +224,18 @@ footer.colophon li { margin-bottom:4px; }
 <section>
   <h2>German and English</h2>
   <p>Words in italics stand in clear on the page. The six words in bold do not read as the cipher is written. Square brackets mark letters the cipher as written does not give.</p>
-  <blockquote>... [a]n seinen O[r]th gestellet <strong>sews</strong> lasse. <em>Unterdeßen weiter</em> nichts <strong>nur et</strong> untersuche noch verlange, als daß E. K. Mt. von der Sachen Bewantnus <strong>fl</strong> hier in Pohlen allemahl klaren und grundlichen Unterricht haben mögen.</blockquote><blockquote><em>Allso kan</em> hierbey auch nicht verhalten, welcher Gestalt mir nicht wenig Nachdenckens giebet, daß <em>Mr Zierowsky die</em> Tractirung einer Alliance mit Pohlen so secrete <strong>gehestall</strong>, <em>da aber Hr</em> E. K. Mt. Pleni[po]tentiarius am Kayserlichen Hofe, Herr Graf Oxenstiern, mich berichtet, <em>eben damahls als</em> der Brandenburgsche Envoye Monsieur Krakau zu Wien gewesen, <em>die</em> Kayserliche Ministri fre[y] und of[fe]ntlich debitirt gehabt, daß eine triple Alliance zwischen dem Kayser, E. K. Mt. <strong>b</strong> Pohlen geschlossen und so <strong>gitt</strong> als klar und richtig ware. <em>Also durch der</em> Frantzösche Ministe[r] Sebbeuille allarmirt und bewogen [w]orden, seine Apprehension gegen den Herrn Grafen mercken zu lassen.</blockquote><blockquote><em>Eben diese Maniere</em> zu agiren mercke ich auch bey diesem Ho[fe] ...</blockquote>
+  <blockquote lang="de">... [a]n seinen O[r]th gestellet <strong>sews</strong> lasse. <em>Unterdeßen weiter</em> nichts <strong>nur et</strong> untersuche noch verlange, als daß E. K. Mt. von der Sachen Bewantnus <strong>fl</strong> hier in Pohlen allemahl klaren und grundlichen Unterricht haben mögen.</blockquote><blockquote lang="de"><em>Allso kan</em> hierbey auch nicht verhalten, welcher Gestalt mir nicht wenig Nachdenckens giebet, daß <em>Mr Zierowsky die</em> Tractirung einer Alliance mit Pohlen so secrete <strong>gehestall</strong>, <em>da aber Hr</em> E. K. Mt. Pleni[po]tentiarius am Kayserlichen Hofe, Herr Graf Oxenstiern, mich berichtet, <em>eben damahls als</em> der Brandenburgsche Envoye Monsieur Krakau zu Wien gewesen, <em>die</em> Kayserliche Ministri fre[y] und of[fe]ntlich debitirt gehabt, daß eine triple Alliance zwischen dem Kayser, E. K. Mt. <strong>b</strong> Pohlen geschlossen und so <strong>gitt</strong> als klar und richtig ware. <em>Also durch der</em> Frantzösche Ministe[r] Sebbeuille allarmirt und bewogen [w]orden, seine Apprehension gegen den Herrn Grafen mercken zu lassen.</blockquote><blockquote lang="de"><em>Eben diese Maniere</em> zu agiren mercke ich auch bey diesem Ho[fe] ...</blockquote>
   <p>... let it rest in its place. Meanwhile I neither look into nor ask for anything further (?) than that Your Royal Majesty may always have clear and thorough information on how the matter stands here in Poland.</p><p>So I cannot keep back here that it gives me no little to think about that Mr Zierowsky [keeps] the negotiation of an alliance with Poland so secret, whereas Your Royal Majesty&#x27;s plenipotentiary at the Imperial court, Count Oxenstierna, reports to me that just when the Brandenburg envoy Monsieur Krockow was in Vienna, the Imperial ministers gave it out freely and openly that a triple alliance between the Emperor, Your Royal Majesty and Poland had been concluded and was as good as clear and settled (the clerk: <em>so weit als klar und richtig</em>). By this the French minister Sébeville was alarmed and moved to let the Count see his apprehension.</p><p>I notice this same way of acting at this court too ...</p><p>The men: Johann Christoph Zierowsky, Imperial resident in Poland; Gabriel Oxenstierna, Swedish envoy at Vienna; Lorenz Georg von Krockow, Brandenburg envoy at Vienna (the cipher spells Kra-ka-u); the marquis de Sébeville, French envoy at Vienna. The names are identified from the offices given in the text.</p>
 </section>
 <section>
   <h2>The page, line by line</h2>
   <p>The numbers as read from the image, and what the key gives for them. Bold numbers are the one-digit slips; underlined numbers are doubtful digits read the second way. Words in italics are in clear on the page.</p>
-  <table class="reading"><thead><tr><th></th><th>Code groups</th><th>Key output</th></tr></thead><tbody><tr><th>R01</th><td class="ct"><strong>14</strong>.28.33.231.18.28.29.<strong>32</strong>.60.48.87.59.132.25.102</td><td>anseinenorthgestelle</td></tr><tr><th>R02</th><td class="ct">34.127.62.59.101.33.127 <em>übermahsch? weiter</em></td><td>tsewslasse <em>übermahsch? weiter</em></td></tr><tr><th>R03</th><td class="ct">196.33.198.18.34.218.130.16.92.<u>197</u>.209.<u>101</u>.28.87</td><td>nichtsnuretuntersuchenochverlange</td></tr><tr><th>R04</th><td class="ct">147.154.295.211.156.126.16.92.28.67.136.28.34.115.33</td><td>alsdassekmtvondersachenbewantnus</td></tr><tr><th>R05</th><td class="ct">19.51.93.18.32.23.28.331.40.25.102.106.22.25.24.101</td><td>flhierinpohlenallemahlkla</td></tr><tr><th>R06</th><td class="ct">122.28.215.47.125.28.17.188.18.28.218.123.16.48.60</td><td>renundgrundlichenunterricht</td></tr><tr><th>R07</th><td class="ct">91.67.28.194.28 <em>allso hat</em> 93.18.32.152.149.196.209</td><td>habenmögen <em>allso hat</em> hierbeyauchnichtver</td></tr><tr><th>R08</th><td class="ct">91.25.132.28.221.32.87.33.131.25.34.108.32.196</td><td>haltenwelchergestaltmirnicht</td></tr><tr><th>R09</th><td class="ct">137.113.47.195.157.16.97.28.33.88.18.67.34.154 <em>Mr</em></td><td>wenignachdenckensgiebetdass <em>Mr</em></td></tr><tr><th>R10</th><td class="ct"><em>Zierowsky iz</em> 34.121.42.133.125.28.21.231.165.253.192</td><td><em>Zierowsky iz</em> tractirungeineralliancemit</td></tr><tr><th>R11</th><td class="ct">331.129.<u>127</u>.16.122.132.87.92.59.131.26 <em>da aber H?</em></td><td>pohlensosecretegehestall <em>da aber H?</em></td></tr><tr><th>R12</th><td class="ct"><em>wir?</em> 295.30.<u>102</u>.113.<strong>119</strong>.132.28.133.14.123.61.33</td><td><em>wir?</em> ekmtplenipotentiarius</td></tr><tr><th>R13</th><td class="ct">14.27.316.188.18.28.94.82.311.47.121.19.29.37.18.28</td><td>amkayserlichenhofeherrgrafoxen</td></tr><tr><th>R14</th><td class="ct">33.34.23.18.32.28.191.67.123.16.48.132.34 <em>eben</em></td><td>stiernmichberichtet <em>eben</em></td></tr><tr><th>R15</th><td class="ct"><em>damahls ? dass</em> 156.261.33.16.92.294.109.28.128.18</td><td><em>damahls ? dass</em> derbrandenburgscheenvoyemonsie</td></tr><tr><th>R16</th><td class="ct">61.32.24.121.<u>96</u>.35.145.<u>346</u>.87.137.127.28 <em>die</em></td><td>urkrakauzuwiengewesen <em>die</em></td></tr><tr><th>R17</th><td class="ct">316.188.18.108.113.33.34.123.19.<u>122</u>.<strong>64</strong>.215.29.45</td><td>kayserlicheministrifreyundof</td></tr><tr><th>R18</th><td class="ct"><strong>82</strong>.28.34.188.77.68.133.32.34.87.91.15.34.154</td><td>fentlichdebitirtgehabtdass</td></tr><tr><th>R19</th><td class="ct"><u>231</u>.18.<u>60</u>.123.56.102.253.230.77.27.316.295</td><td>einetriplealliancezwischendemkayserekmt</td></tr><tr><th>R20</th><td class="ct">15.331.87.33.16.22.104.33.127.28.215.129.88.34.60</td><td>bpohlengeschlossenundsogitt</td></tr><tr><th>R21</th><td class="ct">147.50.101.32.215.123.42.22.133.21.136.122 <em>also</em></td><td>alsklarundrichtigware <em>also</em></td></tr><tr><th>R22</th><td class="ct"><em>dieß? aber</em> 303.16.92.108.113.33.132.<strong>32</strong>.127.15.67</td><td><em>dieß? aber</em> frantzöscheministersebbe</td></tr><tr><th>R23</th><td class="ct">35.23.26.18.40.51.101.32.108.32.34.215.67.139.87.28</td><td>uilleallarmirtundbewogen</td></tr><tr><th>R24</th><td class="ct"><strong>139</strong>.32.157.33.231.18.14.30.56.122.92.28.128.29.28</td><td>wordenseineapprehension</td></tr><tr><th>R25</th><td class="ct">87.87.28.157.311.28.47.121.82.28.107.32.16.97.28</td><td>gegendenherrngrafenmercken</td></tr><tr><th>R26</th><td class="ct">145.101.33.127.28 <em>Eben diese maniere</em> 145.14.88</td><td>zulassen <em>Eben diese maniere</em> zuagi</td></tr><tr><th>R27</th><td class="ct">122.28.107.32.16.97.177.149.152.159.127.27.94</td><td>renmerckeichauchbeydiesemho</td></tr></tbody></table>
+  <div class="scroll plain" role="region" aria-label="Code groups and key output" tabindex="0"><table class="reading"><thead><tr><th scope="col"><span class="vh">Line</span></th><th>Code groups</th><th>Key output</th></tr></thead><tbody><tr><th scope="row">R01</th><td class="ct"><strong>14</strong>.28.33.231.18.28.29.<strong>32</strong>.60.48.87.59.132.25.102</td><td>anseinenorthgestelle</td></tr><tr><th scope="row">R02</th><td class="ct">34.127.62.59.101.33.127 <em>übermahsch? weiter</em></td><td>tsewslasse <em>übermahsch? weiter</em></td></tr><tr><th scope="row">R03</th><td class="ct">196.33.198.18.34.218.130.16.92.<u>197</u>.209.<u>101</u>.28.87</td><td>nichtsnuretuntersuchenochverlange</td></tr><tr><th scope="row">R04</th><td class="ct">147.154.295.211.156.126.16.92.28.67.136.28.34.115.33</td><td>alsdassekmtvondersachenbewantnus</td></tr><tr><th scope="row">R05</th><td class="ct">19.51.93.18.32.23.28.331.40.25.102.106.22.25.24.101</td><td>flhierinpohlenallemahlkla</td></tr><tr><th scope="row">R06</th><td class="ct">122.28.215.47.125.28.17.188.18.28.218.123.16.48.60</td><td>renundgrundlichenunterricht</td></tr><tr><th scope="row">R07</th><td class="ct">91.67.28.194.28 <em>allso hat</em> 93.18.32.152.149.196.209</td><td>habenmögen <em>allso hat</em> hierbeyauchnichtver</td></tr><tr><th scope="row">R08</th><td class="ct">91.25.132.28.221.32.87.33.131.25.34.108.32.196</td><td>haltenwelchergestaltmirnicht</td></tr><tr><th scope="row">R09</th><td class="ct">137.113.47.195.157.16.97.28.33.88.18.67.34.154 <em>Mr</em></td><td>wenignachdenckensgiebetdass <em>Mr</em></td></tr><tr><th scope="row">R10</th><td class="ct"><em>Zierowsky iz</em> 34.121.42.133.125.28.21.231.165.253.192</td><td><em>Zierowsky iz</em> tractirungeineralliancemit</td></tr><tr><th scope="row">R11</th><td class="ct">331.129.<u>127</u>.16.122.132.87.92.59.131.26 <em>da aber H?</em></td><td>pohlensosecretegehestall <em>da aber H?</em></td></tr><tr><th scope="row">R12</th><td class="ct"><em>wir?</em> 295.30.<u>102</u>.113.<strong>119</strong>.132.28.133.14.123.61.33</td><td><em>wir?</em> ekmtplenipotentiarius</td></tr><tr><th scope="row">R13</th><td class="ct">14.27.316.188.18.28.94.82.311.47.121.19.29.37.18.28</td><td>amkayserlichenhofeherrgrafoxen</td></tr><tr><th scope="row">R14</th><td class="ct">33.34.23.18.32.28.191.67.123.16.48.132.34 <em>eben</em></td><td>stiernmichberichtet <em>eben</em></td></tr><tr><th scope="row">R15</th><td class="ct"><em>damahls ? dass</em> 156.261.33.16.92.294.109.28.128.18</td><td><em>damahls ? dass</em> derbrandenburgscheenvoyemonsie</td></tr><tr><th scope="row">R16</th><td class="ct">61.32.24.121.<u>96</u>.35.145.<u>346</u>.87.137.127.28 <em>die</em></td><td>urkrakauzuwiengewesen <em>die</em></td></tr><tr><th scope="row">R17</th><td class="ct">316.188.18.108.113.33.34.123.19.<u>122</u>.<strong>64</strong>.215.29.45</td><td>kayserlicheministrifreyundof</td></tr><tr><th scope="row">R18</th><td class="ct"><strong>82</strong>.28.34.188.77.68.133.32.34.87.91.15.34.154</td><td>fentlichdebitirtgehabtdass</td></tr><tr><th scope="row">R19</th><td class="ct"><u>231</u>.18.<u>60</u>.123.56.102.253.230.77.27.316.295</td><td>einetriplealliancezwischendemkayserekmt</td></tr><tr><th scope="row">R20</th><td class="ct">15.331.87.33.16.22.104.33.127.28.215.129.88.34.60</td><td>bpohlengeschlossenundsogitt</td></tr><tr><th scope="row">R21</th><td class="ct">147.50.101.32.215.123.42.22.133.21.136.122 <em>also</em></td><td>alsklarundrichtigware <em>also</em></td></tr><tr><th scope="row">R22</th><td class="ct"><em>dieß? aber</em> 303.16.92.108.113.33.132.<strong>32</strong>.127.15.67</td><td><em>dieß? aber</em> frantzöscheministersebbe</td></tr><tr><th scope="row">R23</th><td class="ct">35.23.26.18.40.51.101.32.108.32.34.215.67.139.87.28</td><td>uilleallarmirtundbewogen</td></tr><tr><th scope="row">R24</th><td class="ct"><strong>139</strong>.32.157.33.231.18.14.30.56.122.92.28.128.29.28</td><td>wordenseineapprehension</td></tr><tr><th scope="row">R25</th><td class="ct">87.87.28.157.311.28.47.121.82.28.107.32.16.97.28</td><td>gegendenherrngrafenmercken</td></tr><tr><th scope="row">R26</th><td class="ct">145.101.33.127.28 <em>Eben diese maniere</em> 145.14.88</td><td>zulassen <em>Eben diese maniere</em> zuagi</td></tr><tr><th scope="row">R27</th><td class="ct">122.28.107.32.16.97.177.149.152.159.127.27.94</td><td>renmerckeichauchbeydiesemho</td></tr></tbody></table></div>
 </section>
 <section>
   <h2>One-digit slips</h2>
   <p>At these 7 groups the word comes out only with one digit changed against the ink. 109 of the 122 cipher words read with no digit changed.</p>
-  <table class="key"><thead><tr><th>Place</th><th>On the page</th><th>Taken</th><th>Word</th></tr></thead><tbody><tr><td>R01, group 1</td><td>18</td><td>14</td><td>en &gt; an; the clerk&#x27;s line reads an</td></tr><tr><td>R01, group 8</td><td>34</td><td>32</td><td>Otth &gt; Orth</td></tr><tr><td>R12, group 5</td><td>149</td><td>119</td><td>Pleni-auch-tentiarius &gt; Plenipotentiarius; the clerk&#x27;s line above reads Plenipotenti...</td></tr><tr><td>R17, group 11</td><td>63</td><td>64</td><td>frex &gt; frey; the clerk&#x27;s line reads frey</td></tr><tr><td>R18, group 1</td><td>62</td><td>82</td><td>of-w-ntlich &gt; of-fe-ntlich; the clerk&#x27;s line reads offentlich</td></tr><tr><td>R22, group 8</td><td>34</td><td>32</td><td>Ministet &gt; Minister; the clerk&#x27;s line reads Minister</td></tr><tr><td>R24, group 1</td><td>129</td><td>139</td><td>sorden &gt; worden</td></tr></tbody></table>
+  <div class="scroll plain" role="region" aria-label="One-digit slips" tabindex="0"><table class="key"><thead><tr><th>Place</th><th>On the page</th><th>Taken</th><th>Word</th></tr></thead><tbody><tr><td>R01, group 1</td><td>18</td><td>14</td><td>en &gt; an; the clerk&#x27;s line reads an</td></tr><tr><td>R01, group 8</td><td>34</td><td>32</td><td>Otth &gt; Orth</td></tr><tr><td>R12, group 5</td><td>149</td><td>119</td><td>Pleni-auch-tentiarius &gt; Plenipotentiarius; the clerk&#x27;s line above reads Plenipotenti...</td></tr><tr><td>R17, group 11</td><td>63</td><td>64</td><td>frex &gt; frey; the clerk&#x27;s line reads frey</td></tr><tr><td>R18, group 1</td><td>62</td><td>82</td><td>of-w-ntlich &gt; of-fe-ntlich; the clerk&#x27;s line reads offentlich</td></tr><tr><td>R22, group 8</td><td>34</td><td>32</td><td>Ministet &gt; Minister; the clerk&#x27;s line reads Minister</td></tr><tr><td>R24, group 1</td><td>129</td><td>139</td><td>sorden &gt; worden</td></tr></tbody></table></div>
   <p>Cyphersolver's reviewers compared the reading with the Stockholm clerk's decipherment between the lines and found that it agrees (<a href="https://github.com/dbourdeau/cyphersolver/pull/1561#issuecomment-7554927442">review, 9 December 2026</a>). The clerk has <em>seyn</em>, <em>und</em> and <em>weit</em> at three of the six words that do not read.</p>
 </section>
 <section>
@@ -234,5 +246,7 @@ footer.colophon li { margin-bottom:4px; }
   <h2>Sources and files</h2>
   <p>The image is public domain at Riksarkivet. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0). The right-hand page of image 304, later in the same despatch, was read by minimumnz for <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/dorffler1682">Cyphersolver</a> (catalogue 1772). The transcription was made by AI; Andrew Aymeloglu read 15 doubted places from crops. <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1682">Transcription, key and scripts</a>.</p>
 </section>
+</main>
+
 </body>
 </html>

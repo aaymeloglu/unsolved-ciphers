@@ -4,6 +4,8 @@ import html
 import json
 import re
 
+from _parts import LINE_TH, scroll
+
 
 PAGES = {
     "dorffler-1682": dict(
@@ -110,7 +112,7 @@ def build_one(folder, name, cfg, docs, page, crumbs, repo):
 
     clear = lambda t: re.sub(r"\{([^}]*)\}", r"<em>\1</em>", html.escape(t))
     table = "".join(
-        f'<tr><th>{tag}</th><td class="ct">{numbers(tag, body)}</td><td>{clear(decoded[tag])}</td></tr>'
+        f'<tr><th scope="row">{tag}</th><td class="ct">{numbers(tag, body)}</td><td>{clear(decoded[tag])}</td></tr>'
         for tag, body in (l.split(" | ", 1) for l in rows("transcription.txt")))
 
     def md(s):
@@ -135,7 +137,7 @@ def build_one(folder, name, cfg, docs, page, crumbs, repo):
     slip_section = f"""<section>
   <h2>One-digit slips</h2>
   <p>At these {counts['edits_slip']} groups the word comes out only with one digit changed against the ink. {counts['cipher_words'] - counts['holes'] - counts['edits_slip']} of the {counts['cipher_words']} cipher words read with no digit changed.</p>
-  <table class="key"><thead><tr><th>Place</th><th>On the page</th><th>Taken</th><th>Word</th></tr></thead><tbody>{slips}</tbody></table>
+  {scroll("One-digit slips", f'<table class="key"><thead><tr><th>Place</th><th>On the page</th><th>Taken</th><th>Word</th></tr></thead><tbody>{slips}</tbody></table>')}
   {cfg['after_slips']}
 </section>""" if counts["edits_slip"] else ""
     body = f"""{crumbs.format(f'<a href="{repo}/tree/main/{name}">write-up and files</a>')}
@@ -147,13 +149,13 @@ def build_one(folder, name, cfg, docs, page, crumbs, repo):
 <section>
   <h2>German and English</h2>
   <p>Words in italics stand in clear on the page. {cfg['legend']} {cfg.get('brackets', 'Square brackets mark letters the cipher as written does not give.')}</p>
-  {''.join(f'<blockquote>{p}</blockquote>' for p in german)}
+  {''.join(f'<blockquote lang="de">{p}</blockquote>' for p in german)}
   {''.join(f'<p>{p}</p>' for p in english)}
 </section>
 <section>
   <h2>The page, line by line</h2>
   <p>{table_note}{cfg.get('table_note_extra', '')}</p>
-  <table class="reading"><thead><tr><th></th><th>Code groups</th><th>Key output</th></tr></thead><tbody>{table}</tbody></table>
+  {scroll("Code groups and key output", f'<table class="reading"><thead><tr>{LINE_TH}<th>Code groups</th><th>Key output</th></tr></thead><tbody>{table}</tbody></table>')}
 </section>
 {slip_section}
 <section>

@@ -3,6 +3,8 @@ import html
 import json
 import re
 
+from _parts import CRUMBS, region
+
 
 def inline(text):
     text = html.escape(text)
@@ -12,8 +14,8 @@ def inline(text):
     return text
 
 
-def paragraphs(text):
-    return ''.join('<p>'+inline(p)+'</p>' for p in text.split('\n\n'))
+def paragraphs(text, lang=''):
+    return ''.join(f'<p{lang}>'+inline(p)+'</p>' for p in text.split('\n\n'))
 
 
 def build(root, docs, repo, page):
@@ -24,10 +26,10 @@ def build(root, docs, repo, page):
     verification = read('verification.json')
     base = repo + '/blob/main/starhemberg-1758/edition-2026-09-21/'
     link = lambda name, label: f'<a href="{base}{name}">{label}</a>'
-    body = f'''<p class="crumbs"><a href="index.html">Unsolved ciphers</a> / Starhemberg</p>
+    body = f'''{CRUMBS.format('Starhemberg')}
 <header class="masthead">
   <p class="eyebrow">Paris, 23 May 1758 · 21 manuscript cipher lines · 1,726 digits</p>
-  <h1>Chiffre aus Paris</h1>
+  <h1 lang="de">Chiffre aus Paris</h1>
   <p class="standfirst">Starhemberg on the memorandum to Wall, Farinelli’s matching statement, and hopes that ceding Minorca to Spain would bring Spain into the war.</p>
   <p class="status">Substantially deciphered</p>
 </header>
@@ -45,7 +47,7 @@ def build(root, docs, repo, page):
         body += f'''<section class="folio" id="passage-{i}">
 <header class="folio-head"><h2>{p['title']}</h2><p>{'Ciphertext and reconstructed reading' if cipher else 'Manuscript prose'}</p></header>
 <div class="cols"><figure class="scan">{source}</figure>
-<div class="col it"><h3>German</h3>{paragraphs(p['de'])}</div>
+<div class="col it"><h3>German</h3>{paragraphs(p['de'], ' lang="de"')}</div>
 <div class="col en"><h3>English</h3>{paragraphs(p['en'])}</div></div>
 <div class="apparatus"><h4>Reading note</h4><p>{inline(p['note'])}</p></div></section>'''
 
@@ -66,7 +68,7 @@ def build(root, docs, repo, page):
 </section>
 <section class="wide"><h2>Proposed repairs</h2>
 <p>Eleven places, thirteen digits changed. None of the changes is a correction visible in the photographs. Positions count digits from the start of the Cryptiana transcription; {link('alignment.tsv', 'the alignment')} gives the manuscript line for each.</p>
-<div class="scroll"><table><thead><tr><th>Position</th><th>Change</th><th>Reason</th></tr></thead><tbody>{repairs}</tbody></table></div></section>
+<div class="scroll" {region('Proposed repairs')}><table><thead><tr><th>Position</th><th>Change</th><th>Reason</th></tr></thead><tbody>{repairs}</tbody></table></div></section>
 <section class="wide"><h2>Counts</h2><div class="two"><div>
 <p>As written, the manuscript has <strong>1,726 digits</strong> in 413 groups, two of which are not valid groups of the cipher. With the repairs it has 1,721 digits in 404 groups, all valid. The cipher changes table at 876 (Prima to Secunda) and at 899 (Secunda to Prima).</p>
 <p>Of the 413 groups as written, <strong>398</strong> are read from the 1752 key, <strong>12</strong> are uncertain and <strong>3</strong> are inferred: the framing pair and a displaced punctuation mark. With the repairs the figures are 378, 8 and 18. The counts include nulls and control groups.</p>
