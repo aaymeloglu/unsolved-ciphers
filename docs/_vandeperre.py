@@ -3,6 +3,8 @@ vande-perre-1653/verify.py, so the page shows exactly what the decoder reproduce
 import html
 import importlib.util
 
+from _parts import scroll
+
 # Dutch and English per run, in transcription order. Blank Dutch = unresolved.
 TEXT = {
     "P431.1": ("ick segghe een cijffer", "I mean a cipher"),
@@ -96,7 +98,7 @@ def build(root, docs, page, crumbs, repo):
             f'<div class="run"><p class="tag">{label} · {where} · {html.escape(date)}</p>'
             f'<a href="{ia}{leaf}" title="Full page on the Internet Archive"><img src="{RAW}/{tag}.jpg" alt="Birch, Thurloe State Papers i, {where}: the printed passage for {label}" loading="lazy"></a>'
             f'<dl><dt>Decoded</dt><dd><code>{html.escape(reading)}</code></dd>'
-            f'<dt>Dutch</dt><dd class="nl">{html.escape(dutch) if dutch else ("<em>wording not recovered</em>" if tag in {"P523.1", "P523.3", "P523.4"} else "<em>unresolved</em>")}</dd>'
+            f'<dt>Dutch</dt><dd class="nl"{" lang=\"nl\"" if dutch else ""}>{html.escape(dutch) if dutch else ("<em>wording not recovered</em>" if tag in {"P523.1", "P523.3", "P523.4"} else "<em>unresolved</em>")}</dd>'
             f'<dt>English</dt><dd>{html.escape(english)}</dd></dl></div>')
     rows = "".join(blocks)
     letters = [(k, val["value"]) for k, val in key.items() if val["grade"] == "S"]
@@ -129,7 +131,7 @@ def build(root, docs, page, crumbs, repo):
 <section>
   <h2>Key</h2>
   <p>Of the {sum(c.values())} printed groups, {c['S']} are letters of the recovered alphabet (the two unread fragments among them), {c['C']} are word codes known from the contemporary glosses, and {c['I']} are proposed repairs or inferred values. No original key has been found.</p>
-  {keyrow}
+  {scroll("The alphabet", keyrow)}
   <p>The five word codes are 617, the article <em>de</em> or <em>die</em>; 115, Yarmouth (the Dutch spelling <em>Jarmuyen</em> is supplied); 109, Major-General Harrison; 76, Denmark; and 52, the queen of Sweden. The p. 523 letter says Harrison and the Anabaptists are losing influence, and that Colonel Wurts, claiming to act for Denmark, receives a Swedish pension.</p>
   <p>The printed 77 reads <em>ee</em>, but an intentional digraph and joined <code>7.7</code> are both possible. The singleton 57 is read as <em>ee</em> by inference. In P523.2, <code>43</code> is left unknown in the key and provisionally read <em>ba</em> in <em>ana[ba]ptisten</em>; splitting it into <code>4.3</code> gives those letters, while a syllable code is another possibility. <code>frac</code> denotes the fraction-like printed sort read as <em>ij</em>.</p>
   <p>Against 1,000 random reassignments of the same letters, the key's Dutch scores 18 standard deviations above the mean, and an automatic search on the digits alone, without the glosses, recovers 17 or 18 of the 22 letter values in its best runs. The <a href="{repo}/blob/main/vande-perre-1653/README.md#method-and-what-the-controls-say">method notes</a> have the details.</p>
@@ -137,7 +139,7 @@ def build(root, docs, page, crumbs, repo):
 <section>
   <h2>Proposed repairs</h2>
   <p>Places where the reading departs from the printed digits.</p>
-  <table class="key"><thead><tr><th>Run.position</th><th>Printed</th><th>Read as</th><th>Reason</th></tr></thead><tbody>{reprows}</tbody></table>
+  {scroll("Proposed repairs", f'<table class="key"><thead><tr><th>Run.position</th><th>Printed</th><th>Read as</th><th>Reason</th></tr></thead><tbody>{reprows}</tbody></table>')}
 </section>
 <section>
   <h2>Open points</h2>

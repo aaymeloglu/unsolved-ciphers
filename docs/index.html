@@ -25,13 +25,19 @@
 body { background:var(--paper); color:var(--ink); font-family:var(--sans); font-size:15.5px; line-height:1.55; padding-inline:clamp(16px,3vw,40px); padding-block:0 64px; }
 a { color:var(--link); text-decoration-thickness:1px; text-underline-offset:2px; }
 h1,h2,h3,h4 { font-family:var(--serif); font-weight:500; margin:0; text-wrap:balance; }
+.skip { position:absolute; left:8px; top:8px; z-index:20; padding:8px 14px; background:var(--paper); color:var(--ink); border-radius:3px; outline:2px solid var(--link); transform:translateY(-200%); }
+.skip:focus { transform:none; }
+main:focus { outline:none; }
+/* A language tag must not swap letterforms: EB Garamond sets Latin u as v when the text is marked as Latin. */
+body [lang] { font-feature-settings:"locl" 0; }
+.vh { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
 .masthead { max-width:1400px; margin:0 auto; padding-block:40px 24px; border-bottom:1px solid var(--rule); }
 .eyebrow { font-family:var(--sans); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); margin:0 0 10px; }
 .masthead h1 { font-size:clamp(34px,5vw,58px); line-height:1.02; font-style:italic; font-weight:400; }
 .standfirst { font-family:var(--serif); font-size:clamp(18px,2vw,22px); line-height:1.4; max-width:62ch; margin:18px 0 0; }
 .lede { display:grid; grid-template-columns:1fr 1fr; gap:32px; max-width:1400px; margin:0 auto; padding-block:24px; border-bottom:1px solid var(--rule); }
 .lede p { margin:0 0 12px; max-width:62ch; }
-.lede h3 { font-size:20px; margin-bottom:8px; }
+.lede h2 { font-size:20px; margin-bottom:8px; }
 .callout { border-left:3px solid var(--accent); padding-left:16px; }
 .legend { font-size:14px; color:var(--muted); }
 .legend code, .apparatus code { font-family:var(--mono); font-size:.9em; background:var(--code); padding:1px 4px; border-radius:3px; }
@@ -83,7 +89,7 @@ dialog.lightbox::backdrop { background:rgba(0,0,0,.72); }
 @media screen and (max-width: 680px) { .cols, .lede, footer.colophon { grid-template-columns:1fr; } .scan { max-width:100%; } .col.it p { font-size:18px; } }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior:smooth; } }
 @media print {
-  .screen-only { display:none; }
+  .screen-only, .skip { display:none; }
   @page { size: 11in 8.5in; margin: 0.45in 0.5in; }
   body { background:#fff; color:#111; font-size:10.5px; padding-inline:0; padding-block:0; }
   :root { --paper:#fff; --surface:#f5f5f2; --ink:#111; --muted:#555; --rule:#bbb; --accent:#7a2f24; --link:#1f4f5c; --code:#eee; }
@@ -93,7 +99,7 @@ dialog.lightbox::backdrop { background:rgba(0,0,0,.72); }
   .masthead h1 { font-size:34px; }
   .standfirst { font-size:14px; }
   .lede { padding-block:12px; gap:24px; page-break-after:always; }
-  .lede h3 { font-size:14px; }
+  .lede h2 { font-size:14px; }
   .folio { page-break-before:always; padding-block:0 12px; border-bottom:0; }
   .folio-head { margin-bottom:8px; }
   .folio-head h2 { font-size:22px; }
@@ -110,6 +116,9 @@ dialog.lightbox::backdrop { background:rgba(0,0,0,.72); }
   footer.colophon { page-break-before:always; padding-block:0; font-size:10px; }
 }
 
+.scroll.plain { margin-top:0; border:0; border-radius:0; background:none; }
+h2.sub { font-size:1.17em; }
+h3.sub { font-size:1em; }
 .crumbs { max-width:1400px; margin:0 auto; padding-top:16px; font-size:14px; color:var(--muted); }
 .cipher p { font-family:var(--mono); font-size:13.5px; line-height:1.75; margin:0 0 14px; word-spacing:.15em; }
 .cipher p.clear { font-family:var(--serif); font-size:18px; font-style:italic; line-height:1.45; word-spacing:normal; }
@@ -154,7 +163,7 @@ table.ciphers td.links { width:16%; font-size:14px; }
 .pill.substantial { background:var(--sub-bg); color:var(--sub-ink); }
 .pill.partial { background:var(--part-bg); color:var(--part-ink); }
 .pill.open { background:var(--open-bg); color:var(--open-ink); }
-:root { --ver-bg:#e4dcec; --ver-ink:#55397a; --ok-bg:#d9e8d2; --ok-ink:#2f5d2a; --sub-bg:#d5e5e8; --sub-ink:#245560; --part-bg:#f2e1bf; --part-ink:#7d5410; --open-bg:#e2ddd2; --open-ink:#6c655a; }
+:root { --ver-bg:#e4dcec; --ver-ink:#55397a; --ok-bg:#d9e8d2; --ok-ink:#2f5d2a; --sub-bg:#d5e5e8; --sub-ink:#245560; --part-bg:#f2e1bf; --part-ink:#7d5410; --open-bg:#e2ddd2; --open-ink:#655e53; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; } }
 :root[data-theme="dark"] { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; }
 @media screen and (max-width: 900px) {
@@ -171,7 +180,7 @@ table.ciphers td.links { width:16%; font-size:14px; }
   table.ciphers td.yr { font-size:15px; }
 }
 .more { max-width:1400px; margin:0 auto; padding-block:28px; border-bottom:1px solid var(--rule); }
-.more h3 { font-size:20px; margin-bottom:8px; }
+.more h2 { font-size:20px; margin-bottom:8px; }
 .more ul { margin:0; padding-left:18px; max-width:90ch; }
 .more li { margin-bottom:6px; }
 .entry .status { display:inline-block; margin:0 0 10px; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; }
@@ -185,6 +194,7 @@ td.lit i { color:var(--accent); }
 .wide { max-width:1400px; margin:0 auto; padding-block:40px; border-bottom:1px solid var(--rule); scroll-margin-top:56px; }
 .wide h2 { font-size:30px; color:var(--accent); font-style:italic; margin-bottom:18px; }
 .wide .two { display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:start; }
+.wide .two > * { min-width:0; }
 .wide p { margin:0 0 12px; max-width:68ch; }
 .wide h3 { font-size:13px; font-family:var(--sans); font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
 .wide ul { margin:0 0 14px; padding-left:18px; max-width:70ch; font-size:14.5px; }
@@ -203,6 +213,8 @@ footer.colophon li { margin-bottom:4px; }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" tabindex="-1">
 <header class="masthead">
   <p class="eyebrow">Working notes · from September 2026</p>
   <h1>Unsolved ciphers</h1>
@@ -223,7 +235,7 @@ footer.colophon li { margin-bottom:4px; }
       </tr>
       <tr class="verified">
         <td class="yr">1644</td>
-        <td class="name"><a href="forster-reading.html">Les voyes de prudence</a><span class="where">Sir Richard Forster, 13 May 1644 · AD Val-d'Oise, 68 H 8</span></td>
+        <td class="name"><a href="forster-reading.html" lang="fr">Les voyes de prudence</a><span class="where">Sir Richard Forster, 13 May 1644 · AD Val-d'Oise, 68 H 8</span></td>
         <td class="st"><span class="pill verified">Verified</span><span class="note">read earlier by Lasry and by Biermann</span></td>
         <td class="sum">A ciphered passage in a letter by the treasurer of Henrietta Maria's household: counsel that preserving one's life is no failing before God. Mixed letter-and-number homophonic substitution, 207 symbols, three repairs. George Lasry and Norbert Biermann had read it earlier, and Robert Pitt published a key on 14 September 2026.</td>
         <td class="links"><a href="forster-reading.html">Ciphertext, French and English</a> · With the 37 cipher words and the key. <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/forster-1644">Write-up, solver and verification</a>.</td>
@@ -232,7 +244,7 @@ footer.colophon li { margin-bottom:4px; }
         <td class="yr">1653</td>
         <td class="name"><a href="vandeperre-reading.html">Dutch cipher in Thurloe</a><span class="where">Vande Perre to de Bruyne, London, August–November 1653 · Birch, Thurloe State Papers i</span></td>
         <td class="st"><span class="pill solved">Deciphered</span><span class="note">two fragments open</span></td>
-        <td class="sum">Paulus van de Perre’s twenty ciphered runs, left as numbers in the intercepted English translations: a reasonable disposition to negotiate, the government awaiting orders with impatience, Harrison and the Anabaptists losing influence, the new Council of State “reckoned to our advantage”, ten ships run, want of masts. A 22-letter alphabetical substitution recovered from the printed digits; Birch’s English glosses agree, and they supply five code meanings. In the earliest letter: “a character to open a lockt chest, <em>ick segghe een cijffer</em>”, I mean a cipher.</td>
+        <td class="sum">Paulus van de Perre’s twenty ciphered runs, left as numbers in the intercepted English translations: a reasonable disposition to negotiate, the government awaiting orders with impatience, Harrison and the Anabaptists losing influence, the new Council of State “reckoned to our advantage”, ten ships run, want of masts. A 22-letter alphabetical substitution recovered from the printed digits; Birch’s English glosses agree, and they supply five code meanings. In the earliest letter: “a character to open a lockt chest, <em lang="nl">ick segghe een cijffer</em>”, I mean a cipher.</td>
         <td class="links"><a href="vandeperre-reading.html">Digits, Dutch and English</a> · <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/vande-perre-1653">Write-up, transcription, key, verification</a>.</td>
       </tr>
       <tr class="verified">
@@ -295,14 +307,14 @@ footer.colophon li { margin-bottom:4px; }
         <td class="yr">1568</td>
         <td class="name"><a href="moray-reading.html">The Regent's postscript</a><span class="where">Moray to John Wood, Edinburgh, 13 July 1568 · BL Add MS 32091 f. 213v</span></td>
         <td class="st"><span class="pill substantial">Substantially deciphered</span></td>
-        <td class="sum">Four ciphered lines at the foot of a letter to the Regent's agent at Elizabeth's court, on the day Mary was moved out of Carlisle: her being allowed to stay there, and the sending home of Lord Fleming, "hes done greit evil"; the warning about her return remains partly unread. The conjectural ending “as our friends know” requires an unexplained sign to be omitted. A simple substitution with homophones and word-signs, read from the page image; two person-signs and the last word open.</td>
+        <td class="sum">Four ciphered lines at the foot of a letter to the Regent's agent at Elizabeth's court, on the day Mary was moved out of Carlisle: her being allowed to stay there, and the sending home of Lord Fleming, <span lang="sco">"hes done greit evil"</span>; the warning about her return remains partly unread. The conjectural ending “as our friends know” requires an unexplained sign to be omitted. A simple substitution with homophones and word-signs, read from the page image; two person-signs and the last word open.</td>
         <td class="links"><a href="moray-reading.html">Cipher, Scots and English</a> · <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/moray-1568">Write-up, transcription, key, verification</a>.</td>
       </tr>
       <tr class="substantial">
         <td class="yr">1589</td>
-        <td class="name"><a href="ottobon-reading.html">Carta en cifra de Venecia</a><span class="where">Ottobon to Mocenigo, 27 April 1589 · BNE Mss/994, ff. 34–38</span></td>
+        <td class="name"><a href="ottobon-reading.html" lang="es">Carta en cifra de Venecia</a><span class="where">Ottobon to Mocenigo, 27 April 1589 · BNE Mss/994, ff. 34–38</span></td>
         <td class="st"><span class="pill substantial">Substantially deciphered</span></td>
-        <td class="sum">A Venetian dispatch to the ambassador in France, with the enclosed reply to Henri III's envoy Gondi, who had come to ask for aid and a league. The Republic's surviving key, <em>Ziffra prima</em>, reads all seven cipher pages. Intercepted in Savoy in 1589 and broken then by Philip II's cipher secretary, whose working was lost.</td>
+        <td class="sum">A Venetian dispatch to the ambassador in France, with the enclosed reply to Henri III's envoy Gondi, who had come to ask for aid and a league. The Republic's surviving key, <em lang="it">Ziffra prima</em>, reads all seven cipher pages. Intercepted in Savoy in 1589 and broken then by Philip II's cipher secretary, whose working was lost.</td>
         <td class="links"><a href="ottobon-reading.html">Page-by-page reading</a> · Manuscript images, Italian and English side by side. <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/ottobon-1589">Write-up, transcription, key excerpt and decoder</a>.</td>
       </tr>
       <tr class="substantial">
@@ -314,7 +326,7 @@ footer.colophon li { margin-bottom:4px; }
       </tr>
       <tr class="substantial">
         <td class="yr">1758</td>
-        <td class="name"><a href="starhemberg-reading.html">Chiffre aus Paris</a><span class="where">Starhemberg, Paris, 23 May 1758 · Manuscript collation</span></td>
+        <td class="name"><a href="starhemberg-reading.html" lang="de">Chiffre aus Paris</a><span class="where">Starhemberg, Paris, 23 May 1758 · Manuscript collation</span></td>
         <td class="st"><span class="pill substantial">Substantially deciphered</span></td>
         <td class="sum">A letter about bringing Spain into the Seven Years’ War, read from end to end with the surviving 1752 key. Farinelli’s statement to the recipient agrees with Wall’s to the French ambassador, and raises hopes that ceding Minorca would bring Spain in. Eleven places need a conjectural repair to the digits, and several words are uncertain.</td>
         <td class="links"><a href="starhemberg-reading.html">Cipher rows, German and English</a> · <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/starhemberg-1758">Write-up, keys, scripts and audit</a>.</td>
@@ -404,12 +416,12 @@ footer.colophon li { margin-bottom:4px; }
 </script>
 
 <div class="more">
-  <h3>Also in the repository</h3>
+  <h2>Also in the repository</h2>
   <ul>
     <li><a href="https://github.com/aaymeloglu/unsolved-ciphers/blob/main/SHORTLIST.md">Shortlist</a> of candidates.</li>
   </ul>
 </div>
-
+</main>
 <footer class="colophon">
   <div>
     <h3>Sources</h3>

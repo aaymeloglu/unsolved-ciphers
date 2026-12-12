@@ -5,6 +5,8 @@ import html
 import json
 import re
 
+from _parts import LINE_TH, in_english, scroll
+
 
 def build(root, docs, page, crumbs, repo):
     folder = root / "moray-1568"
@@ -56,7 +58,7 @@ def build(root, docs, page, crumbs, repo):
         return re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
 
     rows = "".join(
-        f"<tr><th>{tag}</th><td class=\"ct\">{html.escape(' | '.join(' '.join(g) for g in groups))}</td>"
+        f"<tr><th scope=\"row\">{tag}</th><td class=\"ct\">{html.escape(' | '.join(' '.join(g) for g in groups))}</td>"
         f"<td>{html.escape(rd)}</td></tr>"
         for (tag, groups), rd in zip(lines, assessed_lines))
     keyrows = "".join(
@@ -71,14 +73,14 @@ def build(root, docs, page, crumbs, repo):
 <section>
   <h2>Cipher and partial reading</h2>
   <p>Unread signs are left as question marks, among them the fifth sign of line 4, which may or may not be an o. Each sign has a label (<code>Zh</code>, <code>xd</code> and so on); <code>|</code> is a gap the scribe left; <code>[..]</code> a word-sign; <code>(..)</code> an uncertain sign.</p>
-  <table class="reading"><thead><tr><th></th><th>Transcription</th><th>Reading</th></tr></thead><tbody>{rows}</tbody></table>
-  <blockquote>{q(scots)}</blockquote>
+  {scroll("Transcription and reading", f'<table class="reading"><thead><tr>{LINE_TH}<th>Transcription</th><th>Reading</th></tr></thead><tbody>{rows}</tbody></table>')}
+  <blockquote lang="sco">{in_english(q(scots), "[seven signs unresolved]")}</blockquote>
   <blockquote>{q(english)}</blockquote>
   <p>Mary was moved from Carlisle to Bolton on 13–15 July 1568, the date of the letter; Lord Fleming was back in Scotland in arms by 21 August. The two person-signs are read as the Queen from context only.</p>
 </section>
 <section>
   <h2>A possible ending</h2>
-  <blockquote>{html.escape(proposed_quotes[0])}</blockquote>
+  <blockquote lang="sco">{html.escape(proposed_quotes[0])}</blockquote>
   <blockquote>{html.escape(proposed_quotes[1])}</blockquote>
   <p>By shape the last word is <code>?nau?is</code>. With k for the first sign and o for the fifth it comes out <strong>knauois</strong>. <em>Knauis</em> (knows) needs the fifth sign left out, and nothing shows that it was cancelled or is a null, though it does differ from the ordinary o-signs. Reading <em>es</em> (as) needs a value for a sign that occurs only once.</p>
   <p>The Dictionary of the Older Scottish Tongue (DOST) attests both <a href="https://dsl.ac.uk/entry/dost/lat_v_2">lattis</a> and <a href="https://dsl.ac.uk/entry/dost/lak_v">lakkis</a>, as well as <a href="https://dsl.ac.uk/entry/dost/as_adv_conj">es</a> and <a href="https://dsl.ac.uk/entry/dost21033">knauis</a>, so each is a possible word here.</p>
@@ -87,7 +89,7 @@ def build(root, docs, page, crumbs, repo):
 <section>
   <h2>Glyph values and uncertainties</h2>
   <p>Of the 134 signs in the reading, {counts['S']} have values fixed by the cipher text itself (S in the table), {counts['M']} are uncertain (M) and {counts['I']} is inferred (I). No key or contemporary decipherment is known. The John Wood → Cecil line on the decipherer's specimen sheet Add MS 4136 f. 33 uses the same signs with a different key. The <a href="{repo}/blob/main/moray-1568/README.md#method-and-what-the-controls-say">method notes</a> give the statistical tests.</p>
-  <table class="key"><thead><tr><th>Glyph</th><th>Value</th><th>Grade</th><th>Evidence</th></tr></thead><tbody>{keyrows}</tbody></table>
+  {scroll("Glyph values", f'<table class="key"><thead><tr><th>Glyph</th><th>Value</th><th>Grade</th><th>Evidence</th></tr></thead><tbody>{keyrows}</tbody></table>')}
 </section>
 <section>
   <h2>Open points</h2>

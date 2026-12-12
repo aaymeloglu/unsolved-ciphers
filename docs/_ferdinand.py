@@ -10,6 +10,7 @@ import html
 import json
 import re
 
+from _parts import in_english, region
 from _ferdinand1634 import build_section as build_1634
 
 # ---------------------------------------------------------------- markdown helpers
@@ -147,13 +148,17 @@ def build(root, docs, page, crumbs, repo):
         ),
     ]
 
+    def escape_row(text):
+        """Escape a transcribed row and mark its clear writing, the text in braces, as Latin."""
+        return re.sub(r"\{(?:[^{}]|\{[^{}]*\})*\}", lambda m: f'<span lang="la">{m.group(0)}</span>', html.escape(text))
+
     def cipher_block(L, first, last):
         if first is None:
             return "<p class='fn'>The heading, salutation, closing and signature are in clear.</p>"
         ps = []
         for label, text in L["cipher"]:
             if in_range(label, first, last):
-                ps.append(f"<p><span class='rn'>{html.escape(label)}</span> {html.escape(text)}</p>")
+                ps.append(f"<p><span class='rn'>{html.escape(label)}</span> {escape_row(text)}</p>")
         return "<div class='rows'>" + "".join(ps) + "</div>"
 
     def rowtable(L, first, last):
@@ -161,9 +166,10 @@ def build(root, docs, page, crumbs, repo):
         for label, text in L["cipher"]:
             if first is None or in_range(label, first, last):
                 lit = L["literal"].get(label, "")
-                lit = html.escape(lit).replace("⟦", "<i>⟦").replace("⟧", "⟧</i>")
-                trs.append(f"<tr><td class='ln'>{html.escape(label)}</td><td class='tok'>{html.escape(text)}</td><td class='lit'>{lit}</td></tr>")
-        return ("<div class='scroll'><table><thead><tr><th>Row</th><th>Cipher row as transcribed</th>"
+                lit = escape_row(lit).replace("⟦", "<i>⟦").replace("⟧", "⟧</i>")
+                trs.append(f"<tr><td class='ln'>{html.escape(label)}</td><td class='tok'>{escape_row(text)}</td><td class='lit'>{lit}</td></tr>")
+        span = f"rows {first[3:]}–{last[3:]}" if first else "the clear rows"
+        return (f"<div class='scroll' {region(f'{L['record']} cipher rows and key output, {span}')}><table><thead><tr><th>Row</th><th>Cipher row as transcribed</th>"
                 "<th>What the key gives</th></tr></thead><tbody>" + "".join(trs) + "</tbody></table></div>")
 
     def notes_for(L, first, last, is_first):
@@ -186,7 +192,7 @@ def build(root, docs, page, crumbs, repo):
         return "".join(items)
 
     def section(L, p):
-        latin = "".join(f"<p>{L['latin'][i]}</p>" for i in p["latin"])
+        latin = "".join(f"<p lang=\"la\">{in_english(L['latin'][i], '[subscription not completed in this copy]')}</p>" for i in p["latin"])
         english = "".join(f"<p>{L['english'][i]}</p>" for i in p["english"])
         notes = notes_for(L, p["first"], p["last"], p is L["passages"][0])
         span = f" (rows {p['first'][3:]}–{p['last'][3:]})" if p["first"] else ""
@@ -237,22 +243,22 @@ def build(root, docs, page, crumbs, repo):
 
 <div class="lede">
   <div>
-    <h3>What the letters say</h3>
+    <h2>What the letters say</h2>
     <p>The 1634 letter, from Stuttgart, concerns French preparations to cross the Rhine, the restoration of protected princes, and military action in the interests of the House of Austria. The names Württemberg and Durlach and several connected phrases are readable. The construction and the request have gaps, so its English column is a summary, not a translation.</p>
     <p>The 1635 letter answers one of 14 October in which the King had asked for winter quarters for the imperial army, then advancing on the Saar, in the archbishopric and city of Trier. The Cardinal-Infante would gladly oblige, but Trier has stood under the King of Spain's protection for two hundred years and has been garrisoned by his troops whenever necessary, as when the French seized it; the garrison and the Elector, whose upkeep has hitherto come from the Spanish treasury, need the city and its surroundings. Imperial troops can only with difficulty be quartered there, and he trusts the King will take that in good part.</p>
     <p>The 1640 letter, from Vienna, says the Spanish ambassador, the Marquis of Castañeda, will explain the new levies begun in the Westphalian Circle by the Elector of Cologne and the estates, and the harm the Emperor fears from them. The only remedy is to raise a larger force there at once, so that the Circle does not fall under another's control; Count Hatzfeld has been ordered to Cologne. Lacking the money, the Emperor asks again, most urgently, that the hundred thousand florins previously requested be paid to his commissioners at Cologne, to be spent only on his express order or on Hatzfeld's assignment.</p>
-    <h3>How they were read</h3>
+    <h2>How they were read</h2>
     <p>The 1634 cipher was worked out from repeated phrases, from families of syllable signs that keep the vowel, and from the clear Latin around the cipher. Its last words are repeated in clear straight after the cipher, which confirms them. No key or draft of this letter has been found. The <a href="{repo}/tree/main/ferdinand-1634">1634 folder</a> has the full edition.</p>
     <p>DECODE catalogues R954, a partly ciphered draft of the 1635 letter with its Latin in clear, beside R1889, the cipher copy. Setting the two side by side gave a 42-symbol alphabet from the first cipher paragraph. Applied without change to the next paragraph, it gave 87 of 95 letters as the draft has them; with the transcription corrected from the photograph and values added from that paragraph, 93 of 95. Applied unchanged to the 1640 letter, the alphabet covers 416 of 779 units. The rest fell to a syllabary found in the 1640 text itself: sixty values in regular families (<code>pla ple pli plo plu</code> for <em>ta te ti to tu</em>, <code>41–54</code> for <em>le li lo lu na ne ni no nu ra re ri ro ru</em>), with all fifty-one values of the 1635 alphabet kept. The work was done on 18 September 2026 with OpenAI Codex; the <a href="{repo}/tree/main/ferdinand-1635-1640">repository</a> has the files and a script that reruns the reading.</p>
   </div>
   <div>
     <div class="callout">
-      <h3>What is not settled</h3>
+      <h2>What is not settled</h2>
       <p>In 1634, several sign values are uncertain. Of 474 groups, thirteen have no value, seven are treated as nulls without proof, and some words the key does give need a letter changed to make Latin. Three readings in the gaps are conjectures, shown in brackets.</p>
       <p>In 1635, one sign gives <em>e</em> where four words need <em>m</em>, and a 7 gives <em>c</em> where <em>civitas</em> needs <em>a</em>. On the photograph the signs are what the transcription says they are, so the slips are the copyist's; each is bracketed in the Latin. The draft and the copy differ in wording at several points. In 1640 there is no draft: the reading rests on the alphabet carrying over and on the syllabary making sustained Latin sense across both pages. One sign at an obscured line end and the symbol <code>14</code> in Hatzfeld's name have no value; <em>igitua</em>, <em>materi</em> and <em>expredse</em> are apparent copying errors.</p>
       <p>DECODE's catalogue records that R954 is the draft of R1889. No earlier reading of these letters was found, but the Belgian archive lists nineteenth-century copies of the correspondence that have not been seen. No original key has been found.</p>
     </div>
-    <h3>Reading the columns</h3>
+    <h2>Reading the columns</h2>
     <p class="legend">Left: the cipher rows as transcribed, braces for clear writing. Middle: the Latin, with the editor's word division, capitals and punctuation; square brackets mark a reading supplied or repaired with the draft's help, superscript numbers point to the apparatus. Right: an English translation of that Latin, restorations included. The fold-out under each passage gives what the key yields, row by row, with no repairs; double brackets there mark a unit the key has no value for.</p>
   </div>
 </div>
@@ -269,11 +275,11 @@ def build(root, docs, page, crumbs, repo):
   <div class="two">
     <div>
       <p>The signs are shown by label, and the table is a reconstruction; no original key has been found. The 1635 alphabet has two to five signs per letter: forty-two values come from the first cipher paragraph and nine from the later ones. Plaintext <em>u</em> and <em>v</em> are one letter. The 1640 letter keeps all fifty-one and adds sixty syllable values; <code>b</code> is <em>m</em> there, which bears on the <em>e</em>/<em>m</em> slips of 1635 without settling them.</p>
-      <div class="scroll"><table class="checks"><thead><tr><th>Plain</th><th>Cipher signs (1635)</th></tr></thead><tbody>{alpha_rows}</tbody></table></div>
+      <div class="scroll" {region("The 1635 alphabet")}><table class="checks"><thead><tr><th>Plain</th><th>Cipher signs (1635)</th></tr></thead><tbody>{alpha_rows}</tbody></table></div>
     </div>
     <div>
       <p>The 1640 syllabary, by family. Unused grid cells are omitted; the four singletons in the last row are provisional.</p>
-      <div class="scroll"><table class="checks"><thead><tr><th>Cipher family</th><th>Plaintext values</th></tr></thead><tbody>{fam_rows}</tbody></table></div>
+      <div class="scroll" {region("The 1640 syllabary")}><table class="checks"><thead><tr><th>Cipher family</th><th>Plaintext values</th></tr></thead><tbody>{fam_rows}</tbody></table></div>
       <p class="fn">The repository has <a href="{repo}/blob/main/ferdinand-1635-1640/KEY.md">the full key</a> and the evidence for each value, occurrence by occurrence, for <a href="{repo}/blob/main/ferdinand-1635-1640/key-evidence.tsv">1635</a> and <a href="{repo}/blob/main/ferdinand-1635-1640/key-1640-evidence.tsv">1640</a>.</p>
     </div>
   </div>
@@ -283,7 +289,7 @@ def build(root, docs, page, crumbs, repo):
   <h2>How much of 1635 and 1640 is confirmed</h2>
   <div class="two">
     <div>
-      <div class="scroll"><table class="checks"><thead><tr><th>Step</th><th>Result</th></tr></thead><tbody>
+      <div class="scroll" {region("Steps and results")}><table class="checks"><thead><tr><th>Step</th><th>Result</th></tr></thead><tbody>
 <tr><td>Alphabet from the first paragraph, 1635</td><td>42 values, from cipher rows 5–9 set against the draft</td></tr>
 <tr><td>Next paragraph, with that alphabet unchanged</td><td>87 of 95 letters agree with the draft; 5 have no value yet, 3 differ (the <em>civitas</em>, <em>iam</em> and <em>praesidio</em> signs)</td></tr>
 <tr><td>Same paragraph, with values added from it</td><td>93 of 95, with the transcription checked against the photograph and <code>o</code> = <em>a</em>; the two remaining signs sit in words that are not in doubt</td></tr>

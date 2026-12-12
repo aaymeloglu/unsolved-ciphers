@@ -25,13 +25,19 @@
 body { background:var(--paper); color:var(--ink); font-family:var(--sans); font-size:15.5px; line-height:1.55; padding-inline:clamp(16px,3vw,40px); padding-block:0 64px; }
 a { color:var(--link); text-decoration-thickness:1px; text-underline-offset:2px; }
 h1,h2,h3,h4 { font-family:var(--serif); font-weight:500; margin:0; text-wrap:balance; }
+.skip { position:absolute; left:8px; top:8px; z-index:20; padding:8px 14px; background:var(--paper); color:var(--ink); border-radius:3px; outline:2px solid var(--link); transform:translateY(-200%); }
+.skip:focus { transform:none; }
+main:focus { outline:none; }
+/* A language tag must not swap letterforms: EB Garamond sets Latin u as v when the text is marked as Latin. */
+body [lang] { font-feature-settings:"locl" 0; }
+.vh { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
 .masthead { max-width:1400px; margin:0 auto; padding-block:40px 24px; border-bottom:1px solid var(--rule); }
 .eyebrow { font-family:var(--sans); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); margin:0 0 10px; }
 .masthead h1 { font-size:clamp(34px,5vw,58px); line-height:1.02; font-style:italic; font-weight:400; }
 .standfirst { font-family:var(--serif); font-size:clamp(18px,2vw,22px); line-height:1.4; max-width:62ch; margin:18px 0 0; }
 .lede { display:grid; grid-template-columns:1fr 1fr; gap:32px; max-width:1400px; margin:0 auto; padding-block:24px; border-bottom:1px solid var(--rule); }
 .lede p { margin:0 0 12px; max-width:62ch; }
-.lede h3 { font-size:20px; margin-bottom:8px; }
+.lede h2 { font-size:20px; margin-bottom:8px; }
 .callout { border-left:3px solid var(--accent); padding-left:16px; }
 .legend { font-size:14px; color:var(--muted); }
 .legend code, .apparatus code { font-family:var(--mono); font-size:.9em; background:var(--code); padding:1px 4px; border-radius:3px; }
@@ -83,7 +89,7 @@ dialog.lightbox::backdrop { background:rgba(0,0,0,.72); }
 @media screen and (max-width: 680px) { .cols, .lede, footer.colophon { grid-template-columns:1fr; } .scan { max-width:100%; } .col.it p { font-size:18px; } }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior:smooth; } }
 @media print {
-  .screen-only { display:none; }
+  .screen-only, .skip { display:none; }
   @page { size: 11in 8.5in; margin: 0.45in 0.5in; }
   body { background:#fff; color:#111; font-size:10.5px; padding-inline:0; padding-block:0; }
   :root { --paper:#fff; --surface:#f5f5f2; --ink:#111; --muted:#555; --rule:#bbb; --accent:#7a2f24; --link:#1f4f5c; --code:#eee; }
@@ -93,7 +99,7 @@ dialog.lightbox::backdrop { background:rgba(0,0,0,.72); }
   .masthead h1 { font-size:34px; }
   .standfirst { font-size:14px; }
   .lede { padding-block:12px; gap:24px; page-break-after:always; }
-  .lede h3 { font-size:14px; }
+  .lede h2 { font-size:14px; }
   .folio { page-break-before:always; padding-block:0 12px; border-bottom:0; }
   .folio-head { margin-bottom:8px; }
   .folio-head h2 { font-size:22px; }
@@ -110,6 +116,9 @@ dialog.lightbox::backdrop { background:rgba(0,0,0,.72); }
   footer.colophon { page-break-before:always; padding-block:0; font-size:10px; }
 }
 
+.scroll.plain { margin-top:0; border:0; border-radius:0; background:none; }
+h2.sub { font-size:1.17em; }
+h3.sub { font-size:1em; }
 .crumbs { max-width:1400px; margin:0 auto; padding-top:16px; font-size:14px; color:var(--muted); }
 .cipher p { font-family:var(--mono); font-size:13.5px; line-height:1.75; margin:0 0 14px; word-spacing:.15em; }
 .cipher p.clear { font-family:var(--serif); font-size:18px; font-style:italic; line-height:1.45; word-spacing:normal; }
@@ -154,7 +163,7 @@ table.ciphers td.links { width:16%; font-size:14px; }
 .pill.substantial { background:var(--sub-bg); color:var(--sub-ink); }
 .pill.partial { background:var(--part-bg); color:var(--part-ink); }
 .pill.open { background:var(--open-bg); color:var(--open-ink); }
-:root { --ver-bg:#e4dcec; --ver-ink:#55397a; --ok-bg:#d9e8d2; --ok-ink:#2f5d2a; --sub-bg:#d5e5e8; --sub-ink:#245560; --part-bg:#f2e1bf; --part-ink:#7d5410; --open-bg:#e2ddd2; --open-ink:#6c655a; }
+:root { --ver-bg:#e4dcec; --ver-ink:#55397a; --ok-bg:#d9e8d2; --ok-ink:#2f5d2a; --sub-bg:#d5e5e8; --sub-ink:#245560; --part-bg:#f2e1bf; --part-ink:#7d5410; --open-bg:#e2ddd2; --open-ink:#655e53; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; } }
 :root[data-theme="dark"] { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; }
 @media screen and (max-width: 900px) {
@@ -171,7 +180,7 @@ table.ciphers td.links { width:16%; font-size:14px; }
   table.ciphers td.yr { font-size:15px; }
 }
 .more { max-width:1400px; margin:0 auto; padding-block:28px; border-bottom:1px solid var(--rule); }
-.more h3 { font-size:20px; margin-bottom:8px; }
+.more h2 { font-size:20px; margin-bottom:8px; }
 .more ul { margin:0; padding-left:18px; max-width:90ch; }
 .more li { margin-bottom:6px; }
 .entry .status { display:inline-block; margin:0 0 10px; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; }
@@ -185,6 +194,7 @@ td.lit i { color:var(--accent); }
 .wide { max-width:1400px; margin:0 auto; padding-block:40px; border-bottom:1px solid var(--rule); scroll-margin-top:56px; }
 .wide h2 { font-size:30px; color:var(--accent); font-style:italic; margin-bottom:18px; }
 .wide .two { display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:start; }
+.wide .two > * { min-width:0; }
 .wide p { margin:0 0 12px; max-width:68ch; }
 .wide h3 { font-size:13px; font-family:var(--sans); font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
 .wide ul { margin:0 0 14px; padding-left:18px; max-width:70ch; font-size:14.5px; }
@@ -203,7 +213,9 @@ footer.colophon li { margin-bottom:4px; }
 </style>
 </head>
 <body>
-<p class="crumbs screen-only"><a href="index.html">Unsolved ciphers</a> / <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1690">write-up and files</a></p>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="crumbs screen-only" aria-label="Breadcrumb"><a href="index.html">Unsolved ciphers</a> / <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1690">write-up and files</a></nav>
+<main id="main" tabindex="-1">
 <header class="masthead">
   <p class="eyebrow">Verified against the clerk’s decipherment · 50 of 50 cipher words · 10 December 2026</p>
   <h1>Simon Dörffler to Charles XI, Warsaw, 14 February 1690</h1>
@@ -212,13 +224,13 @@ footer.colophon li { margin-bottom:4px; }
 <section>
   <h2>German and English</h2>
   <p>Words in italics stand in clear on the page. Every cipher word reads as the key gives it. Square brackets mark letters hidden in the binding.</p>
-  <blockquote><em>Undt solange die Volhynier von der p[ræ]tendirenden Circumscription der Feldherren nicht abstehen, ist schlechte Hofnung zu machen, daß dieser Reichßtag zum Schluß gelangen werde.</em> Hier liegt nun der Cron Feldtherr mit den Sapiehern, dem Cron Marschalck, dem Woywoden von Posen und dem von Plotzk, wie auch noch andern mehr unter der Decke. Gros Wunder wird es seyn, wo der König diesen allen durch den Sinn fahren und den Reichstag wird zum Ende bringen können. <em>Welcher gestalt dürffte auch die Heyrath des Printzen Jacobi zurück gehen.</em></blockquote>
+  <blockquote lang="de"><em>Undt solange die Volhynier von der p[ræ]tendirenden Circumscription der Feldherren nicht abstehen, ist schlechte Hofnung zu machen, daß dieser Reichßtag zum Schluß gelangen werde.</em> Hier liegt nun der Cron Feldtherr mit den Sapiehern, dem Cron Marschalck, dem Woywoden von Posen und dem von Plotzk, wie auch noch andern mehr unter der Decke. Gros Wunder wird es seyn, wo der König diesen allen durch den Sinn fahren und den Reichstag wird zum Ende bringen können. <em>Welcher gestalt dürffte auch die Heyrath des Printzen Jacobi zurück gehen.</em></blockquote>
   <p>And as long as the Volhynians do not give up the limiting of the hetmans&#x27; powers that they demand, there is little hope that this Diet will come to a conclusion. Here the Crown Hetman is now in league with the Sapiehas, the Crown Marshal, the Voivode of Posen and the Voivode of Płock, and with others besides. It will be a great wonder if the King can thwart them all and bring the Diet to its end. In that case the marriage of Prince James might fall through as well.</p><p><em>Unter der Decke liegen</em> (to lie under one blanket) is to act in secret concert, and <em>einem durch den Sinn fahren</em> is to cross someone&#x27;s purpose. Posen is Poznań and Plotzk is Płock. Prince James is the King&#x27;s son Jakub Sobieski.</p>
 </section>
 <section>
   <h2>The page, line by line</h2>
   <p>The numbers as read from the image, and what the key gives for them. Words in italics are in clear on the page. The third line is given with the four marginal groups (211.119.127.28) after 157, where a hash sign stands above the line. On the page they stand in the margin, before 53.</p>
-  <table class="reading"><thead><tr><th></th><th>Code groups</th><th>Key output</th></tr></thead><tbody><tr><th>R01</th><td class="ct"><em>werde</em> 93.165.103.18.47.34.115.28.156.284.298.311.192.157</td><td><em>werde</em> hierliegtnundercronfeldtherrmitden</td></tr><tr><th>R02</th><td class="ct">126.118.44.92.32.54.77.53.284.106.58.33.16.91.25.16.50.77</td><td>sapieherndemcronmarschalckde</td></tr><tr><th>R03</th><td class="ct">53.139.38.139.157.211.119.127.28.215.77.53.211.30.104.34.39.24.223.149.197.14</td><td>mwoywodenvonposenunddemvonplotzkwieauchnocha</td></tr><tr><th>R04</th><td class="ct">28.156.54.107.22.32.218.156.77.16.97.47.124.33.140.28.156.225.17</td><td>ndernmehrunterderdeckegroswunderwird</td></tr><tr><th>R05</th><td class="ct">166.127.64.28.139.156.317.159.127.54.14.25.102.28.162.157.128.28</td><td>esseynwoderkönigdiesenallendurchdensin</td></tr><tr><th>R06</th><td class="ct">54.81.22.122.28.215.157.122.177.33.131.21.225.17.145.27.18.54.77.15</td><td>nfahrenunddenreichstagwirdzumendeb</td></tr><tr><th>R07</th><td class="ct">123.54.87.28.99.28.112.54 <em>Welcher gestalt dürffte auch die heyrath</em></td><td>ringenkonnen <em>Welcher gestalt dürffte auch die heyrath</em></td></tr></tbody></table>
+  <div class="scroll plain" role="region" aria-label="Code groups and key output" tabindex="0"><table class="reading"><thead><tr><th scope="col"><span class="vh">Line</span></th><th>Code groups</th><th>Key output</th></tr></thead><tbody><tr><th scope="row">R01</th><td class="ct"><em lang="de">werde</em> 93.165.103.18.47.34.115.28.156.284.298.311.192.157</td><td><em lang="de">werde</em> hierliegtnundercronfeldtherrmitden</td></tr><tr><th scope="row">R02</th><td class="ct">126.118.44.92.32.54.77.53.284.106.58.33.16.91.25.16.50.77</td><td>sapieherndemcronmarschalckde</td></tr><tr><th scope="row">R03</th><td class="ct">53.139.38.139.157.211.119.127.28.215.77.53.211.30.104.34.39.24.223.149.197.14</td><td>mwoywodenvonposenunddemvonplotzkwieauchnocha</td></tr><tr><th scope="row">R04</th><td class="ct">28.156.54.107.22.32.218.156.77.16.97.47.124.33.140.28.156.225.17</td><td>ndernmehrunterderdeckegroswunderwird</td></tr><tr><th scope="row">R05</th><td class="ct">166.127.64.28.139.156.317.159.127.54.14.25.102.28.162.157.128.28</td><td>esseynwoderkönigdiesenallendurchdensin</td></tr><tr><th scope="row">R06</th><td class="ct">54.81.22.122.28.215.157.122.177.33.131.21.225.17.145.27.18.54.77.15</td><td>nfahrenunddenreichstagwirdzumendeb</td></tr><tr><th scope="row">R07</th><td class="ct">123.54.87.28.99.28.112.54 <em lang="de">Welcher gestalt dürffte auch die heyrath</em></td><td>ringenkonnen <em lang="de">Welcher gestalt dürffte auch die heyrath</em></td></tr></tbody></table></div>
 </section>
 
 <section>
@@ -229,5 +241,7 @@ footer.colophon li { margin-bottom:4px; }
   <h2>Sources and files</h2>
   <p>The images are public domain at Riksarkivet. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), with 223 read as wie and 225 as wir. His list of the coded pages of these volumes led to this page, and the clear text follows his rough transcription. The transcription of the cipher was made by AI. <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1690">Transcription, key and scripts</a>.</p>
 </section>
+</main>
+
 </body>
 </html>
