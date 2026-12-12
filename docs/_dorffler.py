@@ -92,7 +92,7 @@ def build_one(folder, name, cfg, docs, page, crumbs, repo):
         out, n = [], 0
         for part in re.split(r"(\{[^}]*\})", body):
             if part.startswith("{"):
-                out.append(f"<em>{html.escape(part[1:-1])}</em>")
+                out.append(f'<em lang="de">{html.escape(part[1:-1])}</em>')
                 continue
             groups = []
             for token in re.split(r"[.\s]+", part.strip()):
@@ -110,7 +110,7 @@ def build_one(folder, name, cfg, docs, page, crumbs, repo):
                 out.append(".".join(groups))
         return " ".join(out)
 
-    clear = lambda t: re.sub(r"\{([^}]*)\}", r"<em>\1</em>", html.escape(t))
+    clear = lambda t: re.sub(r"\{([^}]*)\}", r'<em lang="de">\1</em>', html.escape(t))
     table = "".join(
         f'<tr><th scope="row">{tag}</th><td class="ct">{numbers(tag, body)}</td><td>{clear(decoded[tag])}</td></tr>'
         for tag, body in (l.split(" | ", 1) for l in rows("transcription.txt")))

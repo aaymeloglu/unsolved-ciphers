@@ -148,13 +148,17 @@ def build(root, docs, page, crumbs, repo):
         ),
     ]
 
+    def escape_row(text):
+        """Escape a transcribed row and mark its clear writing, the text in braces, as Latin."""
+        return re.sub(r"\{(?:[^{}]|\{[^{}]*\})*\}", lambda m: f'<span lang="la">{m.group(0)}</span>', html.escape(text))
+
     def cipher_block(L, first, last):
         if first is None:
             return "<p class='fn'>The heading, salutation, closing and signature are in clear.</p>"
         ps = []
         for label, text in L["cipher"]:
             if in_range(label, first, last):
-                ps.append(f"<p><span class='rn'>{html.escape(label)}</span> {html.escape(text)}</p>")
+                ps.append(f"<p><span class='rn'>{html.escape(label)}</span> {escape_row(text)}</p>")
         return "<div class='rows'>" + "".join(ps) + "</div>"
 
     def rowtable(L, first, last):
@@ -162,8 +166,8 @@ def build(root, docs, page, crumbs, repo):
         for label, text in L["cipher"]:
             if first is None or in_range(label, first, last):
                 lit = L["literal"].get(label, "")
-                lit = html.escape(lit).replace("⟦", "<i>⟦").replace("⟧", "⟧</i>")
-                trs.append(f"<tr><td class='ln'>{html.escape(label)}</td><td class='tok'>{html.escape(text)}</td><td class='lit'>{lit}</td></tr>")
+                lit = escape_row(lit).replace("⟦", "<i>⟦").replace("⟧", "⟧</i>")
+                trs.append(f"<tr><td class='ln'>{html.escape(label)}</td><td class='tok'>{escape_row(text)}</td><td class='lit'>{lit}</td></tr>")
         span = f"rows {first[3:]}–{last[3:]}" if first else "the clear rows"
         return (f"<div class='scroll' {region(f'{L['record']} cipher rows and key output, {span}')}><table><thead><tr><th>Row</th><th>Cipher row as transcribed</th>"
                 "<th>What the key gives</th></tr></thead><tbody>" + "".join(trs) + "</tbody></table></div>")
