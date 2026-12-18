@@ -15,7 +15,7 @@ R13 | stehendencampagnevonnothenaufzu {bringen, würde es} heisse
 R14 | ndassmandenkönigvonfranckreichdarumbersuchenmuste {dieses}
 R15 | {nun endt alle} darausserfolgendeinconuenientien
 R16 | zuverhuttenwürde {am} rathsamstensein {dass der}
-R17 | kaysermitseinenalliirtendenchurfürstenzubrandenburgundden
+R17 | kaysermitseinenalliirtendenchurfürstenzu_undden
 R18 | hertzogincurlanddazugerechnettacorpovonacht
 R19 | bisszehentausendmannzudiesemfeldtzugzuhulfgebe
 R20 | n {und vermeynte Er} ekmtwurdenalsdenauchihreauxili

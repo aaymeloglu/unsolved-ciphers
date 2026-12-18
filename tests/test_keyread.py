@@ -93,3 +93,11 @@ def test_an_unreadable_group_makes_its_word_a_hole(tmp_path):
     here, h = folder(tmp_path, "R01 | 10.?.12 21\n", "", "d_r und\n")
     with pytest.raises(Stale, match="could not be read"):
         check(here, h)
+
+
+def test_a_group_the_key_has_no_value_for_is_a_blank_in_a_hole(tmp_path):
+    here, h = folder(tmp_path, "R01 | 10.999.12 21\n", "", "?d_r und\n")
+    dec, counts = check(here, h, probable=True)
+    assert "d_r" in dec and counts["holes"] == 1
+    with pytest.raises(Stale, match="no value in the key"):   # folders without the probable rule keep the old refusal
+        check(here, h)

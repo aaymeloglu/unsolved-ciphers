@@ -24,6 +24,7 @@ Checks, all mechanical:
   a word that reads only with an `alt` edit counts as a hole. Every `alt` edit sits in a ^ or ?
   word and every ^ word holds one; ^ words are counted in `holes` and reported beside it;
 - a group written ? in the frozen text (unreadable) gives _ in the output, and the word holding it is a hole;
+  with `probable=True` so does a group whose number has no value in the key;
 - the counts in counts.json.
 
 Not checked, because it is a judgement: that an unmarked word is a real word of the language, that
@@ -90,6 +91,8 @@ def check(here: Path, frozen_sha256: str, probable: bool = False):
                 if "?" in g:   # a group no reader could read (a blot, a hole in the paper): one _ in the output
                     dec += "_"; stream += "_"; continue
                 if g not in key:
+                    if probable and kind is None:   # a null or a number the key does not have: one _ in the output
+                        dec += "_"; stream += "_"; continue
                     raise Stale(f"{line} group {n}: {g} has no value in the key")
                 if kind == "slip":
                     slip_spans.append((len(stream), len(stream) + len(key[g]), line, n))
