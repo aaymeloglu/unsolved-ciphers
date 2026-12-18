@@ -210,7 +210,10 @@ six Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechanic
    the group from the image before opening any file, gives the digit the word wants (209 for 109
    and 107 for 102 on `dorffler-1689-04/`, where a stroke of the hand between the lines crosses
    the digit). Do not write that the cipher itself is wrong at such a place, and do not guess at
-   a misread digit form without the image: have the reviewer look.
+   a misread digit form without the image: have the reviewer look. Where reviewers disagree on
+   the digit at a slip, the word is probable by Cyphersolver's rule until a person looks, so
+   give the count with those words as holes beside the headline (`dorffler-1685/`, 199 of 210
+   against 202), and say so if that puts the page under the bar.
 7. **Search for a printed edition** (archive.org and Google Books full text for the distinctive
    phrases and names) and record what was searched and found.
 8. **Have a different model review it** (capability 7 above), apply what holds, then open the pull
