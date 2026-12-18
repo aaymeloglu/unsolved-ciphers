@@ -106,7 +106,10 @@ rule changes, change this section and recount; do not keep a second, looser coun
   itself does. This is this repository's label; Cyphersolver records the same thing in a
   profile as `plaintext.location`.
 - **What is mechanical.** `cipherkit/keyread.py` checks the frozen hash, every edit, that the words
-  are exactly the key output, the whole-word slip test, and the arithmetic. It cannot tell whether
+  are exactly the key output, the whole-word slip test, and the arithmetic. With `probable=True`
+  it also applies the probable rule above to a key-read page: every word resting on a reader's
+  second reading must be marked `^` in `words.txt` and is counted as a hole, and the count with
+  those words read is written beside it. It cannot tell whether
   an unmarked word is a real word or lacks a letter; that is what the independent review is for
   (`AGENTS.md`, "Reading with a surviving key").
 

@@ -343,7 +343,7 @@ def index():
 </header>
 
 <section class="ledger">
-  <p class="legend"><span class="pill solved">Deciphered</span> 2 <span class="pill verified">Verified</span> 7 <span class="pill substantial">Substantially deciphered</span> 8 <span class="pill partial">Partial</span> 3 <span class="pill open">Open</span> 2</p>
+  <p class="legend"><span class="pill solved">Deciphered</span> 2 <span class="pill verified">Verified</span> 10 <span class="pill substantial">Substantially deciphered</span> 8 <span class="pill partial">Partial</span> 3 <span class="pill open">Open</span> 2</p>
   <table class="ciphers">
     <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
@@ -409,6 +409,27 @@ def index():
         <td class="st"><span class="pill verified">Verified</span><span class="note">113 of 121 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
         <td class="sum">All the cipher of a despatch in the same code as the page of 1682, read with the surviving key. Dörffler is to go carefully in what touches the Elector of Brandenburg at the Polish court; the lords and the King have declared themselves on the security of Ducal Prussia; and the distrust over Brandenburg’s conduct in the Holstein affair is lifted by the treaty of Altona. Five words are garbled in the cipher itself.</td>
         <td class="links"><a href="dorffler1689-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1689">Write-up, transcription, key, scripts</a>.</td>
+      </tr>
+      <tr class="verified">
+        <td class="yr">1685</td>
+        <td class="name"><a href="dorffler1685-reading.html">No French queen in Poland</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 9 March 1685 · Riksarkivet, Diplomatica Polonica 19/101, image 277 right</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">202 of 210 cipher words, with four more that rest on a doubtful digit; the Stockholm clerk’s decipherment stands between the lines</span></td>
+        <td class="sum">One page from the middle of a despatch in the same code, read with the surviving key. Dörffler declines to buy friends at his King’s cost. He is then told that the Queen, prompted by Béthune, is pushing an embassy to France, on the pretext that Poland cannot raise infantry enough for the campaign, and that its real aim is to marry Prince Jakub to Mademoiselle de Bourbon. The Emperor and his allies should offer eight to ten thousand men instead, and Dörffler is asked whether he has orders to work against a French queen in Poland. Ten words read only with one digit changed.</td>
+        <td class="links"><a href="dorffler1685-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1685">Write-up, transcription, key, scripts</a>.</td>
+      </tr>
+      <tr class="verified">
+        <td class="yr">1689</td>
+        <td class="name"><a href="dorffler1689-03-reading.html">Ready money for the Lithuanian Grand Hetman</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 25 March 1689 · Riksarkivet, Diplomatica Polonica 19/102, image 468 right</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">in part: 125 of 143 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
+        <td class="sum">One page from the middle of a despatch in the same code, read in part with the surviving key. At a conference the Imperial minister Zierowski reports that the Lithuanian Grand Hetman still upholds the Pfalzgräfin’s cause but may give way to the King in the end, and urges the neighbouring powers to help him with an advance of ready money, not with troops. Eleven words do not read, three of them under an ink blot, and seven more rest on a doubtful digit.</td>
+        <td class="links"><a href="dorffler1689-03-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1689-03">Write-up, transcription, key, scripts</a>.</td>
+      </tr>
+      <tr class="verified">
+        <td class="yr">1689</td>
+        <td class="name"><a href="dorffler1689-04-reading.html">A subsidy for the Lithuanian Hetman</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 15 April 1689 · Riksarkivet, Diplomatica Polonica 19/102, image 483 right</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">in part: 189 of 212 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
+        <td class="sum">One page from the middle of a despatch in the same code, read in part with the surviving key. The court’s favourites say the King must call out the nobility and hold a Diet in the field, by which he is feared to mean the enthronement of his son. The Imperial and Electoral ministers want the Lithuanian Hetman, almost the only one left standing against it, helped with a subsidy so that he can break up the dietines. Thirteen words do not read, most of them one digit from the clerk’s word, and eight more rest on a doubtful digit.</td>
+        <td class="links"><a href="dorffler1689-04-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1689-04">Write-up, transcription, key, scripts</a>.</td>
       </tr>
       <tr class="substantial">
         <td class="yr">1513</td>

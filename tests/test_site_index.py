@@ -3,7 +3,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TARGET = re.compile(r"^[a-z-]+-\d{4}(-\d{4})?$")
+TARGET = re.compile(r"^[a-z-]+-\d{4}(-\d{2}|-\d{4})?$")
 
 # Folders shown on the index under another folder's row: folder -> text that row must contain.
 COVERED_BY = {

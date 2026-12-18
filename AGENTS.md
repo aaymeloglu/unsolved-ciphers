@@ -189,22 +189,31 @@ six Dörffler folders follow it and `cipherkit/keyread.py` enforces the mechanic
    `transcription.txt`, hash it, and put the hash in `verify.py`. Nothing in it changes afterwards.
 4. **Apply the key unchanged.** Everything that departs from the frozen first reading goes in
    `edits.tsv`: `alt` (a reading a blind reader gave), `slip` (one digit changed, same length).
+   A group no reader could read is frozen as `?`; it decodes to `_` and its word is a hole.
    A correction to the key goes in `key-corrections.tsv` with its grounds, never into `key.tsv`;
    test it against every use of those codes you can find, and say what the count is without it.
-5. **Cut the output into words** in `words.txt`, `?` for a hole and `~` for a word read with a
-   slip, by the rule in `CONVENTIONS.md` section 7. Run the verifier with `--write`.
+5. **Cut the output into words** in `words.txt`, `?` for a hole, `~` for a word read with a
+   slip and `^` for a word that reads only with an `alt` edit, by the rule in `CONVENTIONS.md`
+   section 7. Call `keyread.main(here, sha, probable=True)` in the folder's `verify.py`: it
+   counts every `^` word as a hole, refuses an `alt` edit in an unmarked word, and writes the
+   count with those words read beside the headline. The six Dörffler folders made before
+   18 December 2026 do not pass `probable` and count such words as read; do not copy their
+   `verify.py`. Run the verifier with `--write`.
    Before an odd spelling is left unmarked, show that it is the writer's or the period's:
    count his uses of it in whatever transcription of his other pages exists, or cite print of
    the time. A form found once and attested nowhere is a hole. Name these words in the README
    beside the figure, and give the count with them as holes.
 6. **Compare with any independent transcription** of the same page, group by group, and report
    the agreement and what it has at each edit. Where it already has the corrected digit, the
-   "slip" is probably a reader's misreading.
+   "slip" is probably a reader's misreading. When the same digit pair recurs among the slips
+   (29 where the word wants 28, five times on `dorffler-1689-04/`), say that the readers may be
+   misreading one digit form, and do not write that the cipher itself is wrong there.
 7. **Search for a printed edition** (archive.org and Google Books full text for the distinctive
    phrases and names) and record what was searched and found.
 8. **Have a different model review it** (capability 7 above), apply what holds, then open the pull
    request with the folder, its CI line, the index row and the reading page together.
-9. **Offer the person the doubted places** (`tools/sign_check.py`). Only a person's reading moves
+9. **Offer the person the doubted places** (`tools/sign_check.py`): every `alt` group, and the
+   slip groups when the slips are what hold a page over the bar. Only a person's reading moves
    a doubtful sign to sure.
 
 ## Before you attack a target
