@@ -30,7 +30,7 @@ No way of counting brings the page to the bar.
 
 - *dehrer*: once in his hand; print has it 22 times.
 - *desssen* with three s: his habit, counted as read on the pages of 5 March 1683 and 22 July 1689.
-- *abspanstig*, *verfanglich*, *pfaltzgraflichen*: the key has no umlauts.
+- *abspanstig*, *verfanglich*, *pfaltzgraflichen*: the single letters and syllables of the key have no umlauts.
 - *dass Jus vetandi*: the key's 154 serves for the article as well as the conjunction.
 - *Verschus* for *Vorschuss*: once in his hand; print has *Verschuß* twice (1715, 1717) against *Vorschuß* 56 times. Counted as read; the table gives the count without it.
 - *gantlich* for *gäntzlich*: once in his hand against *ga-n-t-z-lich* once, and one text in print. A hole.
@@ -69,7 +69,7 @@ Who came back on Monday stands on the facing page, not read here. The Pfalzgräf
 
 ## How it was read
 
-1. The page was chosen from Mike German's list of the coded pages of the four volumes: a right-hand page of a despatch whose date is not among the Dörffler pages Cyphersolver holds, and of which no second copy stands elsewhere in the four volumes. His rough transcription of the page and its decode for the first and last two lines were seen by the coordinating session before the freeze, and so was the page with the decipherment between its lines and one enlargement of the blot. The readers had none of this.
+1. The page was chosen from Mike German's list of the coded pages of the four volumes: a right-hand page of a despatch whose date is not among the Dörffler pages Cyphersolver holds, and of which no second copy was found elsewhere in the four volumes. His rough transcription of the page and its decode for the first and last two lines were seen by the coordinating session before the freeze, and so was the page with the decipherment between its lines and one enlargement of the blot. The readers had neither his transcription nor the key.
 2. The rules were written down before any reading, in the session's notes and not in this repository: which page is counted, how the first reading of a group is chosen, that a group lost under the blot is a hole, how the word split at the page turn counts, that a word resting on a second reading is not counted, and that nothing is added after the count is seen.
 3. Two AI sessions each transcribed the page from the image alone, with no key and no other file: `blind/A.txt`, `blind/B.txt`. Both have 28 lines and 504 groups, and their first readings agree at 487. A third read the eleven lines where they differed: `blind/C.txt`.
 4. The text was frozen before decoding: `transcription.txt`, SHA-256 `44dccf7b102c246798c8e43537376d00724acc7723103aea9a2209cd8c714326`, and `edges.txt`, SHA-256 `8f06ec86d61214918a71c207a41b197f3fed616e032338ffca62086684aa9ca1`.
@@ -91,5 +91,5 @@ Not checked: the identifications of the Pfalzgräfin, the Grand Hetman and the F
 - The eleven words that do not read. The two groups under the blot could only be seen on the paper itself.
 - The seven doubtful digits behind the second readings: a person's call on each shape would bring the count to 132 of 143 at most, still under the bar.
 - Whether the readers took an 8 for a 9 at the top of the next page (*Vermögen*, *diesen*), and a stray stroke for a 1 at 140 in line 11 and 108 in line 15.
-- Nobody has yet proofread the transcription against the image.
+- No person has yet proofread the transcription against the image.
 - The other three pages of the despatch (image 467 right, 468 left, 469 left).

@@ -37,7 +37,7 @@ No way of counting brings the page to the bar.
 - *host* for *höchst*: *ho-s-t no-t-hi-g* stands twice in his hand, here and on image 603 of the same volume, against *ho-c-h-s-t* once.
 - *krichen*: print has it 23 times.
 - *Ris*: he writes *gros* the same way, 13 times. *Für den Riß* is in print 14 times and *vor den Riß* 13.
-- *allhiesige* (print, 24 times), *vermeynet* (print, 463), *allgemeynes* (print has *allgemeynen* 5 times), *wol* (42 times in his hand).
+- *allhiesige* (print, 24 times), *vermeynet* (print, 463), *allgemeynes* (print has *allgemeynen* 5 times), *wol* (often in his hand, *wo-h-l* never).
 - *pravaliren* for *praevaliren*: once in his hand, where he writes *p-ra-e* in three other words; print has *praevaliren* 38 times and the short form never. A hole.
 - *Ithronisation* lacks its *n*: he writes *i-n-t-h-ro-ni-sa-tion* on another page. A hole.
 
@@ -77,7 +77,7 @@ These days there has been much talk that the Lithuanian Hetman too would come to
 
 ## How it was read
 
-1. The page was chosen from Mike German's list of the coded pages of the four volumes: a right-hand page of a despatch whose date is not among the Dörffler pages Cyphersolver holds, and of which no second copy stands elsewhere in the four volumes. His rough transcription of the page and its decode for the first and last two lines were seen by the coordinating session before the freeze, and so were the page with the decipherment between its lines and the top of the next image. The readers had none of this.
+1. The page was chosen from Mike German's list of the coded pages of the four volumes: a right-hand page of a despatch whose date is not among the Dörffler pages Cyphersolver holds, and of which no second copy was found elsewhere in the four volumes. His rough transcription of the page and its decode for the first and last two lines were seen by the coordinating session before the freeze, and so were the page with the decipherment between its lines and the top of the next image. The readers had neither his transcription nor the key.
 2. The rules were written down before any reading, in the session's notes and not in this repository: which page is counted, how the first reading of a group is chosen, what is done when the readers count a different number of groups in a line, how the word split at the page turn counts, that a word resting on a second reading is not counted, and that nothing is added after the count is seen.
 3. Two AI sessions each transcribed the page from the image alone, with no key and no other file: `blind/A.txt`, `blind/B.txt`. Both have 30 lines; A has 623 groups and B 622. Their first readings differ at 18 groups in 14 lines, and in the count of line 17. A third read those fifteen lines: `blind/C.txt`.
 4. The text was frozen before decoding: `transcription.txt`, SHA-256 `2985766b143d5deed72593f6809a36d613e78a415435af15926edea2608e6bcb`, and `edges.txt`, SHA-256 `5cb85de8e7cfcfce67a125882cb8f4f3c1ba4da0596006a01699c3ffd05cf5da`.
@@ -99,5 +99,5 @@ Not checked: the identifications of the Hetman, the Crown Treasurer and the late
 - The thirteen words that do not read. Most are a digit from the clerk's word, and a person reading the 8s of this page could settle many of them.
 - The eight doubtful digits behind the second readings: a person's call on each shape would bring the count to 197 of 212 at most, still under the bar.
 - Whether the open 8 of this hand was taken for a 9 at 29 (five times) and 69, and for a 0 at 108 in line 18.
-- Nobody has yet proofread the transcription against the image.
+- No person has yet proofread the transcription against the image.
 - The other two pages of the despatch (image 483 left, 484 left).
