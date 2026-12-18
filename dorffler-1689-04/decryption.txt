@@ -11,7 +11,7 @@ R09 | vernehmenderkönigwerde {nothwendig durch ein} allgemey
 R10 | nesdenadelconuocirenundeinenreichstag
 R11 | imfeldehaltenmussen {dise entreprise nun} werden
 R12 | siederdenlandtagensuchendurchzutreibe
-R13 | nweilnunzubesorgenistdassderkönigdurchdiesesmot
+R13 | nweilnutzubesorgenistdassderkönigdurchdiesesmot
 R14 | weldessverstorbenenuntercantzlersgninski
 R15 | seinemrathzufolgedieithronisationsein
 R16 | esprintzenzubewerckstelligenbefli

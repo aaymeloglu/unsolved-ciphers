@@ -6,22 +6,23 @@ The cipher is Dörffler's numeric code. Its original key survives (Riksarkivet, 
 
 ## Result
 
-Read in part: 125 of 143 cipher words (87.4%), under the 95% bar. 124 read as the key gives them and one reads only after changing one digit inside a word. Of the 18 that are not counted, 10 do not read as they stand and 8 read only if a doubtful digit is taken the second way a reader saw it. The count follows [CONVENTIONS.md](../CONVENTIONS.md) section 7. The sense is continuous all the same: the Stockholm clerk's decipherment stands between the lines, and the holes are a letter or a syllable each. What is new here is the transcription, the count, and the places where the cipher as written departs from his.
+Read in part: 125 of 143 cipher words (87.4%), under the 95% bar. 124 read as the key gives them and one reads only after changing one digit inside a word. Of the 18 that are not counted, 11 do not read as they stand or rest on a digit a reader could not see, and 7 read only if a doubtful digit is taken the second way a reader saw it. The count follows [CONVENTIONS.md](../CONVENTIONS.md) section 7. The sense is continuous all the same: the Stockholm clerk's decipherment stands between the lines, and the holes are a letter or a syllable each. What is new here is the transcription, the count, and the places where the numbers as read depart from his text.
 
 What the figure rests on (`variants.py`):
 
 | | words | share |
 |---|---|---|
 | as counted | 125 of 143 | 87.4% |
-| the eight second readings counted as read | 133 of 143 | 93.0% |
-| those and *gantlich* counted as read | 134 of 143 | 93.7% |
+| the seven second readings counted as read | 132 of 143 | 92.3% |
+| those and *gantlich* counted as read | 133 of 143 | 93.0% |
+| *Verschus* as a hole | 124 of 143 | 86.7% |
 | no one-digit slip counted as read | 124 of 143 | 86.7% |
 
 No way of counting brings the page to the bar.
 
-**The blot.** It was fixed before any reading that a group a reader cannot read under the blot is a hole, and the word with it, whatever the clerk's line has. Two groups are lost. The fifteenth group of line 15 is wholly under it for all three readers: the *su* of *succumbiren*. The fourteenth group of line 16 begins with a 2 and runs under the tip of the blot: reader A could not read it, reader B read 28 or 20, reader C 208 or 218. Mike German has 218, *unter*, which is what the sentence wants (*die unter seinem Commendo stehende Division*).
+**The blot.** It was fixed before any reading that a group a reader cannot read under the blot is a hole, and the word with it, whatever the clerk's line has. Two groups are lost, and a third word falls with them. The fifteenth group of line 15 is wholly under it for all three readers: the *su* of *succumbiren*. The fourteenth group of line 16 begins with a 2 and runs under the tip of the blot: reader A could not read it, reader B read 28 or 20, reader C 208 or 218. Mike German has 218, *unter*, which is what the sentence wants (*die unter seinem Commendo stehende Division*). In *schwer* (line 14) reader B could not read a digit in each of two groups under the blot, so the word is a hole although readers A and C give it with one second reading (137 for 127) and one digit changed (33 for 36).
 
-**The eight second readings.** *Sarnowski* (line 1: 144 first, which gives *Sarzowski*), *gehaltenen* and *hielte* (lines 4 and 9: 57, *q*, first; 51, *l*, taken), *Littausche* (line 7: 107 first, *Mettausche*), *König* (line 14: the readers gave 347, 311 and 317 first; 347 is *Wismar*), *schwer* (line 14: 127 first, 137 taken, and a blotted group read 36 where *s* wants 33), *müssen* (line 16: 124 first, *musron*) and *Commendo* (line 16: 14 first, *ammendo*). The pair 51 and 57 comes six times on the page in the same joined shape; the frozen text has 51 at four of them and 57 at two, and every one of the six words wants 51. Mike German has the reading taken at four of the eight groups (51 twice, 103, 74), the first reading at two (144 at *Sarnowski*, 127 in *schwer*) and something else at *König* (34) and *müssen* (122).
+**The seven second readings.** *Sarnowski* (line 1: 144 first, which gives *Sarzowski*), *gehaltenen* and *hielte* (lines 4 and 9: 57, *q*, first; 51, *l*, taken), *Littausche* (line 7: 107 first, *Mettausche*), *König* (line 14: the readers gave 347, 311 and 317 first; 347 is *Wismar*), *müssen* (line 16: 124 first, *musron*) and *Commendo* (line 16: 14 first, *ammendo*). The pair 51 and 57 comes six times on the page in the same joined shape; the frozen text has 51 at four of them and 57 at two, and every one of the six words wants 51. Mike German has the reading taken at four of the seven groups (51 twice, 103, 74), the first reading at *Sarnowski* (144) and something else at *König* (34) and *müssen* (122).
 
 **The page turn.** The page opens after clear words and ends 209.109 (*ver-mo*), the start of *Vermögen*. The next page begins 87.29 (*ge-o*) in both readers' files, where the word wants 87.28. A split word whose completing groups do not give it is a hole. The same line of the next page has 29 again where *diesen* wants 28, so the readers may be taking that page's 8 for a 9; it was not read further.
 
@@ -31,6 +32,7 @@ No way of counting brings the page to the bar.
 - *desssen* with three s: his habit, counted as read on the pages of 5 March 1683 and 22 July 1689.
 - *abspanstig*, *verfanglich*, *pfaltzgraflichen*: the key has no umlauts.
 - *dass Jus vetandi*: the key's 154 serves for the article as well as the conjunction.
+- *Verschus* for *Vorschuss*: once in his hand; print has *Verschuß* twice (1715, 1717) against *Vorschuß* 56 times. Counted as read; the table gives the count without it.
 - *gantlich* for *gäntzlich*: once in his hand against *ga-n-t-z-lich* once, and one text in print. A hole.
 - *succurren* for *succurriren*: he writes *su-c-cu-r-ri-re-n* on the page of 15 April 1689; print does not have the short form. A hole.
 
@@ -38,9 +40,9 @@ The transcription is by AI sessions; no person has compared it with the image. T
 
 ## Reading
 
-Clear words on the page are in italics; they are loosely read and are not part of the count. [Square brackets] mark letters the cipher as written does not give. The ten words in bold are the holes, shown as the key gives them, with _ for a group under the blot; the eight underlined words rest on a reader's second reading of a digit. The spelling is lightly normalised: nouns have capitals, umlauts are added, and *Division*, *versiret* and *vetandi* have v for the u of the cipher.
+Clear words on the page are in italics; they are loosely read and are not part of the count. [Square brackets] mark letters the numbers as read do not give. The eleven words in bold are the holes, shown as the key gives them, with _ for a group under the blot; the seven underlined words rest on a reader's second reading of a digit. The spelling is lightly normalised: nouns have capitals, umlauts are added, and *Division*, *versiret* and *vetandi* have v for the u of the cipher.
 
-> *Er am Montage wieder zurück;* wie mir <ins>Sarnowski</ins> sagt, soll er mit dem Ungarn lustig herumb getruncken haben. *In der letzt* zusammen <ins>gehaltenen</ins> Conferenz erwehnte der Kayserliche Minister Baron Zierowski **geqhn** uns andern, welchergestalt der <ins>Littausche</ins> Gros Feldherr in Maintenirung der Pfaltzgräflichen Sache sich noch wol und tapfer <ins>hielte</ins> und **gantlich** entschlossen wäre, keine Constitution einzugehe[n], so der Frauen Pfaltzgräfin **wun** ihren Gerechtsamen auf einigerley Weise verfänglich seyn könte. *Allein es were zu besorgen, dass* der <ins>König</ins> ihm in die Länge zu <ins>schwer</ins> fallen und er **mindlich** unter der Last würde **_ccumbiren** <ins>müssen</ins>, bevorab wann die **_** seinem <ins>Commendo</ins> stehende Division ihm abspänstig gemacht würde und der Unterfeldtherr Sluszka selbige an sich ziehen solte. *Deshalben hielt er für hoch nöthig, dass die* benachbarte Potentaten, dehrer hohes Interesse hierunter versiret, besagtem Feldtherrn, in desssen Persohn dass Jus vetandi **untergedrudruckt** und endlich Noth leyden würde, mit einer suffisanten Hülffe **succurren** möchten, *welche aber nicht* in Heeres Macht, sondern in einem Verschus von bahren **gedied** Mitteln bestehen müste, massen sein **Vermo** ...
+> *Er am Montage wieder zurück;* wie mir <ins>Sarnowski</ins> sagt, soll er mit dem Ungarn lustig herumb getruncken haben. *In der letzt* zusammen <ins>gehaltenen</ins> Conferenz erwehnte der Kayserliche Minister Baron Zierowski **geqhn** uns andern, welchergestalt der <ins>Littausche</ins> Gros Feldherr in Maintenirung der Pfaltzgräflichen Sache sich noch wol und tapfer <ins>hielte</ins> und **gantlich** entschlossen wäre, keine Constitution einzugehe[n], so der Frauen Pfaltzgräfin **wun** ihren Gerechtsamen auf einigerley Weise verfänglich seyn könte. *Allein es were zu besorgen, dass* der <ins>König</ins> ihm in die Länge zu **schwer** fallen und er **mindlich** unter der Last würde **_ccumbiren** <ins>müssen</ins>, bevorab wann die **_** seinem <ins>Commendo</ins> stehende Division ihm abspänstig gemacht würde und der Unterfeldtherr Sluszka selbige an sich ziehen solte. *Deshalben hielt er für hoch nöthig, dass die* benachbarte Potentaten, dehrer hohes Interesse hierunter versiret, besagtem Feldtherrn, in desssen Persohn dass Jus vetandi **untergedrudruckt** und endlich Noth leyden würde, mit einer suffisanten Hülffe **succurren** möchten, *welche aber nicht* in Heeres Macht, sondern in einem Verschus von bahren **gedied** Mitteln bestehen müste, massen sein **Vermo** ...
 
 The sentence runs on over the page. Of the clear words, *es were* and *dass* follow reader B where reader A has *ob were* and *das*; the rest are reader A's.
 
@@ -86,8 +88,8 @@ Not checked: the identifications of the Pfalzgräfin, the Grand Hetman and the F
 
 ## Open
 
-- The ten words that do not read. The two groups under the blot could only be seen on the paper itself.
-- The eight doubtful digits behind the second readings, and the blotted digit in *schwer*: a person's call on each shape would bring the count to 133 of 143 at most, still under the bar.
+- The eleven words that do not read. The two groups under the blot could only be seen on the paper itself.
+- The seven doubtful digits behind the second readings: a person's call on each shape would bring the count to 132 of 143 at most, still under the bar.
 - Whether the readers took an 8 for a 9 at the top of the next page (*Vermögen*, *diesen*), and a stray stroke for a 1 at 140 in line 11 and 108 in line 15.
 - Nobody has yet proofread the transcription against the image.
 - The other three pages of the despatch (image 467 right, 468 left, 469 left).

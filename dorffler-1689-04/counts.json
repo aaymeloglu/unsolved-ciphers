@@ -3,12 +3,12 @@
  "groups_with_reader_alternatives": 47,
  "edits_alt": 8,
  "edits_later": 0,
- "edits_slip": 14,
+ "edits_slip": 13,
  "cipher_words": 212,
- "holes": 21,
- "words_read_only_with_a_slip_edit": 14,
- "read_share_slips_counted_as_read": 0.901,
- "read_share_slips_counted_as_holes": 0.835,
+ "holes": 23,
+ "words_read_only_with_a_slip_edit": 13,
+ "read_share_slips_counted_as_read": 0.892,
+ "read_share_slips_counted_as_holes": 0.83,
  "words_read_only_with_a_second_reading": 8,
- "read_share_second_readings_counted_as_read": 0.939
+ "read_share_second_readings_counted_as_read": 0.929
 }

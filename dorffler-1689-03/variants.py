@@ -33,8 +33,10 @@ slips = {i for i, w in enumerate(words) if w[0] == "~"}
 assert (n, len(holes), len(slips), len(second)) == (counts["cipher_words"], counts["holes"], counts["words_read_only_with_a_slip_edit"], counts["words_read_only_with_a_second_reading"])
 at = lambda *ws: {i for i, w in enumerate(words) if w.lstrip("?~^") in ws}
 gantlich = at("gantlich"); assert len(gantlich) == 1
+verschus = at("verschus"); assert len(verschus) == 1
 line = lambda label, out: print(f"{label}: {n - len(out)} of {n} ({(n - len(out)) / n:.1%})")
 line("as counted (second readings as holes)", holes)
-line("the eight second readings counted as read", holes - second)
+line("the seven second readings counted as read", holes - second)
 line("second readings and gantlich counted as read", holes - second - gantlich)
+line("verschus as a hole", holes | verschus)
 line("no slip counted as read", holes | slips)

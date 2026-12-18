@@ -1,12 +1,11 @@
 # line	group	frozen	taken	kind	note
 # kind: alt = a reading one of the blind readers gave before the freeze, not the first; slip = one digit changed against the ink (same number of digits)
-R02	15	146	140	slip	aber-r-de > wurde; the clerk's line reads würde
+R02	15	146	140	slip	aber-r-de > wurde; the readers could not make out the clerk's word (reader B: werde)
 R04	4	29	20	slip	he-o-ti-g > heftig; the clerk's line reads hefftig
 R07	21	82	81	slip	fe-u-o-ri-te-n > Favoriten; the clerk's line reads Favoriten
 R11	1	73	23	alt	i-m (readers A and B second); the first reading gives cim
 R11	14	122	222	slip	re-den > werden; the clerk's line reads werden
 R12	6	29	28	slip	la-o-d-ta-ge-n > Landtagen; the clerk's line reads Landtägen
-R13	4	34	54	slip	nu-t > nun
 R14	14	69	60	slip	unter-ca-n-bo-z-le-r-s > Untercantzlers; the clerk's line reads UnterCantzlers
 R16	18	187	87	alt	be-we-r-c-k-s-te-l-li-ge-n (reader B; readers A and C have 187 or 107)
 R18	5	21	211	alt	von (reader B; readers A and C have 21, g)
