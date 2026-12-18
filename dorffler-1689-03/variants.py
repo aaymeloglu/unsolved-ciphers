@@ -34,9 +34,15 @@ assert (n, len(holes), len(slips), len(second)) == (counts["cipher_words"], coun
 at = lambda *ws: {i for i, w in enumerate(words) if w.lstrip("?~^") in ws}
 gantlich = at("gantlich"); assert len(gantlich) == 1
 verschus = at("verschus"); assert len(verschus) == 1
+assert all(len(at(x)) == 1 for x in ("desssen", "besagtem", "wie", "mitteln", "welchergestalt"))
 line = lambda label, out: print(f"{label}: {n - len(out)} of {n} ({(n - len(out)) / n:.1%})")
 line("as counted (second readings as holes)", holes)
 line("the seven second readings counted as read", holes - second)
 line("second readings and gantlich counted as read", holes - second - gantlich)
 line("verschus as a hole", holes | verschus)
 line("no slip counted as read", holes | slips)
+line("desssen as a hole", holes | at("desssen"))
+line("besagtem as a hole (reader B could not read one digit of it)", holes | at("besagtem"))
+line("223 as the transcribed key has it (wir): wie as a hole", holes | {min(at("wie"))})
+print(f"gedied mitteln as one word, as a reviewer reads the clerk: {n - len(holes) - 1} of {n - 1}")
+print(f"welchergestalt as two words, as the clerk writes it: {n - len(holes) + 1} of {n + 1}")

@@ -43,6 +43,12 @@ line("as counted (second readings as holes)", holes)
 line("the eight second readings counted as read", holes - second)
 line("the misplaced E. K. Mt. counted as one word, not three", holes, 1)
 line("praualiren counted as read", holes - prav)
+host, ris = at("host"), at("ris"); assert len(host) == len(ris) == 1
+line("host as a hole", holes | host)
+line("host and ris as holes", holes | host | ris)
+swapped = at("wieder") | {min(at("wie"))} | at("wird"); assert len(swapped) == 3   # the three words that use 223 or 225
+line("223 and 225 as the transcribed key has them", holes | swapped)
+print(f"zufolge as two words, as the clerk writes it: {wt(everything) - wt(holes) + 1} of {wt(everything) + 1}")
 line("the closing word, ended on the next page, as a hole", holes | closing)
 line("no slip counted as read", holes | slips)
 line("second readings and praualiren read, E. K. Mt. as one word", holes - second - prav, 1)
