@@ -84,3 +84,12 @@ def test_a_second_reading_needs_its_mark_and_the_mark_a_second_reading(tmp_path)
         check(here, h, probable=True)
     with pytest.raises(Stale, match="does not ask"):
         check(here, h)
+
+
+def test_an_unreadable_group_makes_its_word_a_hole(tmp_path):
+    here, h = folder(tmp_path, "R01 | 10.?.12 21\n", "", "?d_r und\n")
+    dec, counts = check(here, h)
+    assert "d_r" in dec and counts["holes"] == 1
+    here, h = folder(tmp_path, "R01 | 10.?.12 21\n", "", "d_r und\n")
+    with pytest.raises(Stale, match="could not be read"):
+        check(here, h)

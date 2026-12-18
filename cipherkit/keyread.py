@@ -23,6 +23,7 @@ Checks, all mechanical:
 - with `probable=True` (every folder made since 18 Dec 2026), the probable rule of the same section:
   a word that reads only with an `alt` edit counts as a hole. Every `alt` edit sits in a ^ or ?
   word and every ^ word holds one; ^ words are counted in `holes` and reported beside it;
+- a group written ? in the frozen text (unreadable) gives _ in the output, and the word holding it is a hole;
 - the counts in counts.json.
 
 Not checked, because it is a judgement: that an unmarked word is a real word of the language, that
@@ -86,6 +87,8 @@ def check(here: Path, frozen_sha256: str, probable: bool = False):
                     if kind == "slip" and (len(taken) != len(g) or sum(a != b for a, b in zip(taken, g)) != 1):
                         raise Stale(f"{line} group {n}: slip edit changes more than one digit")
                     used.add((line, n)); g = taken
+                if "?" in g:   # a group no reader could read (a blot, a hole in the paper): one _ in the output
+                    dec += "_"; stream += "_"; continue
                 if g not in key:
                     raise Stale(f"{line} group {n}: {g} has no value in the key")
                 if kind == "slip":
@@ -104,6 +107,9 @@ def check(here: Path, frozen_sha256: str, probable: bool = False):
     spans, at = [], 0  # (start, end, mark, word)
     for w in words:
         bare = w.lstrip("?~^"); spans.append((at, at + len(bare), w[0] if w[0] in "?~^" else "", bare)); at += len(bare)
+    for _, _, mark, bare in spans:
+        if "_" in bare and mark != "?":
+            raise Stale(f"'{bare}' holds a group that could not be read and is not marked ? (a hole)")
     holding = {}  # word index -> slips inside it
     for s, e, line, n in slip_spans:
         i = next(i for i, (a, b, _, _) in enumerate(spans) if a <= s < b or (s == e and a <= s <= b))
