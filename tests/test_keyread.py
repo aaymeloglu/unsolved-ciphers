@@ -65,3 +65,22 @@ def test_frozen_text_and_edit_rules(tmp_path):
         check(here, h)
     with pytest.raises(Stale, match="frozen"):
         check(here, "0" * 64)
+
+
+def test_a_second_reading_makes_the_word_a_hole(tmp_path):
+    here, h = folder(tmp_path, "R01 | 10.31/11.12 21\n", "R01\t2\t31\t11\talt\treader B second\n", "^der und\n")
+    _, counts = check(here, h, probable=True)
+    assert (counts["cipher_words"], counts["holes"], counts["words_read_only_with_a_second_reading"]) == (2, 1, 1)
+    assert (counts["read_share_slips_counted_as_read"], counts["read_share_second_readings_counted_as_read"]) == (0.5, 1.0)
+
+
+def test_a_second_reading_needs_its_mark_and_the_mark_a_second_reading(tmp_path):
+    here, h = folder(tmp_path, "R01 | 10.31/11.12 21\n", "R01\t2\t31\t11\talt\treader B second\n", "der und\n")
+    with pytest.raises(Stale, match="second reading"):
+        check(here, h, probable=True)
+    assert check(here, h)[1]["holes"] == 0  # folders counted before the rule keep their figure
+    here, h = folder(tmp_path, "R01 | 10.11.12 21\n", "", "^der und\n")
+    with pytest.raises(Stale, match="holds no second reading"):
+        check(here, h, probable=True)
+    with pytest.raises(Stale, match="does not ask"):
+        check(here, h)

@@ -6,7 +6,8 @@ A target folder holds:
     key.tsv               code <tab> value
     key-corrections.tsv   optional: code <tab> value <tab> value in key.tsv <tab> reason
     edits.tsv             line, group, frozen, taken, kind (alt | later | slip), note
-    words.txt             the key output cut into words; ? marks a hole, ~ a word read with a slip
+    words.txt             the key output cut into words; ? marks a hole, ~ a word read with a slip,
+                          ^ a word read only with a reader's second reading (probable: counted as a hole)
     decryption.txt, counts.json   written by --write
 
 and a verify.py that calls `main(Path(__file__).parent, "<sha256 of transcription.txt>")`.
@@ -19,6 +20,9 @@ Checks, all mechanical:
 - the slip rule (CONVENTIONS.md section 7): a slip counts as read only inside a word that holds at
   least one other code group. So every ~ word holds a slip edit, every slip edit sits in a ~ or ?
   word, and a ~ word made of the slipped group alone is refused: mark it ? (a hole).
+- with `probable=True` (every folder made since 18 Dec 2026), the probable rule of the same section:
+  a word that reads only with an `alt` edit counts as a hole. Every `alt` edit sits in a ^ or ?
+  word and every ^ word holds one; ^ words are counted in `holes` and reported beside it;
 - the counts in counts.json.
 
 Not checked, because it is a judgement: that an unmarked word is a real word of the language, that
@@ -34,7 +38,7 @@ class Stale(Exception):
     pass
 
 
-def check(here: Path, frozen_sha256: str):
+def check(here: Path, frozen_sha256: str, probable: bool = False):
     """Return (decryption text, counts). Raises Stale with the reason if anything does not hold."""
     raw = (here / "transcription.txt").read_bytes()
     if hashlib.sha256(raw).hexdigest() != frozen_sha256:
@@ -58,6 +62,7 @@ def check(here: Path, frozen_sha256: str):
             edits[(line, int(g))] = (frozen, taken, kind)
     out, stream, used, doubted, groups = [], "", set(), 0, 0
     slip_spans = []  # (start, end, line, group) of each slipped group in the letter stream
+    alt_spans = []   # the same for each group taken in a reader's second reading
     for l in raw.decode().splitlines():
         if l.startswith("#") or not l.strip():
             continue
@@ -85,18 +90,20 @@ def check(here: Path, frozen_sha256: str):
                     raise Stale(f"{line} group {n}: {g} has no value in the key")
                 if kind == "slip":
                     slip_spans.append((len(stream), len(stream) + len(key[g]), line, n))
+                if kind == "alt":
+                    alt_spans.append((len(stream), len(stream) + len(key[g]), line, n))
                 dec += key[g]; stream += key[g]
         out.append(f"{line} | {dec.strip()}")
     if used != set(edits):
         raise Stale(f"edits not applied: {sorted(set(edits) - used)}")
     words = [w for l in (here / "words.txt").read_text().splitlines() if not l.startswith("#") for w in l.split()]
-    joined = "".join(w.lstrip("?~") for w in words)
+    joined = "".join(w.lstrip("?~^") for w in words)
     if joined != stream:
         i = next((i for i, (x, y) in enumerate(zip(joined, stream)) if x != y), min(len(joined), len(stream)))
         raise Stale(f"words.txt differs from the decode at letter {i}: {joined[i-15:i+15]!r} vs {stream[i-15:i+15]!r}")
     spans, at = [], 0  # (start, end, mark, word)
     for w in words:
-        bare = w.lstrip("?~"); spans.append((at, at + len(bare), w[0] if w[0] in "?~" else "", bare)); at += len(bare)
+        bare = w.lstrip("?~^"); spans.append((at, at + len(bare), w[0] if w[0] in "?~^" else "", bare)); at += len(bare)
     holding = {}  # word index -> slips inside it
     for s, e, line, n in slip_spans:
         i = next(i for i, (a, b, _, _) in enumerate(spans) if a <= s < b or (s == e and a <= s <= b))
@@ -112,21 +119,37 @@ def check(here: Path, frozen_sha256: str):
     for i, (_, _, mark, bare) in enumerate(spans):
         if mark == "~" and i not in holding:
             raise Stale(f"'{bare}' is marked ~ but holds no slip edit")
-    wt = lambda w: WEIGHT.get(w.lstrip("?~"), 1)
-    total = sum(map(wt, words)); holes = sum(wt(w) for w in words if w[0] == "?"); slips = sum(wt(w) for w in words if w[0] == "~")
+    second = {}  # word index -> second readings inside it
+    for s, e, line, n in alt_spans:
+        i = next(i for i, (a, b, _, _) in enumerate(spans) if a <= s < b or (s == e and a <= s <= b))
+        if probable and spans[i][2] not in ("^", "?"):
+            raise Stale(f"{line} group {n}: '{spans[i][3]}' reads only with a reader's second reading and is marked "
+                        f"neither ^ nor ? (CONVENTIONS.md section 7, probable)")
+        second.setdefault(i, []).append((line, n))
+    for i, (_, _, mark, bare) in enumerate(spans):
+        if mark == "^" and not probable:
+            raise Stale(f"'{bare}' is marked ^ but this folder's verify.py does not ask for the probable rule")
+        if mark == "^" and i not in second:
+            raise Stale(f"'{bare}' is marked ^ but holds no second reading (an alt edit)")
+    wt = lambda w: WEIGHT.get(w.lstrip("?~^"), 1)
+    total = sum(map(wt, words)); slips = sum(wt(w) for w in words if w[0] == "~")
+    prob = sum(wt(w) for w in words if w[0] == "^"); holes = sum(wt(w) for w in words if w[0] in "?^")
     kinds = [k for *_, k in edits.values()]
     counts = {"groups": groups, "groups_with_reader_alternatives": doubted, "edits_alt": kinds.count("alt"),
               "edits_later": kinds.count("later"), "edits_slip": kinds.count("slip"), "cipher_words": total, "holes": holes,
               "words_read_only_with_a_slip_edit": slips, "read_share_slips_counted_as_read": round((total - holes) / total, 3),
               "read_share_slips_counted_as_holes": round((total - holes - slips) / total, 3)}
+    if probable:
+        counts["words_read_only_with_a_second_reading"] = prob
+        counts["read_share_second_readings_counted_as_read"] = round((total - holes + prob) / total, 3)
     dec_text = "# key.tsv applied to transcription.txt after edits.tsv; {words} are clear words on the page\n" + "\n".join(out) + "\n"
     return dec_text, counts
 
 
-def main(here: Path, frozen_sha256: str, argv=None):
+def main(here: Path, frozen_sha256: str, argv=None, probable: bool = False):
     argv = sys.argv[1:] if argv is None else argv
     try:
-        dec_text, counts = check(here, frozen_sha256)
+        dec_text, counts = check(here, frozen_sha256, probable)
     except Stale as e:
         sys.exit(str(e))
     cj = json.dumps(counts, indent=1) + "\n"
