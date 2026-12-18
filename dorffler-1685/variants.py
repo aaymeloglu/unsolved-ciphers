@@ -45,6 +45,8 @@ line("the four second readings counted as read", holes - second)
 line("the closing word, ended on the next page, as a hole", holes | closing)
 line("hete as a hole", holes | at("hete"))
 line("hete, verhutten and euserst as holes", holes | spell)
+divided = at("methode", "verantworten", "wolte"); assert len(divided) == 3 and divided <= slips   # two reviewing models disagree on the digit
+line("the three slips the reviewers are divided on as holes", holes | divided)
 line("no slip counted as read", holes | slips)
 line("second readings read, no slip counted as read", (holes - second) | slips)
 line("all of these against the page", holes | slips | closing | spell)

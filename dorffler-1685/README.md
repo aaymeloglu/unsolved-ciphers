@@ -17,13 +17,14 @@ What the figure rests on (`variants.py`):
 | the closing word, which ends on the next page, as a hole | 201 of 210 | 95.7% |
 | *hete* as a hole | 201 of 210 | 95.7% |
 | *hete*, *verhutten* and *euserst* as holes | 199 of 210 | 94.8% |
+| the three slips the reviewers are divided on as holes | 199 of 210 | 94.8% |
 | no one-digit slip counted as read | 192 of 210 | 91.4% |
 | second readings read, no slip counted as read | 196 of 210 | 93.3% |
 | every one of these against the page | 188 of 210 | 89.5% |
 
-The second line is how the six earlier Dörffler folders here count. The page is over the 95% bar as counted. Two reviewing models recounted it: one has 202, the other 201, with *hete* as a hole. It is under it if the ten one-digit slips are refused, or if the three spellings below are.
+The second line is how the six earlier Dörffler folders here count. The page is over the 95% bar as counted. Two reviewing models recounted it: one has 202, the other 201, with *hete* as a hole. It is under it if the ten one-digit slips are refused, if the three slips on which the reviewing models are divided are, or if the three spellings below are.
 
-**The slips.** Ten words read only with one digit changed, which is many for one page: *gar* (59 for 58), *Methode* (197 for 107), *verantworten* (299 for 209), *Spesen* (29 for 28), *wolte* (133 for 132), *schlecht* (41 for 42), *darauss* (33 for 32), *würde* (126 for 226), *Alliirten* (21 for 25) and *Printz* (35 for 39). In each the other groups of the word read, and the clerk's line has the word (for *schlecht* the readers could not make his word out). Mike German's transcription has the same digit as the readers at seven of the ten. At *verantworten* he has 209, the value wanted; at *Methode* he has 187 and at *Alliirten* 28, neither of which gives the word. Some of the ten may be the readers' misreadings and not Dörffler's slips. Two reviewing models read these groups from the image before opening any file. At seven both see the digit the readers saw (at *Alliirten* one reads 28, as Mike German does, which does not give the word either). They are divided at three, where a loop of the hand between the lines runs into the digit: at *verantworten* one read 209 and the other calls it open between 209 and 299; at *wolte* one read 132 and the other 133; at *Methode* one favours 107 and the other 197.
+**The slips.** Ten words read only with one digit changed, which is many for one page: *gar* (59 for 58), *Methode* (197 for 107), *verantworten* (299 for 209), *Spesen* (29 for 28), *wolte* (133 for 132), *schlecht* (41 for 42), *darauss* (33 for 32), *würde* (126 for 226), *Alliirten* (21 for 25) and *Printz* (35 for 39). In each the other groups of the word read, and the clerk's line has the word (for *schlecht* the readers could not make his word out). Mike German's transcription has the same digit as the readers at seven of the ten. At *verantworten* he has 209, the value wanted; at *Methode* he has 187 and at *Alliirten* 28, neither of which gives the word. Some of the ten may be the readers' misreadings and not Dörffler's slips. Two reviewing models read these groups from the image before opening any file. At six both see the digit the readers saw. At *Alliirten* one sees the readers' 21 and the other reads 28, as Mike German does; neither gives the word, and both are one digit from 25. They are divided at three, where a loop of the hand between the lines runs into the digit: at *verantworten* one read 209 and the other calls it open between 209 and 299; at *wolte* one read 132 and the other 133; at *Methode* one favours 107 and the other 197. If those three are the readers' misreadings, the words rest on a digit no reader set down and a model's later look at the image, and only a person's call on the shapes can make them sure; counted as holes until then, the page is 199 of 210 (94.8%).
 
 **The page turns.** The page begins inside a word and ends inside one. Before any reading it was fixed that the groups carrying the other halves would be read by the same readers and frozen with the page (`edges.txt`), and that a split word counts as read only if both readers give the same completing groups, whole, and it then reads by the usual rule.
 
@@ -92,6 +93,8 @@ Not checked: the identifications of the Queen, Béthune, Prince Jakub and King M
 
 - The four words that do not read, and whether a group is hidden in the fold before *gen*.
 - The five doubtful digits behind the four second readings: lines 16 (two), 18, 22 and 29. A person's call on each shape, and on 122 in line 18 and 231 in line 29 beside them, would settle whether those words count.
-- Whether 361 in line 17 is 261 in the ink, and whether the slips at 197 (line 2), 299 (line 5) and 133 (line 7) are the readers' misreadings.
+- Whether 361 in line 17 is 261 in the ink, and whether the slips at 197 (line 2), 299 (line 5) and 133 (line 7) are the readers' misreadings. The page's place over the bar turns on those three.
 - No person has yet proofread the transcription against the image.
 - The other three pages of the despatch (image 276 right, 277 left, 278 left).
+
+Sent to Cyphersolver as [pull request #2730](https://github.com/dbourdeau/cyphersolver/pull/2730), where the page is `targets/dorffler1682/v101p277/`.
