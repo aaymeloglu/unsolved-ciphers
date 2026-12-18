@@ -119,6 +119,7 @@ def build_one(folder, name, cfg, docs, page, crumbs, repo):
         s = html.escape(s.strip().replace("\n", " "))
         s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
         s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+        s = re.sub(r"&lt;ins&gt;(.+?)&lt;/ins&gt;", r"<u>\1</u>", s)  # a word resting on a reader's second reading
         s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', s)
         return re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
 
@@ -136,7 +137,7 @@ def build_one(folder, name, cfg, docs, page, crumbs, repo):
                   if edits else "The numbers as read from the image, and what the key gives for them. Words in italics are in clear on the page.")
     slip_section = f"""<section>
   <h2>One-digit slips</h2>
-  <p>At these {counts['edits_slip']} groups the word comes out only with one digit changed against the ink. {counts['cipher_words'] - counts['holes'] - counts['edits_slip']} of the {counts['cipher_words']} cipher words read with no digit changed.</p>
+  <p>At these {counts['edits_slip']} groups the word comes out only with one digit changed against the ink. {counts['cipher_words'] - counts['holes'] - counts['words_read_only_with_a_slip_edit']} of the {counts['cipher_words']} cipher words read with no digit changed.</p>
   {scroll("One-digit slips", f'<table class="key"><thead><tr><th>Place</th><th>On the page</th><th>Taken</th><th>Word</th></tr></thead><tbody>{slips}</tbody></table>')}
   {cfg['after_slips']}
 </section>""" if counts["edits_slip"] else ""
