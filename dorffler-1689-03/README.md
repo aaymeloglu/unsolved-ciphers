@@ -102,3 +102,5 @@ Not checked: the identifications of the Pfalzgräfin, the Grand Hetman and the F
 - Whether a stray stroke was taken for a 1 at 140 in line 11 and 108 in line 15. A reviewing model sees a single slanting stroke before 40 in line 11, like the strokes that divide clauses elsewhere on the page.
 - No person has yet proofread the transcription against the image.
 - The other three pages of the despatch (image 467 right, 468 left, 469 left).
+
+Sent to Cyphersolver as [pull request #2730](https://github.com/dbourdeau/cyphersolver/pull/2730), where the page is `targets/dorffler1682/p468/`.

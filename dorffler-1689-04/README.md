@@ -86,7 +86,7 @@ These days there has been much talk that the Lithuanian Hetman too would come to
 3. Two AI sessions each transcribed the page from the image alone, with no key and no other file: `blind/A.txt`, `blind/B.txt`. Both have 30 lines; A has 623 groups and B 622. Their first readings differ at 18 groups in 14 lines, and in the count of line 17. A third read those fifteen lines: `blind/C.txt`.
 4. The text was frozen before decoding: `transcription.txt`, SHA-256 `2985766b143d5deed72593f6809a36d613e78a415435af15926edea2608e6bcb`, and `edges.txt`, SHA-256 `5cb85de8e7cfcfce67a125882cb8f4f3c1ba4da0596006a01699c3ffd05cf5da`.
 5. `key.tsv` was applied, with the two values of `key-corrections.tsv` exchanged. Where a reader's other reading gave the word the sentence needs and the first reading did not, that one was taken (8 groups, `edits.tsv`, kind `alt`). Thirteen groups give the word only with one digit changed against what the readers saw (kind `slip`).
-6. Mike German's one-pass transcription, made by a model reading strips of the page, has 623 groups and agrees at 522 of the 622 here. 47 groups here carry a second reading; at 21 he has the first and at 10 a later one.
+6. Mike German's one-pass transcription, made by a model reading strips of the page, has 622 groups and agrees at 522 of them. 47 groups here carry a second reading; at 21 he has the first and at 10 a later one.
 7. The readers were told to leave out the decipherment between the lines when deciding a digit, but it is on the crops they worked from and they wrote it down, so they were not blind to the German. The freeze shows only that no digit was changed afterwards. Nothing is written above the last four lines; the clerk's text runs ahead of the cipher and ends above line 26 with *praevaliren solte, dissolviren möchte*, which reaches into the next page.
 8. Printed editions: Google Books and the archive.org full text were searched on 18 December 2026 for the names and phrases of the page ("Dörffler" with Warschau, 1689, Zierowski, Zamoyski, Gninski; "Zierowski" with "Creutz kriechen"; "Gninski" with "inthronisation"; "vindictae cupidine" with "amore libertatis"; "Dörffler" with "Woywoden von Posen"). No edition or quotation of this despatch was found.
 
@@ -105,3 +105,5 @@ Not checked: the identifications of the Hetman, the Crown Treasurer and the late
 - Whether the slips at 209 and 107 in line 24 are the readers' misreadings, and whether 29 in the same line is 28 under a stroke from the line above.
 - No person has yet proofread the transcription against the image.
 - The other two pages of the despatch (image 483 left, 484 left).
+
+Sent to Cyphersolver as [pull request #2730](https://github.com/dbourdeau/cyphersolver/pull/2730), where the page is `targets/dorffler1682/p483/`.
