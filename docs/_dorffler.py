@@ -58,6 +58,42 @@ PAGES = {
         sources='The images are public domain at Riksarkivet. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), with 223 read as wie and 225 as wir. His list of the coded pages of these volumes led to this page, and the clear text follows his rough transcription. The transcription of the cipher was made by AI.',
         title="Dörffler to Charles XI, 1684",
         desc="The cipher passage of the Swedish resident Simon Dörffler's despatch from Kraków, 9 December 1684, read with the surviving original key: the Polish court has moved the post day at Lemberg so that the foreign ministers' letters are delayed and the court has the advantage."),
+    "dorffler-1685": dict(
+        out="dorffler1685-reading.html", paragraphs=(1, 2),
+        eyebrow="Verified against the clerk’s decipherment · {read} of {words} cipher words · 18 December 2026",
+        h1="Simon Dörffler to Charles XI, Warsaw, 9 March 1685",
+        standfirst='One page from the middle of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/101, <a href="https://sok.riksarkivet.se/bildvisning/R0003595_00277">image 277</a>, right-hand page: 31 cipher lines, {groups} code groups. The page begins and ends inside a word. The key is applied as transcribed.',
+        legend="The four words in bold do not read; they are shown as the key gives them, with _ for a group that has no value in the key (361, where the clerk has Brandenburg). The four underlined words read only if a doubtful digit is taken the second way a reader saw it, and are not counted.",
+        brackets="Square brackets mark letters the numbers as read do not give.",
+        slip_intro="At these 10 groups the word comes out only with one digit changed against what the readers saw. Mike German’s transcription has the same digit as the readers at seven and the digit the word wants at 209, and two reviewing models that read these groups from the image are divided at 197, 299 and 133, so some of these may be misreadings and not Dörffler’s slips.",
+        after_slips="",
+        sources='The image is public domain at Riksarkivet. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0). His list of the coded pages of these volumes led to this page. The transcription was made by AI.',
+        title="Dörffler to Charles XI, March 1685",
+        desc="One page of the Swedish resident Simon Dörffler's despatch from Warsaw, 9 March 1685, read with the surviving original key: the Queen is pushing an embassy to France to win Mademoiselle de Bourbon for Prince Jakub, and Dörffler is asked whether he has orders to work against a French queen in Poland."),
+    "dorffler-1689-03": dict(
+        out="dorffler1689-03-reading.html", paragraphs=(1, 2),
+        eyebrow="Verified in part against the clerk’s decipherment · {read} of {words} cipher words · 18 December 2026",
+        h1="Simon Dörffler to Charles XI, Warsaw, 25 March 1689",
+        standfirst='One page from the middle of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102, <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00468">image 468</a>, right-hand page: 28 cipher lines, {groups} code groups. The page ends inside a word and an ink blot lies over three of its lines. Two values of the transcribed key, 223 and 225, are exchanged.',
+        legend="The eleven words in bold do not read; they are shown as the key gives them, with _ for a group no reader could read under the blot. The seven underlined words read only if a doubtful digit is taken the second way a reader saw it, and are not counted.",
+        brackets="Square brackets mark letters the numbers as read do not give.",
+        slip_intro="At this group the word, einzugehen, comes out only with one digit changed against what the readers saw. A reviewing model reads 58 there as they did.",
+        after_slips="",
+        sources='The image is public domain at Riksarkivet. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), with 223 read as wie and 225 as wir. His list of the coded pages of these volumes led to this page. The transcription was made by AI.',
+        title="Dörffler to Charles XI, March 1689",
+        desc="One page of the Swedish resident Simon Dörffler's despatch from Warsaw, 25 March 1689, read in part with the surviving original key: the Imperial minister Zierowski wants the neighbouring powers to help the Lithuanian Grand Hetman against the King with ready money, not troops."),
+    "dorffler-1689-04": dict(
+        out="dorffler1689-04-reading.html", paragraphs=(1, 2),
+        eyebrow="Verified in part against the clerk’s decipherment · {read} of {words} cipher words · 18 December 2026",
+        h1="Simon Dörffler to Charles XI, Warsaw, 15 April 1689",
+        standfirst='One page from the middle of a despatch from the Swedish resident in Poland, in a numeric code whose original key survives in Stockholm. Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102, <a href="https://sok.riksarkivet.se/bildvisning/R0003596_00483">image 483</a>, right-hand page: 30 cipher lines, {groups} code groups. The page ends inside a word. Two values of the transcribed key, 223 and 225, are exchanged.',
+        legend="The thirteen words in bold do not read; they are shown as the key gives them. The eight underlined words read only if a doubtful digit is taken the second way a reader saw it, and are not counted.",
+        brackets="Square brackets mark letters the numbers as read do not give.",
+        slip_intro="At these 13 groups the word comes out only with one digit changed against what the readers saw. A reviewing model that read them from the image sees the readers’ digit at ten, reads the digit the word wants at two (109 in Zamoyski, 102 in Leben) and finds one open (29 in langes).",
+        after_slips="",
+        sources='The image is public domain at Riksarkivet. The key is Riksarkivet, Chifferklaver vol. 3, III:20, transcribed by Mike German (CC BY 4.0), with 223 read as wie and 225 as wir. His list of the coded pages of these volumes led to this page. The transcription was made by AI.',
+        title="Dörffler to Charles XI, April 1689",
+        desc="One page of the Swedish resident Simon Dörffler's despatch from Warsaw, 15 April 1689, read in part with the surviving original key: the court talks of a Diet in the field to enthrone the King's son, and the Imperial and Electoral ministers want the Lithuanian Hetman helped with a subsidy."),
     "dorffler-1690": dict(
         out="dorffler1690-reading.html", paragraphs=(1, 2),
         eyebrow="Verified against the clerk’s decipherment · {read} of {words} cipher words · 10 December 2026",
@@ -119,6 +155,7 @@ def build_one(folder, name, cfg, docs, page, crumbs, repo):
         s = html.escape(s.strip().replace("\n", " "))
         s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
         s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+        s = re.sub(r"&lt;ins&gt;(.+?)&lt;/ins&gt;", r"<u>\1</u>", s)  # a word resting on a reader's second reading
         s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', s)
         return re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
 
@@ -136,7 +173,7 @@ def build_one(folder, name, cfg, docs, page, crumbs, repo):
                   if edits else "The numbers as read from the image, and what the key gives for them. Words in italics are in clear on the page.")
     slip_section = f"""<section>
   <h2>One-digit slips</h2>
-  <p>At these {counts['edits_slip']} groups the word comes out only with one digit changed against the ink. {counts['cipher_words'] - counts['holes'] - counts['edits_slip']} of the {counts['cipher_words']} cipher words read with no digit changed.</p>
+  <p>{cfg.get('slip_intro') or f"At these {counts['edits_slip']} groups the word comes out only with one digit changed against the ink."} {counts['cipher_words'] - counts['holes'] - counts['words_read_only_with_a_slip_edit']} of the {counts['cipher_words']} cipher words read with no digit changed.</p>
   {scroll("One-digit slips", f'<table class="key"><thead><tr><th>Place</th><th>On the page</th><th>Taken</th><th>Word</th></tr></thead><tbody>{slips}</tbody></table>')}
   {cfg['after_slips']}
 </section>""" if counts["edits_slip"] else ""

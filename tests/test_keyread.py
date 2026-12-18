@@ -65,3 +65,39 @@ def test_frozen_text_and_edit_rules(tmp_path):
         check(here, h)
     with pytest.raises(Stale, match="frozen"):
         check(here, "0" * 64)
+
+
+def test_a_second_reading_makes_the_word_a_hole(tmp_path):
+    here, h = folder(tmp_path, "R01 | 10.31/11.12 21\n", "R01\t2\t31\t11\talt\treader B second\n", "^der und\n")
+    _, counts = check(here, h, probable=True)
+    assert (counts["cipher_words"], counts["holes"], counts["words_read_only_with_a_second_reading"]) == (2, 1, 1)
+    assert (counts["read_share_slips_counted_as_read"], counts["read_share_second_readings_counted_as_read"]) == (0.5, 1.0)
+
+
+def test_a_second_reading_needs_its_mark_and_the_mark_a_second_reading(tmp_path):
+    here, h = folder(tmp_path, "R01 | 10.31/11.12 21\n", "R01\t2\t31\t11\talt\treader B second\n", "der und\n")
+    with pytest.raises(Stale, match="second reading"):
+        check(here, h, probable=True)
+    assert check(here, h)[1]["holes"] == 0  # folders counted before the rule keep their figure
+    here, h = folder(tmp_path, "R01 | 10.11.12 21\n", "", "^der und\n")
+    with pytest.raises(Stale, match="holds no second reading"):
+        check(here, h, probable=True)
+    with pytest.raises(Stale, match="does not ask"):
+        check(here, h)
+
+
+def test_an_unreadable_group_makes_its_word_a_hole(tmp_path):
+    here, h = folder(tmp_path, "R01 | 10.?.12 21\n", "", "?d_r und\n")
+    dec, counts = check(here, h)
+    assert "d_r" in dec and counts["holes"] == 1
+    here, h = folder(tmp_path, "R01 | 10.?.12 21\n", "", "d_r und\n")
+    with pytest.raises(Stale, match="could not be read"):
+        check(here, h)
+
+
+def test_a_group_the_key_has_no_value_for_is_a_blank_in_a_hole(tmp_path):
+    here, h = folder(tmp_path, "R01 | 10.999.12 21\n", "", "?d_r und\n")
+    dec, counts = check(here, h, probable=True)
+    assert "d_r" in dec and counts["holes"] == 1
+    with pytest.raises(Stale, match="no value in the key"):   # folders without the probable rule keep the old refusal
+        check(here, h)
