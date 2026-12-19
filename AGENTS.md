@@ -94,7 +94,8 @@ paid databases, OCR stacks, or archive visits are needed.
     python3 tools/decode.py meta R4736                    # DECODE metadata; no login
     python3 tools/decode.py fetch R4736                   # saves into decode-private/R4736/
     uv run python -m cipherkit.transcribe layout page.jpg -o page.layout.json
-    uv run python -m cipherkit.transcribe strips page.layout.json -o strips/
+    uv run python -m cipherkit.transcribe strips page.layout.json -o strips/ --tiles 3 --scale 2.5 --trim
+    uv run python -m cipherkit.transcribe disputed page.layout.json cmp.json -o disputed/ --scale 3
     uv run python docs/_build_site.py                     # rebuild GitHub Pages index + readings
 
 - **DECODE (`tools/decode.py`):** Public records fetch without login. Restricted records exit 2 (run

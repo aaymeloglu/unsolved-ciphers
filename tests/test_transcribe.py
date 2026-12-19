@@ -6,15 +6,18 @@ from PIL import Image, ImageDraw
 
 from cipherkit.transcribe import (
     Row,
+    _tile_spans,
     align,
     compare,
     consensus,
+    disputed,
     find_lines,
     flatten,
     gaps,
     ink_profile,
     layout,
     load_pass,
+    main as transcribe_main,
     page_bounds,
     review,
     save_pass,
@@ -302,3 +305,83 @@ def test_slabs_skip_blank_slabs(tmp_path):
     im.save(p)
     lay = layout(str(p), slabs=4)
     assert len(lay["lines"]) == 3
+
+
+def test_tile_spans_overlap_and_bounds():
+    assert _tile_spans(1200, 1) == [(0, 1200)]
+    spans = _tile_spans(1200, 3, overlap=0.2)
+    assert spans == [(0, 440), (360, 840), (760, 1200)]
+    # Adjacent tiles overlap by exactly 20% of the base step (80 px)
+    assert spans[0][1] - spans[1][0] == 80
+    assert spans[1][1] - spans[2][0] == 80
+
+
+def test_strips_tiling_trim_and_scale(page, tmp_path):
+    lay = layout(page, rotate=0.0, min_height=4, label="p1")
+    out = tmp_path / "tiled"
+    m = strips(lay, str(out), tiles=3, overlap=0.2, scale=2.0, trim=True, board_rows=6)
+    assert len(m["strips"]) == 15  # 5 lines * 3 tiles
+    assert len(m["boards"]) == 3   # ceil(15 / 6)
+    assert m["tiling"] == {"tiles": 3, "overlap": 0.2, "scale": 2.0, "trim": True}
+    line1 = [e for e in m["strips"] if e["line"] == 1]
+    assert [e["tile"] for e in line1] == [1, 2, 3]
+    # Adjacent tiles overlap horizontally and trimmed left margin > 0
+    assert line1[0]["processed_box"][0] > 0
+    assert line1[0]["processed_box"][2] > line1[1]["processed_box"][0]
+    im_tile = Image.open(out / line1[0]["file"])
+    box = line1[0]["processed_box"]
+    assert im_tile.size == (round((box[2] - box[0]) * 2.0), round((box[3] - box[1]) * 2.0))
+
+
+def test_disputed_cuts_only_disagreed_lines_blindly(page, tmp_path):
+    lay = layout(page, rotate=0.0, min_height=4, label="p1")
+    a = [Row(k, ["d53", "f66", "g99", "f61", "d55", "h41", "a32", "g98"]) for k in range(1, 6)]
+    b = [Row(r.line, list(r.tokens)) for r in a]
+    b[1].tokens[2] = "g98"   # line 2 differs at token 3
+    b[4].tokens.append("x1") # line 5 has unpaired token
+    cmp = compare(a, b, ("a", "b"))
+
+    # Whole-line blind adjudication pack
+    out_lines = tmp_path / "disp_lines"
+    m = disputed(lay, cmp, str(out_lines), scale=2.0, tiles=2, board_rows=4)
+    assert m["disputed_lines"] == [2, 5]
+    assert m["total_lines"] == 5
+    assert len(m["strips"]) == 4  # 2 disputed lines * 2 tiles
+    assert all(e["line"] in (2, 5) for e in m["strips"])
+    manifest_text = (out_lines / "manifest.json").read_text()
+    assert "g99" not in manifest_text and "g98" not in manifest_text and "x1" not in manifest_text
+
+    # Focus-window mode around disagreed token slots
+    out_focus = tmp_path / "disp_focus"
+    mf = disputed(lay, cmp, str(out_focus), scale=3.0, focus=True, pass_a=a, window=0.3)
+    assert mf["focus"] is True and mf["disputed_lines"] == [2, 5]
+    assert len(mf["strips"]) == 2
+    assert mf["strips"][0]["tokens"] == [3]
+    # Focus crop is narrower than the full 400 px strip and upscaled 3x
+    box = mf["strips"][0]["processed_box"]
+    assert box[2] - box[0] < 200
+    assert Image.open(out_focus / mf["strips"][0]["file"]).width == round((box[2] - box[0]) * 3.0)
+
+    # Zero disagreements produces empty manifest with no wasted crops
+    out_empty = tmp_path / "disp_empty"
+    me = disputed(lay, compare(a, a, ("a", "b")), str(out_empty))
+    assert me["disputed_lines"] == [] and me["strips"] == [] and me["boards"] == []
+
+
+def test_cli_strips_tiled_and_disputed(page, tmp_path):
+    lay_path = tmp_path / "p1.layout.json"
+    assert transcribe_main(["layout", page, "-o", str(lay_path), "--rotate", "0", "--min-height", "4"]) == 0
+    strips_dir = tmp_path / "strips"
+    assert transcribe_main(["strips", str(lay_path), "-o", str(strips_dir), "--tiles", "2", "--scale", "2", "--trim"]) == 0
+    assert len(json.loads((strips_dir / "manifest.json").read_text())["strips"]) == 10
+
+    pa = tmp_path / "a.json"
+    pb = tmp_path / "b.json"
+    cmp_path = tmp_path / "cmp.json"
+    save_pass([Row(k, ["t1", "t2", "t3", "t4"]) for k in range(1, 6)], str(pa))
+    save_pass([Row(k, ["t1", "XX" if k == 3 else "t2", "t3", "t4"]) for k in range(1, 6)], str(pb))
+    assert transcribe_main(["compare", str(pa), str(pb), "-o", str(cmp_path)]) == 0
+    disp_dir = tmp_path / "disp"
+    assert transcribe_main(["disputed", str(lay_path), str(cmp_path), "-o", str(disp_dir), "--focus", "--pass-a", str(pa)]) == 0
+    dm = json.loads((disp_dir / "manifest.json").read_text())
+    assert dm["disputed_lines"] == [3] and len(dm["strips"]) == 1
