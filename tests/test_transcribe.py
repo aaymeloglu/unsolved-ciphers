@@ -325,12 +325,54 @@ def test_load_pass_labelled_rows_and_unlabelled_safety(tmp_path):
     # Space-separated L/R labels with strictly increasing numbers preserve skipped clear lines
     f2 = tmp_path / "spaced.txt"
     f2.write_text("L02 LB0 TRB1\nL05 TL1 LB0\n")
-    assert load_pass(str(f2)) == [Row(2, ["LB0", "TRB1"]), Row(5, ["TL1", "LB0"])]
+    assert load_pass(str(f2), space_labels=True) == [Row(2, ["LB0", "TRB1"]), Row(5, ["TL1", "LB0"])]
 
-    # Plain cipher tokens that happen to look like R12 are NOT misread as labels
-    f3 = tmp_path / "tokens.txt"
-    f3.write_text("R12 R15 R18\nR04 R09\n")
-    assert load_pass(str(f3)) == [Row(1, ["R12", "R15", "R18"]), Row(2, ["R04", "R09"])]
+    # An entire file of pipe labels must not leave the pipes in the token lists.
+    f1.write_text("R14 | north\nR18 | south\n")
+    for opt_in in (False, True):
+        assert load_pass(str(f1), space_labels=opt_in) == [Row(14, ["north"]), Row(18, ["south"])]
+
+
+@pytest.mark.parametrize("text", ["R12 R15", "R12 R15\nR14 R18", "R12 R15\nR04 R09", "54 | 12 15"])
+def test_load_pass_preserves_ambiguous_tokens(tmp_path, text):
+    f = tmp_path / "tokens.txt"
+    f.write_text(text)
+    assert load_pass(str(f)) == [Row(i, line.split()) for i, line in enumerate(text.splitlines(), 1)]
+
+
+@pytest.mark.parametrize("text", ["L01: north\nsouth", "L01: north\nL01: south", "L00: north"])
+def test_load_pass_rejects_ambiguous_numbering(tmp_path, text):
+    f = tmp_path / "rows.txt"
+    f.write_text(text)
+    with pytest.raises(ValueError, match="mixed labelled|invalid or repeated"):
+        load_pass(str(f))
+
+
+def test_cli_space_labels(tmp_path):
+    a, b, out = (str(tmp_path / name) for name in ("a.txt", "b.txt", "cmp.json"))
+    (tmp_path / "a.txt").write_text("L02 north\nL05 south\n")
+    (tmp_path / "b.txt").write_text("L02 | north\nL05 | west\n")
+    assert transcribe_main(["compare", a, b, "--space-labels", "-o", out]) == 0
+    cmp = json.loads((tmp_path / "cmp.json").read_text())
+    assert cmp["unpaired"] == []
+    assert [d["line"] for d in cmp["disagreements"]] == [5]
+
+
+def test_trim_preserves_isolated_marks_on_a_long_page(tmp_path):
+    im = Image.new("L", (600, 1200), 255)
+    d = ImageDraw.Draw(im)
+    for n in range(20):
+        d.text((155, 25 + n * 60), "Sample line", fill=0)
+    d.text((50, 25), "1.", fill=0)
+    d.rectangle((526, 566, 528, 568), fill=0)
+    p = tmp_path / "page.png"
+    im.save(p)
+    lay = layout(str(p), rotate=0.0, min_height=4)
+    m = strips(lay, str(tmp_path / "trim"), trim=True)
+    assert len(m["strips"]) == 20
+    for entry in m["strips"]:
+        left, _, right, _ = entry["processed_box"]
+        assert 0 < left <= 50 and 528 < right < im.width
 
 
 def test_strips_tiling_pad_trim_and_scale(page, tmp_path):
@@ -381,6 +423,25 @@ def test_disputed_cuts_only_disagreed_lines_blindly(page, tmp_path):
     out_empty = tmp_path / "disp_empty"
     me = disputed(lay, compare(a, a, ("a", "b")), str(out_empty))
     assert me["disputed_lines"] == [] and me["strips"] == [] and me["boards"] == []
+
+
+def test_disputed_includes_whole_lines_missing_from_either_reader(page, tmp_path):
+    lay = layout(page, rotate=0.0, min_height=4)
+    a = [Row(1, ["north"]), Row(2, ["east"])]
+    b = [Row(1, ["north"]), Row(5, ["west"])]
+    cmp = compare(a, b, ("context", "blind"))
+    m = disputed(lay, cmp, str(tmp_path / "missing"))
+    assert m["disputed_lines"] == [2, 5]
+    assert [entry["line"] for entry in m["strips"]] == [2, 5]
+
+
+def test_disputed_rejects_out_of_range_lines_before_writing(page, tmp_path):
+    lay = layout(page, rotate=0.0, min_height=4)
+    cmp = compare([Row(0, ["north"]), Row(6, ["east"])], [Row(6, ["west"])])
+    out = tmp_path / "invalid"
+    with pytest.raises(ValueError, match=r"outside layout.*\[0, 6\]"):
+        disputed(lay, cmp, str(out))
+    assert not out.exists()
 
 
 def test_cli_strips_tiled_and_disputed_with_labelled_passes(page, tmp_path):

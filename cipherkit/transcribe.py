@@ -21,7 +21,7 @@ strips     cuts one PNG per line (or `--tiles N` overlapping horizontal tiles pe
            margins while ignoring solid scan borders, and `--scale` upscale) plus labelled
            contact-sheet boards, and writes a manifest with the source SHA-256 and every box.
 disputed   reads `layout.json` and `compare.json` and cuts a blind adjudication pack of only the
-           lines where readers A and B disagreed or had unpaired tokens, upscaled and optionally
+           lines with disagreements, unpaired tokens or a missing reading, upscaled and optionally
            tiled. No candidate readings appear on the images or in the manifest.
 gaps       measures the word gaps in one line strip: the column runs with no ink between the first
            and last inked column, so a "|" in a transcription can be checked against the page.
@@ -37,8 +37,8 @@ review     builds a self-contained HTML page: per line the strip, a chip per tok
 
 Pass files are JSON `{"rows": [{"line": 1, "tokens": "d10 h40 {d53/d83} ?"}, ...]}` (the
 Ottobon format) or plain text, one row per line, `#` for comments. Plain-text rows may carry
-explicit line labels (`R14 | ...`, `L05: ...`, or every line prefixed `L01 ...`, `L02 ...` in
-order) so skipped clear lines keep their layout line numbers. `{a/b}` marks alternatives, `?` an
+explicit line labels (`R14 | ...`, `L05: ...`) so skipped lines keep their layout numbers.
+Use --space-labels for rows like `L01 ...` with no delimiter. `{a/b}` marks alternatives, `?` an
 unread sign.
 
 Never run this on images whose licence forbids
@@ -64,39 +64,38 @@ class Row(NamedTuple):
     tokens: list[str]
 
 
-_DELIM_LABEL_RE = re.compile(r"^(?:[LR])?(\d+)\s*[:|]\s*(.*)$")
-_SPACE_LABEL_RE = re.compile(r"^([LR])(\d+)\s+(.+)$")
+_DELIM_LABEL_RE = re.compile(r"^[LR](\d+)\s*[:|]\s*")
+_SPACE_LABEL_RE = re.compile(r"^[LR](\d+)\s+")
 
 
-def load_pass(path: str) -> list[Row]:
+def load_pass(path: str, *, space_labels: bool = False) -> list[Row]:
     with open(path, encoding="utf-8") as f:
         text = f.read()
     if path.endswith(".json"):
         data = json.loads(text)
         rows = data["rows"] if isinstance(data, dict) else data
         return [Row(int(r["line"]), str(r["tokens"]).split()) for r in rows]
-    raw = [ln.strip() for ln in text.splitlines() if ln.strip() and not ln.strip().startswith("#")]
-    if not raw:
-        return []
-    # Space-only labels (`L01 tok1 tok2`) apply only when every row carries a strictly increasing
-    # L/R label, so cipher tokens that happen to look like `R12` are never misread as line numbers.
-    space_matches = [_SPACE_LABEL_RE.match(s) for s in raw]
-    use_space_labels = (
-        all(m is not None for m in space_matches)
-        and len({m.group(1) for m in space_matches}) == 1
-        and all(int(a.group(2)) < int(b.group(2)) for a, b in zip(space_matches, space_matches[1:]))
-    )
+
     out = []
-    n = 0
-    for idx, s in enumerate(raw):
-        if use_space_labels:
-            m = space_matches[idx]
-            out.append(Row(int(m.group(2)), m.group(3).split()))
-        elif (m := _DELIM_LABEL_RE.match(s)):
-            out.append(Row(int(m.group(1)), m.group(2).split()))
-        else:
-            n += 1
-            out.append(Row(n, s.split()))
+    seen = set()
+    labelled = None
+    for n, line in enumerate(text.splitlines(), 1):
+        s = line.strip()
+        if not s or s.startswith("#"):
+            continue
+        # A leading R12 can be a token. Always consume an explicit delimiter first.
+        match = _DELIM_LABEL_RE.match(s)
+        if not match and space_labels:
+            match = _SPACE_LABEL_RE.match(s)
+        if labelled is None:
+            labelled = bool(match)
+        elif labelled != bool(match):
+            raise ValueError(f"{path}:{n}: mixed labelled and unlabelled rows")
+        number = int(match[1]) if match else len(out) + 1
+        if number < 1 or number in seen:
+            raise ValueError(f"{path}:{n}: invalid or repeated line number {number}")
+        seen.add(number)
+        out.append(Row(number, (s[match.end():] if match else s).split()))
     return out
 
 
@@ -656,33 +655,28 @@ def _pack_boards(entries: list[dict], out_dir: str, prefix: str, board_rows: int
     return boards
 
 
-def _text_columns(im, lines: list[list[int]], pad: int = 24) -> tuple[int, int]:
-    """Page-level [left, right) columns carrying writing, ignoring solid dark scan borders
-    (columns dark across >= 50% of the text height)."""
+def _text_columns(im, lines: list[list[int]], pad: int = 24, *, vertical_pad: int = 0) -> tuple[int, int]:
+    """Keep even isolated ink within the line bands, excluding solid dark scan borders."""
     if not lines:
         return 0, im.width
+    _, _, ImageOps = _pil()
     g = _gray(im)
-    y0 = max(0, min(b[0] for b in lines))
-    y1 = min(g.height, max(b[1] for b in lines))
+    dark = _split_level(g)
+    # The bounding box of light pixels excludes a solid frame on any edge.
+    paper = g.point(lambda v: 255 if v >= dark else 0)
+    bounds = paper.getbbox()
+    if not bounds:
+        return 0, im.width
+    left, top, right, bottom = bounds
+    y0 = max(top, min(b[0] for b in lines) - vertical_pad)
+    y1 = min(bottom, max(b[1] for b in lines) + vertical_pad)
     if y1 <= y0:
-        return 0, im.width
-    band = g.crop((0, y0, g.width, y1))
-    dark = _split_level(band)
-    px = band.load()
-    step = max(1, band.height // 200)
-    ys = range(0, band.height, step)
-    n_ys = len(ys)
-    shares = [sum(1 for y in ys if px[x, y] < dark) / n_ys for x in range(band.width)]
-    cols = [x for x, s in enumerate(shares) if 0.02 < s < 0.5]
-    if not cols:
-        return 0, im.width
-    left = max(0, min(cols) - pad)
-    right = min(im.width, max(cols) + 1 + pad)
-    while left < min(cols) and shares[left] >= 0.5:
-        left += 1
-    while right > max(cols) + 1 and shares[right - 1] >= 0.5:
-        right -= 1
-    return left, right
+        return left, right
+    # Inspect every row. A small mark may occupy just one pixel in a column.
+    ink = ImageOps.invert(paper.crop((left, y0, right, y1))).getbbox()
+    if not ink:
+        return left, right
+    return max(left, left + ink[0] - pad), min(right, left + ink[2] + pad)
 
 
 def strips(lay: dict, out_dir: str, board_rows: int = 4, *, tiles: int = 1,
@@ -692,7 +686,7 @@ def strips(lay: dict, out_dir: str, board_rows: int = 4, *, tiles: int = 1,
     os.makedirs(out_dir, exist_ok=True)
     proc = lay["processing"]
     im = prepare(Image.open(lay["source"]), proc["crop"], proc["rotate"], proc["scale"], proc.get("flatten"))
-    x0, x1 = _text_columns(im, lay["lines"]) if trim else (0, im.width)
+    x0, x1 = _text_columns(im, lay["lines"], vertical_pad=pad) if trim else (0, im.width)
     entries = []
     rots = lay.get("line_rotate") or [0.0] * len(lay["lines"])
     for k, ((top, bottom), rot) in enumerate(zip(lay["lines"], rots), 1):
@@ -742,14 +736,22 @@ def strips(lay: dict, out_dir: str, board_rows: int = 4, *, tiles: int = 1,
 def disputed(lay: dict, cmp: dict, out_dir: str, *, scale: float = 2.0, tiles: int = 1,
              overlap: float = 0.2, pad: int = 0, board_rows: int = 6,
              trim: bool = False) -> dict:
-    """Cut a blind adjudication pack of only the lines where readers A and B disagreed or had
-    unpaired tokens. Never writes candidate readings to the images or manifest."""
+    """Include token differences and entire lines missing from one pass.
+    Never write candidate readings to the images or manifest."""
     disputed_lines = {
         int(item["line"])
         for key in ("disagreements", "unpaired")
         for item in cmp.get(key, [])
     }
-    lines = sorted(k for k in disputed_lines if 1 <= k <= len(lay["lines"]))
+    # compare() records a missing row separately from gaps within a paired row.
+    for field, numbers in cmp.items():
+        if field.startswith("lines_only_"):
+            disputed_lines.update(map(int, numbers))
+    total = len(lay["lines"])
+    invalid = sorted(k for k in disputed_lines if not 1 <= k <= total)
+    if invalid:
+        raise ValueError(f"Disputed lines outside layout (1..{total}): {invalid}")
+    lines = sorted(disputed_lines)
     if not lines:
         os.makedirs(out_dir, exist_ok=True)
         manifest = {
@@ -920,13 +922,25 @@ def main(argv: list[str]) -> int:
     s.add_argument("--min-ink", type=float, default=0.02, help="dark-pixel fraction that makes a column inked")
     s.add_argument("--dark", type=int, default=None,
                    help="ink threshold 0-255 after contrast stretch; default: the strip's histogram midpoint")
-    s = sub.add_parser("compare"); s.add_argument("a"); s.add_argument("b"); s.add_argument("-o", "--out")
+    pass_options = argparse.ArgumentParser(add_help=False)
+    pass_options.add_argument("--space-labels", action="store_true",
+                              help="treat leading L/R numbers followed by whitespace as line labels")
+    s = sub.add_parser("compare", parents=[pass_options])
+    s.add_argument("a"); s.add_argument("b"); s.add_argument("-o", "--out")
     s.add_argument("--names", default="a,b")
-    s = sub.add_parser("consensus"); s.add_argument("a"); s.add_argument("b"); s.add_argument("-o", "--out", required=True)
-    s = sub.add_parser("review"); s.add_argument("layout"); s.add_argument("pass_file")
+    s = sub.add_parser("consensus", parents=[pass_options])
+    s.add_argument("a"); s.add_argument("b"); s.add_argument("-o", "--out", required=True)
+    s = sub.add_parser("review", parents=[pass_options])
+    s.add_argument("layout"); s.add_argument("pass_file")
     s.add_argument("-o", "--out", required=True); s.add_argument("--key"); s.add_argument("--compare")
     s.add_argument("--title"); s.add_argument("--attribution", default="")
     a = p.parse_args(argv)
+
+    def read_pass(path):
+        try:
+            return load_pass(path, space_labels=a.space_labels)
+        except ValueError as exc:
+            p.error(str(exc))
 
     if a.cmd == "layout":
         lay = layout(a.image, _box(a.crop), a.rotate, a.scale, a.label, flatten=a.flatten, slabs=a.slabs,
@@ -946,8 +960,11 @@ def main(argv: list[str]) -> int:
     elif a.cmd == "disputed":
         lay = json.load(open(a.layout, encoding="utf-8"))
         cmp = json.load(open(a.compare, encoding="utf-8"))
-        m = disputed(lay, cmp, a.out, scale=a.scale, tiles=a.tiles, overlap=a.overlap,
-                     pad=a.pad, board_rows=a.board_rows, trim=a.trim)
+        try:
+            m = disputed(lay, cmp, a.out, scale=a.scale, tiles=a.tiles, overlap=a.overlap,
+                         pad=a.pad, board_rows=a.board_rows, trim=a.trim)
+        except ValueError as exc:
+            p.error(str(exc))
         print(f"{len(m['disputed_lines'])}/{m['total_lines']} disputed lines, "
               f"{len(m['strips'])} crops, {len(m['boards'])} boards -> {a.out}/manifest.json")
     elif a.cmd == "gaps":
@@ -961,7 +978,7 @@ def main(argv: list[str]) -> int:
         print(json.dumps(out, indent=1))
     elif a.cmd == "compare":
         names = tuple(a.names.split(","))
-        c = compare(load_pass(a.a), load_pass(a.b), names)
+        c = compare(read_pass(a.a), read_pass(a.b), names)
         c["sources"] = {names[0]: a.a, names[1]: a.b}
         text = json.dumps(c, ensure_ascii=False, indent=1) + "\n"
         if a.out:
@@ -970,7 +987,7 @@ def main(argv: list[str]) -> int:
               f"{c['differ']} differ; unpaired {c['only_' + names[0]]}/{c['only_' + names[1]]}; "
               f"agreement {c['agreement_rate']}")
     elif a.cmd == "consensus":
-        rows = consensus(load_pass(a.a), load_pass(a.b))
+        rows = consensus(read_pass(a.a), read_pass(a.b))
         save_pass(rows, a.out, status="consensus of two passes; {x/y} where they differ, {x/?} where one reader has no token",
                   sources=[a.a, a.b])
         n_alt = sum(t.startswith("{") for r in rows for t in r.tokens)
@@ -982,7 +999,7 @@ def main(argv: list[str]) -> int:
             k = json.load(open(a.key, encoding="utf-8"))
             key = k.get("mapping", k)
         cmp = json.load(open(a.compare, encoding="utf-8")) if a.compare else None
-        page = review(lay, load_pass(a.pass_file), key, cmp, a.title, a.attribution)
+        page = review(lay, read_pass(a.pass_file), key, cmp, a.title, a.attribution)
         open(a.out, "w", encoding="utf-8").write(page)
         print(f"-> {a.out}")
     return 0

@@ -296,8 +296,6 @@ uv run python -m cipherkit.transcribe layout ottobon-1589/pages/f38r.jpg -o f38r
 uv run python -m cipherkit.transcribe strips f38r.layout.json -o strips/ [--tiles 3 --scale 2.5 --pad 25 --trim]
 #  -> per-line strips (or overlapping horizontal tiles), boards, manifest.json with source hash and boxes
 #  (give the boards to a reader who has not seen the key; they write one line of tokens per line)
-uv run python -m cipherkit.transcribe disputed f38r.layout.json compare.json -o disputed/ --scale 3
-#  -> blind adjudication boards for only the lines where readers A and B disagreed
 uv run python -m cipherkit.transcribe gaps strips/f38r-L03.png --min-gap 12
 #  -> JSON with the blank column runs [x0, x1) between the first and last ink, to check a "|" in a transcription
 #  (Moray 1568 at 35 px/mm: --dark 100 --min-ink 0.1 --min-gap 30 found all 12 gaps the transcription marks;
@@ -305,10 +303,17 @@ uv run python -m cipherkit.transcribe gaps strips/f38r-L03.png --min-gap 12
 #  are 30-44 px and marked gaps 37-80 px, so expect extra gaps to filter by eye, and the trailing margin)
 uv run python -m cipherkit.transcribe compare context.json blind.txt --names context,blind -o compare.json
 #  -> 114 paired: 77 agree, 10 via alternative, 27 differ; agreement 0.76
+uv run python -m cipherkit.transcribe disputed f38r.layout.json compare.json -o disputed/ --scale 3
+#  -> blind boards for disagreements, unpaired tokens and lines missing from either pass
 uv run python -m cipherkit.transcribe consensus context.json blind.txt -o round2.json
 #  -> agreed tokens as they are, {x/y} where the readers differ: the input to the next pass
 uv run python -m cipherkit.transcribe review f38r.layout.json context.json --key ottobon-1589/key.json --compare compare.json -o review.html
 ```
+
+In a text pass, label every row (`L05: north`, `R14 | south`) or leave them all unlabelled.
+For space-separated labels like `L05 north`, use `--space-labels` on `compare`, `consensus`
+and `review` (Python: `load_pass(path, space_labels=True)`). Otherwise `L05` remains a token.
+`disputed` reports an error if a disputed line falls outside the layout.
 
 `layout --crop auto` takes the paper as the largest bright run of rows and of columns inside a dark
 frame, which is what a DECODE photograph of a page needs before the deskew and line finder can work.
