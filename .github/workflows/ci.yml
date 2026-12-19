@@ -42,6 +42,7 @@ jobs:
       - run: uv run python dorffler-1689-04/verify.py
       - run: uv run python dorffler-1689-04/variants.py
       - run: uv run python deutschlandsberg-1901/verify.py
+      - run: uv run python nassau-ewsum-1593/verify.py
       - run: uv run python venetian-cifer-1624/blind/make_doubts.py --check
       - run: uv run python gonzaga-1545/decode.py --check
       - run: uv run python gonzaga-1545/decode.py > /dev/null

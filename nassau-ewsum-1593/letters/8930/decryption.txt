@@ -1,0 +1,18 @@
+# key.tsv applied to transcription.txt after edits.tsv; {words} are clear words on the page
+L01 | {Der.} aldewyl
+L02 | morgentytlichetlesteconuoi
+L03 | uanhierderwertsgaenmert
+L04 | daeranueelisgelegendat
+L05 | totingodeuersekerheitouehcem
+L06 | {Sult ghij nit laten ansient deses} enige
+L07 | naemlcampteschickenklsgolaestmaels
+L08 | dedenomderdieseluese
+L09 | daerenic_ongemackuandenh
+L10 | dieviandtopstaenmochtebytydegewar
+L11 | schoutteworden {Ende}
+L12 | {alle} inallerdiligentie
+L13 | onsenbroderhilipsuan
+L14 | nassoubydenconuyosonded
+L15 | tepreaduehteren {Dse...}
+PS1 | hickendeinigelyckenantruiter
+PS2 | legnrsoueel {als g...}

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Willem Lodewijk van Nassau to Caspar van Ewsum, 1593–1594</title>
+<meta name="description" content="Seven enciphered military dispatches from the Stadtholder of Friesland during the campaigns around Coevorden, Drenthe and Groningen, read with the surviving key from the Koninklijk Huisarchief.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --paper:#ece9e1; --surface:#f6f4ee; --ink:#26221c; --muted:#6c655a; --rule:#d3cdc0; --accent:#933a2c; --link:#2e6270; --code:#e4e0d6;
+  --serif:"EB Garamond", Garamond, "Times New Roman", serif;
+  --sans:"IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono:"IBM Plex Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper:#1a1916; --surface:#23211d; --ink:#e7e2d7; --muted:#a69e90; --rule:#3b3730; --accent:#d78a76; --link:#86bcc6; --code:#2c2924; } }
+:root[data-theme="dark"] {
+  --paper:#1a1916; --surface:#23211d; --ink:#e7e2d7; --muted:#a69e90; --rule:#3b3730; --accent:#d78a76; --link:#86bcc6; --code:#2c2924; }
+* { box-sizing:border-box; }
+body { background:var(--paper); color:var(--ink); font-family:var(--sans); font-size:15.5px; line-height:1.55; padding-inline:clamp(16px,3vw,40px); padding-block:0 64px; }
+a { color:var(--link); text-decoration-thickness:1px; text-underline-offset:2px; }
+h1,h2,h3,h4 { font-family:var(--serif); font-weight:500; margin:0; text-wrap:balance; }
+.skip { position:absolute; left:8px; top:8px; z-index:20; padding:8px 14px; background:var(--paper); color:var(--ink); border-radius:3px; outline:2px solid var(--link); transform:translateY(-200%); }
+.skip:focus { transform:none; }
+main:focus { outline:none; }
+/* A language tag must not swap letterforms: EB Garamond sets Latin u as v when the text is marked as Latin. */
+body [lang] { font-feature-settings:"locl" 0; }
+.vh { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+.masthead { max-width:1400px; margin:0 auto; padding-block:40px 24px; border-bottom:1px solid var(--rule); }
+.eyebrow { font-family:var(--sans); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); margin:0 0 10px; }
+.masthead h1 { font-size:clamp(34px,5vw,58px); line-height:1.02; font-style:italic; font-weight:400; }
+.standfirst { font-family:var(--serif); font-size:clamp(18px,2vw,22px); line-height:1.4; max-width:62ch; margin:18px 0 0; }
+.lede { display:grid; grid-template-columns:1fr 1fr; gap:32px; max-width:1400px; margin:0 auto; padding-block:24px; border-bottom:1px solid var(--rule); }
+.lede p { margin:0 0 12px; max-width:62ch; }
+.lede h2 { font-size:20px; margin-bottom:8px; }
+.callout { border-left:3px solid var(--accent); padding-left:16px; }
+.legend { font-size:14px; color:var(--muted); }
+.legend code, .apparatus code { font-family:var(--mono); font-size:.9em; background:var(--code); padding:1px 4px; border-radius:3px; }
+nav.folios { position:sticky; top:env(safe-area-inset-top,0px); z-index:5; background:var(--paper); border-bottom:1px solid var(--rule); max-width:1400px; margin:0 auto; display:flex; gap:4px; overflow-x:auto; padding-block:8px; font-family:var(--serif); font-size:17px; }
+nav.folios a { text-decoration:none; padding:4px 10px; border-radius:4px; color:var(--ink); white-space:nowrap; }
+nav.folios a:hover, nav.folios a:focus-visible { background:var(--surface); outline:none; box-shadow:0 0 0 2px var(--accent); }
+.folio { max-width:1400px; margin:0 auto; padding-block:40px; border-bottom:1px solid var(--rule); scroll-margin-top:56px; }
+.folio-head { display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; margin-bottom:18px; }
+.folio-head h2 { font-size:30px; color:var(--accent); font-style:italic; }
+.folio-head p { margin:0; color:var(--muted); font-size:15px; }
+.cols { display:grid; grid-template-columns:minmax(260px,1fr) minmax(280px,1.15fr) minmax(280px,1.15fr); gap:32px; align-items:start; }
+.scan { margin:0; position:sticky; top:56px; }
+.scan .zoom { display:block; width:100%; padding:0; border:1px solid var(--rule); background:var(--surface); cursor:zoom-in; border-radius:2px; }
+.scan .zoom:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.scan img { display:block; width:100%; height:auto; }
+.scan figcaption { font-size:12.5px; color:var(--muted); margin-top:6px; letter-spacing:.02em; }
+.col h3 { font-size:13px; font-family:var(--sans); font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+.col p { margin:0 0 14px; }
+.col.it p { font-family:var(--serif); font-size:19px; line-height:1.45; }
+.col.en p { font-size:15.5px; line-height:1.6; }
+p.hand { font-family:var(--sans) !important; font-size:12px !important; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); margin:18px 0 6px !important; line-height:1.3 !important; }
+p.hand:first-child { margin-top:0 !important; }
+.apparatus { margin-top:28px; padding-top:18px; border-top:1px dashed var(--rule); }
+.apparatus h4 { font-family:var(--sans); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600; margin-bottom:8px; }
+.apparatus ul { margin:0; padding-left:18px; max-width:90ch; color:var(--ink); font-size:14.5px; }
+.apparatus li { margin-bottom:6px; }
+details.groups { margin-top:16px; }
+details.groups summary { cursor:pointer; color:var(--link); font-size:14.5px; }
+.scroll { overflow-x:auto; margin-top:10px; border:1px solid var(--rule); border-radius:3px; background:var(--surface); }
+table { border-collapse:collapse; font-size:13px; min-width:900px; }
+th, td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+th { font-family:var(--sans); font-weight:600; font-size:11.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+td.ln { font-variant-numeric:tabular-nums; color:var(--muted); }
+td.tok, td.lit { font-family:var(--mono); white-space:nowrap; }
+td.lit { color:var(--muted); }
+td.rd { font-family:var(--serif); font-size:15px; white-space:nowrap; }
+.fn { font-size:13px; color:var(--muted); margin:8px 0 0; }
+footer.colophon { max-width:1400px; margin:0 auto; padding-block:36px 0; display:grid; grid-template-columns:1fr 1fr; gap:32px; font-size:14px; color:var(--muted); }
+footer p { margin:0 0 10px; max-width:64ch; }
+footer h3 { font-size:18px; color:var(--ink); margin-bottom:8px; }
+dialog.lightbox { border:0; padding:0; background:var(--paper); color:var(--ink); width:min(100vw,1200px); max-width:100vw; height:100vh; max-height:100vh; margin:auto; }
+dialog.lightbox::backdrop { background:rgba(0,0,0,.72); }
+.lb-bar { display:flex; justify-content:space-between; align-items:center; padding:10px 16px; border-bottom:1px solid var(--rule); font-family:var(--serif); font-size:18px; position:sticky; top:0; background:var(--paper); }
+.lb-bar button { font:inherit; font-family:var(--sans); font-size:14px; background:var(--surface); color:var(--ink); border:1px solid var(--rule); padding:6px 12px; border-radius:4px; cursor:pointer; }
+.lb-bar button:focus-visible { outline:2px solid var(--accent); }
+.lb-body { overflow:auto; height:calc(100vh - 50px); }
+.lb-body img { display:block; width:100%; height:auto; }
+@media screen and (max-width: 1000px) { .cols { grid-template-columns:1fr 1fr; } .scan { grid-column:1 / -1; position:static; max-width:560px; } }
+@media screen and (max-width: 680px) { .cols, .lede, footer.colophon { grid-template-columns:1fr; } .scan { max-width:100%; } .col.it p { font-size:18px; } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior:smooth; } }
+@media print {
+  .screen-only, .skip { display:none; }
+  @page { size: 11in 8.5in; margin: 0.45in 0.5in; }
+  body { background:#fff; color:#111; font-size:10.5px; padding-inline:0; padding-block:0; }
+  :root { --paper:#fff; --surface:#f5f5f2; --ink:#111; --muted:#555; --rule:#bbb; --accent:#7a2f24; --link:#1f4f5c; --code:#eee; }
+  nav.folios, dialog.lightbox, details.groups { display:none !important; }
+  a { color:inherit; text-decoration:none; }
+  .masthead { padding-block:0 12px; }
+  .masthead h1 { font-size:34px; }
+  .standfirst { font-size:14px; }
+  .lede { padding-block:12px; gap:24px; page-break-after:always; }
+  .lede h2 { font-size:14px; }
+  .folio { page-break-before:always; padding-block:0 12px; border-bottom:0; }
+  .folio-head { margin-bottom:8px; }
+  .folio-head h2 { font-size:22px; }
+  .cols { grid-template-columns:2.9in 1fr 1fr; gap:18px; }
+  .scan { position:static; max-width:none; }
+  .scan .zoom { break-inside:avoid; }
+  .scan .zoom { border:1px solid #ccc; }
+  .scan figcaption { font-size:9px; }
+  .col.it p { font-size:12.5px; line-height:1.35; }
+  .col.en p { font-size:10.5px; line-height:1.45; }
+  p.hand { font-size:8.5px !important; margin:10px 0 3px !important; }
+  .apparatus { margin-top:10px; padding-top:8px; }
+  .apparatus ul { font-size:9.5px; }
+  footer.colophon { page-break-before:always; padding-block:0; font-size:10px; }
+}
+
+.scroll.plain { margin-top:0; border:0; border-radius:0; background:none; }
+h2.sub { font-size:1.17em; }
+h3.sub { font-size:1em; }
+.crumbs { max-width:1400px; margin:0 auto; padding-top:16px; font-size:14px; color:var(--muted); }
+.cipher p { font-family:var(--mono); font-size:13.5px; line-height:1.75; margin:0 0 14px; word-spacing:.15em; }
+.cipher p.clear { font-family:var(--serif); font-size:18px; font-style:italic; line-height:1.45; word-spacing:normal; }
+.cipher mark, td.tok mark { background:none; color:var(--accent); font-weight:500; border-bottom:1px solid var(--accent); }
+.col.it p.clear { font-style:italic; color:var(--muted); }
+.keytable { min-width:0; width:100%; }
+.entries { max-width:1400px; margin:0 auto; display:grid; grid-template-columns:repeat(3,1fr); gap:32px; padding-block:32px; border-bottom:1px solid var(--rule); }
+.entry h2 { font-size:30px; font-style:italic; color:var(--accent); margin-bottom:4px; }
+.entry .where { color:var(--muted); font-size:14px; margin:0 0 12px; }
+.entry p { margin:0 0 12px; max-width:62ch; }
+.entry .go { font-family:var(--serif); font-size:20px; }
+.ledger { max-width:1400px; margin:0 auto; padding-block:28px 32px; border-bottom:1px solid var(--rule); }
+.legend { font-size:13px; color:var(--muted); margin:0 0 16px; display:flex; flex-wrap:wrap; gap:6px 10px; align-items:center; }
+.legend .pill { margin-left:8px; }
+.legend .pill:first-child { margin-left:0; }
+table.ciphers { width:100%; min-width:0; border-collapse:collapse; font-size:14.5px; }
+table.ciphers th { text-align:left; font-family:var(--sans); font-weight:600; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); padding:8px 12px; border-bottom:1px solid var(--rule); }
+table.ciphers td { vertical-align:top; padding:14px 12px; border-bottom:1px solid var(--rule); }
+table.ciphers th button.sort { all:unset; cursor:pointer; color:inherit; font:inherit; letter-spacing:inherit; text-transform:inherit; white-space:nowrap; }
+table.ciphers th button.sort:focus-visible { outline:2px solid var(--link); outline-offset:3px; border-radius:2px; }
+table.ciphers th button.sort::after { content:"↕"; margin-left:5px; opacity:.45; }
+table.ciphers th[aria-sort="ascending"] button.sort::after { content:"↑"; opacity:1; }
+table.ciphers th[aria-sort="descending"] button.sort::after { content:"↓"; opacity:1; }
+table.ciphers th[aria-sort] { color:var(--ink); }
+table.ciphers tr { border-left:4px solid transparent; }
+table.ciphers tr.solved { border-left-color:var(--ok-ink); }
+table.ciphers tr.verified { border-left-color:var(--ver-ink); }
+table.ciphers tr.substantial { border-left-color:var(--sub-ink); }
+table.ciphers tr.partial { border-left-color:var(--part-ink); }
+table.ciphers tr.open { border-left-color:var(--open-ink); }
+table.ciphers td.yr { font-family:var(--serif); font-size:20px; font-variant-numeric:tabular-nums; color:var(--muted); white-space:nowrap; }
+table.ciphers td.name { width:22%; }
+table.ciphers td.name a { font-family:var(--serif); font-size:21px; font-style:italic; line-height:1.15; }
+table.ciphers td.name .where { display:block; color:var(--muted); font-size:13px; margin-top:6px; line-height:1.4; }
+table.ciphers td.st { width:12%; }
+table.ciphers td.st .note { display:block; font-size:12.5px; color:var(--muted); margin-top:6px; }
+table.ciphers td.sum { line-height:1.5; }
+table.ciphers td.links { width:16%; font-size:14px; }
+.pill { display:inline-block; font-size:11px; font-weight:600; letter-spacing:.07em; text-transform:uppercase; padding:3px 9px; border-radius:999px; white-space:nowrap; }
+.pill.solved { background:var(--ok-bg); color:var(--ok-ink); }
+.pill.verified { background:var(--ver-bg); color:var(--ver-ink); }
+.pill.substantial { background:var(--sub-bg); color:var(--sub-ink); }
+.pill.partial { background:var(--part-bg); color:var(--part-ink); }
+.pill.open { background:var(--open-bg); color:var(--open-ink); }
+:root { --ver-bg:#e4dcec; --ver-ink:#55397a; --ok-bg:#d9e8d2; --ok-ink:#2f5d2a; --sub-bg:#d5e5e8; --sub-ink:#245560; --part-bg:#f2e1bf; --part-ink:#7d5410; --open-bg:#e2ddd2; --open-ink:#655e53; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; } }
+:root[data-theme="dark"] { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; }
+@media screen and (max-width: 900px) {
+  table.ciphers, table.ciphers tbody, table.ciphers tr, table.ciphers td { display:block; width:auto; }
+  table.ciphers thead { display:block; }
+  table.ciphers thead tr { display:flex; gap:20px; align-items:baseline; padding:0 0 8px; border-left:0; border-bottom:1px solid var(--rule); }
+  table.ciphers thead tr::before { content:"Sort by"; font-family:var(--sans); font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+  table.ciphers thead th { display:none; padding:0; border:0; }
+  table.ciphers thead th.sortable { display:block; }
+  table.ciphers tr { padding:14px 0 14px 14px; border-bottom:1px solid var(--rule); }
+  table.ciphers td { border:0; padding:4px 0; }
+  table.ciphers td.name, table.ciphers td.st, table.ciphers td.links { width:auto; }
+  table.ciphers td.st .note { display:inline; margin:0 0 0 8px; }
+  table.ciphers td.yr { font-size:15px; }
+}
+.more { max-width:1400px; margin:0 auto; padding-block:28px; border-bottom:1px solid var(--rule); }
+.more h2 { font-size:20px; margin-bottom:8px; }
+.more ul { margin:0; padding-left:18px; max-width:90ch; }
+.more li { margin-bottom:6px; }
+.entry .status { display:inline-block; margin:0 0 10px; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; }
+.masthead .status { display:inline-block; margin-top:16px; font-size:12px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:4px 10px; border-radius:3px; }
+.rows { border:1px solid var(--rule); background:var(--surface); border-radius:2px; padding:12px 14px; font-family:var(--mono); font-size:12.5px; line-height:1.5; color:var(--ink); }
+.rows p { margin:0 0 6px; word-break:break-word; }
+.rows p:last-child { margin-bottom:0; }
+.rows .rn { display:inline-block; min-width:2.2em; color:var(--muted); font-variant-numeric:tabular-nums; }
+td.lit b { color:var(--accent); font-weight:500; }
+td.lit i { color:var(--accent); }
+.wide { max-width:1400px; margin:0 auto; padding-block:40px; border-bottom:1px solid var(--rule); scroll-margin-top:56px; }
+.wide h2 { font-size:30px; color:var(--accent); font-style:italic; margin-bottom:18px; }
+.wide .two { display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:start; }
+.wide .two > * { min-width:0; }
+.wide p { margin:0 0 12px; max-width:68ch; }
+.wide h3 { font-size:13px; font-family:var(--sans); font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+.wide ul { margin:0 0 14px; padding-left:18px; max-width:70ch; font-size:14.5px; }
+.wide li { margin-bottom:6px; }
+.checks { width:100%; font-size:14px; min-width:0; }
+.checks td:first-child { white-space:nowrap; font-variant-numeric:tabular-nums; }
+.checks td.ok { color:#3d6b3a; font-weight:500; white-space:nowrap; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .checks td.ok { color:#8fc48a; } }
+.repairs td.tok { white-space:nowrap; }
+.wide .scroll table { min-width:0; width:100%; }
+footer.colophon ul { margin:0 0 10px; padding-left:18px; }
+footer.colophon li { margin-bottom:4px; }
+@media screen and (max-width: 1000px) { .entries { grid-template-columns:1fr 1fr; } }
+@media screen and (max-width: 680px) { .entries, .wide .two { grid-template-columns:1fr; } }
+@media print { .wide { page-break-before:always; padding-block:0 12px; border-bottom:0; } .wide h2 { font-size:22px; } .rows { font-size:8.5px; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="crumbs screen-only" aria-label="Breadcrumb"><a href="index.html">Unsolved ciphers</a> / <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/nassau-ewsum-1593">Key and method</a></nav>
+<main id="main" tabindex="-1">
+<header class="masthead">
+  <p class="eyebrow">Leeuwarden, Wedde, Coevorden and Ommen · June 1593 – May 1594 · Groninger Archieven 696, inv. 201</p>
+  <h1>Willem Lodewijk van Nassau to Caspar van Ewsum, 1593–1594</h1>
+  <p class="standfirst">Seven enciphered military dispatches from the Stadtholder of Friesland during the campaigns around Coevorden, Drenthe and Groningen, read with the surviving key from the Koninklijk Huisarchief.</p>
+  <span class="status">Substantially deciphered · 287 of 480 enciphered words read directly</span>
+</header>
+
+<section class="wide">
+  <h2>Overview</h2>
+  <p>Between June 1593 and May 1594, Willem Lodewijk, Count of Nassau and Stadtholder of Friesland, sent seven partly enciphered dispatches to Caspar van Ewsum concerning troop movements, marsh guides, intelligence from the Oldambt, the defence and demolition of Gramsbergen, and the final convoy toward Coevorden three days before its relief. None of the seven sheets carries a contemporary decipherment, and no printed edition has been found.</p>
+  <p>The original key survives in the Koninklijk Huisarchief in The Hague (A23-311, headed <em>Eusum</em> / <em>Ewsum</em>): a twenty-four-letter box-and-dot alphabet, thirty-one barred and stemmed null signs, and a nomenclator covering towns, provinces and commanders. Because fifteen of the twenty-four letters differ only by tiny interior dots, both sixteenth-century scribal dot slips and uncertain dots in the manuscript leave scattered words distorted, alongside a paper repair patch in the September 1593 letter. In the texts below, clear cursive passages are set in italics, enciphered words upright, words resting on a doubtful sign are marked with an asterisk (*), and editorial restorations of scribal slips or damaged signs appear in square brackets.</p>
+  <div class="scroll plain" role="region" aria-label="Summary of the seven Willem Lodewijk letters to Caspar van Ewsum" tabindex="0"><table><thead><tr><th scope="col">Date</th><th scope="col">Place</th><th scope="col">Manuscript</th><th scope="col">Words read directly</th><th scope="col">With doubtful signs</th><th scope="col">Subject</th></tr></thead><tbody><tr><th scope="row"><a href="#letter-8924">26 June 1593</a></th><td>Leeuwarden</td><td><a href="https://proxy.archieven.nl/0/4D49FC55631B4CB7E0630132A8C0DAB3">scan 18</a></td><td>62 of 102 (60.8%)</td><td>68 of 102</td><td>Reinforcements from Maurice of Nassau, demi-cannons for Ruinen and Ter Klencke, and the road by Schoonebeek</td></tr><tr><th scope="row"><a href="#letter-8925">12 July 1593</a></th><td>Leeuwarden</td><td><a href="https://proxy.archieven.nl/0/4D49FC55630A4CB7E0630132A8C0DAB3">scan 1</a></td><td>55 of 81 (67.9%)</td><td>63 of 81</td><td>Marsh guides across Twente and Drenthe, and a proposed well by the gate</td></tr><tr><th scope="row"><a href="#letter-8926">3 August 1593 (letter 1)</a></th><td>Leeuwarden</td><td><a href="https://proxy.archieven.nl/0/4D49FC55630C4CB7E0630132A8C0DAB3">scan 3</a></td><td>42 of 93 (45.2%)</td><td>54 of 93</td><td>Rendezvous at Zwolle, Bentheim guides, Oldambt intelligence, and artillery against enemy cavalry</td></tr><tr><th scope="row"><a href="#letter-8927">3 August 1593 (letter 2)</a></th><td>Leeuwarden</td><td><a href="https://proxy.archieven.nl/0/4D49FC55631C4CB7E0630132A8C0DAB3">scan 19</a></td><td>19 of 28 (67.9%)</td><td>21 of 28</td><td>An intercepted French billet on Count Herman van den Bergh, and guides at Coevorden by the 11th</td></tr><tr><th scope="row"><a href="#letter-8928">28 August 1593</a></th><td>Wedde</td><td><a href="https://proxy.archieven.nl/0/4D49FC5563104CB7E0630132A8C0DAB3">scan 7</a></td><td>14 of 24 (58.3%)</td><td>16 of 24</td><td>Blocking the enemy&#x27;s passage toward Groningen</td></tr><tr><th scope="row"><a href="#letter-8929">20 September 1593</a></th><td>Coevorden</td><td><a href="https://proxy.archieven.nl/0/4D49FC5563154CB7E0630132A8C0DAB3">scan 12</a></td><td>44 of 81 (54.3%)</td><td>46 of 81</td><td>Holding or demolishing Gramsbergen to provision Coevorden</td></tr><tr><th scope="row"><a href="#letter-8930">3 May 1594</a></th><td>Camp at Ommen</td><td><a href="https://proxy.archieven.nl/0/4D49FC5563194CB7E0630132A8C0DAB3">scan 16</a></td><td>51 of 71 (71.8%)</td><td>53 of 71</td><td>Scouts to Emlichheim for the final convoy and forewarning Philips van Nassau</td></tr></tbody></table></div>
+</section>
+
+<section class="wide" id="letter-8924"><h2>26 June 1593, Leeuwarden</h2><p>Reinforcements from Maurice of Nassau, demi-cannons for Ruinen and Ter Klencke, and the road by Schoonebeek. <a href="https://proxy.archieven.nl/0/4D49FC55631B4CB7E0630132A8C0DAB3">Groninger Archieven, 696 inv. 201, scan 18</a> · 62 of 102 enciphered words (68 with doubtful signs).</p><div class="two" aria-hidden="true"><h3>Dutch</h3><h3>English</h3></div><div class="two"><div><h3 class="vh">Dutch</h3><p lang="nl"><em>Wilhelm Ludwig Graue to Nassou, Catzenelnbogen &amp;c., Stadtholder in Vrieslandt. Edele Erentveste lieue besunder,</em> w[y] hebben seco[ur]s uan s[y]n e[x]cellentie becom[en] ende stel[l]en den t[w]eden i[u]l[y] to [m]eppel to s[y]n [m]et acht compaignien [p]e[r]den ende uyft[ie]n uendels to uoet, om het huis me[t] gnogsame noetdruft* te uersien*, nemen oeck mede t[w]e halue corteuwen om den u[i]ant uan Runen* ende ter* Klenke te d[o]en rumen.</p></div><div><h3 class="vh">English</h3><p><em>Wilhelm Ludwig, Count of Nassau, Katzenelnbogen etc., Stadtholder in Friesland. Noble, honourable, dear friend,</em> we have received reinforcements from His Excellency [Maurice of Nassau] and expect to be at Meppel on the 2nd of July with eight companies of cavalry and fifteen banners of foot, to supply the castle with sufficient provisions; we also bring with us two demi-cannons to drive the enemy out of Ruinen and Ter Klencke.</p></div></div>
+<div class="two"><div><h3 class="vh">Dutch</h3><p lang="nl"><em>Wilt ons datelick aduerteren</em> of die uiant den wech by Schonebeck als[o] gemaeckt heft [o]m daer o[u]er te konnen marche[r]en ende daerdeur ons enic[h] belet solde connen ges[c]hieden.</p></div><div><h3 class="vh">English</h3><p><em>Please inform us immediately</em> whether the enemy has made the road by Schoonebeek passable so as to be able to march across it and thereby cause us any hindrance.</p></div></div>
+<div class="two"><div><h3 class="vh">Dutch</h3><p lang="nl"><em>Oock wat middeler wijl bij den viandt aldaer is verleden,</em> ef[t]e h[y] sich oeck b[y] Schonebec[k] [u]ers[t]e[r]ckt heft, schickende ons tegen die t[y]t enige condigen luiden te* gem[o]et die* ons met het con[u]o[y] uorby Steinw[y]ck[s] [?ceders] huis de[u]rbrengen; <em>dese soldaten wat wech sij best to rugge comende, nemen, op dat sij onser niet failleren. Hiermede blijfft Gode beuolen. Datum Leewarden den 26 Junij 1593. Vwer E. goede vrundt, Wilhelm Ludwig Graff zu Nassaw.</em></p></div><div><h3 class="vh">English</h3><p><em>Also what has happened in the meantime with the enemy there,</em> or whether he has also fortified himself by Schoonebeek, sending towards us by that time some knowledgeable guides to meet us who can bring us through with the convoy past Steenwijcks [?...] house; <em>[and tell] these soldiers which road they had best take on coming back, so that they do not miss us. Herewith be commended to God. Dated Leeuwarden, 26 June 1593. Your Honour&#x27;s good friend, Wilhelm Ludwig, Count of Nassau.</em></p></div></div></section><section class="wide" id="letter-8925"><h2>12 July 1593, Leeuwarden</h2><p>Marsh guides across Twente and Drenthe, and a proposed well by the gate. <a href="https://proxy.archieven.nl/0/4D49FC55630A4CB7E0630132A8C0DAB3">Groninger Archieven, 696 inv. 201, scan 1</a> · 55 of 81 enciphered words (63 with doubtful signs).</p><div class="two" aria-hidden="true"><h3>Dutch</h3><h3>English</h3></div><div class="two"><div><h3 class="vh">Dutch</h3><p lang="nl"><em>Edele Erentveste, lieue besunder,</em> also wy uan* m[e]ninge syn*, so haest die uiant [o]uer Ryn* comt, enich uolck der[w]er[s] te schicken tot u[ol]le[n]comene defencie des huises, so sult gy enige* uan de getrouste ende be[k]anste soldaten, den die wegen o[u]er die m[o]rassen k[on]dich s[y]n, so o[p] die Twente* als die Drente, harwart[s] tot ons datelick schic[k]en, die het sel[u]e uolck opt sekerste mogen geleiden*. <em>Ende ons hiervan u aduyss to laten kommen</em> om sulx an best[e]n te beleiden. <em>Hiermede blyft Gode beuolen. Datum Leewarden den 12 Julij 1593.</em></p></div><div><h3 class="vh">English</h3><p><em>Noble, honourable, dear friend,</em> since we intend, as soon as the enemy crosses the Rhine, to send some troops thitherwards for the complete defence of the castle, you shall immediately send hitherwards to us some of the most trustworthy and best-known soldiers who know the paths across the marshes, both in Twente and in Drenthe, who can guide those same troops most safely. <em>And let us have your advice on this</em> so as to manage it for the best. <em>Herewith be commended to God. Dated Leeuwarden, 12 July 1593.</em></p></div></div>
+<div class="two"><div><h3 class="vh">Dutch</h3><p lang="nl"><em>Postscript:</em> <em>Wij hebben u meijnunge van ... verstaen</em> [a]ngaende een [pu]t by de poerte* te maken. <em>Twelck nadien wij nodich vinden, sult ghij datelick,</em> s[o] haest* die uian[t] ouer Ryn comt, <em>sulc te wercke stellen.</em></p></div><div><h3 class="vh">English</h3><p><em>Postscript:</em> <em>We have understood your opinion</em> concerning making a well by the gate. <em>Since we find this necessary, you shall immediately,</em> as soon as the enemy crosses the Rhine, <em>put it into execution.</em></p></div></div></section><section class="wide" id="letter-8926"><h2>3 August 1593 (letter 1), Leeuwarden</h2><p>Rendezvous at Zwolle, Bentheim guides, Oldambt intelligence, and artillery against enemy cavalry. <a href="https://proxy.archieven.nl/0/4D49FC55630C4CB7E0630132A8C0DAB3">Groninger Archieven, 696 inv. 201, scan 3</a> · 42 of 93 enciphered words (54 with doubtful signs).</p><div class="two" aria-hidden="true"><h3>Dutch</h3><h3>English</h3></div><div class="two"><div><h3 class="vh">Dutch</h3><p lang="nl"><em>Wilhelm Ludwig Graue to Nassou, Catzenelnbogen &amp;c., Stadtholder in Vrieslandt. Edele Erentveste lieue besunder,</em> wy syn ua[n] meninge* den [u]ie[r]de[n] hi[e]r [a]f t[e] [gaen] om de[n] nege[n]de[n] deses tot Swol* [aen] [t]e comen, waer* t[e]ge[n] g[y] ni[e]t su[l]t late[n] die [lu]ide[n] wt die graefscha[p] Be[n]t[h]om [w]ol te bescheiden, die ons* die anwysinge* uan de wech [?ringef] doen mogen; <em>ende voort alle gelegentheit, na luyt onse vorige schriuen,</em> op Swo[l] laten* weten*.</p></div><div><h3 class="vh">English</h3><p><em>Wilhelm Ludwig, Count of Nassau, Katzenelnbogen etc., Stadtholder in Friesland. Noble, honourable, dear friend,</em> we intend to depart from here on the 4th so as to arrive at Zwolle on the 9th of this month, against which you shall not fail to summon the men from the County of Bentheim who can show us the way [?...] ; <em>and furthermore all particulars, according to our previous letters,</em> let us know at Zwolle.</p></div></div>
+<div class="two"><div><h3 class="vh">Dutch</h3><p lang="nl"><em>Wij hebben</em> oick be[st]elt di[u]erse [p]er[s]o[n]e[n] die on[s] alle contschap wt h[e]t Oldamt a[n] [Couoorden] ende a[n] u sullen* brengen*; <em>wat ghij daervan ende sunst van den viandt verneemt, sult ghij ons</em> datelic[k] op Swol te gemo[e]te schicken*; <em>insonderheit oock</em> so die uiant met en[i]ge [ruy]t[e]rie o[u]er het moer p[a]sse[e]rde, h[e]bt twe an die beste* st[u]cke[n] geschu[t]s tegen onse* ancomste ge[r]eet. <em>Hiermede blijfft Gode beuolen. Datum Leewarden den 3 Augusti 1593. U goede vrundt, Wilhelm Ludwig Graff zu Nassaw.</em></p></div><div><h3 class="vh">English</h3><p><em>We have</em> also arranged for various persons who shall bring us all intelligence from the Oldambt to Coevorden and to you; <em>whatever you learn of this and otherwise of the enemy, you shall</em> send immediately to meet us at Zwolle; <em>especially also</em> if the enemy should cross over the marsh with any cavalry, have two of the best pieces of artillery ready against our arrival. <em>Herewith be commended to God. Dated Leeuwarden, 3 August 1593. Your good friend, Wilhelm Ludwig, Count of Nassau.</em></p></div></div></section><section class="wide" id="letter-8927"><h2>3 August 1593 (letter 2), Leeuwarden</h2><p>An intercepted French billet on Count Herman van den Bergh, and guides at Coevorden by the 11th. <a href="https://proxy.archieven.nl/0/4D49FC55631C4CB7E0630132A8C0DAB3">Groninger Archieven, 696 inv. 201, scan 19</a> · 19 of 28 enciphered words (21 with doubtful signs).</p><div class="two" aria-hidden="true"><h3>Dutch</h3><h3>English</h3></div><div class="two"><div><h3 class="vh">Dutch</h3><p lang="nl"><em>... [Preceded in clear by a quoted French billet: &quot;A cest instant m&#x27;est venu le billet cy joincte de monseigneur le Conte Herman de Bergues...&quot;] So begeren wij gantz ernstlich ghij wilt, tzij met dreygementen, belofften, oock tormenten ende ander middel, den gevangenen daerto holden, dat ghij sulc van hem becommen. Schickende ons daervan alles bericht,</em> tegen den negenden deses op Swol, daer w[y] alsdan* syn sullen. <em>Verner dewijl</em> ons ten a[l]lerhoechs[t]e daer angelegen i[s] den wech, <em>daervan wij v geschreuen en ghij in vwen brieff verhaelt,</em> te gebr[u]i[ken], <em>so verneemt doch eygentlich daerna, in dat wij diuerse bekende persoonen</em> tegen den elften* t[o]t Co[u]orden ui[n]den mogen. <em>Hiermede blijfft Gode beuolen. Datum den 3 Augusti 1593.</em></p></div><div><h3 class="vh">English</h3><p><em>... [After quoting an intercepted French billet mentioning Count Herman van den Bergh:] Therefore we earnestly desire that you hold the prisoner, whether by threats, promises, also torture and other means, until you obtain this from him. Sending us a full report thereof</em> by the 9th of this month at Zwolle, where we shall then be. <em>Further, since</em> it is of the utmost importance to us to make use of the route <em>of which we wrote to you and which you recount in your letter,</em> <em>inquire closely into it, so that we</em> may find various reliable persons by the 11th at Coevorden. <em>Herewith be commended to God. Dated 3 August 1593.</em></p></div></div></section><section class="wide" id="letter-8928"><h2>28 August 1593, Wedde</h2><p>Blocking the enemy&#x27;s passage toward Groningen. <a href="https://proxy.archieven.nl/0/4D49FC5563104CB7E0630132A8C0DAB3">Groninger Archieven, 696 inv. 201, scan 7</a> · 14 of 24 enciphered words (16 with doubtful signs).</p><div class="two" aria-hidden="true"><h3>Dutch</h3><h3>English</h3></div><div class="two"><div><h3 class="vh">Dutch</h3><p lang="nl"><em>... wilt niet laten, ons alle uyren t aduerteren, wat ghij van des viandts ouercompste ouer Rhijn verneemt,</em> dewyl wy gedenken met het [l]eger der[w]erts te come[n]. <em>Ende schrijft ons noch desen dach</em> of wy daer met den [l]ege[r] des* uiants* de[u]rtocht na Groningen oeck s[u]lle[n] be[l]etten co[nn]e[n]. <em>Daerto wij ons verlaten ende v hiermede Gode beuelen. Datum Wedde den 28 Augusti 1593.</em></p></div><div><h3 class="vh">English</h3><p><em>... do not fail to inform us every hour what you learn of the enemy&#x27;s crossing over the Rhine,</em> since we intend to come thitherwards with the army. <em>And write to us still this very day</em> whether we with the army there shall also be able to block the enemy&#x27;s passage to Groningen. <em>On which we rely, and herewith commend you to God. Dated Wedde, 28 August 1593.</em></p></div></div></section><section class="wide" id="letter-8929"><h2>20 September 1593, Coevorden</h2><p>Holding or demolishing Gramsbergen to provision Coevorden. <a href="https://proxy.archieven.nl/0/4D49FC5563154CB7E0630132A8C0DAB3">Groninger Archieven, 696 inv. 201, scan 12</a> · 44 of 81 enciphered words (46 with doubtful signs).</p><div class="two" aria-hidden="true"><h3>Dutch</h3><h3>English</h3></div><div class="two"><div><h3 class="vh">Dutch</h3><p lang="nl"><em>... van schryft, hebben wij die tyt niet gehadt</em> het [u]ersochte derwarts te* sc[h]icken o[n]d [e]noch ge[n]e gelegenheyt [h]ebben; <em>waer ghij ons van alles wyder moet aduerteren,</em> als [oe]c of Jan van den Sande met [h]et conuoy is [...g..omen], <em>als wij niet en twyfelen.</em> [W]y solden gerne sien dat men Gramsbergen so lange holde als i[mmer] m[o]gen to[t] [p]rouianderinge [ua]n Coevorden, alto[o]s so lange dat [d&#x27;]uiant het Drente daeruoer bre[n]gt; <em>verhopende</em> a[ch]ter het [ge]lant is ende onse [sol]date[n] [e]rst gesi[e]n hebben, sie s[u]l[l]en [w]el goet* quartier, <em>sonder schade des hopmans,</em> becom[m]en s[u]llen, doc[h] s[o] [sy] [sy]n [u]erholde[n] k[o]nde dat het sonder besettinge soude bly[u]en, <em>mogen wij sien wat te doen staet, anders schryft ons wat middel om het selue</em> Gramsbergen gan[s]lyck te ruyneren. <em>Ende laet ons weten hoe het met den prouiande staet, ende hoe veel rogge ende brandt ghij van Drente in becommen. Daerto willen wij ons verlaten ende v hiermede Gode beuelen. Datum t&#x27; Couorden den 20 Septembris 1593.</em></p></div><div><h3 class="vh">English</h3><p><em>... [of which you] write, we have not had the time</em> to send the requested item thitherwards and still have no opportunity; <em>of all which you must inform us further,</em> as also whether Jan van den Sande has [arrived over] with the convoy, <em>as we do not doubt.</em> We would gladly see that Gramsbergen be held as long as possible for the provisioning of Coevorden, at least until the enemy brings [his forces across] Drenthe before it; <em>hoping</em> [that when] the land is [secured] and our soldiers have first seen, they shall indeed obtain good quarter, <em>without harm to the captain,</em> yet if it should remain without a garrison, <em>we may see what is to be done; otherwise write to us what means [there are]</em> utterly to demolish Gramsbergen. <em>And let us know how matters stand with the provisions, and how much rye and fuel you have brought in from Drenthe. On which we rely, and herewith commend you to God. Dated at Coevorden, 20 September 1593.</em></p></div></div></section><section class="wide" id="letter-8930"><h2>3 May 1594, Camp at Ommen</h2><p>Scouts to Emlichheim for the final convoy and forewarning Philips van Nassau. <a href="https://proxy.archieven.nl/0/4D49FC5563194CB7E0630132A8C0DAB3">Groninger Archieven, 696 inv. 201, scan 16</a> · 51 of 71 enciphered words (53 with doubtful signs).</p><div class="two" aria-hidden="true"><h3>Dutch</h3><h3>English</h3></div><div class="two"><div><h3 class="vh">Dutch</h3><p lang="nl"><em>Willem Lodewig Graue to Nassou, Catzenelnbogen &amp;c., Stadtholder in Vrieslandt. Edele Erentveste lieue besunder,</em> aldewyl* morgen tytlic het leste conuoi uan hier derwerts gaen [w]ert, daer an ueel is gelegen dat [t&#x27;et] in gode uersekerheit oue[r]c[o]m[e], <em>sult ghij nit laten ansient deses</em> enige na Emlcamp te schicken, [a]ls g[y] laestmaels deden, om d[o]er dieselue s[o] daer enic[h] ongemack uan den [?h] [die viandt] opstaen mochte, by tyde gewarschout te worden; <em>ende in sulcken geualle</em> in aller diligentie onsen broder [P]hilips uan* Nassou, by den conu[o]y [sy]nde, te preadue[r]teren. <em>Blijft hiermede Gode beuolen. Datum int Leger t&#x27;Ommen den 3 Maij 1594. U zeer goede vrundt, Wilhelm Ludwig Graff zu Nassaw.</em></p></div><div><h3 class="vh">English</h3><p><em>Willem Lodewijk, Count of Nassau, Katzenelnbogen etc., Stadtholder in Friesland. Noble, honourable, dear friend,</em> whereas tomorrow early the last convoy will go from here thitherwards, and much depends on its coming over in good safety, <em>you shall not fail upon sight of this</em> to send some [scouts] to Emlichheim, as you did last time, so that through them, if any trouble from the enemy should arise, we may be warned in time; <em>and in such a case</em> in all diligence to forewarn our brother Philips van Nassau, who is with the convoy. <em>Herewith be commended to God. Dated in the camp at Ommen, 3 May 1594. Your very good friend, Wilhelm Ludwig, Count of Nassau.</em></p></div></div>
+<div class="two"><div><h3 class="vh">Dutch</h3><p lang="nl"><em>Postscript:</em> [sc]hickende in[s]gelycken an t&#x27; ruiter leg[e]r soueel <em>als ghij ... dan hebt.</em></p></div><div><h3 class="vh">English</h3><p><em>Postscript:</em> Sending likewise to the cavalry camp as much <em>as you [have] ...</em></p></div></div></section>
+
+<section class="wide">
+  <h2>The surviving key</h2>
+  <p>Koninklijk Huisarchief A23-311 preserves the alphabet, nulls and nomenclator in three contemporary copies (twenty-three of the twenty-four letters occur in these dispatches; z does not appear). Alongside the box alphabet below, seven nomenclator signs occur: a dotted circle for Groningen, a crossed circle for Coevorden, a looped figure for Drenthe, a stemmed circle for Gramsbergen, a crossed A-shape for Emlichheim, a tilde-topped omega for Jan van den Sande, and a two-digit number read in the key as 98 for the enemy (<em>die viandt</em>, written with an open-top cursive 8 on 3 May 1594 and counted as uncertain).</p>
+  <div class="scroll plain" role="region" aria-label="The twenty-four-letter geometric alphabet from Koninklijk Huisarchief A23-311" tabindex="0"><table><thead><tr><th scope="col">Box shape</th><th scope="col">No dot</th><th scope="col">One dot</th><th scope="col">Two dots</th></tr></thead><tbody><tr><th scope="row">Top and left (┌)</th><td>a</td><td>k</td><td>t</td></tr><tr><th scope="row">Top, left and bottom (⊏)</th><td>b</td><td>l</td><td>u / v</td></tr><tr><th scope="row">Left and bottom (└)</th><td>c</td><td>m</td><td>w</td></tr><tr><th scope="row">Left, top and right (⊓)</th><td>d</td><td>n</td><td>x</td></tr><tr><th scope="row">Closed square (□)</th><td>e</td><td>o</td><td>y</td></tr><tr><th scope="row">Left, bottom and right (⊔)</th><td>f</td><td>p</td><td>z</td></tr><tr><th scope="row">Top and right (┐)</th><td>g</td><td>q</td><td>—</td></tr><tr><th scope="row">Top, right and bottom (⊐)</th><td>h</td><td>r</td><td>—</td></tr><tr><th scope="row">Right and bottom (┘)</th><td>i / j</td><td>s</td><td>—</td></tr></tbody></table></div>
+  <p><a href="https://www.archieven.nl/nl/zoeken?mivast=0&amp;mizig=210&amp;miadt=5&amp;miview=inv2&amp;milang=nl&amp;micode=696&amp;minr=917468&amp;miaet=1">Groninger Archieven inventory and scans</a> · <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/nassau-ewsum-1593">Key, transcriptions and full notes</a></p>
+</section>
+</main>
+
+</body>
+</html>
