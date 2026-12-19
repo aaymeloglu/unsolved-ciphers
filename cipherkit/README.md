@@ -23,7 +23,7 @@ document the checks added after the Debosnys investigation, including a real-dat
 | `controls` | `matched_control(corpus, target_tokens, design)` builds a synthetic cipher of the same length and symbol count. `mono_control`, `homophonic_control` (homophones apportioned by letter frequency), `spaced_control` (word gaps kept as tokens, whole words replaced by a sign). `key_recovery(found, true, weights)`. Two permutation tests with different nulls: `permutation_z(score, tokens, n)` shuffles the tokens (is the order informative under this key?); `permutation_z_key(score, key, tokens, n, fixed=)` shuffles the key's values among its glyphs (is this key better than a relabelling of the same glyphs?). |
 | `align` | Known plaintext to key. `read_tsv(path)` loads rows of `id`, `cipher` (space-separated units), `plain`, `evidence`; `align_rows(rows, fold=)` pairs one unit with one letter and returns per-symbol `Assignment`s (majority letter, every occurrence as `A01:3`, every disagreement in `conflicts`); `holdout(rows, key, fold=)` scores rows the key never saw; `apply(units, key)`. `literal_crib_scan(units, plaintext)` checks all one-letter placements and reports conflict witnesses. |
 | `tokens` | `parse(text, style)` for the four transcription formats we produce (`groups`, `mixed`, `annotated`, `letters`); `cipher_tokens`, `segments(gaps=...)`, `symbol_counts`, and `transformation_report` for a position-preserving relabelling ledger. |
-| `transcribe` | The transcription workflow as commands: `layout` (deskew by ink-profile variance, find line bands; `--crop auto` finds the paper inside a dark photograph frame, `--flatten` removes its illumination gradient, `--slabs N` deskews a curled sheet in N pieces), `strips` (one PNG per line, labelled boards, manifest with source SHA-256 and boxes), `gaps` (word gaps in one line strip as column ranges), `compare` (align two passes token by token, alternatives count), `consensus` (third pass with `{a/b}` at disagreements), `review` (self-contained HTML with strip, chips, key values, disputed highlights). |
+| `transcribe` | The transcription workflow as commands: `layout` (deskew by ink-profile variance, find line bands; `--crop auto` finds the paper inside a dark photograph frame, `--flatten` removes its illumination gradient, `--slabs N` deskews a curled sheet in N pieces), `strips` (one PNG per line or `--tiles N` overlapping horizontal tiles with `--scale`, `--pad` for ascenders/descenders, and border-ignoring `--trim`, labelled boards, manifest with source SHA-256 and boxes), `disputed` (blind adjudication pack of only the disagreed lines from `compare.json`, with no candidate readings), `gaps` (word gaps in one line strip as column ranges), `compare` (align two passes token by token, supports labelled rows `L05:` / `R14 |`), `consensus` (third pass with `{a/b}` at disagreements), `review` (self-contained HTML with strip, chips, key values, disputed highlights). |
 | `grades` | The CONVENTIONS grade vocabulary: `GRADES` (H, C, S, M, I), `Reading(token, value, grade, basis)`, `grade_token` and `apply_key` over a key of the moray `key.json` shape (a token absent from the key reads `?` at grade M), `counts` (always all five grades; rejects any other label), `render` (bare for H, C, S; `(value)` for M; `[value]` for I), `summary_line`. |
 | `corpora` | `RECIPES` of Gutenberg and Internet Archive sources per language (en, fr, it, de, es, la, sco, nl), `fetch(lang)`, `text(lang)`, `describe(lang)`, `clean_ocr`. See "Period corpora" below. |
 
@@ -288,13 +288,13 @@ ciphertext length and always run several seeds.
 ## Transcription
 
 What we did by hand for Ottobon f38r (hand-typed line bounds, per-line strips, a blind reader,
-a token-by-token comparison, a review page) is now six commands:
+a token-by-token comparison, a review page) is now seven commands:
 
 ```bash
 uv run python -m cipherkit.transcribe layout ottobon-1589/pages/f38r.jpg -o f38r.layout.json
 #  -> 9 lines, rotate -3.25; f38r.layout.preview.png shows the bands. Edit the JSON if a band is wrong.
-uv run python -m cipherkit.transcribe strips f38r.layout.json -o strips/
-#  -> f38r-L01.png … f38r-L09.png, boards of four, manifest.json with the source hash and every box
+uv run python -m cipherkit.transcribe strips f38r.layout.json -o strips/ [--tiles 3 --scale 2.5 --pad 25 --trim]
+#  -> per-line strips (or overlapping horizontal tiles), boards, manifest.json with source hash and boxes
 #  (give the boards to a reader who has not seen the key; they write one line of tokens per line)
 uv run python -m cipherkit.transcribe gaps strips/f38r-L03.png --min-gap 12
 #  -> JSON with the blank column runs [x0, x1) between the first and last ink, to check a "|" in a transcription
@@ -303,10 +303,17 @@ uv run python -m cipherkit.transcribe gaps strips/f38r-L03.png --min-gap 12
 #  are 30-44 px and marked gaps 37-80 px, so expect extra gaps to filter by eye, and the trailing margin)
 uv run python -m cipherkit.transcribe compare context.json blind.txt --names context,blind -o compare.json
 #  -> 114 paired: 77 agree, 10 via alternative, 27 differ; agreement 0.76
+uv run python -m cipherkit.transcribe disputed f38r.layout.json compare.json -o disputed/ --scale 3
+#  -> blind boards for disagreements, unpaired tokens and lines missing from either pass
 uv run python -m cipherkit.transcribe consensus context.json blind.txt -o round2.json
 #  -> agreed tokens as they are, {x/y} where the readers differ: the input to the next pass
 uv run python -m cipherkit.transcribe review f38r.layout.json context.json --key ottobon-1589/key.json --compare compare.json -o review.html
 ```
+
+In a text pass, label every row (`L05: north`, `R14 | south`) or leave them all unlabelled.
+For space-separated labels like `L05 north`, use `--space-labels` on `compare`, `consensus`
+and `review` (Python: `load_pass(path, space_labels=True)`). Otherwise `L05` remains a token.
+`disputed` reports an error if a disputed line falls outside the layout.
 
 `layout --crop auto` takes the paper as the largest bright run of rows and of columns inside a dark
 frame, which is what a DECODE photograph of a page needs before the deskew and line finder can work.

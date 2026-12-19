@@ -6,15 +6,18 @@ from PIL import Image, ImageDraw
 
 from cipherkit.transcribe import (
     Row,
+    _tile_spans,
     align,
     compare,
     consensus,
+    disputed,
     find_lines,
     flatten,
     gaps,
     ink_profile,
     layout,
     load_pass,
+    main as transcribe_main,
     page_bounds,
     review,
     save_pass,
@@ -302,3 +305,160 @@ def test_slabs_skip_blank_slabs(tmp_path):
     im.save(p)
     lay = layout(str(p), slabs=4)
     assert len(lay["lines"]) == 3
+
+
+def test_tile_spans_overlap_and_bounds():
+    assert _tile_spans(1200, 1) == [(0, 1200)]
+    spans = _tile_spans(1200, 3, overlap=0.2)
+    assert spans == [(0, 440), (360, 840), (760, 1200)]
+    # Adjacent tiles overlap by exactly 20% of the base step (80 px)
+    assert spans[0][1] - spans[1][0] == 80
+    assert spans[1][1] - spans[2][0] == 80
+
+
+def test_load_pass_labelled_rows_and_unlabelled_safety(tmp_path):
+    # Delimited labels (Dörffler R14 | ..., Deutschlandsberg R1: ..., L05: ...) preserve line numbers
+    f1 = tmp_path / "delim.txt"
+    f1.write_text("# header\nR14 | 54 154\nR18: 312 23\n")
+    assert load_pass(str(f1)) == [Row(14, ["54", "154"]), Row(18, ["312", "23"])]
+
+    # Space-separated L/R labels with strictly increasing numbers preserve skipped clear lines
+    f2 = tmp_path / "spaced.txt"
+    f2.write_text("L02 LB0 TRB1\nL05 TL1 LB0\n")
+    assert load_pass(str(f2), space_labels=True) == [Row(2, ["LB0", "TRB1"]), Row(5, ["TL1", "LB0"])]
+
+    # An entire file of pipe labels must not leave the pipes in the token lists.
+    f1.write_text("R14 | north\nR18 | south\n")
+    for opt_in in (False, True):
+        assert load_pass(str(f1), space_labels=opt_in) == [Row(14, ["north"]), Row(18, ["south"])]
+
+
+@pytest.mark.parametrize("text", ["R12 R15", "R12 R15\nR14 R18", "R12 R15\nR04 R09", "54 | 12 15"])
+def test_load_pass_preserves_ambiguous_tokens(tmp_path, text):
+    f = tmp_path / "tokens.txt"
+    f.write_text(text)
+    assert load_pass(str(f)) == [Row(i, line.split()) for i, line in enumerate(text.splitlines(), 1)]
+
+
+@pytest.mark.parametrize("text", ["L01: north\nsouth", "L01: north\nL01: south", "L00: north"])
+def test_load_pass_rejects_ambiguous_numbering(tmp_path, text):
+    f = tmp_path / "rows.txt"
+    f.write_text(text)
+    with pytest.raises(ValueError, match="mixed labelled|invalid or repeated"):
+        load_pass(str(f))
+
+
+def test_cli_space_labels(tmp_path):
+    a, b, out = (str(tmp_path / name) for name in ("a.txt", "b.txt", "cmp.json"))
+    (tmp_path / "a.txt").write_text("L02 north\nL05 south\n")
+    (tmp_path / "b.txt").write_text("L02 | north\nL05 | west\n")
+    assert transcribe_main(["compare", a, b, "--space-labels", "-o", out]) == 0
+    cmp = json.loads((tmp_path / "cmp.json").read_text())
+    assert cmp["unpaired"] == []
+    assert [d["line"] for d in cmp["disagreements"]] == [5]
+
+
+def test_trim_preserves_isolated_marks_on_a_long_page(tmp_path):
+    im = Image.new("L", (600, 1200), 255)
+    d = ImageDraw.Draw(im)
+    for n in range(20):
+        d.text((155, 25 + n * 60), "Sample line", fill=0)
+    d.text((50, 25), "1.", fill=0)
+    d.rectangle((526, 566, 528, 568), fill=0)
+    p = tmp_path / "page.png"
+    im.save(p)
+    lay = layout(str(p), rotate=0.0, min_height=4)
+    m = strips(lay, str(tmp_path / "trim"), trim=True)
+    assert len(m["strips"]) == 20
+    for entry in m["strips"]:
+        left, _, right, _ = entry["processed_box"]
+        assert 0 < left <= 50 and 528 < right < im.width
+
+
+def test_strips_tiling_pad_trim_and_scale(page, tmp_path):
+    lay = layout(page, rotate=0.0, min_height=4, label="p1")
+    out = tmp_path / "tiled"
+    m = strips(lay, str(out), tiles=3, overlap=0.2, scale=2.0, pad=10, trim=True, board_rows=6)
+    assert len(m["strips"]) == 15  # 5 lines * 3 tiles
+    assert len(m["boards"]) == 3   # ceil(15 / 6)
+    assert m["tiling"] == {"tiles": 3, "overlap": 0.2, "scale": 2.0, "pad": 10, "trim": True}
+    line1 = [e for e in m["strips"] if e["line"] == 1]
+    assert [e["tile"] for e in line1] == [1, 2, 3]
+    # Adjacent tiles overlap horizontally; vertical pad expands top/bottom beyond the bare band
+    assert line1[0]["processed_box"][1] == max(0, lay["lines"][0][0] - 10)
+    assert line1[0]["processed_box"][3] == lay["lines"][0][1] + 10
+    assert line1[0]["processed_box"][2] > line1[1]["processed_box"][0]
+    im_tile = Image.open(out / line1[0]["file"])
+    box = line1[0]["processed_box"]
+    assert im_tile.size == (round((box[2] - box[0]) * 2.0), round((box[3] - box[1]) * 2.0))
+
+    # Page-level trim ignores solid black scanner borders on a framed page
+    fp = tmp_path / "framed.png"
+    _framed_page().save(fp)
+    flay = layout(str(fp), rotate=0.0, min_height=4, label="fr")
+    fm = strips(flay, str(tmp_path / "ftrim"), trim=True)
+    # Border occupies [0, 60) and [540, 600); text occupies [100, 500)
+    assert fm["strips"][0]["processed_box"][0] >= 60
+    assert fm["strips"][0]["processed_box"][2] <= 540
+
+
+def test_disputed_cuts_only_disagreed_lines_blindly(page, tmp_path):
+    lay = layout(page, rotate=0.0, min_height=4, label="p1")
+    a = [Row(k, ["d53", "f66", "g99", "f61", "d55", "h41", "a32", "g98"]) for k in range(1, 6)]
+    b = [Row(r.line, list(r.tokens)) for r in a]
+    b[1].tokens[2] = "g98"   # line 2 differs at token 3
+    b[4].tokens.append("x1") # line 5 has unpaired token
+    cmp = compare(a, b, ("a", "b"))
+
+    out_lines = tmp_path / "disp_lines"
+    m = disputed(lay, cmp, str(out_lines), scale=2.0, tiles=2, pad=8, board_rows=4)
+    assert m["disputed_lines"] == [2, 5]
+    assert m["total_lines"] == 5
+    assert len(m["strips"]) == 4  # 2 disputed lines * 2 tiles
+    assert all(e["line"] in (2, 5) for e in m["strips"])
+    manifest_text = (out_lines / "manifest.json").read_text()
+    assert "g99" not in manifest_text and "g98" not in manifest_text and "x1" not in manifest_text
+
+    # Zero disagreements produces empty manifest with no wasted crops
+    out_empty = tmp_path / "disp_empty"
+    me = disputed(lay, compare(a, a, ("a", "b")), str(out_empty))
+    assert me["disputed_lines"] == [] and me["strips"] == [] and me["boards"] == []
+
+
+def test_disputed_includes_whole_lines_missing_from_either_reader(page, tmp_path):
+    lay = layout(page, rotate=0.0, min_height=4)
+    a = [Row(1, ["north"]), Row(2, ["east"])]
+    b = [Row(1, ["north"]), Row(5, ["west"])]
+    cmp = compare(a, b, ("context", "blind"))
+    m = disputed(lay, cmp, str(tmp_path / "missing"))
+    assert m["disputed_lines"] == [2, 5]
+    assert [entry["line"] for entry in m["strips"]] == [2, 5]
+
+
+def test_disputed_rejects_out_of_range_lines_before_writing(page, tmp_path):
+    lay = layout(page, rotate=0.0, min_height=4)
+    cmp = compare([Row(0, ["north"]), Row(6, ["east"])], [Row(6, ["west"])])
+    out = tmp_path / "invalid"
+    with pytest.raises(ValueError, match=r"outside layout.*\[0, 6\]"):
+        disputed(lay, cmp, str(out))
+    assert not out.exists()
+
+
+def test_cli_strips_tiled_and_disputed_with_labelled_passes(page, tmp_path):
+    lay_path = tmp_path / "p1.layout.json"
+    assert transcribe_main(["layout", page, "-o", str(lay_path), "--rotate", "0", "--min-height", "4"]) == 0
+    strips_dir = tmp_path / "strips"
+    assert transcribe_main(["strips", str(lay_path), "-o", str(strips_dir), "--tiles", "2", "--scale", "2", "--pad", "6", "--trim"]) == 0
+    assert len(json.loads((strips_dir / "manifest.json").read_text())["strips"]) == 10
+
+    pa = tmp_path / "a.txt"
+    pb = tmp_path / "b.txt"
+    cmp_path = tmp_path / "cmp.json"
+    # Labelled passes skipping lines 1, 2, 4 -> disagreement on L03 must map to layout line 3
+    pa.write_text("L03 | t1 t2 t3 t4\nL05 | t1 t2 t3 t4\n")
+    pb.write_text("L03 | t1 XX t3 t4\nL05 | t1 t2 t3 t4\n")
+    assert transcribe_main(["compare", str(pa), str(pb), "-o", str(cmp_path)]) == 0
+    disp_dir = tmp_path / "disp"
+    assert transcribe_main(["disputed", str(lay_path), str(cmp_path), "-o", str(disp_dir), "--scale", "3", "--pad", "6"]) == 0
+    dm = json.loads((disp_dir / "manifest.json").read_text())
+    assert dm["disputed_lines"] == [3] and len(dm["strips"]) == 1 and dm["strips"][0]["line"] == 3
