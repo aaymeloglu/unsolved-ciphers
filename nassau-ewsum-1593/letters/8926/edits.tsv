@@ -1,0 +1,18 @@
+# line	group	frozen	taken	kind	note
+L02	3	N_A	LTR1	alt	Reader A read LTR1 (n) -> meninge
+L02	5	N_A	LTR1	alt	Reader A read LTR1 (n) -> meninge
+L03	14	RB0	RB1	alt	Reader A read RB1 (s) -> swol
+L03	16	N_BOX_H	BOX1	alt	Reader B read BOX1 (o) -> swol
+L03	32	LB1	LB2	alt	Reader A read LB2 (w) -> waer
+L03	35	N_REV_E	TRB1	alt	Reader A read TRB1 (r) -> waer
+L05	32	N_A	LTR1	alt	Reader A read LTR1 (n) -> ons
+L05	40	N_A	LTR1	alt	Reader A read LTR1 (n) -> anwysinge
+L05	45	N_A	LTR1	alt	Reader A read LTR1 (n) -> anwysinge
+L07	14	TLB0	TLB1	alt	Reader A read TLB1 (l) -> laten
+L08	2	BOX1	BOX0	alt	Reader B read BOX0 (e) -> weten
+L10	19	N_E	TLB1	alt	Reader A read TLB1 (l) -> sullen
+L10	20	N_E	TLB1	alt	Reader A read TLB1 (l) -> sullen
+L10	29	LTR0	LTR1	alt	Reader B read LTR1 (n) -> brengen
+L12	40	N_F	TL1	alt	Reader B read TL1 (k) -> schicken
+L15	3	RB0	RB1	alt	Reader B read RB1 (s) -> beste
+L15	34	RB0	RB1	alt	Reader A read RB1 (s) -> onse

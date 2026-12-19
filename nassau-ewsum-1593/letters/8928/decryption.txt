@@ -1,0 +1,6 @@
+# key.tsv applied to transcription.txt after edits.tsv; {words} are clear words on the page
+L01 | {aneemt} dewyl
+L02 | wygedenkenmethetbegerdermertstecomed
+L03 | {dat} ofwydaermetdenegeh
+L04 | desuiantsdelrtochtnagroningenoeckslledbebettencoon
+L05 | {Dirdofo}
