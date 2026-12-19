@@ -1,8 +1,8 @@
 """Transcription tooling: the steps we did by hand for Ottobon and Debosnys, as commands.
 
     python -m cipherkit.transcribe layout  page.jpg -o f38r.layout.json [--crop l,t,r,b | --crop auto] [--flatten] [--slabs 3] [--rotate -3] [--scale 1.5]
-    python -m cipherkit.transcribe strips  f38r.layout.json -o strips/ [--tiles 3] [--overlap 0.2] [--scale 2.5] [--trim] [--board-rows 6]
-    python -m cipherkit.transcribe disputed f38r.layout.json compare.json -o disputed/ [--scale 3] [--tiles 1] [--focus --pass-a passA.json]
+    python -m cipherkit.transcribe strips  f38r.layout.json -o strips/ [--tiles 3] [--overlap 0.2] [--scale 2.5] [--pad 25] [--trim] [--board-rows 6]
+    python -m cipherkit.transcribe disputed f38r.layout.json compare.json -o disputed/ [--scale 3] [--tiles 1] [--pad 25] [--trim]
     python -m cipherkit.transcribe gaps    strips/f38r-L03.png [--min-gap 12] [--min-ink 0.02] [--dark 100]
     python -m cipherkit.transcribe compare passA.json passB.json -o compare.json
     python -m cipherkit.transcribe consensus passA.json passB.json -o passC.json
@@ -16,13 +16,13 @@ layout     finds the text lines of a page by its horizontal ink profile and writ
            `--flatten` removes the illumination gradient of a photograph before the deskew and the
            profile. `--slabs N` deskews N horizontal slabs of the page separately for a sheet that
            curls in the photograph, and records each line's residual rotation for `strips`.
-strips     cuts one PNG per line (or `--tiles N` overlapping horizontal tiles per line, optionally
-           trimmed to inked margins with `--trim` and upscaled with `--scale`) plus labelled
+strips     cuts one PNG per line (or `--tiles N` overlapping horizontal tiles per line, with
+           optional `--pad` vertical padding for ascenders/descenders, `--trim` to drop blank
+           margins while ignoring solid scan borders, and `--scale` upscale) plus labelled
            contact-sheet boards, and writes a manifest with the source SHA-256 and every box.
 disputed   reads `layout.json` and `compare.json` and cuts a blind adjudication pack of only the
-           lines where readers A and B disagreed (or had unpaired tokens), upscaled and optionally
-           tiled or cropped around each disagreed token slot (`--focus --pass-a`). No candidate
-           readings appear on the images or in the manifest.
+           lines where readers A and B disagreed or had unpaired tokens, upscaled and optionally
+           tiled. No candidate readings appear on the images or in the manifest.
 gaps       measures the word gaps in one line strip: the column runs with no ink between the first
            and last inked column, so a "|" in a transcription can be checked against the page.
            Pass `--dark` (0-255 on the contrast-stretched strip) when the page shows through from
@@ -36,8 +36,10 @@ review     builds a self-contained HTML page: per line the strip, a chip per tok
            value if a key is given, disputed chips highlighted from a compare file.
 
 Pass files are JSON `{"rows": [{"line": 1, "tokens": "d10 h40 {d53/d83} ?"}, ...]}` (the
-Ottobon format) or plain text, one line of tokens per row, `#` for comments. `{a/b}` marks
-alternatives, `?` an unread sign.
+Ottobon format) or plain text, one row per line, `#` for comments. Plain-text rows may carry
+explicit line labels (`R14 | ...`, `L05: ...`, or every line prefixed `L01 ...`, `L02 ...` in
+order) so skipped clear lines keep their layout line numbers. `{a/b}` marks alternatives, `?` an
+unread sign.
 
 Never run this on images whose licence forbids
 redistribution and then commit the strips; the manifest records where every pixel came from.
@@ -51,6 +53,7 @@ import io
 import json
 import math
 import os
+import re
 import sys
 from typing import NamedTuple
 
@@ -61,6 +64,10 @@ class Row(NamedTuple):
     tokens: list[str]
 
 
+_DELIM_LABEL_RE = re.compile(r"^(?:[LR])?(\d+)\s*[:|]\s*(.*)$")
+_SPACE_LABEL_RE = re.compile(r"^([LR])(\d+)\s+(.+)$")
+
+
 def load_pass(path: str) -> list[Row]:
     with open(path, encoding="utf-8") as f:
         text = f.read()
@@ -68,14 +75,28 @@ def load_pass(path: str) -> list[Row]:
         data = json.loads(text)
         rows = data["rows"] if isinstance(data, dict) else data
         return [Row(int(r["line"]), str(r["tokens"]).split()) for r in rows]
+    raw = [ln.strip() for ln in text.splitlines() if ln.strip() and not ln.strip().startswith("#")]
+    if not raw:
+        return []
+    # Space-only labels (`L01 tok1 tok2`) apply only when every row carries a strictly increasing
+    # L/R label, so cipher tokens that happen to look like `R12` are never misread as line numbers.
+    space_matches = [_SPACE_LABEL_RE.match(s) for s in raw]
+    use_space_labels = (
+        all(m is not None for m in space_matches)
+        and len({m.group(1) for m in space_matches}) == 1
+        and all(int(a.group(2)) < int(b.group(2)) for a, b in zip(space_matches, space_matches[1:]))
+    )
     out = []
     n = 0
-    for ln in text.splitlines():
-        s = ln.strip()
-        if not s or s.startswith("#"):
-            continue
-        n += 1
-        out.append(Row(n, s.split()))
+    for idx, s in enumerate(raw):
+        if use_space_labels:
+            m = space_matches[idx]
+            out.append(Row(int(m.group(2)), m.group(3).split()))
+        elif (m := _DELIM_LABEL_RE.match(s)):
+            out.append(Row(int(m.group(1)), m.group(2).split()))
+        else:
+            n += 1
+            out.append(Row(n, s.split()))
     return out
 
 
@@ -635,27 +656,51 @@ def _pack_boards(entries: list[dict], out_dir: str, prefix: str, board_rows: int
     return boards
 
 
-def _line_ink_bounds(strip, pad: int = 16) -> tuple[int, int]:
-    span = _inked_span(strip)
-    if not span:
-        return 0, strip.width
-    return max(0, span[0] - pad), min(strip.width, span[1] + pad)
+def _text_columns(im, lines: list[list[int]], pad: int = 24) -> tuple[int, int]:
+    """Page-level [left, right) columns carrying writing, ignoring solid dark scan borders
+    (columns dark across >= 50% of the text height)."""
+    if not lines:
+        return 0, im.width
+    g = _gray(im)
+    y0 = max(0, min(b[0] for b in lines))
+    y1 = min(g.height, max(b[1] for b in lines))
+    if y1 <= y0:
+        return 0, im.width
+    band = g.crop((0, y0, g.width, y1))
+    dark = _split_level(band)
+    px = band.load()
+    step = max(1, band.height // 200)
+    ys = range(0, band.height, step)
+    n_ys = len(ys)
+    shares = [sum(1 for y in ys if px[x, y] < dark) / n_ys for x in range(band.width)]
+    cols = [x for x, s in enumerate(shares) if 0.02 < s < 0.5]
+    if not cols:
+        return 0, im.width
+    left = max(0, min(cols) - pad)
+    right = min(im.width, max(cols) + 1 + pad)
+    while left < min(cols) and shares[left] >= 0.5:
+        left += 1
+    while right > max(cols) + 1 and shares[right - 1] >= 0.5:
+        right -= 1
+    return left, right
 
 
 def strips(lay: dict, out_dir: str, board_rows: int = 4, *, tiles: int = 1,
-           overlap: float = 0.2, scale: float = 1.0, trim: bool = False,
-           only_lines: set[int] | None = None) -> dict:
+           overlap: float = 0.2, scale: float = 1.0, pad: int = 0,
+           trim: bool = False, only_lines: set[int] | None = None) -> dict:
     Image, _, _ = _pil()
     os.makedirs(out_dir, exist_ok=True)
     proc = lay["processing"]
     im = prepare(Image.open(lay["source"]), proc["crop"], proc["rotate"], proc["scale"], proc.get("flatten"))
+    x0, x1 = _text_columns(im, lay["lines"]) if trim else (0, im.width)
     entries = []
     rots = lay.get("line_rotate") or [0.0] * len(lay["lines"])
     for k, ((top, bottom), rot) in enumerate(zip(lay["lines"], rots), 1):
         if only_lines is not None and k not in only_lines:
             continue
-        strip = _cut_line(im, top, bottom, rot)
-        x0, x1 = _line_ink_bounds(strip) if trim else (0, strip.width)
+        ptop = max(0, top - pad)
+        pbot = min(im.height, bottom + pad)
+        strip = _cut_line(im, ptop, pbot, rot)
         spans = _tile_spans(strip.width, tiles, overlap, x0, x1)
         for ti, (a, b) in enumerate(spans, 1):
             piece = strip.crop((a, 0, b, strip.height)) if (a != 0 or b != strip.width) else strip
@@ -667,7 +712,7 @@ def strips(lay: dict, out_dir: str, board_rows: int = 4, *, tiles: int = 1,
                 name = f"{lay['label']}-L{k:02d}.png"
                 blabel = f"L{k:02d}"
             piece.save(os.path.join(out_dir, name))
-            entry = {"line": k, "file": name, "processed_box": [a, top, b, bottom]}
+            entry = {"line": k, "file": name, "processed_box": [a, ptop, b, pbot]}
             if tiles > 1:
                 entry["tile"] = ti
                 entry["board_label"] = blabel
@@ -675,7 +720,7 @@ def strips(lay: dict, out_dir: str, board_rows: int = 4, *, tiles: int = 1,
                 entry["line_rotate"] = rot
             if not proc["rotate"] and not rot and (proc["scale"] or 1) == 1:
                 ox, oy = (proc["crop"] or [0, 0])[:2]
-                entry["source_box"] = [ox + a, oy + top, ox + b, oy + bottom]
+                entry["source_box"] = [ox + a, oy + ptop, ox + b, oy + pbot]
             entries.append(entry)
     boards = _pack_boards(entries, out_dir, lay["label"], board_rows=board_rows)
     for e in entries:
@@ -686,49 +731,31 @@ def strips(lay: dict, out_dir: str, board_rows: int = 4, *, tiles: int = 1,
         "note": "processed_box is in the coordinates of the processed image; source_box, when present, "
                 "is in the original file's pixel coordinates.",
     }
-    if tiles > 1 or scale != 1.0 or trim:
-        manifest["tiling"] = {"tiles": tiles, "overlap": overlap, "scale": scale, "trim": trim}
+    if tiles > 1 or scale != 1.0 or pad or trim:
+        manifest["tiling"] = {"tiles": tiles, "overlap": overlap, "scale": scale, "pad": pad, "trim": trim}
     with open(os.path.join(out_dir, "manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest, f, indent=1)
         f.write("\n")
     return manifest
 
 
-def _merge_windows(windows: list[tuple[int, int, list[int]]]) -> list[tuple[int, int, list[int]]]:
-    """Merge overlapping horizontal focus windows on the same line."""
-    if not windows:
-        return []
-    ordered = sorted(windows)
-    merged = [ordered[0]]
-    for a, b, toks in ordered[1:]:
-        pa, pb, ptoks = merged[-1]
-        if a <= pb:
-            merged[-1] = (pa, max(pb, b), sorted(set(ptoks) | set(toks)))
-        else:
-            merged.append((a, b, toks))
-    return merged
-
-
 def disputed(lay: dict, cmp: dict, out_dir: str, *, scale: float = 2.0, tiles: int = 1,
-             overlap: float = 0.2, board_rows: int = 6, trim: bool = False,
-             focus: bool = False, pass_a: list[Row] | None = None,
-             window: float = 0.35) -> dict:
-    """Cut a blind adjudication pack for only the lines (or token windows, with focus=True)
-    where readers A and B disagreed or had unpaired tokens. Never writes candidate readings."""
-    Image, _, _ = _pil()
-    os.makedirs(out_dir, exist_ok=True)
-    disputed_by_line: dict[int, set[int]] = {}
-    for d in cmp.get("disagreements", []):
-        disputed_by_line.setdefault(int(d["line"]), set()).add(int(d["token"]))
-    for u in cmp.get("unpaired", []):
-        disputed_by_line.setdefault(int(u["line"]), set()).add(int(u["token"]))
-    lines = sorted(k for k in disputed_by_line if 1 <= k <= len(lay["lines"]))
-
+             overlap: float = 0.2, pad: int = 0, board_rows: int = 6,
+             trim: bool = False) -> dict:
+    """Cut a blind adjudication pack of only the lines where readers A and B disagreed or had
+    unpaired tokens. Never writes candidate readings to the images or manifest."""
+    disputed_lines = {
+        int(item["line"])
+        for key in ("disagreements", "unpaired")
+        for item in cmp.get(key, [])
+    }
+    lines = sorted(k for k in disputed_lines if 1 <= k <= len(lay["lines"]))
     if not lines:
+        os.makedirs(out_dir, exist_ok=True)
         manifest = {
             "label": lay["label"], "source": lay["source"], "source_sha256": lay["source_sha256"],
             "processing": lay["processing"], "disputed_lines": [], "total_lines": len(lay["lines"]),
-            "focus": focus, "scale": scale, "strips": [], "boards": [],
+            "strips": [], "boards": [],
             "note": "No disagreements between readers; no adjudication images generated.",
         }
         with open(os.path.join(out_dir, "manifest.json"), "w", encoding="utf-8") as f:
@@ -736,69 +763,15 @@ def disputed(lay: dict, cmp: dict, out_dir: str, *, scale: float = 2.0, tiles: i
             f.write("\n")
         return manifest
 
-    if not focus:
-        m = strips(lay, out_dir, board_rows=board_rows, tiles=tiles, overlap=overlap,
-                   scale=scale, trim=trim, only_lines=set(lines))
-        m["disputed_lines"] = lines
-        m["total_lines"] = len(lay["lines"])
-        m["focus"] = False
-        m["note"] = "Blind adjudication pack of disagreed lines only; no candidate readings shown."
-        with open(os.path.join(out_dir, "manifest.json"), "w", encoding="utf-8") as f:
-            json.dump(m, f, indent=1)
-            f.write("\n")
-        return m
-
-    if not pass_a:
-        raise ValueError("focus=True requires pass_a rows to locate token slots on each line")
-
-    proc = lay["processing"]
-    im = prepare(Image.open(lay["source"]), proc["crop"], proc["rotate"], proc["scale"], proc.get("flatten"))
-    rots = lay.get("line_rotate") or [0.0] * len(lay["lines"])
-    len_by_line = {r.line: len(r.tokens) for r in pass_a}
-    entries = []
-    win_frac = max(0.1, min(1.0, window))
-    for k in lines:
-        top, bottom = lay["lines"][k - 1]
-        rot = rots[k - 1]
-        strip = _cut_line(im, top, bottom, rot)
-        x0, x1 = _line_ink_bounds(strip)
-        span = max(1, x1 - x0)
-        n_tok = max(1, len_by_line.get(k, max(disputed_by_line[k])))
-        half = 0.5 * win_frac * span
-        raw_windows = []
-        for idx in sorted(disputed_by_line[k]):
-            pos = min(max(idx, 1), n_tok)
-            cx = x0 + ((pos - 0.5) / n_tok) * span
-            a = max(0, int(round(cx - half)))
-            b = min(strip.width, int(round(cx + half)))
-            raw_windows.append((a, max(a + 1, b), [idx]))
-        for wi, (a, b, toks) in enumerate(_merge_windows(raw_windows), 1):
-            piece = _upscale(strip.crop((a, 0, b, strip.height)), scale)
-            tok_tag = f"#{toks[0]}" if len(toks) == 1 else f"#{toks[0]}-{toks[-1]}"
-            name = f"{lay['label']}-L{k:02d}-d{wi}.png"
-            piece.save(os.path.join(out_dir, name))
-            entry = {
-                "line": k, "crop": wi, "tokens": toks, "file": name,
-                "processed_box": [a, top, b, bottom],
-                "board_label": f"L{k:02d} {tok_tag}",
-            }
-            if rot:
-                entry["line_rotate"] = rot
-            entries.append(entry)
-
-    boards = _pack_boards(entries, out_dir, f"{lay['label']}-disputed", board_rows=board_rows)
-    for e in entries:
-        e.pop("board_label", None)
-    manifest = {
-        "label": lay["label"], "source": lay["source"], "source_sha256": lay["source_sha256"],
-        "processing": proc, "disputed_lines": lines, "total_lines": len(lay["lines"]),
-        "focus": True, "window": win_frac, "scale": scale, "strips": entries, "boards": boards,
-        "note": "Blind adjudication focus crops around disagreed token slots; no candidate readings shown.",
-    }
+    m = strips(lay, out_dir, board_rows=board_rows, tiles=tiles, overlap=overlap,
+               scale=scale, pad=pad, trim=trim, only_lines=set(lines))
+    m["disputed_lines"] = lines
+    m["total_lines"] = len(lay["lines"])
+    m["note"] = "Blind adjudication pack of disagreed lines only; no candidate readings shown."
     with open(os.path.join(out_dir, "manifest.json"), "w", encoding="utf-8") as f:
-        json.dump(manifest, f, indent=1)
+        json.dump(m, f, indent=1)
         f.write("\n")
-    return manifest
+    return m
 
 
 # ---------------------------------------------------------------- word gaps
@@ -931,18 +904,17 @@ def main(argv: list[str]) -> int:
     s.add_argument("--tiles", type=int, default=1, help="split each line horizontally into N overlapping tiles")
     s.add_argument("--overlap", type=float, default=0.2, help="fractional overlap between adjacent horizontal tiles")
     s.add_argument("--scale", type=float, default=1.0, help="LANCZOS upscale factor for cut strips/tiles")
-    s.add_argument("--trim", action="store_true", help="trim empty left/right margins before tiling")
+    s.add_argument("--pad", type=int, default=0, help="vertical padding (px) above and below each line band")
+    s.add_argument("--trim", action="store_true", help="trim blank page margins (ignoring solid scan borders)")
     s.add_argument("--board-rows", type=int, default=4, help="strips/tiles stacked per contact-sheet board")
-    s = sub.add_parser("disputed", help="cut a blind adjudication pack of disagreed lines/crops only")
+    s = sub.add_parser("disputed", help="cut a blind adjudication pack of disagreed lines only")
     s.add_argument("layout"); s.add_argument("compare"); s.add_argument("-o", "--out", required=True)
     s.add_argument("--scale", type=float, default=2.0, help="LANCZOS upscale factor (default 2.0)")
     s.add_argument("--tiles", type=int, default=1, help="split each disagreed line into N overlapping tiles")
     s.add_argument("--overlap", type=float, default=0.2, help="fractional overlap between adjacent tiles")
-    s.add_argument("--trim", action="store_true", help="trim empty left/right margins before tiling")
-    s.add_argument("--board-rows", type=int, default=6, help="crops stacked per board")
-    s.add_argument("--focus", action="store_true", help="crop zoomed windows around disputed token slots (needs --pass-a)")
-    s.add_argument("--pass-a", help="pass A file (for token counts per line in --focus mode)")
-    s.add_argument("--window", type=float, default=0.35, help="horizontal window fraction per focus crop")
+    s.add_argument("--pad", type=int, default=0, help="vertical padding (px) above and below each line band")
+    s.add_argument("--trim", action="store_true", help="trim blank page margins (ignoring solid scan borders)")
+    s.add_argument("--board-rows", type=int, default=6, help="strips/tiles stacked per board")
     s = sub.add_parser("gaps", help="word gaps in one line strip, as JSON"); s.add_argument("strip")
     s.add_argument("--min-gap", type=int, default=12, help="columns; shorter blank runs are not gaps")
     s.add_argument("--min-ink", type=float, default=0.02, help="dark-pixel fraction that makes a column inked")
@@ -969,14 +941,13 @@ def main(argv: list[str]) -> int:
     elif a.cmd == "strips":
         lay = json.load(open(a.layout, encoding="utf-8"))
         m = strips(lay, a.out, board_rows=a.board_rows, tiles=a.tiles, overlap=a.overlap,
-                   scale=a.scale, trim=a.trim)
+                   scale=a.scale, pad=a.pad, trim=a.trim)
         print(f"{len(m['strips'])} strips, {len(m['boards'])} boards -> {a.out}/manifest.json")
     elif a.cmd == "disputed":
         lay = json.load(open(a.layout, encoding="utf-8"))
         cmp = json.load(open(a.compare, encoding="utf-8"))
-        pa = load_pass(a.pass_a) if a.pass_a else None
         m = disputed(lay, cmp, a.out, scale=a.scale, tiles=a.tiles, overlap=a.overlap,
-                     board_rows=a.board_rows, trim=a.trim, focus=a.focus, pass_a=pa, window=a.window)
+                     pad=a.pad, board_rows=a.board_rows, trim=a.trim)
         print(f"{len(m['disputed_lines'])}/{m['total_lines']} disputed lines, "
               f"{len(m['strips'])} crops, {len(m['boards'])} boards -> {a.out}/manifest.json")
     elif a.cmd == "gaps":
