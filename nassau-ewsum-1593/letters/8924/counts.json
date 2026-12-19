@@ -1,0 +1,14 @@
+{
+ "groups": 753,
+ "groups_with_reader_alternatives": 60,
+ "edits_alt": 8,
+ "edits_later": 0,
+ "edits_slip": 0,
+ "cipher_words": 102,
+ "holes": 40,
+ "words_read_only_with_a_slip_edit": 0,
+ "read_share_slips_counted_as_read": 0.608,
+ "read_share_slips_counted_as_holes": 0.608,
+ "words_read_only_with_a_second_reading": 6,
+ "read_share_second_readings_counted_as_read": 0.667
+}

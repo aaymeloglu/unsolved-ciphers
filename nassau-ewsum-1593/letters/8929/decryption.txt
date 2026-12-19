@@ -1,0 +1,16 @@
+# key.tsv applied to transcription.txt after edits.tsv; {words} are clear words on the page
+L01 | {...nde} hetor
+L02 | sochtederwartstescrickenokdgnochge
+L03 | engelegenheytrebben
+L04 | {...en,} alsoec
+L05 | ofjanvandensandemettetconuoyis___g__omen {alb}
+L06 | {...en} osoldengernesien
+L07 | datmengramsbergensolangeholdealsitlmgen
+L08 | tonrouianderingelncoevordenaltoissolange
+L09 | datlianthetdrentedaeruoerbregt {ndg...}
+L10 | aeterhetgelantisendeonsedatee
+L11 | rstgesinhebbensieslbenmelgoetquarti
+L12 | er {sonder schade des hopmans} becomcensllen
+L13 | docthseassynerholdekendedathet
+L14 | sonderbesettingesoudeblylen
+L16 | {...} gramsbergenganilyckteruyneren

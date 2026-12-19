@@ -1,0 +1,3 @@
+# line	group	frozen	taken	kind	note
+L02	21	N_F	TL2	alt	Reader B read TL2 (t) -> te
+L11	35	TL1	TL2	alt	Reader A read TL2 (t) -> goet
