@@ -1,0 +1,23 @@
+# Kopp to Chicherin, radiogram 483, 13 Nov 1920. CAW-WBH I.301.8.660/7, PDF p. 40, folio 880.
+# Frozen 21 Dec 2026 from readers/pass_A.json, pass_B.json, pass_C.json by solve/consolidate.py.
+# line | groups; first reading = letter given by two or three readers, ? = no majority;
+# every other reading after /, whole; {clear words} not used.
+4 | {tschetyre piat mil step/stop} inies/inios ktxea sdp?i/sdpoi/soipoi/sorpoi/sdpai
+5 | xbuig/tbuig/xbuiq mosom/mosam/mesom giuee/giuce lesln/kesln/tesln nikxo/nikxv h?ano/hranv/heanv/kaamo/heano/heino
+6 | xukot/xnkot sshlo/sshlv/ssplo iativ pr?xo/praxv/prexv/proxo/prexo/pruxo ivmai/iomai aovni/aorni/aovmi/eorni
+7 | sevxd/scvxd/sevtd aivke rsivu esikc/esike enkoi/enpoi/enhoi n??ki/nhlki/nhtki/nktki/nhki
+8 | xitva/titva ioomi/iooni/isomi usaba/nsaba igdvt/igdrt sxovs/stovs tlogd
+9 | utoie/utosie ne?vt/nervt/nehvt/nezvt/nehrt gvrpe/qvrpe/gvrpse inrua/imrua c?ssn/cvssn/cwssn/ewssn/cnssn
+10 | ap?xi/apvxi/apoxi/apnti oopxv/ospxv/oopxo/ooptv/ooprv bi?rx/birrx/biarx/bvikt blshv/blsko/llshv smant/smsnt/smont/dmast atear/aters
+11 | nokes/vokes/nekes iegac/iegrc adilq/adilg/adsilg/adsihg ohegd/okegd sliva/stiva/sfiva/slivr inhut/input/ishut
+12 | hr?no/hrsnv/hrrnv/kaawo/hrrno sprdh/spadk/opadk/cprdh/cpadh iompi/iosnpai varet/vraret snhig/anhig/snlig/ashig vnati/vuati/viiati
+13 | horoh/hosoh/korok/haroh/haeoh tions/tisns xexar/xexor iksxj vksoe/vksoc/vksae/vksac nvoi/nooi/mooi
+14 | srade oxaox/otaot hcten/kcten/hctem r?kii/rdkii/rakii/rdlrii kxkin/krkin
+15 | kxkin nokxs clots/elots anvsa/anwsa ttogk/tfogk rraco/rracv
+16 | ievtn eanny/canmy kfoin/kfoim ixnav/itnav/ixnao cayis/cuyis/coyis/cryis/cnyis
+17 | lgasn/lqasn/lgrsn kepel/kepsel denlg/denlq uhikt/uhiht/ukikt leiah/leiok
+18 | xaaik/taaik vhsaa/vksaa vcooy xrneh/xrmeh/xzmek/xrmek osdoa/osdvr/osaoa
+19 | vekrh/oekrk/oekrh ihpmx/ihpnx/ikpmx vaurh/vaurk catca/eatca vaurh/vaurk
+20 | catca/eatca btuna/btuma pvnoa/prnoa ilnie/ilvie/ilmie xeecv/xeaco/xerco/xeeco kspka
+21 | sdevri/sdevi/sdeari satis ?nk?o/?inknv/unkno/inkvo oerxn/oezxn antkt eevye/ecoye/scoye/oevye/oerye
+22 | xekov/xekoo aiisd ahera/akera seiae/seiac {44500}

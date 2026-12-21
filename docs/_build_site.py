@@ -344,7 +344,7 @@ def index():
 </header>
 
 <section class="ledger">
-  <p class="legend"><span class="pill solved">Deciphered</span> 2 <span class="pill verified">Verified</span> 10 <span class="pill substantial">Substantially deciphered</span> 9 <span class="pill partial">Partial</span> 3 <span class="pill open">Open</span> 2</p>
+  <p class="legend"><span class="pill solved">Deciphered</span> 2 <span class="pill verified">Verified</span> 10 <span class="pill substantial">Substantially deciphered</span> 9 <span class="pill partial">Partial</span> 4 <span class="pill open">Open</span> 2</p>
   <table class="ciphers">
     <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
@@ -515,6 +515,13 @@ def index():
         <td class="st"><span class="pill partial">Partial</span></td>
         <td class="sum">Three leaves sent to Federico II Gonzaga share one homophonic cipher, with no surviving key. In February Suardino reports from the Imperial court on Carpi, granted to Prospero Colonna without investiture. In January a "we" told not to ride out feigns illness, with urine "made to be dyed on purpose with blood", the deception Federico confessed to Castiglione; its covering letter dates it by 29 January. In April Capino writes that the army will fall back "from river to river, and then to Pavia, Cremona and Milan", "as Barbon says". The key was rebuilt from the text alone, and 148 of 227 segments read with no adjustment. Applied unchanged to more ciphertext in Vat. lat. 8211, transcribed from a poor microfilm, it read 30% of segments, against 11% by chance.</td>
         <td class="links"><a href="{REPO}/blob/main/mantua-1524/reading.md">Italian and English, leaf by leaf</a> · <a href="{REPO}/tree/main/mantua-1524">Write-up, key, transcriptions and tests</a>.</td>
+      </tr>
+      <tr class="partial">
+        <td class="yr">1920</td>
+        <td class="name"><a href="{REPO}/tree/main/kopp-1920-483#reading">Russian communists under watch in Berlin</a><span class="where">Viktor Kopp to Georgy Chicherin, radiogram 483, Berlin, 13 November 1920 · Polish intercept, CAW-WBH I.301.8.660/7, folio 880</span></td>
+        <td class="st"><span class="pill partial">Partial</span><span class="note">25 of 71 cipher words; the key is complete</span></td>
+        <td class="sum">A Soviet diplomatic radiogram in Russian, in a 25-column transposition whose order was found from the ciphertext alone. As far as it can be read, it appears to report a record of a report by Lenin about some American agreement in Siberia, the arrest of a French communist in Warsaw, and an instruction to the Entente control commission in Berlin to keep a close watch on Russian communists in Germany. The one copy found has a wrong letter in many words, so 46 of the 71 words are not securely read, and much of this summary rests on words the sense supplies.</td>
+        <td class="links"><a href="{REPO}/tree/main/kopp-1920-483#reading">Russian and English</a> · <a href="{REPO}/tree/main/kopp-1920-483">Write-up, transcription, key, scripts</a>.</td>
       </tr>
       <tr class="open">
         <td class="yr">1646</td>

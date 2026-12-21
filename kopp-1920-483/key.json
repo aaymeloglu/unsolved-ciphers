@@ -1,0 +1,8 @@
+{
+  "system": "single columnar transposition, Russian in Latin letters",
+  "width": 25,
+  "length": 500,
+  "length_source": "indicator SALAMBO 44500, written in clear at the end of the message; its last three figures give the number of letters",
+  "order_meaning": "order[c] is the place (0-based) at which plaintext column c is read off; the text is written in rows of 25 and read column by column in that order",
+  "order": [22, 9, 15, 11, 0, 8, 7, 14, 18, 10, 1, 23, 19, 20, 16, 24, 12, 2, 6, 3, 21, 17, 4, 13, 5]
+}

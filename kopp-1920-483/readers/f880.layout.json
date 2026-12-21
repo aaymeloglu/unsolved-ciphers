@@ -1,0 +1,118 @@
+{
+ "label": "f880",
+ "source": "./img/f880.jpg",
+ "source_sha256": "0493c0b625e72631ccc39485b85e922d6c9fbb68503ab4c71f84f4f600dde164",
+ "source_size": [
+  4080,
+  6334
+ ],
+ "processing": {
+  "crop": [
+   470,
+   1680,
+   4030,
+   5620
+  ],
+  "flatten": null,
+  "rotate": -0.5,
+  "scale": 1.0,
+  "slabs": 1,
+  "order": "crop, flatten, rotate about centre, scale"
+ },
+ "processed_size": [
+  3560,
+  3940
+ ],
+ "lines": [
+  [
+   0,
+   165
+  ],
+  [
+   132,
+   347
+  ],
+  [
+   314,
+   529
+  ],
+  [
+   496,
+   711
+  ],
+  [
+   678,
+   893
+  ],
+  [
+   860,
+   1075
+  ],
+  [
+   1042,
+   1257
+  ],
+  [
+   1224,
+   1439
+  ],
+  [
+   1406,
+   1621
+  ],
+  [
+   1588,
+   1803
+  ],
+  [
+   1770,
+   1985
+  ],
+  [
+   1952,
+   2167
+  ],
+  [
+   2134,
+   2349
+  ],
+  [
+   2316,
+   2531
+  ],
+  [
+   2498,
+   2713
+  ],
+  [
+   2680,
+   2895
+  ],
+  [
+   2862,
+   3077
+  ],
+  [
+   3044,
+   3259
+  ],
+  [
+   3226,
+   3441
+  ],
+  [
+   3408,
+   3623
+  ],
+  [
+   3590,
+   3805
+  ],
+  [
+   3772,
+   3940
+  ]
+ ],
+ "line_rotate": null,
+ "note": "Bands are [top, bottom] in processed coordinates. Edit by hand where the detector is wrong. line_rotate, when present, is each line's extra rotation (degrees) that strips applies about the band's centre. | bands set by hand: 22 evenly spaced writing lines (detector had split lines on the rules)"
+}

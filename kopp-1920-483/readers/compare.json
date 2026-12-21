@@ -1,0 +1,540 @@
+{
+ "readers": [
+  "a",
+  "b"
+ ],
+ "paired_tokens": 108,
+ "agree": 34,
+ "agree_via_alternative": 0,
+ "differ": 74,
+ "only_a": 0,
+ "only_b": 0,
+ "agreement_rate": 0.3148,
+ "lines_only_a": [],
+ "lines_only_b": [],
+ "disagreements": [
+  {
+   "line": 4,
+   "token": 4,
+   "token_b": 4,
+   "a": "step",
+   "b": "stop"
+  },
+  {
+   "line": 4,
+   "token": 5,
+   "token_b": 5,
+   "a": "inies",
+   "b": "inios"
+  },
+  {
+   "line": 4,
+   "token": 7,
+   "token_b": 7,
+   "a": "sdpoi",
+   "b": "soipoi/sorpoi"
+  },
+  {
+   "line": 5,
+   "token": 1,
+   "token_b": 1,
+   "a": "xbuig/tbuig",
+   "b": "xbuiq"
+  },
+  {
+   "line": 5,
+   "token": 2,
+   "token_b": 2,
+   "a": "mosom",
+   "b": "mosom/mosam"
+  },
+  {
+   "line": 5,
+   "token": 3,
+   "token_b": 3,
+   "a": "giuee",
+   "b": "giuce"
+  },
+  {
+   "line": 5,
+   "token": 4,
+   "token_b": 4,
+   "a": "lesln",
+   "b": "lesln/kesln"
+  },
+  {
+   "line": 5,
+   "token": 5,
+   "token_b": 5,
+   "a": "nikxv",
+   "b": "nikxo"
+  },
+  {
+   "line": 5,
+   "token": 6,
+   "token_b": 6,
+   "a": "hranv/heanv",
+   "b": "kaamo"
+  },
+  {
+   "line": 6,
+   "token": 1,
+   "token_b": 1,
+   "a": "xukot/xnkot",
+   "b": "xukot"
+  },
+  {
+   "line": 6,
+   "token": 2,
+   "token_b": 2,
+   "a": "sshlv",
+   "b": "ssplo"
+  },
+  {
+   "line": 6,
+   "token": 4,
+   "token_b": 4,
+   "a": "praxv/prexv",
+   "b": "proxo"
+  },
+  {
+   "line": 6,
+   "token": 5,
+   "token_b": 5,
+   "a": "ivmai",
+   "b": "iomai"
+  },
+  {
+   "line": 6,
+   "token": 6,
+   "token_b": 6,
+   "a": "aovni/aorni",
+   "b": "aovni/aovmi"
+  },
+  {
+   "line": 7,
+   "token": 1,
+   "token_b": 1,
+   "a": "sevxd",
+   "b": "scvxd/sevxd"
+  },
+  {
+   "line": 7,
+   "token": 4,
+   "token_b": 4,
+   "a": "esikc",
+   "b": "esikc/esike"
+  },
+  {
+   "line": 7,
+   "token": 5,
+   "token_b": 5,
+   "a": "enkoi",
+   "b": "enkoi/enpoi"
+  },
+  {
+   "line": 7,
+   "token": 6,
+   "token_b": 6,
+   "a": "nhlki/nhtki",
+   "b": "nktki"
+  },
+  {
+   "line": 8,
+   "token": 2,
+   "token_b": 2,
+   "a": "ioomi",
+   "b": "iooni/ioomi"
+  },
+  {
+   "line": 8,
+   "token": 3,
+   "token_b": 3,
+   "a": "nsaba",
+   "b": "usaba"
+  },
+  {
+   "line": 8,
+   "token": 4,
+   "token_b": 4,
+   "a": "igdrt/igdvt",
+   "b": "igdvt"
+  },
+  {
+   "line": 9,
+   "token": 2,
+   "token_b": 2,
+   "a": "nervt/nehvt",
+   "b": "nezvt"
+  },
+  {
+   "line": 9,
+   "token": 3,
+   "token_b": 3,
+   "a": "gvrpe",
+   "b": "gvrpe/qvrpe"
+  },
+  {
+   "line": 9,
+   "token": 5,
+   "token_b": 5,
+   "a": "cvssn/cwssn",
+   "b": "cwssn/ewssn"
+  },
+  {
+   "line": 10,
+   "token": 1,
+   "token_b": 1,
+   "a": "apvxi",
+   "b": "apoxi"
+  },
+  {
+   "line": 10,
+   "token": 2,
+   "token_b": 2,
+   "a": "ospxv",
+   "b": "oopxv/oopxo"
+  },
+  {
+   "line": 10,
+   "token": 3,
+   "token_b": 3,
+   "a": "birrx/biarx",
+   "b": "biarx"
+  },
+  {
+   "line": 10,
+   "token": 4,
+   "token_b": 4,
+   "a": "blshv",
+   "b": "blsko"
+  },
+  {
+   "line": 10,
+   "token": 5,
+   "token_b": 5,
+   "a": "smant/smsnt",
+   "b": "smont/smant"
+  },
+  {
+   "line": 11,
+   "token": 1,
+   "token_b": 1,
+   "a": "nokes/vokes",
+   "b": "nekes"
+  },
+  {
+   "line": 11,
+   "token": 2,
+   "token_b": 2,
+   "a": "iegac/iegrc",
+   "b": "iegac"
+  },
+  {
+   "line": 11,
+   "token": 4,
+   "token_b": 4,
+   "a": "ohegd",
+   "b": "okegd"
+  },
+  {
+   "line": 11,
+   "token": 5,
+   "token_b": 5,
+   "a": "sliva/stiva",
+   "b": "sfiva"
+  },
+  {
+   "line": 11,
+   "token": 6,
+   "token_b": 6,
+   "a": "inhut",
+   "b": "input"
+  },
+  {
+   "line": 12,
+   "token": 1,
+   "token_b": 1,
+   "a": "hrsnv/hrrnv",
+   "b": "kaawo"
+  },
+  {
+   "line": 12,
+   "token": 2,
+   "token_b": 2,
+   "a": "sprdh",
+   "b": "spadk/opadk"
+  },
+  {
+   "line": 12,
+   "token": 5,
+   "token_b": 5,
+   "a": "snhig/anhig",
+   "b": "snlig"
+  },
+  {
+   "line": 12,
+   "token": 6,
+   "token_b": 6,
+   "a": "vnati/vuati",
+   "b": "vnati/viiati"
+  },
+  {
+   "line": 13,
+   "token": 1,
+   "token_b": 1,
+   "a": "horoh/hosoh",
+   "b": "korok"
+  },
+  {
+   "line": 13,
+   "token": 2,
+   "token_b": 2,
+   "a": "tions",
+   "b": "tions/tisns"
+  },
+  {
+   "line": 13,
+   "token": 5,
+   "token_b": 5,
+   "a": "vksoe/vksoc",
+   "b": "vksae/vksac"
+  },
+  {
+   "line": 13,
+   "token": 6,
+   "token_b": 6,
+   "a": "nvoi",
+   "b": "nooi/mooi"
+  },
+  {
+   "line": 14,
+   "token": 3,
+   "token_b": 3,
+   "a": "hcten",
+   "b": "kcten"
+  },
+  {
+   "line": 14,
+   "token": 4,
+   "token_b": 4,
+   "a": "rdkii",
+   "b": "rakii"
+  },
+  {
+   "line": 14,
+   "token": 5,
+   "token_b": 5,
+   "a": "kxkin/krkin",
+   "b": "kxkin"
+  },
+  {
+   "line": 15,
+   "token": 3,
+   "token_b": 3,
+   "a": "clots",
+   "b": "clots/elots"
+  },
+  {
+   "line": 15,
+   "token": 4,
+   "token_b": 4,
+   "a": "anvsa/anwsa",
+   "b": "anwsa"
+  },
+  {
+   "line": 15,
+   "token": 5,
+   "token_b": 5,
+   "a": "ttogk",
+   "b": "tfogk/ttogk"
+  },
+  {
+   "line": 15,
+   "token": 6,
+   "token_b": 6,
+   "a": "rracv",
+   "b": "rraco"
+  },
+  {
+   "line": 16,
+   "token": 2,
+   "token_b": 2,
+   "a": "eanny",
+   "b": "canmy"
+  },
+  {
+   "line": 16,
+   "token": 3,
+   "token_b": 3,
+   "a": "kfoin",
+   "b": "kfoim"
+  },
+  {
+   "line": 16,
+   "token": 4,
+   "token_b": 4,
+   "a": "itnav",
+   "b": "ixnav"
+  },
+  {
+   "line": 16,
+   "token": 5,
+   "token_b": 5,
+   "a": "cayis/cuyis",
+   "b": "cayis/coyis"
+  },
+  {
+   "line": 17,
+   "token": 1,
+   "token_b": 1,
+   "a": "lgasn/lqasn",
+   "b": "lqasn/lgasn"
+  },
+  {
+   "line": 17,
+   "token": 3,
+   "token_b": 3,
+   "a": "denlg",
+   "b": "denlg/denlq"
+  },
+  {
+   "line": 17,
+   "token": 4,
+   "token_b": 4,
+   "a": "uhiht",
+   "b": "ukikt"
+  },
+  {
+   "line": 17,
+   "token": 5,
+   "token_b": 5,
+   "a": "leiah",
+   "b": "leiok"
+  },
+  {
+   "line": 18,
+   "token": 2,
+   "token_b": 2,
+   "a": "vhsaa",
+   "b": "vksaa"
+  },
+  {
+   "line": 18,
+   "token": 4,
+   "token_b": 4,
+   "a": "xrneh/xrmeh",
+   "b": "xzmek/xrmek"
+  },
+  {
+   "line": 18,
+   "token": 5,
+   "token_b": 5,
+   "a": "osdvr",
+   "b": "osdoa"
+  },
+  {
+   "line": 19,
+   "token": 1,
+   "token_b": 1,
+   "a": "vekrh",
+   "b": "oekrk"
+  },
+  {
+   "line": 19,
+   "token": 2,
+   "token_b": 2,
+   "a": "ihpmx/ihpnx",
+   "b": "ikpmx"
+  },
+  {
+   "line": 19,
+   "token": 3,
+   "token_b": 3,
+   "a": "vaurh",
+   "b": "vaurk"
+  },
+  {
+   "line": 19,
+   "token": 5,
+   "token_b": 5,
+   "a": "vaurh",
+   "b": "vaurk"
+  },
+  {
+   "line": 20,
+   "token": 2,
+   "token_b": 2,
+   "a": "btuna/btuma",
+   "b": "btuna"
+  },
+  {
+   "line": 20,
+   "token": 4,
+   "token_b": 4,
+   "a": "ilnie/ilvie",
+   "b": "ilnie/ilmie"
+  },
+  {
+   "line": 20,
+   "token": 5,
+   "token_b": 5,
+   "a": "xeecv",
+   "b": "xeaco/xerco"
+  },
+  {
+   "line": 21,
+   "token": 1,
+   "token_b": 1,
+   "a": "sdevri",
+   "b": "sdevi"
+  },
+  {
+   "line": 21,
+   "token": 3,
+   "token_b": 3,
+   "a": "?inknv",
+   "b": "unkno"
+  },
+  {
+   "line": 21,
+   "token": 4,
+   "token_b": 4,
+   "a": "oerxn",
+   "b": "oezxn/oerxn"
+  },
+  {
+   "line": 21,
+   "token": 6,
+   "token_b": 6,
+   "a": "eevye",
+   "b": "ecoye/scoye"
+  },
+  {
+   "line": 22,
+   "token": 1,
+   "token_b": 1,
+   "a": "xekov",
+   "b": "xekoo"
+  },
+  {
+   "line": 22,
+   "token": 3,
+   "token_b": 3,
+   "a": "ahera",
+   "b": "akera"
+  },
+  {
+   "line": 22,
+   "token": 4,
+   "token_b": 4,
+   "a": "seiae",
+   "b": "seiae/seiac"
+  }
+ ],
+ "unpaired": [],
+ "sources": {
+  "a": "./pass_A.json",
+  "b": "./pass_B.json"
+ }
+}
