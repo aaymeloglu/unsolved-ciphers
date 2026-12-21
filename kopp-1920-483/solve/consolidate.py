@@ -2,7 +2,8 @@
 
     uv run python kopp-1920-483/solve/consolidate.py           # writes transcription.txt and FROZEN.sha256
 
-Rule (written 21 Dec 2026, after passes A and B and before pass C arrived):
+Rule (written 21 Dec 2026, after passes A and B and before pass C arrived; one change after C arrived, in
+point 1: C wrote the closing figure as 4/4/500, so any token with a figure is now treated as clear):
 1. Clear words (line 4's spelled-out indicator, the closing number: any token with a figure) are copied
    in {braces} and not used.
 2. Groups are aligned by position in the line. Every line must have the same number of groups in all
