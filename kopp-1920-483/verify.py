@@ -6,7 +6,7 @@ All mechanical:
 - transcription.txt has the SHA-256 in FROZEN.sha256;
 - every edit in edits.tsv starts from the frozen first reading: `drop` removes a group the operator
   wrote twice in a row (the first copy is counted), `pad` adds `?` to a short group, `alt` takes a
-  second reading a blind reader gave (after `/` in the frozen text);
+  reading another blind reader gave (after `/` in the frozen text);
 - after the edits the body is exactly the length the indicator gives (500 letters);
 - the column order in key.json, applied to that body, gives exactly the letters of words.tsv in order;
 - the counts printed at the end, from the marks in words.tsv.
@@ -18,7 +18,7 @@ words.tsv columns: n, letters (as the key gives them), mark, reading, note.
   mark  ""  read: the key gives the word as it stands
         "x" separator: a lone x between words, not a word and not counted (as upstream counts)
         "?" hole: a letter is missing, wrong, or unread
-        "^" probable: reads only with a blind reader's second reading of a sign (an `alt` edit);
+        "^" probable: reads only with another blind reader's reading of a letter (an `alt` edit);
             counted as a hole, and the count with these words read is printed beside it
 """
 import csv

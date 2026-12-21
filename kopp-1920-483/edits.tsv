@@ -1,5 +1,5 @@
-# Departures from the frozen first reading, decided before decoding (21 Dec 2026).
-# drop: the operator wrote a group twice; the first copy is counted. pad: a four-letter group is given a ? (place of the lost letter unknown; put last). alt: a blind reader's second reading.
+# Departures from the first reading of transcription.txt. drop, pad and the 21.1 alt were decided before decoding (21 Dec 2026); the alt edits marked "taken after decoding" were chosen after it.
+# drop: the operator wrote a group twice; the first copy is counted. pad: a four-letter group is given a ? (place of the lost letter unknown; put last). alt: a reading of the group that another blind reader gave (kept after / in transcription.txt), whether as that reader's first or second reading.
 line	group	frozen	taken	kind	note
 15	1	kxkin		drop	repeats 14.5, the last group of the line above (all three readers)
 19	5	vaurh		drop	with 20.1, repeats the pair 19.3-19.4 (all three readers)
@@ -10,8 +10,6 @@ line	group	frozen	taken	kind	note
 9	5	c?ssn	ewssn	alt	reader B; taken after decoding: every word whose letters it changes is counted as probable or a hole
 10	3	bi?rx	biarx	alt	reader A,B; taken after decoding: every word whose letters it changes is counted as probable or a hole
 10	4	blshv	blsko	alt	reader B; taken after decoding: every word whose letters it changes is counted as probable or a hole
-12	5	snhig	snlig	alt	reader B; taken after decoding: every word whose letters it changes is counted as probable or a hole
-13	2	tions	tisns	alt	reader B; taken after decoding: every word whose letters it changes is counted as probable or a hole
 14	4	r?kii	rdkii	alt	reader A; taken after decoding: every word whose letters it changes is counted as probable or a hole
 16	3	kfoin	kfoim	alt	reader B; taken after decoding: every word whose letters it changes is counted as probable or a hole
 18	4	xrneh	xzmek	alt	reader B; taken after decoding: every word whose letters it changes is counted as probable or a hole

@@ -1,0 +1,11 @@
+# What the readers reported when they handed back their passes (21 Dec 2026)
+
+These notes are each reader's closing report, condensed. Remarks on letterforms are quoted. Each pass file also carries the reader's own `notes`.
+
+**Reader A** (Claude Opus session; `pass_A.json`). There are 103 groups. *sdevri* (line 21) has six letters as read, but "the r-like stroke runs into a dotted i, so this might be one letter instead (sdevi or sdezi)." *nvoi* (line 13) has four letters. *?inknv* (line 21) has "an undotted stroke before the dotted i" that could not be identified. A short dash before line 11 was not copied. A hooked u is written as u. The writer makes r two ways: "a peaked 'z' shape with a foot" and one that "looks like an '8' with a closed loop at the top."
+
+**Reader B** (Claude Sonnet session; `pass_B.json`). There are 103 groups. Line 4's *soipoi* has six letters as read, since "the third is a short undotted stroke that could be i, r or z." *nooi* (line 13) has four letters. "This writer's k can look like h; I read these as k." The marks above *varet* (line 12) and *xaaik* (line 18) "look like tails from the line above, not inserted letters."
+
+**Reader C** (fresh Claude Opus session; `pass_C.json`). There are 103 groups. C learned k/h, o/v, a/r, c/e and m/n from the clear heading. C reported: "Lines 4–8 and 15–22 were read in this final pass. Lines 9–14 rest on earlier readings that I recorded in a working note as I went. I did look at the line 9 and 10 crops myself, but those images had been dropped by the time I finalised, so those two lines got no second look. I recommend that whoever reconciles the readers check lines 9 to 14 more closely than the rest." Several of C's groups in lines 9-14 have six or seven letters (*utosie*, *gvrpse*, *adsilg*, *iosnpai*, *vraret*, *rdlrii*). Where the other two readers agree on five letters, those readings do not vote.
+
+**Review.** Gemini (gemini-4-neon-high, run read-only by `agy`) read twelve disputed groups blind from the strips before opening any transcription. It matched the transcription's first reading exactly in one of the twelve. Its readings are recorded in the folder README; they are not used to change the transcription.

@@ -16,8 +16,10 @@ five-letter reading of group 21.1).
 | `width_scan.tsv` | best order and score at each width from 15 to 32 |
 | `shuffles_w25.tsv` | the real text (shuffle 0) and 40 letter-shuffles of it, at width 25 |
 | `consolidate.py` | the rule that made the transcription from the three blind passes |
+| `pilot_width_scan.tsv` | the same width scan on the earlier single transcription, made before any key was known |
+| `control_551.tsv` | the control: radiogram 551 at width 22, its text (shuffle 0) and one shuffle |
 
-Columns of the two TSVs: name, shuffle (0 = the real text), width, score, order.
+Columns of the TSVs: name, shuffle (0 = the real text), width, score, order.
 
 Results on the transcription as it stands:
 
