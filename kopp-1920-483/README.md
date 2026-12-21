@@ -76,7 +76,7 @@ Notes on the reading:
 
 | | |
 |---|---|
-| `readers/` | The three blind passes as returned, the readers' reports (`REPORTS.md`), the briefs they were given, the A/B comparison and the line layout used to cut the strips. Paths in them are shortened to the reader's own folder. The strips themselves are not committed (the scan is the archive's). |
+| `readers/` | The three blind passes as returned, a fourth made after decoding (`pass_D.json`), the readers' reports (`REPORTS.md`), the briefs they were given, the A/B comparison and the line layout used to cut the strips. Paths in them are shortened to the reader's own folder. The strips themselves are not committed (the scan is the archive's). |
 | `transcription.txt`, `FROZEN.sha256` | The transcription and its hash |
 | `edits.tsv` | Every departure from the transcription's first reading |
 | `key.json` | The 25-column order and the length |
@@ -86,6 +86,6 @@ Notes on the reading:
 
 ## Open
 
-- A person's look at the places the readers disputed, especially k/h and o/v. Most probable words and many holes turn on one of them.
+- A person's look at the places the readers disputed, especially k/h and o/v. Most probable words and many holes turn on one of them. A fourth reader, run after decoding, gave the key's letter at 28 of the 79 places where the transcription differs from it (`readers/REPORTS.md`). Those places come first.
 - A second reception of no. 483, if one survives in parts 5-6 of I.301.8.660. The sibling no. 534 has two.
 - Shipek, de Polge, and the Lenin report.
