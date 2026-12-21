@@ -1,0 +1,99 @@
+# The key output of the frozen text, after edits.tsv, cut into words in order.
+# mark: '' read; x lone separator (not counted); ? hole; ^ probable (reads only with a blind reader's second reading).
+# reading: the word in Russian; [brackets] = the word the sense wants where the letters do not give it.
+n	letters	mark	reading	note
+1	x	x		
+2	skhianskam?	?	[Склянскому?]	conjecture; l, o and the last letter are not given
+3	x	x		
+4	ot		от	
+5	x	x		
+6	shipeka	^	Шипека	name, not identified; e is reader A's second reading
+7	x	x		
+8	nemxrn	?	[немцам?]	conjecture
+9	peredona	?	[передана]	o for a
+10	sten?grafie?eak?i?	?	[стенографическая]	
+11	?apiska	?	[записка]	
+12	doklad?	?	[доклада]	
+13	tov		тов.	
+14	x	x		
+15	?cnine	?	[Ленина]	
+16	x	x		
+17	vdelo?iogo	?	[сделанного]	
+18	in	?	[им]	
+19	v		в	
+20	x	x		
+21	cik		ЦИК	
+22	ak	?	[?]	two letters between ЦИК and относительно; not a word as given
+23	vtnositelqmo	?	[относительно]	
+24	kakogoto	^	какого-то	
+25	amerikanskogo	^	американского	
+26	dogovora	^	договора	
+27	v		в	
+28	x	x		
+29	sibiri		Сибири	
+30	x	x		
+31	stop		Стоп.	
+32	tov		Тов.	
+33	x	x		
+34	ehieherinu	?	[Чичерину]	e for c twice
+35	x	x		
+36	ot	^	от	
+37	x	x		
+38	skipekr	?	[Шипека]	
+39	x	x		
+40	praneurskaia	?	[французская]	
+41	komunistka		комунистка	single m, as in komunistov below; borderline
+42	x	x		
+43	de		де	name, not identified
+44	x	x		
+45	polge		Польж	name, not identified
+46	x	x		
+47	arcstovana	?	[арестована]	c for e
+48	v		в	
+49	x	x		
+50	varshave		Варшаве	
+51	x	x		
+52	gde		где	
+53	nahoditsia		находится	
+54	v		в	
+55	ujasncisbih	?	[ужаснейших]	
+56	uslaviiah	?	[условиях]	a for o
+57	stap	?	[Стоп.]	a for o
+58	ce	?	[Её]	c for e
+59	vidol	?	[видел]	o for e
+60	odin		один	
+61	chlen		член	
+62	chehoslovaskoe	?	[чехословацкой]	
+63	kompartii	^	компартии	
+64	stop		Стоп.	
+65	verhovnyi		Верховный	
+66	sovet		совет	
+67	p?ruekvl	?	[поручил]	
+68	komtrolgnoi	?	[контрольной]	
+69	komissii	^	комиссии	its i is the fifth letter of group 21.1, where reader B's five-letter sdevi is taken for the six-letter majority sdevri
+70	x	x		
+71	antanty		Антанты	
+72	x	x		
+73	nahodiasceisia		находящейся	щ written sc
+74	v		в	
+75	x	x		
+76	berline	^	Берлине	
+77	x	x		
+78	vesti		вести	
+79	usilenuae	?	[усиленное]	
+80	nablwdenie	^	наблюдение	w for ю, as in sibling 534
+81	za	^	за	
+82	aeiatelgnvstgv	?	[деятельностью]	
+83	russkih		русских	
+84	kvmunistov	?	[комунистов]	single m
+85	nakoaiaseiksia	?	[находящихся]	
+86	u	?	[в]	
+87	x	x		
+88	yernanii	?	[Германии]	
+89	x	x		
+90	i		и	
+91	soibscatg	?	[сообщите]	
+92	o	^	о	
+93	nih		них	
+94	toekhye	?	[точные]	
+95	svedeni?a	?	[сведения]	
