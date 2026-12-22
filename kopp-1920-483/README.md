@@ -29,7 +29,7 @@ Of the 46 words not counted, 11 are probable. Of the other 35 holes, three are c
 - a or o swapped (*uslaviiah*, *stap*, *peredona*);
 - n for m, and h for k or l.
 
-Whether the error is the clerk's, the radio operator's or ours cannot be told from the one copy found.
+Whether the error is the clerk's, the radio operator's or ours cannot be told from the only copy, and no second reception survives in the intercept files (step 9).
 
 ## Reading
 
@@ -71,6 +71,7 @@ Notes on the reading:
 6. **Words.** The output was cut into words (`words.tsv`). A word counts only if the key gives it letter for letter from the transcription. Ten more readings were then taken from the blind readers (`edits.tsv`, "taken after decoding"). Each completes at least one probable word, and none changes a word counted as read. Some also change letters in words that are holes either way. *доклада*, *им* and *комунистов* could have been completed only by changing another word, and they stay holes.
 7. **Review.** Gemini (gemini-4-neon-high, read-only, via `agy`) read twelve disputed groups blind from the strips before opening any file. It matched the transcription's first reading exactly in only one, so these shapes are hard in this hand. It recounted `words.tsv`, ran `verify.py`, and checked every word counted as read. It found that *комунистка*, *де* and *Польж* should not be counted (taken: 28 became 25). It found that two readings taken after decoding completed nothing (removed), and that *soibscatg* is *сообщать*, not *сообщить*. It also corrected the reader statistics above, misquoted letters, and the description of the edits. Its blind readings are not used to change the transcription.
 8. **Print and web.** Neither the full text of *Документы внешней политики СССР*, vol. III (1959), nor *Советско-германские отношения*, vol. II (1971), on djvu.online has this telegram. Both were searched for Копп, ноября 1920, Вандерлип, стенограм, француженк, коммунистк, Шипек and контрольн. Their Kopp documents of November 1920 are other texts. The *контрольн* passages concern arms control and the internment of Russian troops in East Prussia, the SGO *Вандерлип* passages a Reichstag speech on concessions, and there is no *комунист*, *Шипек* or *Польж*. Google Books searches in Russian, German and English for the message's phrases returned nothing relevant. Not checked: the two studies built on Kopp's reports to Chicherin, a Polish article on Soviet policy towards Germany in 1920-21 ([RCIN](https://rcin.org.pl/ihpan/Content/248163)) and V. L. Chernoperov on the NKID and the Comintern in Germany ([BSU](https://elib.bsu.by/bitstream/123456789/322611/1/chernoperov.pdf)); Jan Nowik's volumes on the Polish breaks; the British HW 12 decrypts; and the Moscow files.
+9. **Second reception.** None was found. Every typed page in parts 1, 5, 6 and 7 of I.301.8.660 was read by OCR and searched for 483, the indicator 44500 and the message's groups. The heading and first groups of every handwritten form in part 7, part 6 from PDF p. 90 and part 5 from PDF p. 105 (the October to December 1920 traffic) were read by eye. Folio 880 is the only copy. Nos. 485, 489 and 491 of the same day also survive once each. Handwritten forms earlier in parts 5 and 6, which the catalogue dates to other weeks, were not read by eye.
 
 ## Files
 
@@ -87,5 +88,4 @@ Notes on the reading:
 ## Open
 
 - A person's look at the places the readers disputed, especially k/h and o/v. Most probable words and many holes turn on one of them. A fourth reader, run after decoding, gave the key's letter at 28 of the 79 places where the transcription differs from it (`readers/REPORTS.md`). Those places come first.
-- A second reception of no. 483, if one survives in parts 5-6 of I.301.8.660. The sibling no. 534 has two.
 - Shipek, de Polge, and the Lenin report.
