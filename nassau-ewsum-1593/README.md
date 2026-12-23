@@ -21,7 +21,7 @@ Words are counted by `CONVENTIONS.md` section 7: what the key gives from the fro
 | 8930 | 3 May 1594 | int Leger t'Ommen | [scan 16](https://proxy.archieven.nl/0/4D49FC5563194CB7E0630132A8C0DAB3) | 492 | 71 | 60 (84.5%) | 1 | not met |
 | **Total** | **1593-1594** | | **7 letters** | **2,993** | **481** | **438 (91.1%)** | **8** | |
 
-The unciphered handwriting was read again from the scans on 23 December 2026, with a second reader who saw neither this text nor Vander Galien's. That corrected the place of the 20 September letter, which is dated *t'Oldebert* (Tolbert), not Coevorden. The title line of its frozen `transcription.txt` still says Coevorden. The first page of that letter is wholly in clear and is given in Vander Galien's transcription.
+The unciphered handwriting was read again from the scans on 23 December 2026, with a second AI reader who saw neither this text nor Vander Galien's. Four words stay doubtful: *se[k]er* (8927; the second reader has *sener*), *allen* (8927; or *alles*), *[..]arom* (8929; *daerom* or *waerom*, under a hole) and *Blyu[..]* (8930; torn edge). That corrected the place of the 20 September letter, which is dated *t'Oldebert* (Tolbert), not Coevorden. The title line of its frozen `transcription.txt` still says Coevorden. The first page of that letter is wholly in clear and is given in Vander Galien's transcription.
 
 Every hole is marked `?` and every probable word `^` in `letters/<id>/words.txt`.
 

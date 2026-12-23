@@ -7,7 +7,7 @@
 
 ## Dutch reading (clear text in italics; enciphered words upright; `*` = probable, a sign taken in a second reading; `[...]` = letters supplied or changed)
 
-*Willem Lodewich Graue to Nassou, Catzenelnbogen &c., Stadtholder in Vrieslandt. Edele Erentueste lieue besonder,* aldewyl morgen tytlick het leste conuoi uan hier derwerts gaen wert, daer an ueel is gelegen dat [t'et] in gode uersekerheit oue[r]c[o]m[e], *sult ghij nit laten ansiens deses* enige na Emlcamp te schicken, [a]ls gy laestmaels deden, om deur die selue, s[o] daer enich ongemack uan den [?die viandt] opstaen mochte, by tyde gewarschout te worden; *ende in sulcken geualle* in aller diligentie* onsen broder Philips ua[n?] Nassou, by den conuoy synde, te preaduerteren. *Blyu[et] hiermede Gode beuolen. Datum int Leger t'Omme[n] den 3 Maij 1594. V seer goede vrundt, Wilhelm Ludwig Graff zu Nassaw.*
+*Willem Lodewich Graue to Nassou, Catzenelnbogen &c., Stadtholder in Vrieslandt. Edele Erentueste lieue besonder,* aldewyl morgen tytlick het leste conuoi uan hier derwerts gaen wert, daer an ueel is gelegen dat [t'et] in gode uersekerheit oue[r]c[o]m[e], *sult ghij nit laten ansiens deses* enige na Emlcamp te schicken, [a]ls gy laestmaels deden, om deur die selue, s[o] daer enich ongemack uan den [?die viandt] opstaen mochte, by tyde gewarschout te worden; *ende in sulcken geualle* in aller diligentie* onsen broder Philips ua[n?] Nassou, by den conuoy synde, te preaduerteren. *Blyu[..] hiermede Gode beuolen. Datum int Leger t'Omme[n] den 3 Maij 1594. V seer goede vrundt, Wilhelm Ludwig Graff zu Nassaw.*
 
 *Postscript:* [sc]hickende in[s]gelycken an t' ruiter [?r.]leg[e]r soueel *als ghij gisteren daen hebt.*
 
