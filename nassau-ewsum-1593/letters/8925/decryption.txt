@@ -1,13 +1,13 @@
 # key.tsv applied to transcription.txt after edits.tsv; {words} are clear words on the page
 L01 | {...under,} alsowyuan
-L02 | moningesynsohaestdieuiantyuerryncomtenichuolck
-L03 | dermeriteschickentotuyuledcomenedefenciedes
-L04 | huisessosultgyenigeuandegetrousteendebetanste
-L05 | soldatendendiewegenorerdiemyrassenkedichsonso
-L06 | ofdietwentealsdiedrenteharwartitotonsdatelick
-L07 | schictendiehetseloeuolckoptsekerstemogengele
+L02 | meningesynsohaestdieuiantouerryncomtenichuolck
+L03 | derwersteschickentotuollencomenedefenciedes
+L04 | huisessosultgyedigeuandegetrousteendebekanste
+L05 | soldatendendiewegenouerdiemorassenkondichsynso
+L06 | opdietwentealsdiedrenteharwartstotonsdatelick
+L07 | schickendiehetseloeuolckoptsekerstemogengele
 L08 | iden {Ende ons hiervan ... aduyss to laten commen}
-L09 | omsulxanbestontebeleiden {hiermede}
+L09 | omsulxanbestentebeleiden {hiermede}
 PS1 | {... /} kngaendeeen
-PS2 | tbydepoertetemaken {Cob...}
-PS3 | {...lick} syhaestdieuianxouerryncomt {July 14}
+PS2 | putbydepoertetemaken {Cob...}
+PS3 | {...lick} sohaestdieuiantouerryncomt {July 14}

@@ -1,22 +1,22 @@
 # key.tsv applied to transcription.txt after edits.tsv; {words} are clear words on the page
-L01 | {...der,} wohebben
-L02 | secolhiuansonencellentie
-L03 | becomedendesteluendentueden
-L04 | ilotoceppeltosoncetacht
-L05 | compaignienfehdenendeuyf
-L06 | tonuendelstouoetomhethuis
-L07 | mekgnogsamenoetdruftteuersien
-L08 | nemenoeckmedetmehalue
-L09 | corteuwenomdenusantuanrunen
-L10 | endeterklenketedeenrumen
+L01 | {...der,} wyhebben
+L02 | secoursuansynexcellentie
+L03 | becomenendestellendentueden
+L04 | iulytomeppeltosynmetacht
+L05 | compaignienperdenendeuyf
+L06 | tynuendelstouoetomhethuis
+L07 | metgnogsamenoetdruftteuersien
+L08 | nemenoeckmedetwehalue
+L09 | corteuwenomdenuiantuanrunen
+L10 | endeterklenketedoenrumen
 L11 | {...y} ofdieuiantden
 L12 | wechbyschonebeckalsegemaeckt
-L13 | heftemdaerolehtekonnen
-L14 | marcheenendedaerdeuronsenic
-L15 | beletsoldeconnengesfhieden
-L17 | {...y} efkehosichoeckboschonebec
-L18 | lersuehcktheftschickendeons
-L19 | tegendietotenigecondigen
-L20 | luidentegemeetdieonsmet
-L21 | hetconloouorbysteinwockiceders
-L22 | huisdelrbrengen {...}
+L13 | heftemdaerouertekonnen
+L14 | marcherenendedaerdeuronsenicr
+L15 | beletsoldeconnengesc_hieden
+L17 | {...y} oftehysichoeckbyschonebec
+L18 | uerstercktheftschickendeons
+L19 | tegendietytenigecondigen
+L20 | luidentegemoetdieonsmet
+L21 | hetconuoyuerbysteinwycksmoders
+L22 | huisdeurbrengen {...}
