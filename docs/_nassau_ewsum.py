@@ -121,7 +121,7 @@ def build(root, docs, page, crumbs, repo):
   <p class="eyebrow">Leeuwarden, Wedde, Coevorden and Ommen · June 1593 – May 1594 · Groninger Archieven 696, inv. 201</p>
   <h1>{title}</h1>
   <p class="standfirst">{desc}</p>
-  <span class="status">Verified · {totals["read_strict"]} of {totals["cipher_words"]} enciphered words read</span>
+  <span class="status">Substantially deciphered · {totals["read_strict"]} of {totals["cipher_words"]} enciphered words read</span>
 </header>
 
 <section class="wide">

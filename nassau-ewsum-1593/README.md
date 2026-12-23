@@ -6,7 +6,7 @@ The original cipher key survives separately in the Koninklijk Huisarchief (The H
 
 ## Result
 
-**Verified: 438 of 481 enciphered words read (91.1%).** The first decipherment is [Craig Vander Galien's reading](https://github.com/dbourdeau/cyphersolver/tree/main/targets/ewsum1593) for Cyphersolver, opened 14 December and merged 18 December 2026, with the same key, at 403 of 481 words. The transcription here was made without it and gives almost continuous Dutch. Three of the seven letters meet the 95% bar, one of them by a single word. No printed edition is known.
+**Substantially deciphered: 438 of 481 enciphered words read (91.1%).** The first reading is [Craig Vander Galien's reading](https://github.com/dbourdeau/cyphersolver/tree/main/targets/ewsum1593) for Cyphersolver, opened 14 December and merged 18 December 2026, with the same key, at 403 of 481 words. The reading here is independent: its transcription was finished before the two were compared. It gives almost continuous Dutch. Three of the seven letters meet the 95% bar, one of them by a single word. No printed edition is known.
 
 Words are counted by `CONVENTIONS.md` section 7: what the key gives from the frozen signs, with nothing repaired. A probable word rests on a reader's second choice of a sign and counts as a hole.
 

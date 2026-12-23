@@ -344,7 +344,7 @@ def index():
 </header>
 
 <section class="ledger">
-  <p class="legend"><span class="pill solved">Deciphered</span> 2 <span class="pill verified">Verified</span> 11 <span class="pill substantial">Substantially deciphered</span> 10 <span class="pill partial">Partial</span> 4 <span class="pill open">Open</span> 2</p>
+  <p class="legend"><span class="pill solved">Deciphered</span> 3 <span class="pill verified">Verified</span> 10 <span class="pill substantial">Substantially deciphered</span> 10 <span class="pill partial">Partial</span> 4 <span class="pill open">Open</span> 2</p>
   <table class="ciphers">
     <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
@@ -467,18 +467,18 @@ def index():
         <td class="sum">A French Rhine expedition, winter quarters at Trier, and recruitment in Westphalia with a request for 100,000 florins. The 1634 letter is in a cipher of its own and has six unread stretches and three conjectural readings. A surviving Latin draft supplies the 1635 alphabet, and syllable signs worked out from the 1640 letter carry the reading through both of its pages.</td>
         <td class="links"><a href="ferdinand-reading.html">Three letters, their readings and evidence</a> · <a href="{REPO}/tree/main/ferdinand-1635-1640">Readings, key evidence, transcriptions and decoder</a>.</td>
       </tr>
-      <tr class="verified">
+      <tr class="substantial">
         <td class="yr">1593</td>
         <td class="name"><a href="nassau-ewsum-reading.html">Campaign dispatches around Coevorden and Groningen</a><span class="where">Willem Lodewijk van Nassau to Caspar van Ewsum, Leeuwarden, Wedde, Coevorden and Ommen, June 1593 – May 1594 · Groninger Archieven 696, inv. 201</span></td>
-        <td class="st"><span class="pill verified">Verified</span><span class="note">in part: 438 of 481 cipher words in seven letters; read earlier by Craig Vander Galien for Cyphersolver</span></td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">438 of 481 cipher words in seven letters; read independently; first read by Craig Vander Galien for Cyphersolver</span></td>
         <td class="sum">Seven military dispatches read with the box-and-dot key in the Koninklijk Huisarchief (A23-311). Willem Lodewijk writes of two demi-cannons to drive the enemy from Ruinen and Ter Klencke, guides through the marshes and for the road to Lingen, blocking the way to Groningen, holding Gramsbergen until the enemy brings up artillery, and scouts to warn Philips van Nassau, who is with the last convoy to Coevorden. The letter of 28 August 1593 reads without a gap.</td>
         <td class="links"><a href="nassau-ewsum-reading.html">Dutch, English and key</a> · <a href="{REPO}/tree/main/nassau-ewsum-1593">Write-up, transcriptions and key</a>.</td>
       </tr>
-      <tr class="substantial">
+      <tr class="solved">
         <td class="yr">1758</td>
         <td class="name"><a href="starhemberg-reading.html" lang="de">Chiffre aus Paris</a><span class="where">Starhemberg, Paris, 23 May 1758 · Manuscript collation</span></td>
-        <td class="st"><span class="pill substantial">Substantially deciphered</span></td>
-        <td class="sum">A letter about bringing Spain into the Seven Years’ War, read from end to end with the surviving 1752 key. Farinelli’s statement to the recipient agrees with Wall’s to the French ambassador, and raises hopes that ceding Minorca would bring Spain in. Eleven places need a conjectural repair to the digits, and several words are uncertain.</td>
+        <td class="st"><span class="pill solved">Deciphered</span><span class="note">182 of 190 cipher words</span></td>
+        <td class="sum">A letter about bringing Spain into the Seven Years’ War, read from end to end with the surviving 1752 key. Farinelli’s statement to the recipient agrees with Wall’s to the French ambassador, and raises hopes that ceding Minorca would bring Spain in. The clerk enciphered from a copy of the key with copying errors, and the letter repeats them.</td>
         <td class="links"><a href="starhemberg-reading.html">Cipher rows, German and English</a> · <a href="{REPO}/tree/main/starhemberg-1758">Write-up, keys, scripts and audit</a>.</td>
       </tr>
       <tr class="substantial">

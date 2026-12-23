@@ -1,23 +1,26 @@
-"""Reproduce manuscript collation and explicitly emended reading.
+"""Decode the manuscript digits with the 1752 key and count the words read.
 
-No source files are rewritten. A complete parse is not proof of every reading.
-Run with Python's standard library from any directory.
+The transcription is never changed: every group is looked up as it stands. Two groups do not
+come from the key as written (99 for g, four times; 119 for 49 und, twice). They are graded I
+and every word that rests on one is a hole in the count.
+Run with Python's standard library; --check compares with the committed files.
 """
-import hashlib
 import csv
-from collections import Counter
+import hashlib
 import json
+import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-GENERATED = ['emendations.json', 'manuscript-tokens.json', 'manuscript-roots.txt',
-             'emended-tokens.json', 'emended-roots.txt', 'alignment.tsv', 'verification.json']
-checking = '--check' in sys.argv
-committed = {name: (HERE / name).read_bytes() for name in GENERATED} if checking else {}
 OLD = HERE.parent
 sys.path.insert(0, str(OLD))
-from cipher_model import parse_units
+from cipher_model import parse_units  # noqa: E402
+
+GENERATED = ['manuscript-tokens.json', 'manuscript-roots.txt', 'alignment.tsv', 'verification.json']
+checking = '--check' in sys.argv
+committed = {n: (HERE / n).read_bytes() for n in GENERATED} if checking else {}
 
 
 def read(name):
@@ -28,155 +31,162 @@ def write(name, obj):
     (HERE / name).write_text(json.dumps(obj, ensure_ascii=False, indent=2) + '\n')
 
 
-old_rows = json.loads((OLD / 'ciphertext-lines.json').read_text())
-original = ''.join(c for r in old_rows for c in r if c.isascii() and c.isdigit())
+# The digits: the published transcription plus five seen at the line ends of the photographs.
+published = ''.join(c for r in json.loads((OLD / 'ciphertext-lines.json').read_text())
+                    for c in r if c.isascii() and c.isdigit())
 rows = read('manuscript-lines.json')
-manuscript = ''.join(c for r in rows for c in r['transcription'] if c.isascii() and c.isdigit())
-collation = read('collation.json')
-observed = [{'offset': e['old_offset'], 'from': '', 'to': e['insert'],
-             'status': 'observed margin digits', 'line': e['line']}
-            for e in collation['observed_insertions']]
-baseline = json.loads((OLD / 'two-table-parsing.json').read_text())['tokens']
-keys = {t: dict(l.split('\t', 1) for l in (OLD / f).read_text().splitlines())
-        for t, f in [('A', 'working-prima-v4.tsv'), ('B', 'working-secunda.tsv')]}
-keys['A'].update({'31221': 'es'})
-keys['B'].update({'50': 'die', '31133': 'l/ll'})
-
-# These are proposed enciphering-error corrections, NOT new photograph readings.
-emendations = [
-    (115, '31211', '31221', 'es in daß es deroselben; manuscript appears31211'),
-    (195, '31168', '31368', 's in Statssecretario; keep31168=u in vergnüglich'),
-    (325, '30073', '31073', 'sich in vorsichtig; photographed30073 is malformed'),
-    (443, '7', '', 'surplus digit before31197=bi(s)'),
-    (449, '3', '', 'surplus digit before31394=zu'),
-    (624, '119', '', 'damaged recto/verso join; adjective ending editorial'),
-    (1046, '31329', '31326', 'd after un'),
-    (1061, '55', '95', 'en in entschließen'),
-    (1139, '31389', '31399', 'Engelland before Prussia; adjective expanded'),
-    (1216, '55', '95', 'en in setzen, same error as1061'),
-    (1414, '31168', '31368', 's in beseres'),
-]
-emendations = [dict(offset=o, **{'from': a, 'to': b}, reason=r,
-                    status='conjectural manuscript emendation')
-              for o, a, b, r in emendations]
-write('emendations.json', {'offsets': 'zero-based positions in old1721-digit stream',
-                         'edits': emendations,
-                         'additional_assumptions': [
-                             'Unmarked883 at both boundaries is treated as framing.',
-                             'Initial854 punctuation is aligned by code boundary; its mark is displaced.',
-                             'Four contextual99→g values are separately labelled; no global99 override.',
-                             'Code choices and grammatical expansions are distinct from digit repairs.',
-                             'Deleting119 is one of two prior three-edit peace-join reconstructions.']})
-
-
-def transform(edits):
-    chars = list(original)
-    origins = list(range(len(original)))
-    last = len(original) + 1
-    for e in sorted(edits, key=lambda e: e['offset'], reverse=True):
-        o, a, b = e['offset'], e['from'], e['to']
-        assert original[o:o+len(a)] == a
-        assert o + len(a) <= last
-        chars[o:o+len(a)] = list(b)
-        origins[o:o+len(a)] = list(range(o, o+len(a))) if len(a) == len(b) else [None]*len(b)
-        last = o
-    return ''.join(chars), origins
-
-
-source_digits, source_origins = transform(observed)
-assert source_digits == manuscript, 'Photograph transcription must equal explicit collation'
-assert len(manuscript) == 1726
-source_locations = []
+digits = ''.join(c for r in rows for c in r['transcription'] if c.isascii() and c.isdigit())
+inserted = {e['old_offset']: e['insert'] for e in read('collation.json')['observed_insertions']}
+rebuilt, new_position = '', {}
+for i, c in enumerate(published):
+    rebuilt += inserted.get(i, '')
+    new_position[i] = len(rebuilt)
+    rebuilt += c
+assert rebuilt == digits and len(published) == 1721 and len(digits) == 1726
+locations = []
 for row in rows:
     width = sum(c.isascii() and c.isdigit() for c in row['transcription'])
-    source_locations.extend((row['line'], i+1) for i in range(width))
-old_to_source = {old: pos for pos, old in enumerate(source_origins) if old is not None}
-outputs = {}
-for label, edits in [('manuscript', observed), ('emended', observed + emendations)]:
-    digits, origins = transform(edits)
-    inserted_source_positions = iter(i for i, o in enumerate(source_origins) if o is None)
-    source_positions = [old_to_source[o] if o is not None else next(inserted_source_positions)
-                        for o in origins]
-    locations = [source_locations[o] for o in source_positions]
-    index = {old: new for new, old in enumerate(origins) if old is not None}
-    controls = {index[t['offset']]: (t['code'], 'observed mark, interpreted boundary')
-                for t in baseline if t['kind'] in ('control', 'switch')}
-    assert digits.startswith('883') and digits.endswith('883')
-    controls[0] = ('883', 'hypothesized opening frame')
-    controls[len(digits)-3] = ('883', 'hypothesized closing frame')
-    tokens = parse_units(digits, controls, keys, locations)
-    for t in tokens:
-        start = t['offset']
-        old_positions = [o for o in origins[start:start+len(t['code'])] if o is not None]
-        t['old_positions'] = old_positions
-        t['manuscript_digit_positions'] = source_positions[start:start+len(t['code'])]
-        old_start = old_positions[0] if old_positions else None
-        t['baseline_root'] = t['value']
-        if start in (0, len(digits)-3):
-            t['kind'] = 'framing_hypothesis'
-            t['value'] = '[cipher begins]' if start == 0 else '[cipher ends]'
-        if old_start == 719:
-            assert t['code'] == '31183'
-            t['value'] = 'Farinelli'
-            t['reading_basis'] = 'explicit proper-name alternative in alphabetical and numerical keys'
-        if old_start in (725, 796, 1369):
-            # Source-written longer ge-variant; following n yields gegen.
-            assert t['code'] in ('31010', '31126', '31115'), t
-            t['value'] = 'gege'
-            t['reading_basis'] = 'longer ge-variant, checked against alphabetical/numerical copies'
-        if label == 'emended' and old_start in (97, 335, 945, 1608):
-            assert t['code'] == '99'
-            t['value'] = '[g]'
-            t['reading_basis'] = 'contextual emendation; not a universal historical99 mapping'
-        # Grade the selected output, rather than inheriting the parser's lookup grade.
-        # A choice between clear historical alternatives remains H; uncertain letters are M.
-        if '?' in t['value'] or old_start in (725, 796, 1369) or (t['table'], t['code']) in [('B', '31405'), ('A', '31427')]:
-            t['grade'], t['basis'] = 'M', t.get('reading_basis', 'uncertain handwriting or selected reading; see key-evidence.json')
-        if t['kind'] == 'framing_hypothesis' or old_start == 109:
-            t['grade'], t['basis'] = 'I', 'assumed framing or displaced punctuation boundary; see emendations.json'
-        if label == 'emended':
-            affected = [e for e in emendations if
-                        set(old_positions).intersection(range(e['offset'], e['offset'] + len(e['from']))) or
-                        (not e['to'] and old_start == e['offset'] + len(e['from']))]
-            if affected or old_start in (97, 335, 945, 1608):
-                t['grade'], t['basis'] = 'I', t.get('reading_basis', 'proposed digit repair or token boundary after deletion; see emendations.json')
-        if t['grade'] == 'H' and t.get('reading_basis'):
-            t['basis'] += '; ' + t['reading_basis']
-    assert ''.join(t['code'] for t in tokens) == digits
-    assert [(t['table'], t['code']) for t in tokens if t['kind'] == 'switch'] == [('A','876'),('B','899')]
-    outputs[label] = dict(digit_count=len(digits), token_count=len(tokens),
-                          grade_counts=dict(sorted(Counter(t['grade'] for t in tokens).items())),
-                          invalid=[t for t in tokens if t['kind']=='invalid'],
-                          tokens=tokens)
-    write(label+'-tokens.json', outputs[label])
-    (HERE/(label+'-roots.txt')).write_text(' / '.join(t['value'] for t in tokens if t['kind']!='null')+'\n')
+    locations.extend((row['line'], i + 1) for i in range(width))
 
-assert not outputs['emended']['invalid']
-assert next(t for t in outputs['emended']['tokens'] if t['old_positions']==[1298,1299])['value']=='er'
+# The key: the working tables with the corrections read on the key images.
+keys = {t: dict(l.split('\t', 1) for l in (OLD / f).read_text().splitlines())
+        for t, f in [('A', 'working-prima-v4.tsv'), ('B', 'working-secunda.tsv')]}
+corrections = list(csv.DictReader((HERE / 'key-corrections.tsv').open(), delimiter='\t'))
+sources = {}
+listed = {}   # groups whose value comes from the alphabetical list of R1698
+for c in corrections:
+    if c['basis'] == 'numeric':
+        keys[c['table']][c['code']] = c['value']
+        sources[c['table'], c['code']] = '1752 key: ' + c['source']
+    else:
+        listed[c['table'], c['code']] = c
+# 31168 is u in vergnüglich and s in Statssecretario and Beseres; 31211 is be in behändigte
+# and behalten and es once. The list of R1698 gives both values. Positions of the second value:
+LIST_VALUE = {115: '31211', 195: '31168', 325: '30073', 1061: '55', 1216: '55', 1414: '31168'}
+G_FOR_99 = (97, 335, 945, 1608)
+UND = (445, 624)      # 119 in the letter; the key's short group for und is 49
+GEGE = (725, 796, 1369)   # the last begins with the two digits 31 seen at the end of V9
+
+at = lambda old: new_position[old]
+baseline = json.loads((OLD / 'two-table-parsing.json').read_text())['tokens']
+controls = {at(t['offset']): (t['code'], '') for t in baseline if t['kind'] in ('control', 'switch')}
+assert digits.startswith('883') and digits.endswith('883')
+frame = (0, len(digits) - 3)
+und = {at(p): p for p in UND}
+for p in frame:
+    controls[p] = ('883', '')
+for p in und:
+    assert digits[p:p + 3] == '119', digits[p - 5:p + 8]
+    controls[p] = ('119', '')
+
+tokens = parse_units(digits, controls, keys, locations)
+place = {t['offset']: t for t in tokens}
+for t in tokens:
+    if t['kind'] == 'ordinary' and (t['table'], t['code']) in sources:
+        t['basis'] = sources[t['table'], t['code']]
+for p in frame:
+    place[p].update(kind='frame', value='[883]', grade='M', basis='unmarked 883 at both ends; meaning unknown')
+for p in und:
+    place[p].update(kind='ordinary', value='[und]', grade='I',
+                    basis='119 written for 49; the 4 of the list in R1698 is open and can be taken for 11')
+for p in G_FOR_99:
+    t = place[at(p)]
+    assert t['code'] == '99'
+    t.update(value='[g]', grade='I',
+             basis='the G line of the lists is written gg. 31114 (A), gg 31004 (B), and gg looks like 99')
+for p, code in LIST_VALUE.items():
+    t = place[at(p)]
+    c = listed[t['table'], code]
+    assert t['code'] == code
+    t.update(kind='ordinary', value=c['value'], grade='H', basis='1752 key: ' + c['source'])
+for p in GEGE:
+    t = place[at(p) - (2 if p == 1369 else 0)]
+    assert t['code'] in ('31010', '31126', '31115')
+    t.update(value='gege', grade='H', basis='1752 key: ge - gege in tables and lists')
+t = place[at(719)]
+assert t['code'] == '31183'
+t.update(value='Farinelli', grade='H', basis='1752 key: no // Farinelli')
+place[at(109)].update(grade='I', basis='854 (coma); the mark stands over the next digit')
+for t in tokens:                       # values the working tables still show with a query
+    assert '?' not in t['value'] and '{' not in t['value'], t
+assert ''.join(t['code'] for t in tokens) == digits
+assert not [t for t in tokens if t['kind'] == 'invalid']
+assert [(t['table'], t['code']) for t in tokens if t['kind'] == 'switch'] == [('A', '876'), ('B', '899')]
+grades = dict(sorted(Counter(t['grade'] for t in tokens).items()))
+write('manuscript-tokens.json', dict(digit_count=len(digits), token_count=len(tokens),
+                                     grade_counts=grades, tokens=tokens))
+(HERE / 'manuscript-roots.txt').write_text(
+    ' / '.join(t['value'] for t in tokens if t['kind'] != 'null') + '\n')
 with (HERE / 'alignment.tsv').open('w', newline='') as f:
-    writer = csv.writer(f, delimiter='\t', lineterminator='\n')
-    writer.writerow(['table', 'code', 'root', 'start_line', 'start_digit', 'end_line', 'end_digit', 'grade', 'qualification'])
-    for t in outputs['emended']['tokens']:
-        writer.writerow([t['table'], t['code'], t['value'], *t['source_start'], *t['source_end'], t['grade'], t['basis']])
+    w = csv.writer(f, delimiter='\t', lineterminator='\n')
+    w.writerow(['table', 'code', 'root', 'start_line', 'start_digit', 'end_line', 'end_digit', 'grade', 'basis'])
+    for t in tokens:
+        w.writerow([t['table'], t['code'], t['value'], *t['source_start'], *t['source_end'], t['grade'], t['basis']])
+
+# The count (CONVENTIONS.md section 7). Square brackets in the German mark the holes.
+words = [w for p in read('passages.json') if p['rows']
+         for w in re.findall(r"[\w\[\]]+", p['de'].replace('*', ''))]
+holes = [w for w in words if '[' in w]
+# Check the German against the groups, letter by letter. A group gives its value, or one of the
+# forms endings.tsv records from its entry in the key; nothing else may appear outside brackets.
+# Ignored: capitals, umlauts, doubled letters, ß/s, y/i, and the three spellings named here.
+SPELLING = {'gibt': 'giebt', 'gäntzlich': 'gänzlich', 'engelländischen': 'engellandschen'}
+forms = {(r['table'], r['code']): r for r in csv.DictReader((HERE / 'endings.tsv').open(), delimiter='\t')}
+
+
+def letters(s):
+    for a, c in ('äa', 'öo', 'üu', 'ßs', 'yi'):
+        s = s.lower().replace(a, c)
+    return re.sub(r'(.)\1+', r'\1', re.sub('[^a-z]', '', s))
+
+
+text, owner = '', []
+for i, w in enumerate(words):
+    # [g] and [und] stand on a group; other bracketed letters have none.
+    for c in letters(SPELLING.get(w, re.sub(r'\[(?!g\]|und\])\w+\]', '', w))):
+        text, owner = text + c, owner + [i]
+ordinary = [t for t in tokens if t['kind'] == 'ordinary']
+
+
+def options(t):
+    r = forms.get((t['table'], t['code']))
+    return {letters(f) for f in (r['forms'].split() if r else []) + (
+        [] if r and '/' in t['value'] else t['value'].split('/'))}
+
+
+paths = {0: []}          # position in the text -> the forms chosen so far
+for t in ordinary:
+    step = {}
+    for at_, chosen in paths.items():
+        for f in options(t):
+            for g in {f, f[1:]} if at_ and text[at_ - 1] == f[0] else {f}:
+                if text.startswith(g, at_):
+                    step.setdefault(at_ + len(g), chosen + [(at_, f)])
+    if not step:
+        raise SystemExit(f"{t['table']} {t['code']} does not fit the German near "
+                         f"{words[owner[min(max(paths), len(owner) - 1)]]!r}")
+    paths = step
+assert len(text) in paths, 'the German has letters that no group gives'
+used = Counter((t['table'], t['code']) for t, (_, f) in zip(ordinary, paths[len(text)])
+               if (t['table'], t['code']) in forms and f != letters(t['value']))
+
+# Words that need a value or an ending found only in the alphabetical list of R1698.
+from_list = ['es', 'Statssecretario', 'entschließen', 'setzen', 'Beseres', 'gleicher']
+assert all(words.count(w) == 1 for w in from_list)
 write('verification.json', {
-    'source_sha256': hashlib.sha256(manuscript.encode()).hexdigest(),
-    'old_digits': len(original), 'observed_new_digits': 5,
-    'manuscript_digits': len(manuscript),
-    'manuscript_tokens': outputs['manuscript']['token_count'],
-    'grade_counts': {label: out['grade_counts'] for label, out in outputs.items()},
-    'manuscript_invalid_groups': [(t['offset'],t['code']) for t in outputs['manuscript']['invalid']],
-    'emended_digits': outputs['emended']['digit_count'],
-    'emended_invalid_groups': len(outputs['emended']['invalid']),
-    'conjectural_edit_sites': len(emendations),
-    'specified_digit_edit_cost': sum(len(e['from']) if not e['to'] else
-                                    sum(a != b for a,b in zip(e['from'],e['to']))
-                                    for e in emendations),
-    'switches': ['A876→B', 'B899→A'],
-    'qualification': 'Mechanical consistency and digit accounting; not independent authentication of conjectures.'})
-print((HERE/'verification.json').read_text())
+    'source_sha256': hashlib.sha256(digits.encode()).hexdigest(),
+    'digits': len(digits), 'digits_changed': 0, 'groups': len(tokens), 'grade_counts': grades,
+    'words': len(words), 'holes': holes, 'words_read': len(words) - len(holes),
+    'percent_read': round(100 * (len(words) - len(holes)) / len(words), 1),
+    'words_resting_on_the_R1698_list': from_list,
+    'percent_read_by_numeric_tables_alone':
+        round(100 * (len(words) - len(holes) - len(from_list)) / len(words), 1),
+    'groups_with_a_listed_ending': sum(used.values()),
+    'switches': ['A876→B', 'B899→A']})
+print((HERE / 'verification.json').read_text())
 if checking:
-    stale = [name for name in GENERATED if (HERE / name).read_bytes() != committed[name]]
-    for name, data in committed.items():
-        (HERE / name).write_bytes(data)
+    stale = [n for n in GENERATED if (HERE / n).read_bytes() != committed[n]]
+    for n, data in committed.items():
+        (HERE / n).write_bytes(data)
     if stale:
-        raise SystemExit('Stale edition artifacts: ' + ', '.join(stale))
+        raise SystemExit('Stale edition files: ' + ', '.join(stale))
