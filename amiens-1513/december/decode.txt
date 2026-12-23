@@ -7,9 +7,9 @@ R06 fu ss i me ss o i n si e me con le s pa ll e de ? m et che la fu r za de ll 
 R07 pe n sa r ne o g ni g ra n fa c ti o ne h o ra se n do con pa r sa la vostra de ll i ? ? con lu co pi a de ll a le tt e ra di
 R08 ma r te ll i si g ni fi ca ti va de ll a ro p ta de ? m h a ri vo l to so ? o so p ra que s to di se g no et pe n si e ro et i n tu c to e
 R09 ne ce ss a ri o si po n ga da pa r te ne so que ll o si e n per de li be ra r di nu o vo ma per le pa ro le de l g co l qua le
-R10 ora a lu n go pa r la i si ve de li h a da to que s ta co sa mo le s ti a et ro p to qua l che di se g no et di quanto si a per fa re di
+R10 ? a lu n go pa r la i si ve de li h a da to que s ta co sa mo le s ti a et ro p to qua l che di se g no et di quanto si a per fa re di
 R11 p re se n te non pa re m re so lu to perché da u n ca n to lo p re me la pa u ra de o c quando ve ni ss i no i n bo r go g na da ll a l
-R12 t ro lo s de g no con t ro a o s et g r de qua li mi pu r lo ora mo l to i ra ta me n te di ce n do mi e si e x cu sa no co l di re
+R12 t ro lo s de g no con t ro a o s et g r de qua li mi pu r lo ? mo l to i ra ta me n te di ce n do mi e si e x cu sa no co l di re
 R13 de ? su ti fo r za ti per la pa u ra de ll o e x r ci to a n g le se et se n do i o lo ro so p ra no si g no re non h a nn o h a u to
 R14 ri g va r do di me tt e r mi e l re a me i n pe ri co lo ne per lo ro si e te nu to di fa r me lo per de re et mi di x e che h a
 R15 ve vo n ma n da to u no a ba te da mo n si g no re a h e x cu sa r si et per ri t ra rr e qua l co sa de ll a ni mo de l re et che
@@ -28,7 +28,7 @@ V05 con mo di ta et co su ? ? no le ce se de r re se cu re et le fo r ze di Sua 
 V06 ni e n te et quando o c i n su l ta ss i no di quu a que s ti te m pi t ro ve rr a nn o u n ri s co n t ro di o mi la m ce n to
 V07 la n ce et ? g mi la o o e l qua le e x e r ci to non e per di mi nu i r si ne li ce n ti a r si et tu c ti si me tt e ra nn o
 V08 da po chi gi o r ni i n la i n ci a m pa g na et bo r go g no e l re s to de ll e ge n te da r me sa ra me ss a i n su que s te n ro n
-V09 ti e re et ora g mi di x e s c ri ve te a o li be ra me n te che i o so no a l se cu ro et se n za su s pe i to et se li o c
+V09 ti e re et ? g mi di x e s c ri ve te a o li be ra me n te che i o so no a l se cu ro et se n za su s pe i to et se li o c
 V10 si mo vo no per a ss a l ta r si no i ci ba tt e re no a d o g ni mo do
 V11 ci r ca lo s pi ri tu a le non si pu o di r ne a l t ro se non che si fa lo r di na ti o ne de l ma n da re e p re la ti a ro ma et non
 V12 l re do pa ss i no mo l ti gi o r ni do po tu c tu sa n c ti che pa r ti ra nn o di qua et g non pu o t ro va r si me g li o di s po s

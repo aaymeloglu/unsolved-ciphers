@@ -1,7 +1,7 @@
 # Regent Moray to John Wood, 13 July 1568: the cipher postscript
 
-**Status: partial, 23 December 2026.** 30 of the 36 cipher words are read (83%). The postscript
-ends *oure freindis knau yis*, "our friends know this".
+**Status: partial, 23 December 2026.** 27 of the 36 cipher words are read (75%), and three more
+are probable. The postscript probably ends *oure freindis knau yis*, "our friends know this".
 
 The preserved baseline has 119 of 134 glyphs S (cryptanalysis with a permutation
 control), 14 M, 1 I; it reads the last line differently (see "The ending"). No matching
@@ -38,15 +38,17 @@ L3: la(t)(t)is | namairto | s(p)il[the] | haille(t) | oure | freindis
 L4: (t)(e)a(?)ois
 ```
 
-The baseline's values for `Zz`, `x3`, `Xs` and the fifth sign of line 4 are replaced below.
+The edition replaces the baseline's values for `Zz`, `x3`, `Xs` and the fifth sign of line 4 (see "The ending").
 
-Uncertain words are in square brackets.
+Uncertain words are in square brackets and count as holes. An asterisk marks a probable word: *lakkis* could be
+*lattis*, and *knau yis* depends on matching four doubtful signs by their shapes. Three of the 27 words read,
+*svfering*, *haym* and *spil*, each contain a sign that occurs nowhere else.
 
 Divided into words:
 
-> The suffering of [Q] remane in [Carlyle], [and] sending haym of the Lord Fleming, hes done greit
-> evil. Gif the [Q2] cummis [haom] thair, lakkis na mair to spil the haill [es] oure freindis
-> knau yis.
+> The svfering of [Q] remane in [Carlyle], [and] sending haym of the Lord Fleming, hes done greit
+> evil. Gif the [Q2] cummis [haom] thair, lakkis* na mair to spil the haill [es] oure freindis
+> knau* yis*.
 
 > The allowing of [the Queen] to remain in [Carlisle], [and] the sending home of Lord Fleming, has
 > done great harm. If [the Queen] comes [home] there, nothing more is needed to ruin the
@@ -58,7 +60,7 @@ Scotland ii, no. 775). The two person-signs are read as the Queen from context o
 
 ## The ending
 
-Line 4 has seven signs, `k n a u y i s`:
+Line 4 has seven signs, probably `k n a u y i s`:
 
 | Sign | Value | Ground |
 |---|---|---|

@@ -3,8 +3,9 @@
     python3 amiens-1513/december/count.py          # writes signs.tsv, decode.txt, counts.json
     python3 amiens-1513/december/count.py --check  # the committed files must match, and so must the brackets
 
-italian.txt holds the reading. A word is read when the values of its signs spell it exactly and none of the signs is
-doubtful. Every other word must stand in brackets, and no word that the signs do give may.
+italian.txt holds the reading. A word is read when the voted signs spell it exactly and none of them is doubtful. A word that
+needs a sign settled after the vote (settled.tsv) is probable: it ends in * and counts as a hole. Every other word must stand
+in brackets, and no word that the signs do give may, except those in NOT_IN_PLACE.
 """
 import json
 import re
@@ -20,6 +21,8 @@ import vote  # noqa: E402
 
 K = decode.load_key()
 OLD_NAME = {'Qu': 'qu', 'a': 'α', 'L': 'H', 'ss': 'J'}
+PROPOSED = {'G^1'}  # ora: a value of our own, which the key does not show
+NOT_IN_PLACE = {('R05', 'et', 'passati')}  # potevono et passati: a word, but not one that fits there
 NEW = {}
 for line in (HERE / 'key-additions.tsv').read_text().splitlines():
     if line and line[0] != '#':
@@ -37,6 +40,8 @@ def value(sign):
         sign = sign[1:].split('/')[0]
     if sign == 'del':
         return ''
+    if sign in PROPOSED:
+        return '?'
     for kind in ('bare', 'word'):
         if (kind, sign) in NEW:
             return NEW[kind, sign]
@@ -71,9 +76,9 @@ def words():
     body = '\n'.join(l for l in (HERE / 'italian.txt').read_text().splitlines() if not l.startswith('#'))
     out = []
     for w in body.split():
-        bare = re.sub(r'[\[\],;:]', '', w)
+        bare = re.sub(r'[\[\],;:*]', '', w)
         code = re.match(r'\.\d+\.|\.\.\.', bare)
-        out.append((code.group() if code else bare.rstrip('.'), '[' in w))
+        out.append((code.group() if code else bare.rstrip('.'), '[' if '[' in w else '*' if '*' in w else ''))
     pairs, i = [], 0
     while i < len(out):
         if out[i][0] == 'Sua' and i + 1 < len(out) and out[i + 1][0] in ('Maestà', 'Santità'):
@@ -124,17 +129,14 @@ def gives(word, signs):
     return word != '...' and ''.join(norm(value(s)) for s in signs) == norm(word)
 
 
-def tally(signs, units):
-    read = total = 0
-    holes = []
-    for (w, _), (a, b) in zip(units, align(signs, units)):
-        n = 2 if w.startswith('Sua ') else 1
-        ok = gives(w, signs[a:b])
-        total += n
-        read += n * ok
-        if not ok:
-            holes.append((w, a, b))
-    return read, total, holes
+def given(signs, units, where):
+    """For each word of the reading: do these signs give it, and where does it start."""
+    out = []
+    for n, ((w, _), (a, b)) in enumerate(zip(units, align(signs, units))):
+        line = where[a][0] if a < len(where) else ''
+        after = units[n + 1][0] if n + 1 < len(units) else ''
+        out.append((gives(w, signs[a:b]) and (line, w, after) not in NOT_IN_PLACE, line))
+    return out
 
 
 def main():
@@ -145,17 +147,21 @@ def main():
     assert set(settled) <= set(where)
     final = [settled[p][0] if p in settled else s for p, s in zip(where, strict)]
     units = words()
-    read, total, holes = tally(final, units)
-    wrong = [w for (w, b), (a, e) in zip(units, align(final, units)) if b == gives(w, final[a:e])]
+    now, first = given(final, units, where), given(strict, units, where)
+    size = [2 if w.startswith('Sua ') else 1 for w, _ in units]
+    marks = ['[' if not a else '' if b else '*' for (a, _), (b, _) in zip(now, first)]
+    wrong = [f'{line} {w} {want or "read"}' for (w, m), want, (_, line) in zip(units, marks, now) if m != want]
     if wrong:
-        raise SystemExit(f'brackets in italian.txt do not match the signs at: {wrong}')
+        raise SystemExit(f'marks in italian.txt do not match the signs at: {wrong}')
+    total = sum(size)
+    read, probable = (sum(n for n, m in zip(size, marks) if m == k) for k in ('', '*'))
     readme = (HERE.parent / 'README.md').read_text()
     if not all(p in readme for p in (HERE / 'italian.txt').read_text().splitlines() if p and p[0] != '#'):
         raise SystemExit('the Italian in ../README.md differs from italian.txt')
     counts = {'signs': len(final), 'words': total, 'read': read, 'share': round(100 * read / total, 1),
-              'read_by_the_voting_rule_alone': tally(strict, units)[0],
-              'signs_settled_after_the_vote': len(settled),
-              'holes': [f'{where[a][0]} {w}' if a < len(where) else w for w, a, _ in holes]}
+              'probable': probable, 'signs_settled_after_the_vote': len(settled),
+              'probable_words': [f'{line} {w}' for (w, _), m, (_, line) in zip(units, marks, now) if m == '*'],
+              'holes': [f'{line} {w}' for (w, _), m, (_, line) in zip(units, marks, now) if m == '[']}
     text = {'signs.tsv': 'line\tindex\tsign\tvalue\n' + ''.join(
                 f'{l}\t{i}\t{s}\t{value(s)}\n' for (l, i), s in zip(where, final)),
             'decode.txt': ''.join(
@@ -169,8 +175,7 @@ def main():
                 raise SystemExit(f'{name} is stale: rerun count.py')
         else:
             (HERE / name).write_text(body)
-    print(f"doc. 192, December: {read} of {total} words read ({counts['share']}%); "
-          f"{counts['read_by_the_voting_rule_alone']} by the voting rule alone")
+    print(f"doc. 192, December: {read} of {total} words read ({counts['share']}%); {probable} more are probable")
 
 
 if __name__ == '__main__':

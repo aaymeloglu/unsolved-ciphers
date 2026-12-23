@@ -449,7 +449,7 @@ R09	42	z^2	co
 R09	43	c	l
 R09	44	S^5	qua
 R09	45	x^4	le
-R10	1	G^1	ora
+R10	1	G^1	?
 R10	2	3	a
 R10	3	x^1	lu
 R10	4	y	n
@@ -567,7 +567,7 @@ R12	20	5^3	mi
 R12	21	6^1	pu
 R12	22	d	r
 R12	23	x^2	lo
-R12	24	G^1	ora
+R12	24	G^1	?
 R12	25	5^2	mo
 R12	26	c	l
 R12	27	8^2	to
@@ -1460,7 +1460,7 @@ V09	1	8^3	ti
 V09	2	Q	e
 V09	3	7^4	re
 V09	4	F	et
-V09	5	G^1	ora
+V09	5	G^1	?
 V09	6	4	g
 V09	7	5^3	mi
 V09	8	3^3	di

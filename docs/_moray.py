@@ -72,12 +72,12 @@ def build(root, docs, page, crumbs, repo):
   {scroll("Transcription and reading", f'<table class="reading"><thead><tr>{LINE_TH}<th>Transcription</th><th>Reading</th></tr></thead><tbody>{rows}</tbody></table>')}
   <blockquote lang="sco">{q(scots)}</blockquote>
   <blockquote>{q(english)}</blockquote>
-  <p><strong>30 of the 36 cipher words</strong> are read (83%). The others are in square brackets.</p>
+  <p><strong>27 of the 36 cipher words</strong> are read (75%). Three more, marked with an asterisk, are probable. The others are in square brackets.</p>
   <p>Mary was moved from Carlisle to Bolton on 13–15 July 1568, the date of the letter; Lord Fleming was back in Scotland in arms by 21 August. The two person-signs are read as the Queen from context only.</p>
 </section>
 <section>
   <h2>The ending</h2>
-  <p>The last line has seven signs, <strong lang="sco">k-n-a-u y-i-s</strong>, “know this”. The first is the large open 3 that is doubled in <em>lakkis</em>. The fifth is a z with a long thin stroke down to the left, the same sign as the y of <em>Carlyle</em> in line 1. <em>Yis</em> for “this”, with y for the old letter thorn, is ordinary in Scots letters of these years.</p>
+  <p>The last line has seven signs, probably <strong lang="sco">k-n-a-u y-i-s</strong>, “know this”. The first is the large open 3 that is doubled in <em>lakkis</em>. The fifth is a z with a long thin stroke down to the left, the same sign as the y of <em>Carlyle</em> in line 1. <em>Yis</em> for “this”, with y for the old letter thorn, is ordinary in Scots letters of these years.</p>
   <p><em>Es</em> (as) needs a value for a sign that occurs only once, so that word is not counted. The Dictionary of the Older Scottish Tongue attests <a href="https://dsl.ac.uk/entry/dost/lak_v">lakkis</a> and <a href="https://dsl.ac.uk/entry/dost/as_adv_conj">es</a>.</p>
   <p>The <a href="{repo}/blob/main/moray-1568/FRESH-MANUSCRIPT-REVIEW.md">manuscript review</a> compares the signs one by one. An <a href="{repo}/blob/main/moray-1568/ONLINE-SOURCES.md">archive search</a> found no key and no other text in this cipher. The Historical Manuscripts Commission's Sixth Report (1877), p. 638, records seven cipher papers among the Earl of Moray's papers. The documents chosen for that report are in Box 45 of the family archive (NRAS217), so that is the place to start; whether the cipher papers are there is not known.</p>
 </section>

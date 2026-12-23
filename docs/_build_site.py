@@ -435,7 +435,7 @@ def index():
       <tr class="substantial">
         <td class="yr">1513</td>
         <td class="name"><a href="{REPO}/tree/main/amiens-1513#reading">The Florentine ambassador at Amiens</a><span class="where">Roberto Acciaiuoli, Amiens, 23 October 1513 · ASF MAP LXXII, doc. 192</span></td>
-        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">695 of 755 cipher words</span></td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">659 of 755 cipher words, and 32 more probable</span></td>
         <td class="sum">Louis XII has ordered Monsieur de Bourbon into Burgundy with lances and Landsknechte. News of a rout overturns a plan Acciaiuoli had been discussing; the king is torn between fear of the Swiss and anger at people who yielded to the English, sends word to the pope that he will fight if the Swiss move, and the prelates are to leave for Rome after All Saints. Acciaiuoli’s own key survives as Gabbrielli’s no. 120 and gives nearly every value. Most of the 54 words still open are off by one small raised figure; codes 15, 26 and 47 are unidentified.</td>
         <td class="links"><a href="{REPO}/tree/main/amiens-1513#reading">Italian and English</a> · <a href="{REPO}/tree/main/amiens-1513">Write-up, key, transcriptions, scripts</a>.</td>
       </tr>
@@ -449,8 +449,8 @@ def index():
       <tr class="substantial">
         <td class="yr">1568</td>
         <td class="name"><a href="moray-reading.html">The Regent's postscript</a><span class="where">Moray to John Wood, Edinburgh, 13 July 1568 · BL Add MS 32091 f. 213v</span></td>
-        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">30 of 36 cipher words</span></td>
-        <td class="sum">Four ciphered lines at the foot of a letter to the Regent's agent at Elizabeth's court, on the day Mary was moved out of Carlisle: her being allowed to stay there, and the sending home of Lord Fleming, <span lang="sco">"hes done greit evil"</span>; if she comes home, nothing more is needed to ruin the whole, <span lang="sco">"oure freindis knau yis"</span>. A simple substitution with homophones and word-signs, read from the page image; the two signs for a person are open.</td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">27 of 36 cipher words, and three more probable</span></td>
+        <td class="sum">Four ciphered lines at the foot of a letter to the Regent's agent at Elizabeth's court, on the day Mary was moved out of Carlisle: her being allowed to stay there, and the sending home of Lord Fleming, <span lang="sco">"hes done greit evil"</span>; if she comes home, nothing more is needed to ruin the whole, probably <span lang="sco">"[as] oure freindis knau yis"</span>. A simple substitution with homophones and word-signs, read from the page image; the two signs for a person are open.</td>
         <td class="links"><a href="moray-reading.html">Cipher, Scots and English</a> · <a href="{REPO}/tree/main/moray-1568">Write-up, transcription, key, verification</a>.</td>
       </tr>
       <tr class="substantial">
