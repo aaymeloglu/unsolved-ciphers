@@ -13,7 +13,7 @@ mandatory controls we take over; grades H, C, M, I mean the same thing in both r
 | **C** | Read from known plaintext: a contemporary decipherment, a printed sibling, a minute in clear | Royalist 1646 values fixed from Evelyn's printed decipherments |
 | **S** | Determined by cryptanalysis alone, and only claimed alongside a control (section 2) | Forster 1644: 204 of 207 tokens under a key found ciphertext-only, key-shuffle permutation z = 11.2 |
 | **M** | Uncertain: alternative readings, unread signs, groups absent from the key | Ottobon `{a84/a94}` and `?` slots; Starhemberg groups the tables do not contain |
-| **I** | Inferred or supplied: editorial restorations, emendations, repairs of the ciphertext | Ottobon *sole[va]tione*; Forster's three emended tokens; every Starhemberg digit repair |
+| **I** | Inferred or supplied: editorial restorations, emendations, repairs of the ciphertext | Ottobon *sole[va]tione*; Forster's three emended tokens; Starhemberg's 99 read as g |
 
 Machine-readable outputs carry the grade per token (`decode.py` in each folder); READMEs give the
 counts. A reading with no H or C tokens is a cryptanalytic result and its README says so. A

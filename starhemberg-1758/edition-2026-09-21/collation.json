@@ -23,14 +23,14 @@
     "Opening88331159 and closing883 are present in the photograph; all digits are preserved.",
     "Original bracketed2,51,1,10 at former rows14,15,19,21 are now visible in margin supplement.",
     "Punctuation retained from Cryptiana transcript; control placements require explicit interpretations, not mechanically reading carets.",
-    "R7 ending11 and V1 opening9 remain visible: peace-join119 is a manuscript problem, not a demonstrated transcription omission."
+    "R7 ends 11 and V1 opens 9: the group 119 is in the manuscript and is not a transcription omission."
   ],
   "transcription_uncertainties": [
     {
       "line": "V5",
       "adopted": "31405",
       "alternative": "31406",
-      "note": "Final5/6 shape remains ambiguous; retain prior31405 provisionally. Neither choice currently provides a verified bereit reading."
+      "note": "The final digit could be 5 or 6. 31405 is bey in the key (bey itzigen Umständen)."
     }
   ]
 }

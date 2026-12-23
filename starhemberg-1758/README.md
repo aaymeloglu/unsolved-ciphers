@@ -1,6 +1,6 @@
 # Starhemberg, Paris, 23 May 1758
 
-**Substantially deciphered, with a complete proposed reading.** The German reconstruction and English translation cover the whole letter, including Farinelli’s statement to the recipient and Wall’s matching statement to the French ambassador. Remaining uncertainty concerns particular words, repairs and conventions, rather than large unread passages. An exact decipherment is not established: eleven conjectural digit repairs, four contextual readings of 99 as g, and several uncertain key alternatives remain explicit.
+**Deciphered: 183 of 190 cipher words (96.3%), read with the surviving 1752 key and no digit changed.** The letter was enciphered from the alphabetical lists of one copy of the key (DECODE R1698), and it repeats the copying errors in those lists. By the key's numerical tables alone the count is 178 of 190 (93.7%). Seven words are holes: four where 99 stands for g, two where 119 stands for *und*, and *ersprießlichen*.
 
 Read the [annotated edition](edition-2026-09-21/README.md) or the [side-by-side public page](https://aaymeloglu.github.io/unsolved-ciphers/starhemberg-reading.html).
 
@@ -8,10 +8,10 @@ Photographs supplied by Satoshi Tomokiyo with Alexandre Pillon’s permission on
 
 ## Evidence and reproduction
 
-The surviving 1752 Austrian Prima/Secunda key supplies the reading. Under [CONVENTIONS.md](../CONVENTIONS.md), the manuscript parse has **413 units: 398 H, 12 M, 3 I**; the proposed emended parse has **404 units: 378 H, 8 M, 18 I**. Counts include nulls and controls. Editorial word divisions, spelling and inflections are not separately authenticated by these grades. No statistical language model is used.
+The surviving 1752 Austrian Prima/Secunda key supplies the reading: 407 groups, of which 398 come from the key (H), 7 are inferred (I) and 2 are unexplained (M, the 883 at each end). Counts include nulls and controls. Word divisions, spelling and endings are editorial.
 
-Run `python3 run_checks.py` from this folder to reproduce the historical controls and verify the current edition. Run `python3 edition-2026-09-21/build.py --check` to check the edition alone. The [transcription](edition-2026-09-21/manuscript-lines.json), [observed collation](edition-2026-09-21/collation.json), [repair ledger](edition-2026-09-21/emendations.json), [graded tokens](edition-2026-09-21/emended-tokens.json) and [physical alignment](edition-2026-09-21/alignment.tsv) separate source readings from proposed repairs.
+Run `python3 run_checks.py` from this folder to reproduce the historical controls and verify the current edition. Run `python3 edition-2026-09-21/build.py --check` to check the edition alone. The [transcription](edition-2026-09-21/manuscript-lines.json), [collation](edition-2026-09-21/collation.json), [key corrections](edition-2026-09-21/key-corrections.tsv), [graded tokens](edition-2026-09-21/manuscript-tokens.json) and [alignment](edition-2026-09-21/alignment.tsv) are separate files.
 
 ## Research audits
 
-The root-level ciphertext, keys, scripts and experimental outputs preserve the reproducible Cryptiana baseline and independent historical controls. They use 1,721 transcription digits and are not the manuscript edition. The [17–18 September audit](audit-2026-09-18.md) records that stage’s conclusions and failure log; the [current edition](edition-2026-09-21/README.md) states the supported reading and remaining research routes. Historical controls establish the cipher mechanics, not the truth of the proposed repairs.
+The root-level ciphertext, keys, scripts and experimental outputs preserve the reproducible Cryptiana baseline and independent historical controls. They use 1,721 transcription digits and are not the manuscript edition. The [17–18 September audit](audit-2026-09-18.md) records that stage’s conclusions and failure log; the [current edition](edition-2026-09-21/README.md) states the reading. The repair and joint-candidate scripts in this folder belong to that earlier stage: the edition uses none of their repairs.
