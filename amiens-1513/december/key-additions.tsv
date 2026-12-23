@@ -1,0 +1,20 @@
+# Values the December transcription needs beyond ../key.tsv, where shapes merged in November are written apart.
+# kind	sign	value	source	note
+base	2	b	G120	the plain 2; ../key.tsv has c for the merged sign
+base	z	c	G120	the z-like 2 with an angular foot
+base	Oslash	t	G120	circle cut by a slanting stroke
+base	rf	s	G120	r with a flat foot, taken as a form of the r-like s sign
+bare	z	c	G120	
+bare	Oslash	t	G120	
+bare	phix	x	G120	phi with a looped or crossed stem
+bare	phi	x	G120	
+bare	rf	d	G120	r-like sign with a curled top, without a raised figure
+bare	T	h	G120	gallows; also a 3-like sign with a doubled foot (R08, R16), which G120 lists for H
+bare	rc	h	190/191	r with a closed head
+bare	g	a	G120	tall long-tailed sign
+bare	A^1	m	192	triangle with a raised stroke, V02
+bare	s	s	G120	sigma
+bare	S	qu	G120	large S without a raised figure
+bare	+	n	192	plain cross
+proposed	F^e	essere	190/191	F with a raised e (R13, V05); docs. 190 and 191 give essere, G120 gives F as effetto; not counted as read
+proposed	T^t	Sua Santità	192	T with a raised t, by analogy with T^m, Sua Maestà; a proposed word sign, not counted as read

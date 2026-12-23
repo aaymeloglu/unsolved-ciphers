@@ -1,14 +1,10 @@
 # Regent Moray to John Wood, 13 July 1568: the cipher postscript
 
-**Status: partial; ending unresolved, 18 September 2026.** Most of the postscript is read.
-The fresh manuscript review favours `?nau?is` for its seven-sign ending. **Knauis**
-("knows") is a plausible conjecture, but requires omitting an unexplained sign.
-The corpus contains two genuine verb uses of *lattis*; six other hits are
-fragments of *prelattis*. Both *lattis* and *lakkis* remain possible.
+**Status: partial, 23 December 2026.** 27 of the 36 cipher words are read (75%), and three more
+are probable. The postscript probably ends *oure freindis knau yis*, "our friends know this".
 
 The preserved baseline has 119 of 134 glyphs S (cryptanalysis with a permutation
-control), 14 M, 1 I. These grades are conditional on its transcription: the fresh
-review disputes the identification of L4.5 with the established o-sign. No matching
+control), 14 M, 1 I; it reads the last line differently (see "The ending"). No matching
 key or contemporary decipherment has been identified, so
 there are no H or C tokens: this is a cryptanalytic result. Not the first edition of the letter's
 clear text, which Bain does not calendar; we have found no printed reading of the postscript.
@@ -42,41 +38,48 @@ L3: la(t)(t)is | namairto | s(p)il[the] | haille(t) | oure | freindis
 L4: (t)(e)a(?)ois
 ```
 
-The baseline t/e/? choices above remain only to reproduce the earlier reading;
-they are not preferred conclusions of the fresh review. See the separate review
-layer below for visual alternatives, with no silent changes to the ciphertext.
+The edition replaces the baseline's values for `Zz`, `x3`, `Xs` and the fifth sign of line 4 (see "The ending").
+
+Uncertain words are in square brackets and count as holes. An asterisk marks a probable word: *lakkis* could be
+*lattis*, and *knau yis* depends on matching four doubtful signs by their shapes. Three of the 27 words read,
+*svfering*, *haym* and *spil*, each contain a sign that occurs nowhere else.
 
 Divided into words:
 
-> The suffering of [Q] remane in Carlyle, and sending haym of the Lord Fleming, hes done greit
-> evil. Gif the [Q2] cummis haom thair, la??is na mair to s(p)il the haill e? oure freindis
-> [seven signs unresolved].
+> The svfering of [Q] remane in [Carlyle], [and] sending haym of the Lord Fleming, hes done greit
+> evil. Gif the [Q2] cummis [haom] thair, lakkis* na mair to spil the haill [es] oure freindis
+> knau* yis*.
 
-> The allowing of [the Queen] to remain in Carlisle, and the sending home of Lord Fleming, has
-> done great harm. If the [Queen] comes home there, […] no more to ruin the
-> whole […] our friends […].
+> The allowing of [the Queen] to remain in [Carlisle], [and] the sending home of Lord Fleming, has
+> done great harm. If [the Queen] comes [home] there, nothing more is needed to ruin the
+> whole, [as] our friends know this.
 
 Mary was moved from Carlisle to Bolton on 13–15 July 1568, the date of the letter. Lord Fleming,
 sent to Elizabeth with Herries in June, was back in Scotland in arms by 21 August (Bain, CSP
 Scotland ii, no. 775). The two person-signs are read as the Queen from context only.
 
-## The proposed ending
+## The ending
 
-Conjecture only:
+Line 4 has seven signs, probably `k n a u y i s`:
 
-> Gif the [Q2] cummis haom thair, lakkis na mair to s(p)il the haill es oure freindis knauis.
+| Sign | Value | Ground |
+|---|---|---|
+| L4.1 | k | the large open 3, doubled in *lakkis* (L3.3–4) and nowhere else; one value gives both words |
+| L4.2 | n | the curved x of *remane*, *sending* and *freindis* |
+| L4.3 | a | the triangle |
+| L4.4 | u | the crossed x of *cummis* and *oure* |
+| L4.5 | y | a z with a long thin stroke from its top left corner down to the left, as in the *y* of *Carlyle* (L1.25). A reader shown nine unlabelled signs, without the text, paired these two and no others |
+| L4.6–7 | is | as in *freindis*, *cummis* |
 
-> If [the Queen] comes home, nothing more is needed to ruin the whole, as our friends know.
+*Yis* for "this", with y for the old letter thorn, is ordinary in Scots letters of these years:
+the corpus has 13 cases, among them *my sone suld be … nurisched in yis cuntray*. The writer spells
+*thair* with t and h, so he used both ways. No sign has to be left out or changed. *Es* for "as" still
+rests on a sign that occurs once (L3.26), and that word is not counted. The y has one other support, the name *Carlyle*. The sign
+in *haym* (L1.38), which the baseline also labels `Z5`, is a different one: its stroke rises from the bottom right
+corner. It occurs once, so *haym* could equally be *haim*; the word is the same.
 
-The visual review favours n at L4.2 and u at L4.4. With contextual k at L4.1,
-assigning the fifth sign o gives **knauois**, not *knauis*. Its long stroke differs
-from the established o-signs, but neither a new value nor a cancellation/null is
-established. Reading *knauis* requires dropping this visible sign. Reading *es*
-("as", attested in DOST) also requires assigning s to the singleton L3.26.
-Neither move is independently established by the cipher.
-
-The [fresh manuscript review](FRESH-MANUSCRIPT-REVIEW.md) records the position-by-position
-comparison, dictionary sources, corrected OCR contexts and alternative word divisions.
+The [manuscript review of 18 September](FRESH-MANUSCRIPT-REVIEW.md) compares the signs of the line one by one. It
+reached n, a, u and *is*, and left the fifth sign open.
 The [first audit](LAST-WORD-AUDIT.md) records how the conjecture arose.
 The [online source search](ONLINE-SOURCES.md) recovered no matching key or second
 same-key ciphertext. NRAS217 Box 45 is a specific archive location lead, but its
@@ -136,27 +139,18 @@ glyphs either.
    implementation of the same key-shuffle null on the cleaner 1 cache, and 17.1 from the kit
    function on that same older cache.
 
-## Open points (baseline uncertainties and fresh transcription questions)
+## Open points
 
 - **Carlyle** (`4 A c a Z5 a c`): the two c-shapes have to be r and e for the name and are the
-  same shape; the last is read as a slip for e. `Z5` is y (Bain: "Carlyle", "haym") or i
-  ("Carlile", "haim").
+  same shape; the last is read as a slip for e. `Z5` is y here, as in *yis*.
 - **suffering** (`Zh P g x o Ab xd Tb`): `P` is the u/v glyph; the single curl `g` stands for
   f or ff.
 - **haom thair**: the glyphs are in the order h-a-o-m; read as *hame* (home) with a transposed
   letter, or an unrecognised spelling.
-- **la??is**: doubled `Zz`, also opening L4. Both *lattis* and *lakkis* are attested
-  in DOST.
 - **s(p)il**: `s` occurs once; *spil* (spoil, ruin) by sense.
 - **haill e?**: the t-shaped sign at L3.26 is unresolved. *Es* is an attested spelling
   of *as*, making e+s possible; *haille* followed by a word-sign *as* is another
   possible division.
-- **Line 4**: seven visible signs. By shape they are `?nau?is`; the first
-  sign is k or t, and the fifth may or may not be an ordinary o.
-  With k and o the word is *knauois*, and DOST has no headword of that form.
-  *Knauis* (knows) needs the fifth sign left out; *knawis* needs a different
-  sign dropped and a new value. Nothing shows a cancellation, a null or a
-  compound w.
 - The person-signs `4̄` and `Ē`, and the lone dotted o read as *and*.
 
 ## Failure log
