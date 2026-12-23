@@ -16,5 +16,5 @@ bare	A^1	m	192	triangle with a raised stroke, V02
 bare	s	s	G120	sigma
 bare	S	qu	G120	large S without a raised figure
 bare	+	n	192	plain cross
-word	F^e	essere	190/191	F with a raised e (R13, V05)
+proposed	F^e	essere	190/191	F with a raised e (R13, V05); docs. 190 and 191 give essere, G120 gives F as effetto; not counted as read
 proposed	T^t	Sua Santità	192	T with a raised t, by analogy with T^m, Sua Maestà; a proposed word sign, not counted as read

@@ -121,8 +121,6 @@ def gives(word, signs):
     if re.fullmatch(r'\.?\d+\.?', word):
         n = word.strip('.')
         return ''.join(signs) == n and (word[0] != '.' or n in K['code'] and n != '15')
-    if word == 'bene' and signs == ['A']:   # second value of the triangle, ../key-second.tsv
-        return True
     return word != '...' and ''.join(norm(value(s)) for s in signs) == norm(word)
 
 
@@ -146,8 +144,6 @@ def main():
     settled = {(l, int(i)): (s, w) for l, i, s, w, *_ in rows('settled.tsv')}
     assert set(settled) <= set(where)
     final = [settled[p][0] if p in settled else s for p, s in zip(where, strict)]
-    image_only = [s if settled.get(p, ('', ''))[1] == 'image' and s != 'del' else f
-                  for p, s, f in zip(where, strict, final)]
     units = words()
     read, total, holes = tally(final, units)
     wrong = [w for (w, b), (a, e) in zip(units, align(final, units)) if b == gives(w, final[a:e])]
@@ -157,7 +153,6 @@ def main():
     if not all(p in readme for p in (HERE / 'italian.txt').read_text().splitlines() if p and p[0] != '#'):
         raise SystemExit('the Italian in ../README.md differs from italian.txt')
     counts = {'signs': len(final), 'words': total, 'read': read, 'share': round(100 * read / total, 1),
-              'read_without_signs_seen_only_on_the_image': tally(image_only, units)[0],
               'read_by_the_voting_rule_alone': tally(strict, units)[0],
               'signs_settled_after_the_vote': len(settled),
               'holes': [f'{where[a][0]} {w}' if a < len(where) else w for w, a, _ in holes]}
@@ -175,7 +170,6 @@ def main():
         else:
             (HERE / name).write_text(body)
     print(f"doc. 192, December: {read} of {total} words read ({counts['share']}%); "
-          f"{counts['read_without_signs_seen_only_on_the_image']} without the signs seen only on the image; "
           f"{counts['read_by_the_voting_rule_alone']} by the voting rule alone")
 
 
