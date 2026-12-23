@@ -12,11 +12,11 @@ LETTERS = [
      "Marsh guides across Twente and Drenthe, and a well by the gate"),
     ("8926", "3 August 1593 (letter 1)", "Leeuwarden", "scan 3", "https://proxy.archieven.nl/0/4D49FC55630C4CB7E0630132A8C0DAB3",
      "Rendezvous at Zwolle, guides for the road to Lingen, intelligence from the Oldambt, and artillery against enemy cavalry"),
-    ("8927", "3 August 1593 (letter 2)", "Leeuwarden", "scan 19", "https://proxy.archieven.nl/0/4D49FC55631C4CB7E0630132A8C0DAB3",
-     "An intercepted French billet on Count Herman van den Bergh, and guides at Coevorden by the 11th"),
+    ("8927", "3 August 1593 (letter 2)", "No place given", "scan 19", "https://proxy.archieven.nl/0/4D49FC55631C4CB7E0630132A8C0DAB3",
+     "A hidden note from Count Herman van den Bergh, and known men at Coevorden by the 11th"),
     ("8928", "28 August 1593", "Wedde", "scan 7", "https://proxy.archieven.nl/0/4D49FC5563104CB7E0630132A8C0DAB3",
      "Blocking the enemy's passage toward Groningen"),
-    ("8929", "20 September 1593", "Coevorden", "scan 12", "https://proxy.archieven.nl/0/4D49FC5563154CB7E0630132A8C0DAB3",
+    ("8929", "20 September 1593", "Tolbert", "scan 12", "https://proxy.archieven.nl/0/4D49FC5563154CB7E0630132A8C0DAB3",
      "Holding Gramsbergen until the enemy brings up artillery, or razing it"),
     ("8930", "3 May 1594", "Camp at Ommen", "scan 16", "https://proxy.archieven.nl/0/4D49FC5563194CB7E0630132A8C0DAB3",
      "Scouts to Emlichheim for the final convoy and forewarning Philips van Nassau"),
@@ -118,7 +118,7 @@ def build(root, docs, page, crumbs, repo):
 
     body = f"""{crumbs.format(f'<a href="{source}">Key and method</a>')}
 <header class="masthead">
-  <p class="eyebrow">Leeuwarden, Wedde, Coevorden and Ommen · June 1593 – May 1594 · Groninger Archieven 696, inv. 201</p>
+  <p class="eyebrow">Leeuwarden, Wedde, Tolbert and Ommen · June 1593 – May 1594 · Groninger Archieven 696, inv. 201</p>
   <h1>{title}</h1>
   <p class="standfirst">{desc}</p>
   <span class="status">Substantially deciphered · {totals["read_strict"]} of {totals["cipher_words"]} enciphered words read</span>
@@ -126,7 +126,7 @@ def build(root, docs, page, crumbs, repo):
 
 <section class="wide">
   <h2>Overview</h2>
-  <p>Between June 1593 and May 1594, Willem Lodewijk, Count of Nassau and Stadtholder of Friesland, sent seven partly enciphered dispatches to Caspar van Ewsum concerning troop movements, marsh guides, intelligence from the Oldambt, the defence and demolition of Gramsbergen, and the final convoy toward Coevorden three days before its relief. None of the seven sheets carries a contemporary decipherment, and no printed edition is known. <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ewsum1593">Craig Vander Galien</a> read them first, for Cyphersolver, with the same key.</p>
+  <p>Between June 1593 and May 1594, Willem Lodewijk, Count of Nassau and Stadtholder of Friesland, sent seven partly enciphered dispatches to Caspar van Ewsum concerning troop movements, marsh guides, intelligence from the Oldambt, the defence and demolition of Gramsbergen, and the final convoy toward Coevorden three days before its relief. None of the seven sheets carries a contemporary decipherment, and no printed edition is known. <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ewsum1593">Craig Vander Galien</a> read them first, for Cyphersolver, with the same key. The letter of 20 September 1593 opens with a page wholly in clear, not printed here; <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ewsum1593/8929.nl.md">Vander Galien&#x27;s transcription</a> has it.</p>
   <p>The original key survives in the Koninklijk Huisarchief in The Hague (A23-311, headed <em>Eusum</em> / <em>Ewsum</em>): a twenty-four-letter box-and-dot alphabet, thirty-one barred and stemmed null signs, and a nomenclator covering towns, provinces and commanders. Fifteen of the twenty-four letters differ from another only by a dot, and the clerks sometimes dropped or added one: <em>edige</em> stands for <em>enige</em>, <em>beslelt</em> for <em>bestelt</em>. Other gaps come from worn or torn paper, chiefly in the letters of September 1593 and May 1594. In the texts below, clear cursive passages are set in italics, enciphered words upright, words resting on a doubtful sign are marked with an asterisk (*), and letters supplied or changed by the editor appear in square brackets.</p>
   {overview_table}
 </section>
