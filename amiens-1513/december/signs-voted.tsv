@@ -1,0 +1,1911 @@
+line	index	sign	branch	witnesses
+R01	1	a	3	B:a A2:a P:a T:a
+R01	2	p	3	B:p A2:p P:p T:p
+R01	3	t^5	3	B:t^5 A2:t^5 P:t T:t^5
+R01	4	6^2	3	B:6^2 A2:6^2 P:G^5 T:6^2
+R01	5	s	3	B:s A2:s P:d T:6
+R01	6	0	3	B:0 A2:0 P:0 T:0
+R01	7	7^3	3	B:7^3 A2:7^3 P:7^3 T:7^3
+R01	8	n	3	B:n A2:n P:n T:n
+R01	9	8^5	3	B:8^5 A2:8^5 P:8^5 T:8^5
+R01	10	3^4	3	B:3^4 A2:3^4 P:M^4 T:3^4
+R01	11	L	3	B:L A2:L T:L
+R01	12	p	3	B:p A2:p P:p T:p
+R01	13	c	3	B:c A2:c P:c T:c
+R01	14	8^3	3	B:8^3 A2:8^3 P:8^3 T:8^3
+R01	15	5^5	3	B:5^5 A2:5^5 P:5^5 T:5^5
+R01	16	5^3	3	B:5^3 A2:5^5 P:5^3 T:5^3
+R01	17	h	3	B:h A2:h P:h T:h
+R01	18	3^4	3	B:3^4 A2:3^4 P:3^4 T:3^4
+R01	19	9^4	3	B:9^4 A2:9^4 P:9^4 T:9^4
+R01	20	y	3	B:y A2:y P:y T:y
+R01	21	8^3	3	B:8^3 A2:8^3 P:8^3 T:8^3
+R01	22	W	3	B:W A2:W P:6^2 T:W
+R01	23	O	3	B:O A2:O P:O T:O
+R01	24	r^3	3	B:r^3 A2:r^3 P:r^3 T:r^3
+R01	25	G	3	B:G A2:G P:G T:G
+R01	26	t^3	3	B:t^3 A2:t^3 P:c^3 T:t^3
+R01	27	y^3	3	B:y^3 A2:y^3 P:y^3 T:y^3
+R01	28	z^5	3	B:z^5 A2:z^5 P:2^5 T:2^5
+R01	29	W	3	B:W A2:W P:W T:W
+R01	30	3	3	B:3 A2:3 P:3 T:h
+R01	31	c	3	B:c A2:c P:c T:c
+R01	32	x^4	3T	B:?^4 A2:x^4 P:x^4 T:x^4
+R01	33	r^3	3	B:r^3 A2:r^3 P:r^3 T:r^3
+R01	34	G	3	B:G A2:G P:G^2 T:G
+R01	35	t^2	3	B:t^2 A2:t^2 P:r T:t^2
+R01	36	7^3	3	B:7^3 A2:7^3 P:7^3 T:7^3
+R01	37	Q	3	B:Q A2:Q P:Q T:Q
+R01	38	L^r	3	B:L^r A2:L^r P:L^r T:L^r
+R01	39	D^e	3	B:D^e A2:D^e P:D^e T:D
+R01	40	9	3	B:9 A2:9 P:9 T:4
+R01	41	t^4	3	B:t^4 A2:t^4 P:t^4 T:t^4
+R01	42	c	3	B:c A2:c P:c T:c
+R02	1	3^3	3	B:3^3 A2:3^3 P:3^3 T:3^3
+R02	2	s	3	B:s A2:s P:d T:6
+R02	3	Oslash	3	B:Oslash A2:Oslash P:phix T:Z
+R02	4	7^3	3	B:7^3 A2:7^3 P:7^3 T:7^3
+R02	5	2^1	3	B:2^1 A2:2^1 P:2^1 T:2^1
+R02	6	W	3	B:W A2:W P:W T:W
+R02	7	7^4	3	B:7^4 A2:7^4 P:7^4 T:7^4
+R02	8	x^4	3	B:x^4 A2:x^4 P:x^4 T:x^4
+R02	9	G	3	B:G A2:G P:G T:G
+R02	10	9^4	3	B:9^4 A2:9^4 P:9^4 T:9^4
+R02	11	d	3	B:d A2:d P:d T:d
+R02	12	t^3	3	B:t^3 A2:r^3 P:r^3 T:t^3
+R02	13	4^3	3	B:4^3 A2:4^3 P:9^3 T:4^3
+R02	14	O	3	B:O A2:O P:O T:O
+R02	15	t^4	3	B:t^4 A2:t^4 P:t^4 T:t^4
+R02	16	T	3	B:T A2:T P:T T:r
+R02	17	3	3	B:3 A2:3 P:3 T:h
+R02	18	9^4	3	B:9^4 A2:9^4 P:9^4 T:9^4
+R02	19	9^5	3	B:9^5 A2:9^5 P:9^5 T:9^5
+R02	20	O	3	B:O A2:O P:O T:O
+R02	21	d	3	B:d A2:d P:d T:d
+R02	22	3^3	3	B:3^3 A2:3^5 P:3^3 T:3^3
+R02	23	t^5	3	B:t^5 A2:t^5 P:r^5 T:t^5
+R02	24	8^2	3	B:8^2 A2:8^2 P:8^2 T:8^2
+R02	25	3^3	3	B:3^3 A2:3^3 P:3^3 T:3^3
+R02	26	5^5	3	B:5^5 A2:5^5 P:5^5 T:5^5
+R02	27	y	3	B:y A2:y P:y T:y
+R02	28	3^5	3	B:3^5 A2:3^5 P:3^5 T:3^5
+R02	29	7^4	3	B:7^4 A2:7^4 P:7^4 T:7^4
+R02	30	W	3	B:W A2:W P:W T:W
+R02	31	y	3	B:y A2:y P:y T:y
+R02	32	2^2	3	B:2^2 A2:2^2 P:Z^2 T:2^2
+R02	33	d	3	B:d A2:d P:d T:d
+R02	34	4^2	3	B:4^2 A2:4^2 P:4^2 T:4^2
+R02	35	G	3	B:G A2:G P:0 T:G
+R02	36	t^5	3	B:t^5 A2:r^5 P:V^5 T:t^5
+R02	37	5^2	3	B:5^2 A2:5^2 P:5^2 T:5^2
+R02	38	y	3	B:y A2:y P:y T:y
+R02	39	r^3	3	B:r^3 A2:r^3 P:r^3 T:r^3
+R02	40	G	3	B:G A2:G P:G T:G
+R02	41	t^2	3	B:t^2 A2:t^2 P:t^2 T:t^2
+R02	42	d	3	B:d A2:d P:d T:d
+R02	43	3^3	3	B:3^3 A2:3^3 P:3^3 T:3^3
+R02	44	2^2	3	B:2^2 A2:2^2 P:Z^2 T:2^2
+R02	45	d	3	B:d A2:d P:d T:d
+R02	46	2^2	3	B:2^2 A2:2^2 P:2^2 T:2^2
+R02	47	t^5	3	B:t^5 A2:t^5 P:t^5 T:t^5
+R02	48	D^n	3	B:D^n A2:D^n P:D^n T:D^n
+R02	49	8	3	B:8 A2:8 P:8 T:8
+R02	50	z^4	3	B:z^4 A2:z^2 P:2^4 T:2^4
+R02	51	y	3	B:y A2:y P:y T:y
+R02	52	8^2	3	B:8^2 A2:8^2 P:8^2 T:8^2
+R02	53	x^5	3	B:x^5 A2:x^5 P:x^5 T:x^5
+R02	54	y	3	B:y A2:y P:y T:y
+R02	55	z^4	3	B:z^4 A2:z^4 P:2^4 T:2^4
+R03	1	F	3	B:F P:F T:F
+R03	2	1	3	B:1 P:1 T:1
+R03	3	0	3	B:0 P:0 T:0
+R03	4	5^3	3	B:5^3 P:5^3 T:5^3
+R03	5	x^5	3	B:x^5 P:x^5 T:x^5
+R03	6	2	3	B:2 P:2 T:2
+R03	7	2	3	B:2 P:2 T:2
+R03	8	F	3	B:F P:F T:F
+R03	9	D	3	B:D P:D T:D
+R03	10	R	3	B:R P:D T:R
+R03	11	2	3	B:2 P:Z T:2
+R03	12	0	3	B:0 P:0 T:0
+R03	13	M	3	B:M P:M T:M
+R03	14	r^3	3	B:r^3 P:r^3 T:r^3
+R03	15	5^2	3	B:5^2 P:5^2 T:5^2
+R03	16	9^4	3	B:9^4 P:9^4 T:9^4
+R03	17	ss	3	B:ss P:ss T:ss
+R03	18	W	3	B:W P:W T:W
+R03	19	t^2	3	B:t^2 P:r T:t^2
+R03	20	3^5	3	B:3^5 P:3^5 T:3^5
+R03	21	z^5	3	B:z^5 P:2^5 T:2^5
+R03	22	r^5	3	B:r^5 P:r^5 T:r^5
+R03	23	M	3	B:M P:M T:M
+R03	24	r^5	3	B:r^5 P:7^5 T:r^5
+R03	25	7^3	3	B:7^3 P:7^3 T:7^3
+R03	26	h	3	B:h P:h T:h
+R03	27	{z^1/r^1}	3?	B:z^1 P:?^1 T:r^1
+R03	28	8^2	3	B:8^2 P:8^2 T:8^2
+R03	29	5^5	3	B:5^5 P:5^5 T:5^5
+R03	30	7^5	3	B:7^5 P:7^5 T:7^5
+R03	31	9^3	3	B:9^3 P:9^3 T:9^3
+R03	32	G	3	B:G P:0 T:G
+R03	33	x^3	3	B:x^3 P:x^3 T:x^3
+R03	34	h	3	B:h P:h T:h
+R03	35	D	3	B:D P:D T:D
+R03	36	W	3	B:W P:W T:W
+R03	37	y	3	B:y P:y T:y
+R03	38	Q	3	B:Q P:Q T:Q
+R03	39	phix	3	B:phix P:phix T:phix
+R03	40	6^4	3	B:6^4 P:6^4 T:6^4
+R03	41	0	3	B:0 P:0 T:0
+R03	42	8^5	3	B:8^5 P:8^5 T:8^5
+R03	43	8^5	3	B:8^5 P:8^5 T:8^5
+R03	44	5^4	3	B:5^4 P:5^4 T:5^4
+R03	45	y	3	B:y P:y T:y
+R03	46	8^4	3	B:8^4 P:8^4 T:8^4
+R03	47	Z	3	B:Z P:Z T:Z
+R03	48	7^2	3	B:7^2 P:7^2 T:7^2
+R03	49	9^1	3	B:9^1 P:9^1 T:9^1
+R03	50	y	3	B:y P:y T:y
+R03	51	3^2	3	B:3^2 P:3^2 T:3^2
+R03	52	r^3	3	B:r^3 P:r^3 T:r^3
+R03	53	{del/None}	3?	B:del
+R03	54	del	3	B:del P:Qu T:del
+R04	1	x^5	3	B:x^5 P:x^5 Qa:x^5 Qb:x^5 T:x^5
+R04	2	s	3	B:s P:d Qa:s Qb:s T:6
+R04	3	6^4	3	B:6^4 P:6^4 Qa:6^4 Qb:6^4 T:6^4
+R04	4	r^5	3	B:r^5 P:r^5 Qa:r^5 Qb:r^5 T:r^5
+R04	5	h	3	B:h P:h Qa:h Qb:h T:h
+R04	6	3^2	3	B:3^2 P:3^2 Qa:3^2 Qb:3^2 T:3^2
+R04	7	ss	3	B:ss P:ss Qa:ss Qb:ss T:ss
+R04	8	O	3	B:O P:O Qa:O Qb:O T:O
+R04	9	F	3	B:F P:F Qa:F Qb:F T:F
+R04	10	x^4	3	B:x^4 P:x^4 Qa:x^4 Qb:x^4 T:x^4
+R04	11	y^2	3	B:y^2 P:y^2 Qa:y^2 Qb:y^2 T:y^2
+R04	12	d	3	B:d P:d Qa:d Qb:d T:d
+R04	13	8^4	3	B:8^4 P:8^4 Qa:8^4 Qb:8^4 T:8^4
+R04	14	g^4	3	B:g^4 P:9^4 Qa:g^4 Qb:g^4 T:g^4
+R04	15	W	3	B:W P:W Qa:6^5 Qb:W T:W
+R04	16	y	3	B:y P:y Qa:y Qb:y T:y
+R04	17	6^4	3	B:6^4 P:6^4 Qa:6^4 Qb:6^5 T:6^4
+R04	18	7^3	3	B:7^3 P:7^3 Qa:7^3 Qb:7^3 T:7^3
+R04	19	z^2	3	B:z^2 P:2^2 Qa:2^2 Qb:2^2 T:2^2
+R04	20	x^2	3	B:x^2 P:x^2 Qa:x^2 Qb:x^2 T:x^2
+R04	21	r^3	3	B:r^3 P:r^3 Qa:r^5 Qb:r^3 T:r^3
+R04	22	y^1	3	B:y^1 P:y^1 Qa:y^1 Qb:y^1 T:y^1
+R04	23	ss	3	B:ss P:ss Qa:ss^5 Qb:ss T:ss
+R04	24	W	3	B:W P:W Qa:W Qb:W T:W
+R04	25	y^5	3	B:y^5 P:y^5 Qa:y^5 Qb:y^5 T:y^5
+R04	26	0	3	B:0 P:0 Qa:0^2 Qb:0 T:0
+R04	27	8^2	3	B:8^2 P:8 Qa:8 Qb:8^2 T:8^2
+R04	28	p	3	B:p P:p Qa:p Qb:p T:p
+R04	29	+	3	B:+ P:+ Qa:+ Qb:+ T:+
+R04	30	6^5	3T	B:6^3 P:6^5 Qa:6^5 Qb:6^5 T:6^5
+R04	31	ss	3	B:ss P:ss Qa:ss Qb:ss T:ss
+R04	32	3	3	B:3 P:3 Qa:3 Qb:3 T:h
+R04	33	g#	3	B:g# P:L Qa:n Qb:g^n T:g#
+R04	34	w	3	B:w P:w Qa:w Qb:w T:w
+R04	35	3^3	3	B:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+R04	36	z^2	3	B:z^2 P:2^2 Qa:2^2 Qb:2^2 T:2^2
+R04	37	0	3	B:0 P:0 Qa:0 Qb:0 T:0
+R04	38	8^5	3	B:8^5 P:8^5 Qa:8^5 Qb:8^5 T:8^5
+R04	39	3^5	3	B:3^5 P:3^5 Qa:3^5 Qb:3^5 T:3^5
+R04	40	5^2	3	B:5^2 P:5^2 Qa:5^2 Qb:5^2 T:5^2
+R04	41	y	3	B:y P:y Qa:y Qb:y T:y
+R04	42	8^3	3	B:8^3 P:8^3 Qa:8^3 Qb:8^3 T:8^3
+R04	43	{F/None}	3?	B:F P:T Qa:? Qb:T
+R04	44	R	3	B:R P:R Qa:R Qb:R T:R
+R04	45	y^1	3	B:y^1 T:y^1
+R04	46	ss	3	B:ss P:ss Qa:ss^1 Qb:ss T:ss
+R04	47	w	3	B:w P:w Qa:w Qb:w T:w
+R04	48	r^1	3	B:r^1 P:r^1 Qa:r^1 Qb:r^1 T:r^1
+R04	49	n#	3	B:n# P:n Qa:n Qb:n T:n#
+R04	50	Q	3	B:Q P:Q Qa:Q Qb:Q T:Q
+R04	51	ss	3	B:ss P:ss Qa:ss Qb:ss T:ss
+R04	52	O	3	B:O Qa:O Qb:O T:O
+R05	1	y^4	3	B:y^4 P:y^4 Qa:y^4 Qb:y^4 T:y^4
+R05	2	x^3	3	B:x^3 P:x^3 Qa:x^3 Qb:x^3 T:x^3
+R05	3	z^4	3	B:z^4 P:2^4 Qa:2^4 Qb:2^4 T:2^4
+R05	4	5^4	3	B:5^4 P:5^4 Qa:5^4 Qb:5^4 T:5^4
+R05	5	y	3	B:y P:y Qa:y Qb:y T:y
+R05	6	8^4	3	B:8^4 P:8 Qa:8^4 Qb:8^4 T:8^4
+R05	7	M	3	B:M P:M Qa:M Qb:M T:M
+R05	8	r^5	3	B:r^5 P:7^5 Qa:7^5 Qb:7^5 T:r^5
+R05	9	7^3	3	B:7^3 P:7^5 Qa:7^3 Qb:7^3 T:7^3
+R05	10	h	3	B:h P:h Qa:h^1 Qb:h T:h
+R05	11	r^1	3	B:r^1 P:r^1 Qa:r^1 Qb:r^1 T:r^1
+R05	12	8^2	3	B:8^2 P:8^2 Qa:8^2 Qb:8^2 T:8^2
+R05	13	B	3	B:B P:B Qa:B Qb:B T:B
+R05	14	5^5	3	B:5^5 P:5^5 Qa:5^5 Qb:5^5 T:5^5
+R05	15	7^5	3	B:7^5 P:7^5 Qa:7^5 Qb:7^5 T:7^5
+R05	16	9^3	3	B:9^3 P:9^3 Qa:9^3 Qb:9^3 T:9^3
+R05	17	G	3	B:G P:8 Qa:8 Qb:8 T:G
+R05	18	x^3	3	B:x^3 P:x^3 Qa:x^3 Qb:x^3 T:x^3
+R05	19	h	3	B:h P:h Qa:h^1 Qb:h T:h
+R05	20	a	3T	B:Qp P:a Qa:a Qb:Qu T:a
+R05	21	W	3	B:W P:W Qa:W Qb:W T:W
+R05	22	y	3	B:y P:y Qa:y Qb:y T:y
+R05	23	x	3T	B:? P:x Qa:x Qb:x T:x
+R05	24	{4^3/+}	3?	B:4^3 P:+^3 Qa:+^3 Qb:+^3 T:+
+R05	25	O	3	B:O P:O Qa:7 Qb:7 T:7^3
+R05	26	d	3	B:d P:d Qa:d Qb:d T:d
+R05	27	?^3	3	B:?^3 P:r^3 Qa:? Qb:?^3 T:w
+R05	28	6^2	3	B:6^2 P:6^2 Qa:6^2 Qb:6^2 T:6^2
+R05	29	8^4	3	B:8^4 P:8^4 Qa:8 Qb:8^4 T:8
+R05	30	9^2	3	B:9^2 P:9^2 Qa:9^4 Qb:9^2 T:9^4
+R05	31	t^2	3	B:t^2 P:t^2 Qa:t^2 Qb:t^2 T:t^2
+R05	32	F	3	B:F P:F^4 Qa:F^4 Qb:F^4 T:F
+R05	33	6^5	3T	B:6^1 P:6^5 Qa:6^5 Qb:6^5 T:6^5
+R05	34	ss	3	B:ss P:ss Qa:ss Qb:ss T:ss
+R05	35	h	3	B:h P:h Qa:h Qb:h T:h
+R05	36	8^3	3T	B:5^3 P:d^3 Qa:8^3 Qb:8^3 T:8^3
+R05	37	F	3	B:F P:F Qa:F Qb:F T:F
+R05	38	h	3	B:h P:h Qa:h Qb:h T:h
+R05	39	9^1	3T	B:9^3 P:9^1 Qa:9^1 Qb:9^1 T:9^1
+R05	40	y	3	B:y P:y Qa:y Qb:y T:y
+R05	41	8^3	3	B:8^3 P:8^3 Qa:8^3 Qb:8^3 T:8^3
+R05	42	D	3	B:D P:D Qa:D Qb:D T:D
+R05	43	x^3	3	B:x^3 P:x^5 Qa:x^5 Qb:x^3 T:x^3
+R05	44	A	3	B:A P:A Qa:A Qb:A T:A
+R05	45	6^4	3	B:6^4 P:6^4 Qa:6^4 Qb:6^4 T:6^4
+R05	46	8^2	3	B:8^2 P:8^2 Qa:8^2 Qb:8^2 T:8^2
+R05	47	3^4	3	B:3^4 P:3^4 Qa:3^4 Qb:3^4 T:3^4
+R05	48	2	3	B:2 P:2 Qa:2 Qb:2 T:2
+R05	49	0	3	B:0 P:0 Qa:0 Qb:0 T:0
+R05	50	r^3	3	B:r^3 P:r^3 Qa:r^3 Qb:r^3 T:r^3
+R06	1	y^1	3	B:y^1 P:y^1 Qa:y^1 Qb:y^1 T:y^1
+R06	2	ss	3	B:ss P:ss Qa:ss Qb:ss T:ss
+R06	3	w	3	B:w P:w Qa:w Qb:w T:w
+R06	4	5^4	3	B:5^4 P:5^3 Qa:5^4 Qb:5^3 T:5^4
+R06	5	ss	3	B:ss P:ss Qa:ss Qb:F T:ss
+R06	6	Y	3	B:Y P:V Qa:Y Qb:Y T:Y
+R06	7	W	3	B:W P:W Qa:W Qb:W T:W
+R06	8	y	3	B:y P:y Qa:y Qb:y T:y
+R06	9	r^3	3	B:r^3 P:r^3 Qa:r^3 Qb:7^3 T:r^3
+R06	10	Q	3	B:Q P:Q Qa:Q Qb:Q T:Q
+R06	11	5^4	3	B:5^4 P:5^4 Qa:5^4 Qb:5^4 T:5^4
+R06	12	D^n	3	B:D^n P:D^n Qa:D^n Qb:D^n T:D^n
+R06	13	x^4	3	B:x^4 P:x^4 Qa:x^4 Qb:x^4 T:x^4
+R06	14	s	3	B:s P:d Qa:s Qb:s T:6
+R06	15	6^5	3	B:6^5 P:6^5 Qa:6^5 Qb:6^5 T:6^5
+R06	16	L	3	B:L P:t# Qa:L Qb:L T:L
+R06	17	Q	3	B:Q P:Q Qa:Q Qb:Q T:Q
+R06	18	3^4	3	B:3^4 P:3^4 Qa:3^4 Qb:3^4 T:3^4
+R06	19	1	3	B:1 P:1 Qa:1 Qb:1 T:1
+R06	20	5	3	B:5 P:5 Qa:5 Qb:5 T:5
+R06	21	F	3	B:F P:F Qa:F Qb:F T:F
+R06	22	D	3	B:D P:D Qa:D Qb:D T:D
+R06	23	x^5	3	B:x^5 P:x^5 Qa:x^5 Qb:x^5 T:x^5
+R06	24	y^1	3	B:y^1 P:y^1 Qa:y^1 Qb:y^1 T:y^1
+R06	25	d	3	B:d P:d Qa:d Qb:d T:d
+R06	26	g^5	3	B:g^5 P:9^5 Qa:g^5 Qb:g^5 T:g^5
+R06	27	3^4	3	B:3^4 P:3^4 Qa:3^4 Qb:3^4 T:3^4
+R06	28	L	3	B:L P:t# Qa:L Qb:L T:L
+R06	29	Q	3	B:Q P:Q Qa:Q Qb:Q T:Q
+R06	30	K	3	B:K P:L Qa:K Qb:K T:K
+R06	31	t	3	B:t P:t Qa:t Qb:t T:t
+R06	32	7^5	3	B:7^5 P:7^5 Qa:7^5 Qb:7^5 T:7^5
+R06	33	y	3	B:y P:y Qa:y Qb:y T:y
+R06	34	9^4	3	B:9^4 P:9^4 Qa:9^4 Qb:9^4 T:9^4
+R06	35	r^4	3	B:r^4 P:r^4 Qa:r^4 Qb:7^4 T:r^4
+R06	36	F	3	B:F P:F Qa:F Qb:F T:F
+R06	37	3^3	3	B:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+R06	38	1	3	B:1 P:1 Qa:1 Qb:1 T:1
+R06	39	2	3	B:2 P:2 Qa:2 Qb:2 T:2
+R06	40	5^3	3	B:5^3 P:5^3 Qa:5^3 Qb:5^3 T:5^3
+R06	41	x^5	3	B:x^5 P:x^5 Qa:x^5 Qb:x^5 T:x^5
+R06	42	2	3	B:2 P:2 Qa:2 Qb:2 T:2
+R06	43	2	3	B:2 P:2 Qa:2 Qb:2 T:2
+R06	44	r^3	3	B:r^3 P:r^3 Qa:r^3 Qb:7^3 T:r^3
+R06	45	6^2	3	B:6^2 P:6^2 Qa:6^2 Qb:6^2 T:6^2
+R06	46	8^4	3	B:8^4 P:8^4 Qa:8^4 Qb:8^4 T:8^4
+R06	47	9^5	3	B:9^5 P:9^5 Qa:9^5 Qb:9^5 T:9^5
+R07	1	6^4	3	B:6^4 P:6^4 T:6^4
+R07	2	y	3	B:y P:y T:y
+R07	3	r^5	3	B:r^5 P:r^4 T:r^5
+R07	4	d	3	B:d P:d T:d^4
+R07	5	t^4	3	B:t^4 P:t^4 T:t
+R07	6	O	3	B:O P:O T:O
+R07	7	G	3	B:G P:G T:G
+R07	8	t^3	3	B:t^3 P:t^3 T:t^3
+R07	9	{del/None}	3?	B:del
+R07	10	{del/None}	3?	B:del
+R07	11	del	3	B:del P:del T:del
+R07	12	G	3	B:G P:G T:G
+R07	13	7^5	3	B:7^5 P:7^5 T:7^5
+R07	14	y	3	B:y P:y T:y
+R07	15	y^5	3	B:y^5 P:y^5 T:y^5
+R07	16	0	3	B:0 P:0 T:0
+R07	17	8^3	3	B:8^3 P:8^3 T:8^3
+R07	18	Y	3	B:Y P:V T:Y
+R07	19	t^4	3	B:t^4 P:t^4 T:t^4
+R07	20	T	3	B:T P:T T:r
+R07	21	O	3	B:O P:O T:O
+R07	22	7^5	3	B:7^5 P:7^5 T:7^5
+R07	23	r^4	3	B:r^4 P:r^4 T:r^4
+R07	24	y	3	B:y P:y T:y
+R07	25	3^2	3	B:3^2 P:3^2 T:3^2
+R07	26	D^n	3	B:D^n P:D^n T:D^n
+R07	27	6^5	3	B:6^5 P:6^5 T:6^5
+R07	28	d	3	B:d P:G T:d
+R07	29	r^5	3	B:r^5 P:r^3 T:r^5
+R07	30	x^1	3	B:x^1 P:x^1 T:x^5
+R07	31	L^r	3	B:L^r P:L^r T:L^r
+R07	32	3^4	3	B:3^4 P:3^4 T:3^4
+R07	33	L	3	B:L P:t# T:L
+R07	34	W	3	B:W P:W T:W
+R07	35	1	3	B:1 P:1 T:1
+R07	36	1	3	B:1 P:1 T:1
+R07	37	D^n	3	B:D^n P:D^n T:D^n
+R07	38	x^1	3	B:x^1 P:x^1 T:x^5
+R07	39	z^2	3	B:z^2 P:2^2 T:2^2
+R07	40	6^3	3	B:6^3 P:6^3 T:6^3
+R07	41	h	3	B:h P:h T:h
+R07	42	3^4	3	B:3^4 P:3^4 T:3^4
+R07	43	L	3	B:L P:4 T:L
+R07	44	h	3	B:h P:h T:h
+R07	45	x^4	3	B:x^4 P:x^4 T:x^4
+R07	46	t#	3	B:t# P:t# T:t#
+R07	47	Q	3	B:Q P:Q T:Q
+R07	48	7^5	3	B:7^5 P:7^5 T:7^5
+R07	49	3^3	3	B:3^3 P:3^3 T:3^3
+R07	50	{6^5/6}	3?	B:6^5 P:W T:6
+R07	51	{del/None}	3?	B:del
+R07	52	del	3	B:del P:del T:del
+R08	1	5^5	3	B:5^5 P:5^5 T:5^5
+R08	2	d	3	B:d P:d T:d
+R08	3	8^4	3	B:8^4 P:8^4 T:8^4
+R08	4	L	3	B:L P:t# T:L
+R08	5	W	3	B:W P:W T:W
+R08	6	r^3	3	B:r^3 P:r^3 T:r^3
+R08	7	G	3	B:G P:G T:G
+R08	8	t^3	3	B:t^3 P:t^3 T:t^3
+R08	9	y^3	3	B:y^3 P:y^3 T:y^3
+R08	10	z^5	3	B:z^5 P:2^5 T:2^5
+R08	11	8^3	3	B:8^3 P:8^3 T:8^3
+R08	12	9^5	3	B:9^5 P:9^5 T:9^5
+R08	13	3^4	3	B:3^4 P:3^4 T:3^4
+R08	14	L	3	B:L P:t# T:L
+R08	15	h	3	B:h P:h T:h
+R08	16	7^2	3	B:7^2 P:7^2 T:7^2
+R08	17	n	3	B:n P:n T:n
+R08	18	8^5	3	B:8^5 P:8^5 T:8^5
+R08	19	3^4	3	B:3^4 P:3^4 T:3^3
+R08	20	1	3	B:1 P:1 T:1
+R08	21	5	3	B:5 P:5 T:5
+R08	22	{?/del}	3?	B:? P:x T:del
+R08	23	h	3	B:h P:h T:h
+R08	24	7^3	3	B:7^3 P:7^3 T:7^3
+R08	25	9^2	3	B:9^2 P:9^2 T:9^2
+R08	26	c	3	B:c P:c T:c
+R08	27	8^2	3	B:8^2 P:8^2 T:8^2
+R08	28	r^2	3	B:r^2 P:r^2 T:r^2
+R08	29	?	3	B:? P:? T:t#
+R08	30	O	3	B:O P:O T:O
+R08	31	r^2	3	B:r^2 P:r^2 T:r^2
+R08	32	n	3	B:n P:n T:n
+R08	33	7^5	3	B:7^5 P:7^5 T:7^5
+R08	34	S^4	3	B:S^4 P:S^4 T:S^4
+R08	35	s	3	B:s P:d T:6
+R08	36	8^2	3	B:8^2 P:8^2 T:8^2
+R08	37	3^3	3	B:3^3 P:3^3 T:3^3
+R08	38	r^4	3	B:r^4 P:r^4 T:r^4
+R08	39	G	3	B:G P:G T:G
+R08	40	t^2	3	B:t^2 P:t^2 T:t^2
+R08	41	F	3	B:F P:F T:F
+R08	42	6^4	3	B:6^4 P:6^4 T:6^4
+R08	43	y	3	B:y P:y^2 T:y
+R08	44	r^3	3	B:r^3 P:r^3 T:r^3
+R08	45	Q	3	B:Q P:Q T:Q
+R08	46	7^2	3	B:7^2 P:7^2 T:7^2
+R08	47	F	3	B:F P:F T:F
+R08	48	W	3	B:W P:W T:W
+R08	49	y	3	B:y P:y T:y
+R08	50	8^1	3	B:8^1 P:8^1 T:8^1
+R08	51	0	3	B:0 P:0 T:0
+R08	52	8^2	3	B:8^2 P:8^2 T:8^2
+R08	53	E	3	B:E P:? T:E
+R09	1	t^4	3	B:t^4 P:t^4 T:t^4
+R09	2	z^4	3	B:z^4 P:2^4 T:2^4
+R09	3	ss	3	B:ss P:ss T:ss
+R09	4	3	3	B:3 P:3 T:3
+R09	5	7^3	3	B:7^3 P:7^3 T:7^3
+R09	6	Y	3	B:Y P:V T:Y
+R09	7	r^3	3	B:r^3 P:r^3 T:r^3
+R09	8	6^2	3	B:6^2 P:6^2 T:6^2
+R09	9	y	3	B:y P:y T:y
+R09	10	4^5	3	B:4^5 P:4^5 T:4^5
+R09	11	3^5	3	B:3^5 P:3^3 T:3^5
+R09	12	6^5	3	B:6^5 P:6^5 T:6^5
+R09	13	d	3	B:d P:d T:d
+R09	14	8^4	3	B:8^4 P:8^4 T:8^4
+R09	15	t^4	3	B:t^4 P:t^4 T:t^4
+R09	16	r^2	3	B:r^2 P:r^2 T:r^2
+R09	17	S^4	3	B:S^4 P:S^4 T:S^4
+R09	18	L	3	B:L P:t# T:L
+R09	19	Y	3	B:Y P:V T:Y
+R09	20	r^3	3	B:r^3 P:r^3 T:r^3
+R09	21	Q	3	B:Q P:Q T:Q
+R09	22	y	3	B:y P:y T:y
+R09	23	a	3	B:a P:a T:a
+R09	24	3^4	3	B:3^4 P:3^4 T:3^4
+R09	25	x^3	3	B:x^3 P:x^3 T:x^3
+R09	26	2^4	3	B:2^4 P:2^4 T:2^4
+R09	27	7^5	3	B:7^5 P:7^5 T:7
+R09	28	d	3	B:d P:d T:d^5
+R09	29	3^3	3	B:3^3 P:3^3 T:3^3
+R09	30	t^1	3	B:t^1 P:t^1 T:t^1
+R09	31	O	3	B:O P:O T:O
+R09	32	9^2	3	B:9^2 P:9^2 T:9^5
+R09	33	5^5	3	B:5^5 P:5^5
+R09	34	a	3	B:a P:a T:a
+R09	35	x^4	3	B:x^4 P:x^4 T:x^4
+R09	36	6^5	3	B:6^5 P:6^5 T:6^5
+R09	37	7^2	3	B:7^2 P:7^2 T:7^2
+R09	38	x^4	3	B:x^4 P:x^4 T:x^4
+R09	39	3^4	3	B:3^4 P:3^4 T:3^4
+R09	40	c	3	B:c P:c T:c
+R09	41	4	3	B:4 P:4 T:4
+R09	42	z^2	3	B:z^2 P:2^2 T:2^2
+R09	43	c	3	B:c P:c T:c
+R09	44	S^5	3	B:S^5 P:S^5 T:S^5
+R09	45	x^4	3	B:x^4 P:x^4 T:x^4
+R10	1	G^1	3	B:G^1 P:E^1 Qa:G^1 Qb:E^1 T:G^1
+R10	2	3	3	B:3 P:3 Qa:3 Qb:3 T:h
+R10	3	x^1	3	B:x^1 P:x^1 Qa:x^1 Qb:x^1 T:x^1
+R10	4	y	3	B:y P:y Qa:y Qb:y T:y
+R10	5	4^2	3	B:4^2 P:+^2 Qa:4^2 Qb:4^2 T:4^2
+R10	6	6^5	3	B:6^5 P:6^5 Qa:6^5 Qb:6^5 T:6^5
+R10	7	d	3	B:d P:d Qa:d Qb:d T:d
+R10	8	x^1	3	B:x^1 P:x^1 Qa:x^5 Qb:x^1 T:x^5
+R10	9	W	3	B:W P:W Qa:W Qb:W T:W
+R10	10	r^3	3	B:r^3 P:r^3 Qa:r^3 Qb:r^3 T:r^3
+R10	11	9^4	3	B:9^4 P:9^4 Qa:9^4 Qb:9^4 T:9^4
+R10	12	3^4	3	B:3^4 P:3^4 Qa:3^4 Qb:3^4 T:3^4
+R10	13	x^3	3	B:x^3 P:x^3 Qa:x^3 Qb:x^3 T:x^3
+R10	14	T	3	B:T P:T Qa:T Qb:T T:r
+R10	15	3	3	B:3 P:3 Qa:3 Qb:3 T:h
+R10	16	3^5	3	B:3^5 P:3^5 Qa:3^5 Qb:3^5 T:3^5
+R10	17	8^2	3	B:8^2 P:8^2 Qa:8^2 Qb:8^2 T:8^2
+R10	18	S^4	3	B:S^4 P:5^4 Qa:S^4 Qb:S^4 T:S^4
+R10	19	s	3	B:s P:d Qa:s Qb:s T:6
+R10	20	8^5	3	B:8^5 P:8^5 Qa:8^5 Qb:8^5 T:8^5
+R10	21	z^2	3	B:z^2 P:2^2 Qa:2^2 Qb:2^2 T:2^2
+R10	22	r^5	3	B:r^5 P:r^5 Qa:r^5 Qb:r^5 T:r^5
+R10	23	5^2	3	B:5^2 P:5^2 Qa:5^2 Qb:5^2 T:5^2
+R10	24	x^4	3	B:x^4 P:x^4 Qa:x^4 Qb:x^4 T:x^4
+R10	25	s	3	B:s P:d Qa:s Qb:s T:6
+R10	26	8^3	3	B:8^3 P:8^3 Qa:8^3 Qb:8^3 T:8^3
+R10	27	h	3	B:h P:h Qa:h Qb:h T:h
+R10	28	F	3	B:F P:F Qa:F Qb:F T:F
+R10	29	7^2	3	B:7^2 P:7^2 Qa:7^2 Qb:7^2 T:7^2
+R10	30	n	3	B:n P:n Qa:n Qb:n T:n
+R10	31	8^2	3	B:8^2 P:8^2 Qa:8^2 Qb:8^2 T:8^2
+R10	32	S^5	3	B:S^5 P:5^5 Qa:S^5 Qb:S^5 T:S^5
+R10	33	c	3	B:c P:c Qa:c Qb:c T:c
+R10	34	D	3	B:D P:D Qa:D Qb:D T:D
+R10	35	3^3	3	B:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+R10	36	r^4	3	B:r^4 P:r^4 Qa:r^4 Qb:r^4 T:r^4
+R10	37	G	3	B:G P:G Qa:W Qb:G T:G
+R10	38	t^2	3	B:t^2 P:t^2 Qa:t^2 Qb:t^2 T:t^2
+R10	39	F	3	B:F P:F Qa:F Qb:F T:F
+R10	40	3^3	3	B:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+R10	41	R^0	3	B:R^0 P:R Qa:R^0 Qb:R^0 T:R^0
+R10	42	r^3	3	B:r^3 P:r^3 Qa:r^3 Qb:7^3 T:r^3
+R10	43	h	3	B:h P:h Qa:h Qb:h T:h
+R10	44	a	3	B:a P:a Qa:a Qb:a T:a
+R10	45	y^5	3	B:y^5 P:y^5 Qa:y^5 Qb:y^5 T:y^5
+R10	46	7^4	3	B:7^4 P:7^4 Qa:7^4 Qb:7^4 T:7^4
+R10	47	3^3	3	B:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+R11	1	n	3	B:n P:n T:n
+R11	2	7^4	3	B:7^4 P:7^4 T:7^4
+R11	3	r^4	3	B:r^4 P:r^4 T:r^4
+R11	4	+	3	B:+ P:+ T:+
+R11	5	8^4	3	B:8^4 P:8^4 T:8^4
+R11	6	M	3	B:M P:M T:M
+R11	7	6^5	3	B:6^5 P:6^5 T:6^5
+R11	8	7^4	3	B:7^4 P:7^4 T:7^4
+R11	9	A	3	B:A P:A T:A
+R11	10	7^4	3	B:7^4 P:7^4 T:7^4
+R11	11	r^2	3	B:r^2 P:r^2 T:r^2
+R11	12	x^1	3	B:x^1 P:x^1 T:x^1
+R11	13	8^2	3	B:8^2 P:8^2 T:8^2
+R11	14	Qp	3	B:Qp P:a T:Qp
+R11	15	3^5	3	B:3^5 P:3^5 T:3^5
+R11	16	p	3	B:p P:p T:p
+R11	17	y	3	B:y P:y T:y
+R11	18	z^5	3	B:z^5 P:2^5 T:2^5
+R11	19	y	3	B:y P:y T:y
+R11	20	8^2	3	B:8^2 P:8^2 T:8^2
+R11	21	x^2	3	B:x^2 P:x^2 T:x^2
+R11	22	n	3	B:n P:n T:n
+R11	23	7^4	3	B:7^4 P:7^4 T:7^4
+R11	24	5^4	3	B:5^4 P:5^4 T:5^4
+R11	25	x^5	3	B:x^5 P:x^5 T:x^5
+R11	26	6^5	3	B:6^5 P:6^5 T:6^5
+R11	27	p	3	B:p P:p T:p
+R11	28	7^5	3	B:7^5 P:7^5 T:7^5
+R11	29	3^4	3	B:3^4 P:3^4 T:3^4
+R11	30	2	3	B:2 P:2 T:2
+R11	31	0	3	B:0 P:0 T:0
+R11	32	R	3	B:R P:R T:R
+R11	33	9^4	3	B:9^4 P:9^4 T:9^4
+R11	34	t^3	3	B:t^3 P:t^3 T:t^3
+R11	35	ss	3	B:ss P:ss T:ss
+R11	36	w	3	B:w P:w T:w
+R11	37	t^2	3	B:t^2 P:t^2 T:t^2
+R11	38	W	3	B:W P:W T:W
+R11	39	y	3	B:y P:y T:y
+R11	40	2^2	3	B:2^2 P:Z^2 T:2^2
+R11	41	d	3	B:d P:d T:d
+R11	42	4^2	3	B:4^2 P:4^2 T:4^2
+R11	43	G	3	B:G P:8 T:G
+R11	44	t^5	3	B:t^5 P:t^5 T:t^5
+R11	45	3^5	3	B:3^5 P:3^5 T:3^5
+R11	46	L	3	B:L P:t# T:L
+R11	47	h	3	B:h P:h T:h
+R11	48	c	3	B:c P:c T:c
+R12	1	Oslash	3	B:Oslash P:G Qa:D Qb:Oslash T:8
+R12	2	7^2	3	B:7^2 P:7^2 Qa:7^2 Qb:7^2 T:7^2
+R12	3	x^2	3	B:x^2 P:x^2 Qa:x^2 Qb:x^2 T:x^2
+R12	4	s	3	B:s P:d Qa:s Qb:s T:6
+R12	5	3^4	3	B:3^4 P:3^4 Qa:3^4 Qb:3^4 T:3^4
+R12	6	G	3	B:G P:G Qa:d Qb:d T:G
+R12	7	t^2	3	B:t^2 P:t^2 Qa:t^2 Qb:t^2 T:t^2
+R12	8	D^n	3	B:D^n P:D^n Qa:D^n Qb:D^n T:D^n
+R12	9	Z	3	B:Z P:Z Qa:Z Qb:Z T:Z
+R12	10	7^2	3	B:7^2 P:7^2 Qa:7^2 Qb:7^2 T:7^2
+R12	11	3	3	B:3 P:3 Qa:3 Qb:3 T:3
+R12	12	2	3	B:2 P:2 Qa:2 Qb:2 T:2
+R12	13	6	3	B:6 P:W Qa:6 Qb:6 T:6
+R12	14	F	3	B:F P:F Qa:F Qb:F T:F
+R12	15	4	3	B:4 P:4 Qa:4 Qb:4 T:4
+R12	16	7	3	B:7 P:7 Qa:7 Qb:7 T:7
+R12	17	3^4	3	B:3^4 P:3^4 Qa:3^4 Qb:3^4 T:3^4
+R12	18	S^5	3	B:S^5 P:S^5 Qa:S^5 Qb:S^5 T:S^5
+R12	19	x^3	3	B:x^3 P:x^3 Qa:x^3 Qb:x^3 T:x^3
+R12	20	5^3	3	B:5^3 P:5^3 Qa:5^3 Qb:5^3 T:5^3
+R12	21	6^1	3	B:6^1 P:6 Qa:6^1 Qb:6^1 T:6^1
+R12	22	d	3	B:d P:d Qa:d Qb:d T:d
+R12	23	x^2	3	B:x^2 P:x^2 Qa:x^2 Qb:x^2 T:x^2
+R12	24	G^1	3	B:G^1 P:E^1 Qa:G^1 Qb:E^1 T:G^1
+R12	25	5^2	3	B:5^2 P:5^2 Qa:5^2 Qb:5^2 T:5^2
+R12	26	c	3	B:c P:c Qa:c Qb:c T:c
+R12	27	8^2	3	B:8^2 P:8^2 Qa:8^2 Qb:8^2 T:8^2
+R12	28	W	3	B:W P:W Qa:W Qb:W T:W
+R12	29	7^5	3	B:7^5 P:7^5 Qa:7^5 Qb:7^5 T:7^5
+R12	30	8^5	3	B:8^5 P:8^5 Qa:8^5 Qb:8^5 T:8^5
+R12	31	5^4	3	B:5^4 P:5^4 Qa:5^4 Qb:5^4 T:5^4
+R12	32	y	3	B:y P:y Qa:y Qb:y T:y
+R12	33	8^4	3	B:8^4 P:8^4 Qa:8^4 Qb:8^4 T:8^4
+R12	34	3^3	3	B:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+R12	35	z^4	3	B:z^4 P:2^4 Qa:2^4 Qb:2^4 T:2^4
+R12	36	y	3	B:y P:y Qa:y Qb:y T:y
+R12	37	3^2	3	B:3^2 P:3^2 Qa:3^2 Qb:3^2 T:3^2
+R12	38	5^3	3	B:5^3 P:5^3 Qa:5^3 Qb:5^3 T:5^3
+R12	39	Q	3	B:Q P:Q Qa:Q Qb:Q T:Q
+R12	40	r^3	3	B:r^3 P:r^3 Qa:r^3 Qb:r^3 T:r^3
+R12	41	Q	3	B:Q P:Q Qa:Q Qb:Q T:Q
+R12	42	phix	3	B:phix P:phix Qa:phix Qb:phix T:phix
+R12	43	z^1	3	B:z^1 P:2^1 Qa:2^1 Qb:2^1 T:2^1
+R12	44	r^5	3	B:r^5 P:r^5 Qa:r^5 Qb:r^5 T:r^5
+R12	45	t^2	3	B:t^2 P:t^2 Qa:t^2 Qb:t^2 T:t^2
+R12	46	z^2	3	B:z^2 P:2^2 Qa:2^2 Qb:2^2 T:2^2
+R12	47	c	3	B:c P:c Qa:c Qb:c T:c
+R12	48	3^3	3	B:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+R12	49	7^4	3	B:7^4 P:7^4 Qa:7^4 Qb:7^4 T:7^4
+R13	1	3^4	3	B:3^4 P:3^4 T:3^4
+R13	2	F	3T	B:F^e P:F T:F
+R13	3	r^1	3	B:r^1 P:r^1 T:r^1
+R13	4	8^3	3	B:8^3 P:8^3 T:8^3
+R13	5	y^2	3	B:y^2 P:y^2 T:y^2
+R13	6	d	3	B:d P:d T:d
+R13	7	g^5	3	B:g^5 P:g^5 T:g^5
+R13	8	8^3	3	B:8^3 P:8^3 T:8^3
+R13	9	a	3	B:a P:a T:a
+R13	10	x^5	3	B:x^5 P:x^5 T:x^5
+R13	11	6^5	3	B:6^5 P:6^5 T:6^5
+R13	12	p	3	B:p P:p T:p
+R13	13	7^5	3	B:7^5 P:7^5 T:7^5
+R13	14	3^4	3	B:3^4 P:3^4 T:3^4
+R13	15	L	3	B:L P:t# T:L
+R13	16	O	3	B:O P:O T:O
+R13	17	Q	3	B:Q P:Q T:Q
+R13	18	phix	3	B:phix P:phix T:phix
+R13	19	d	3	B:d P:d T:d
+R13	20	z^3	3	B:z^3 P:2^3 T:2^3
+R13	21	8^2	3	B:8^2 P:8^2 T:8^2
+R13	22	h	3	B:h P:h T:h
+R13	23	y	3	B:y P:y T:y
+R13	24	G	3	B:G P:G T:G
+R13	25	x^4	3	B:x^4 P:x^4 T:x^4
+R13	26	r^4	3	B:r^4 P:r^4 T:r^4
+R13	27	F	3	B:F P:F T:F
+R13	28	r^4	3	B:r^4 P:r^4 T:r^4
+R13	29	y	3	B:y P:y T:y
+R13	30	3^2	3	B:3^2 P:3^2 T:3^2
+R13	31	W	3	B:W P:W T:W
+R13	32	O	3	B:O P:O T:O
+R13	33	x^2	3	B:x^2 P:x^2 T:x^2
+R13	34	7^2	3	B:7^2 P:7^2 T:7^2
+R13	35	r^2	3	B:r^2 P:7^2 T:r^2
+R13	36	n	3	B:n P:n T:n
+R13	37	7^5	3	B:7^5 P:7^1 T:7^5
+R13	38	t^2	3	B:t^2 P:t^2 T:t^2
+R13	39	r^3	3	B:r^3 P:r^3 T:r^3
+R13	40	G	3	B:G P:G T:G
+R13	41	t^2	3	B:t^2 P:t^2 T:t^2
+R13	42	7^4	3	B:7^4 P:7^4 T:7^4
+R13	43	M	3	B:M P:M T:M
+R13	44	T	3	B:T P:T T:r
+R13	45	3	3	B:3 P:3 T:h
+R13	46	n#	3	B:n# P:n T:n#
+R13	47	O	3	B:O P:O T:O
+R13	48	T	3	B:T P:T T:r
+R13	49	3	3	B:3 P:3 T:h
+R13	50	p	3	B:p P:p T:p
+R13	51	8^2	3	B:8^2 P:8^2 T:8^2
+R14	1	7^3	3	B:7^3 P:7^3 T:7^3
+R14	2	G	3	B:G P:G T:G
+R14	3	9^5	3	B:9^5 P:9^5 T:9^5
+R14	4	d	3	B:d P:d T:d
+R14	5	3^2	3	B:3^2 P:3^2 T:3^2
+R14	6	3^3	3	B:3^3 P:3^3 T:3^3
+R14	7	5^4	3	B:5^4 P:5^4 T:5^4
+R14	8	t#	3	B:t# P:t# T:t#
+R14	9	Q	3	B:Q P:Q T:Q
+R14	10	d	3	B:d P:d T:d
+R14	11	5^3	3	B:5^3 P:5^3 T:5^3
+R14	12	Q	3	B:Q P:Q T:Q
+R14	13	c	3	B:c P:c T:c
+R14	14	7^4	3	B:7^4 P:7^4 T:7^4
+R14	15	h	3	B:h P:h T:h
+R14	16	5^4	3	B:5^4 P:5^4 T:5^4
+R14	17	W	3	B:W P:W T:W
+R14	18	y	3	B:y P:y T:y
+R14	19	6^4	3	B:6^4 P:6^4 T:6^4
+R14	20	7^3	3	B:7^3 P:7^3 T:7^3
+R14	21	z^2	3	B:z^2 P:2^2 T:2^2
+R14	22	x^2	3	B:x^2 P:x^2 T:x^2
+R14	23	t^4	3	B:t^4 P:t^2 T:t^4
+R14	24	a	3	B:a P:a T:a
+R14	25	x^2	3	B:x^2 P:x^2 T:x^2
+R14	26	7^2	3	B:7^2 P:7^2 T:7^2
+R14	27	r^3	3	B:r^3 P:r^3 T:r^3
+R14	28	Q	3	B:Q P:Q T:Q
+R14	29	8^4	3	B:8^4 P:8^4 T:8^4
+R14	30	t^1	3	B:t^1 P:t^1 T:t^1
+R14	31	8^2	3	B:8^2 P:8^2 T:8^2
+R14	32	3^3	3	B:3^3 P:3^3 T:3^3
+R14	33	y^5	3	B:y^5 P:y^5 T:y^5
+R14	34	d	3	B:d P:d T:d
+R14	35	5^4	3	B:5^4 P:5^4 T:5^4
+R14	36	x^2	3	B:x^2 P:x^2 T:x^2
+R14	37	a	3	B:a P:a T:a
+R14	38	3^4	3	B:3^4 P:3^4 T:3^4
+R14	39	7^4	3	B:7^4 P:7^4 T:7^4
+R14	40	F	3	B:F P:F T:F
+R14	41	5^3	3	B:5^3 P:5^3 T:5^3
+R14	42	3^3	3	B:3^3 P:3^3 T:3^3
+R14	43	phix	3	B:phix P:phix T:phix
+R14	44	Q	3	B:Q P:Q T:Q
+R14	45	D	3	B:D P:D T:D
+R14	46	T	3	B:T P:T T:r
+R14	47	3	3	B:3 P:3 T:h
+R15	1	9^4	3	B:9^4 P:9^4 T:9^4
+R15	2	9^2	3	B:9^2 P:9^2 T:9^2
+R15	3	y	3	B:y P:y T:y
+R15	4	5^5	3	B:5^5 P:5^5 T:5^5
+R15	5	+	3	B:+ P:+ T:+
+R15	6	3^5	3	B:3^5 P:3^5 T:3^5
+R15	7	8^2	3	B:8^2 P:8^2 T:8^2
+R15	8	p	3	B:p P:p T:p
+R15	9	t^2	3	B:t^2 P:t^2 T:t^2
+R15	10	h	3	B:h P:h T:h
+R15	11	2^5	3	B:2^5 P:2^5 T:2^2
+R15	12	8^4	3	B:8^4 P:8^4 T:8^5
+R15	13	3^5	3	B:3^5 P:3^5 T:3^5
+R15	14	5^2	3	B:5^2 P:5^2 T:5^2
+R15	15	+	3	B:+ P:+ T:+
+R15	16	r^3	3	B:r^3 P:r^3 T:r^3
+R15	17	G	3	B:G P:G T:G
+R15	18	t^2	3	B:t^2 P:t^2 T:t^2
+R15	19	7^4	3	B:7^4 P:7^4 T:7^4
+R15	20	h	3	B:h P:h T:h
+R15	21	r	3	B:r P:r T:r
+R15	22	Q	3	B:Q P:Q T:Q
+R15	23	phix	3	B:phix P:phix T:phix
+R15	24	z^1	3	B:z^1 P:2^5 T:2^1
+R15	25	r^5	3	B:r^5 P:r^5 T:r^5
+R15	26	d	3	B:d P:d T:d
+R15	27	r^3	3	B:r^3 P:r^3 T:r^3
+R15	28	F	3	B:F P:F T:F
+R15	29	a	3	B:a P:a T:a
+R15	30	7^3	3	B:7^3 T:7^3
+R15	31	Z	3	B:Z P:Z^3 T:Z
+R15	32	7^5	3	B:7^5 P:7^5 T:7^5
+R15	33	r#	3	B:r# P:t# T:r#
+R15	34	Q	3	B:Q P:Q T:Q
+R15	35	S^5	3	B:S^5 P:S^5 T:S^5
+R15	36	c	3	B:c P:c T:c
+R15	37	z^2	3	B:z^2 P:2^2 T:2^2
+R15	38	r^5	3	B:r^5 P:r^5 T:r^5
+R15	39	3^4	3	B:3^4 P:3^4 T:3^4
+R15	40	L	3	B:L P:t# T:L
+R15	41	h	3	B:h P:h T:h
+R15	42	t^3	3	B:t^3 P:t^3 T:t^3
+R15	43	5^2	3	B:5^2 P:5^2 T:5^2
+R15	44	3^4	3	B:3^4 P:3^4 T:3^4
+R15	45	c	3	B:c P:c T:c
+R15	46	7^4	3	B:7^4 P:7^4 T:7^4
+R15	47	F	3	B:F P:F T:F
+R15	48	D	3	B:D P:D T:D
+R16	1	5^2	3	B:5^2 P:5^2 T:5^2
+R16	2	y	3	B:y P:y T:y
+R16	3	r^3	3	B:r^3 P:r^3 T:r^3
+R16	4	G	3	B:G P:G T:G
+R16	5	t^2	3	B:t^2 P:t^2 T:t^2
+R16	6	7^4	3	B:7^4 P:?^4 T:7^4
+R16	7	x^3	3	B:x^3 P:x^3 T:x^3
+R16	8	{?/None}	3?	B:? P:x
+R16	9	h	3	B:h P:h T:h
+R16	10	9^4	3	B:9^4 P:9^4 T:9^4
+R16	11	9^5	3	B:9^5 P:9^5 T:9^5
+R16	12	7^4	3	B:7^4 P:7^4 T:7^3
+R16	13	s	3	B:s P:d T:6
+R16	14	6^2	3	B:6^2 P:6^2 T:6^2
+R16	15	s	3	B:s P:d T:6
+R16	16	8^2	3	B:8^2 P:8^2 T:8^2
+R16	17	D	3	B:D P:D T:D
+R16	18	t^4	3	B:t^4 P:t^4 T:t^4
+R16	19	ss	3	B:ss P:ss T:ss
+R16	20	p	3	B:p P:p T:p
+R16	21	t^2	3	B:t^2 P:t^2 T:t^2
+R16	22	6^2	3	B:6^2 P:6^2 T:6^2
+R16	23	8^4	3	B:8^4 P:8^4 T:8^4
+R16	24	9^5	3	B:9^5 P:9^5 T:9^5
+R16	25	5^4	3	B:5^4 P:5^4 T:5^4
+R16	26	G	3	B:G P:G T:G
+R16	27	x^3	3	B:x^3 P:x^3 T:x^3
+R16	28	{O/2}	3?	B:O P:7 T:2
+R16	29	r^5	3	B:r^5 P:r^5 T:r^5
+R16	30	6^4	3	B:6^4 P:6^4 T:6^4
+R16	31	7^4	3	B:7^4 P:7^4 T:7^4
+R16	32	x^5	3	B:x^5 P:x^5 T:x^5
+R16	33	t^3	3	B:t^3 P:t^3 T:t^3
+R16	34	5^2	3	B:5^2 P:5^2 T:5^2
+R16	35	3^3	3	B:3^3 P:3^3 T:3^3
+R16	36	4	3	B:4 P:4 T:4
+R16	37	D	3	B:D P:D T:D
+R16	38	x^2	3	B:x^2 P:x^2 T:x^2
+R16	39	d	3	B:d P:d^4 T:d
+R16	40	5^4	3	B:5^4 P:5 T:5^4
+R16	41	3^4	3	B:3^4 P:3^4 T:3^4
+R16	42	r^3	3	B:r^3 P:r^3 T:r^3
+R16	43	5^3	3	B:5^3 P:5^3 T:5^3
+R16	44	Q	3	B:Q P:Q T:Q
+R16	45	S^5	3	B:S^5 P:S^5 T:S^5
+R16	46	x^3	3	B:x^3 P:x^3 T:x^3
+R16	47	Q	3	B:Q P:Q T:Q
+R16	48	7^2	3	B:7^2 P:7^2 T:7^2
+R16	49	t^2	3	B:t^2 P:t^2 T:t^2
+R17	1	D^n	3	B:D^n P:D^n T:D^n
+R17	2	s	3	B:s P:d T:6
+R17	3	z^3	3	B:z^3 P:2^3 T:2^3
+R17	4	W	3	B:W P:W T:W
+R17	5	r^4	3	B:r^4 P:r^4 T:r^4
+R17	6	x^3	3	B:x^3 P:x^3 T:x^3
+R17	7	T	3	B:T P:T T:r
+R17	8	3	3	B:3 P:3 T:h
+R17	9	9^4	3	B:9^4 P:9^4 T:9^4
+R17	10	9^2	3	B:9^2 P:9^2 T:9^2
+R17	11	t^2	3	B:t^2 P:t^2 T:t^2
+R17	12	y^5	3	B:y^5 P:y^1 T:y^5
+R17	13	0	3	B:0 P:0 T:0
+R17	14	8^2	3	B:8^2 P:8^2 T:8^2
+R17	15	W	3	B:W P:W T:W
+R17	16	y	3	B:y P:y T:y
+R17	17	{4^3/4}	3?	B:4^3 P:2^3 T:4
+R17	18	p	3	B:p P:p T:p
+R17	19	7^3	3	B:7^3 P:7^3 T:7^3
+R17	20	h	3	B:h P:h T:h
+R17	21	{Y/2}	3?	B:Y P:V T:2
+R17	22	t^2	3	B:t^2 P:t^2 T:t^2
+R17	23	F	3	B:F P:F T:F
+R17	24	D	3	B:D P:D T:D
+R17	25	Q	3	B:Q P:Q T:Q
+R17	26	phix	3	B:phix P:phix T:phix
+R17	27	3	3	B:3 P:3 T:h
+R17	28	5^3	3	B:5^3 P:3^3 T:5^3
+R17	29	t^5	3	B:t^5 P:t^5 T:t^5
+R17	30	ss	3	B:ss P:ss T:ss
+R17	31	t^2	3	B:t^2 P:t^2 T:t^2
+R17	32	x^4	3	B:x^4 P:x^4 T:x^4
+R17	33	D^n	3	B:D^n P:D^n T:D^n
+R17	34	s	3	B:s P:d T:6
+R17	35	z^3	3	B:z^3 P:2^3 T:2^3
+R17	36	Q	3	B:Q P:Q T:Q
+R17	37	y	3	B:y P:y T:y
+R17	38	8^3	3	B:8^3 P:8^3 T:8^3
+R17	39	E	3	B:E P:w T:E
+R17	40	x^2	3	B:x^2 P:x^2 T:x^2
+R17	41	7^2	3	B:7^2 P:7^2 T:7^2
+R17	42	F	3	B:F P:F T:F
+R17	43	Z	3	B:Z P:Z T:Z
+R17	44	7^2	3	B:7^2 P:7^2 T:7^2
+R17	45	9^5	3	B:9^5 P:9^5 T:9^5
+R17	46	y	3	B:y P:y T:y
+R17	47	3^2	3	B:3^2 P:3^2 T:3^2
+R17	48	M	3	B:M P:M T:M
+R18	1	x^2	3	B:x^2 P:x^2 T:x^2
+R18	2	T	3	B:T P:T T:r
+R18	3	{3^4/h}	3?	B:3^4 P:3 T:h
+R18	4	9^4	3	B:9^4 P:9^4 T:9^4
+R18	5	7^4	3	B:7^4 P:7^4 T:7
+R18	6	O	3	B:O P:7 T:O
+R18	7	Q	3	B:Q P:Q T:Q
+R18	8	E	3	B:E P:w T:E
+R18	9	r^2	3	B:r^2 P:r^2 T:r^2
+R18	10	t^4	3	B:t^4 P:t^4 T:t^4
+R18	11	s	3	B:s P:d T:6
+R18	12	6^4	3	B:6^4 P:6^4 T:6^4
+R18	13	7^5	3	B:7^5 P:7^5 T:7^5
+R18	14	ss	3	B:ss P:ss T:ss
+R18	15	W	3	B:W P:W T:W
+R18	16	t^2	3	B:t^2 P:t^2 T:t^2
+R18	17	A	3	B:A P:A T:A
+R18	18	5^5	3	B:5^5 P:5^5 T:5^5
+R18	19	Z	3	B:Z P:Z T:Z
+R18	20	7^2	3	B:7^2 P:7^2 T:7^2
+R18	21	9^5	3	B:9^5 P:9^5 T:9^5
+R18	22	y	3	B:y P:y T:y
+R18	23	3^2	3	B:3^2 P:3^2 T:3^2
+R18	24	T	3	B:T P:T T:r
+R18	25	3	3	B:3 P:3 T:h
+R18	26	9^4	3	B:9^4 P:9^4 T:9^4
+R18	27	d	3	B:d P:d T:d
+R18	28	x^3	3	B:x^3 P:x^3 T:x^3
+R18	29	y^5	3	B:y^5 P:y^5 T:y^5
+R18	30	0	3	B:0 P:0 T:0
+R18	31	8^2	3	B:8^2 P:8^2 T:8^2
+R18	32	W	3	B:W P:W T:W
+R18	33	y	3	B:y P:y T:y
+R18	34	4^3	3	B:4^3 P:4^3 T:4
+R18	35	p	3	B:p P:p T:p
+R18	36	7^3	3	B:7^3 P:7^3 T:7^3
+R18	37	3	3	B:3 P:3 T:h
+R18	38	t^4	3	B:t^4 P:t^4 T:t^4
+R18	39	Q	3	B:Q P:Q T:Q
+R18	40	phix	3	B:phix P:phix T:phix
+R18	41	6^4	3	B:6^4 P:6^4 T:6^4
+R18	42	0	3	B:0 P:0 T:0
+R18	43	8^5	3	B:8^5 P:8^5 T:8^5
+R18	44	ss	3	B:ss P:ss T:ss
+R18	45	w	3	B:w P:w T:w
+R18	46	t^2	3	B:t^2 P:t^2 T:t^2
+R18	47	x^5	3	B:x^5 P:x^5 T:x^5
+R18	48	{Y/6^1}	3?	B:Y P:G T:6^1
+R18	49	t^3	3	B:t^3 P:t^3 T:t^3
+R18	50	8^3	3	B:8^3 P:8^3 T:8^3
+R18	51	O	3	B:O P:O T:O
+R18	52	t^4	3	B:t^4 P:t^4 T:t^4
+R19	1	M^n	3	B:M^n P:M T:M^n
+R19	2	del	3	B:del P:? T:del
+R19	3	del	3	B:del P:5^4 T:del
+R19	4	Q	3	B:Q P:Q T:Q
+R19	5	c	3	B:c P:c T:c
+R19	6	7^4	3	B:7^4 P:7^4 T:7^4
+R19	7	s	3	B:s P:d T:6
+R19	8	6^4	3	B:6^4 P:6^4 T:6^4
+R19	9	0	3	B:0 P:0 T:0
+R19	10	8^2	3	B:8^2 P:8^2 T:8^2
+R19	11	3^4	3	B:3^4 P:3^4 T:3^4
+R19	12	L	3	B:L P:t# T:L
+R19	13	h	3	B:h P:h T:h
+R19	14	Z	3	B:Z P:Z T:Z
+R19	15	7^3	3	B:7^3 P:7^3 T:7^3
+R19	16	Q	3	B:Q P:Q T:Q
+R19	17	G	3	B:G P:G T:G
+R19	18	9^5	3	B:9^5 P:9^5 T:9^5
+R19	19	3^3	3	B:3^3 P:3^3 T:3^3
+R19	20	s	3	B:s P:d T:6
+R19	21	6^5	3	B:6^5 P:6^5 T:6^5
+R19	22	G	3	B:G P:G T:G
+R19	23	t^5	3	B:t^5 P:r^5 T:t^5
+R19	24	F	3	B:F P:F T:F
+R19	25	x^5	3	B:x^5 P:x^5 T:x^5
+R19	26	s	3	B:s P:d T:6
+R19	27	8^5	3	B:8^5 P:8^5 T:8^5
+R19	28	4^3	3	B:4^3 P:+^3 T:4^3
+R19	29	O	3	B:O P:O T:O
+R19	30	t^4	3	B:t^4 P:t^4 T:t^4
+R19	31	3^4	3	B:3^4 P:3^4 T:3^4
+R19	32	c	3	B:c P:c T:c
+R19	33	9^4	3	B:9^4 P:9^4 T:9^4
+R19	34	d	3	B:d P:G T:d
+R19	35	t^2	3	B:t^2 P:t^2 T:t^2
+R19	36	6^2	3	B:6^2 P:6^2 T:6^2
+R19	37	Z	3	B:Z P:Z T:Z
+R19	38	7^3	3	B:7^3 P:7^3 T:7^3
+R19	39	h	3	B:h P:h T:h
+R19	40	7^5	3	B:7^5 P:7^5 T:7^5
+R19	41	5^2	3	B:5^2 P:5^2 T:5^2
+R19	42	d	3	B:d P:d T:d
+R19	43	9^5	3	B:9^5 P:9^5 T:g^5
+R19	44	7^4	3	B:7^4 P:7^4 T:7^4
+R19	45	x^2	3	B:x^2 P:x^2 T:x^2
+R19	46	s	3	B:s P:d T:6
+R19	47	3^4	3	B:3^4 P:3^4 T:3^4
+R19	48	G	3	B:G P:G T:G
+R19	49	t^2	3	B:t^2 P:t^2 T:t^2
+R20	1	F	3	B:F P:F T:F
+R20	2	9^2	3	B:9^2 P:9^2 T:9^2
+R20	3	c	3	B:c P:c T:c
+R20	4	8^1	3	B:8^1 P:8^1 T:8^5
+R20	5	7^4	3	B:7^4 P:7^4 T:7^4
+R20	6	x^3	3	B:x^3 P:x^3 T:x^3
+R20	7	h	3	B:h P:h T:h
+R20	8	t^3	3	B:t^3 P:t^3 T:t^3
+R20	9	5^3	3	B:5^3 P:5^3 T:5^3
+R20	10	h	3	B:h P:h T:h
+R20	11	7^3	3	B:7^3 P:7^3 T:7^3
+R20	12	6^2	3	B:6^2 P:6^2 T:6^2
+R20	13	r^5	3	B:r^5 P:r^5 T:r^5
+R20	14	d	3	B:d P:d T:d
+R20	15	r^3	3	B:r^3 P:r^5 T:r^3
+R20	16	S^4	3	B:S^4 P:5^4 T:S^4
+R20	17	s	3	B:s P:d T:6
+R20	18	8^2	3	B:8^2 P:8^2 T:8^2
+R20	19	9^4	3	B:9^4 P:9^4 T:9^4
+R20	20	d	3	B:d P:d T:d
+R20	21	t^2	3	B:t^2 P:t^2 T:t^2
+R20	22	F	3	B:F P:F T:F
+R20	23	6^2	3	B:6^2 P:6^2 T:6^2
+R20	24	Z	3	B:Z P:Z T:Z
+R20	25	7^3	3	B:7^3 P:7^3 T:7^3
+R20	26	h	3	B:h P:h T:h
+R20	27	S^4	3	B:S^4 P:S^4 T:S^4
+R20	28	s	3	B:s P:d T:6
+R20	29	8^2	3	B:8^2 P:8^2 T:8^2
+R20	30	7^2	3	B:7^2 P:7^2 T:7^2
+R20	31	5^2	3	B:5^2 P:5^2 T:5^2
+R20	32	7^4	3	B:7^4 P:7^4 T:7^4
+R20	33	F	3	B:F P:F T:F
+R20	34	3^4	3	B:3^4 P:3^4 T:3^4
+R20	35	5^2	3	B:5^2 P:5^2 T:5^2
+R20	36	y	3	B:y P:y T:y
+R20	37	s	3	B:s P:d T:6
+R20	38	Oslash	3	B:Oslash P:phix T:Z
+R20	39	7^5	3	B:7^5 P:7^5 T:7^5
+R20	40	8^3	3	B:8^3 P:8^3 T:8^3
+R20	41	O	3	B:O P:O T:O
+R20	42	t^4	3	B:t^4 P:t^4 T:t^4
+R20	43	B	3	B:B P:B T:B
+R20	44	y^5	3	B:y^5 P:y^5 T:y^5
+R20	45	d	3	B:d P:d T:d
+R20	46	r^3	3	B:r^3 P:r^3 T:r^3
+R20	47	a	3	B:a P:a T:a
+R20	48	3	3	B:3 P:3 T:h
+R20	49	ss	3	B:ss P:ss T:ss
+R20	50	w	3	B:w P:w T:w
+R20	51	z^1	3	B:z^1 P:2^1 T:2^1
+R21	1	7^5	3	B:7^5 P:7^5 T:7^5
+R21	2	d	3	B:d P:d T:d
+R21	3	r^3	3	B:r^3 P:r^3 T:r^3
+R21	4	W	3	B:W P:W T:W
+R21	5	y	3	B:y P:y T:y
+R21	6	y^1	3	B:y^1 P:y^1 T:y^1
+R21	7	8^1	3	B:8^1 P:8^1 T:8^1
+R21	8	7^2	3	B:7^2 P:7^2 T:7^2
+R21	9	D	3	B:D P:D T:D
+R21	10	S^4	3	B:S^4 P:S^4 T:S^5
+R21	11	c	3	B:c P:c T:c
+R21	12	n	3	B:n P:n T:n
+R21	13	7^3	3	B:7^3 P:7^3 T:7^3
+R21	14	y	3	B:y P:y T:y
+R21	15	z^3	3	B:z^3 P:2^3 T:2^3
+R21	16	6^4	3	B:6^4 P:6^4 T:6^4
+R21	17	M	3	B:M P:M T:M
+R21	18	3^4	3	B:3^4 P:3^4 T:3^4
+R21	19	ss	3	B:ss P:ss T:ss
+R21	20	w	3	B:w P:w T:w
+R21	21	x^2	3	B:x^2 P:x^2 T:x^2
+R21	22	7^2	3	B:7^2 P:7^2 T:7^2
+R21	23	Qu	3	B:Qu P:Qu T:Qu
+R21	24	7^3	3	B:7^3 P:7^3 T:7^3
+R21	25	z^4	3	B:z^4 P:2^4 T:2^4
+R21	26	n	3	B:n P:n T:n
+R21	27	8	3	B:8 P:8 T:8
+R21	28	3	3	B:3 P:3 T:h
+R21	29	L	3	B:L P:t# T:L
+R21	30	W	3	B:W P:W T:W
+R21	31	t^3	3	B:t^3 P:r^3 T:t^3
+R21	32	5^3	3	B:5^3 P:5^3 T:5^3
+R21	33	z^3	3	B:z^3 P:2^3 T:2^3
+R21	34	x^2	3	B:x^2 P:x^2 T:x^2
+R21	35	7^2	3	B:7^2 P:7^2 T:7^2
+R22	1	x^4	3T	B:?^4 P:x^4 T:x^4
+R22	2	4^4	3	B:4^4 P:4^4 T:4^4
+R22	3	y	3	B:y P:y T:y
+R22	4	8^4	3	B:8^4 P:8^4 T:8^4
+R22	5	3^3	3	B:3^3 P:3^3 T:3^3
+R22	6	r^4	3	B:r^4 P:r^4 T:r^4
+R22	7	G	3	B:G P:G T:G
+R22	8	t^5	3	B:t^5 P:t^5 T:t^5
+R22	9	8^4	3	B:8^4 P:8^4 T:8^4
+R22	10	a	3	B:a P:a T:a
+R22	11	3	3	B:3 P:3 T:h
+R22	12	y	3	B:y P:y T:y
+R22	13	3^5	3	B:3^5 P:3^5 T:3^5
+R22	14	7^4	3	B:7^4 P:7^4 T:7^4
+R22	15	W	3	B:W P:W T:W
+R22	16	y	3	B:y P:y T:y
+R22	17	G	3	B:G P:8 T:G
+R22	18	9^4	3	B:9^4 P:9^4 T:9^4
+R22	19	d	3	B:d P:d T:d
+R22	20	t^3	3	B:t^3 P:t^3 T:t^3
+R22	21	4^3	3	B:4^3 P:4^3 T:4^3
+R22	22	O	3	B:O P:O T:O
+R22	23	t^4	3	B:t^4 P:t^4 T:t^4
+R22	24	M	3	B:M P:M T:M
+R22	25	r^2	3	B:r^2 P:r^2 T:r^2
+R22	26	t^2	3	B:t^2 P:t^2 T:t^2
+R22	27	B	3	B:B P:B T:B
+R22	28	h	3	B:h P:h T:h
+R22	29	y	3	B:y P:y T:y
+R22	30	3^5	3	B:3^5 P:3^5 T:3^5
+R22	31	8^4	3	B:8^4 P:8^4 T:8^4
+R22	32	t^4	3	B:t^4 P:t^4 T:t^4
+R22	33	r^2	3	B:r^2 P:r^2 T:r^2
+R22	34	y	3	B:y P:y T:y
+R22	35	a	3	B:a P:a T:a
+R22	36	5^2	3T	B:S^2 P:5^2 T:5^2
+R22	37	9^4	3	B:9^4 P:9^4 T:9^4
+R22	38	d	3	B:d P:d T:d
+R22	39	r^3	3	B:r^3 P:r^3 T:r^3
+R22	40	W	3	B:W P:W T:W
+R22	41	y	3	B:y P:y T:y
+R22	42	r^3	3	B:r^3 P:r^3 T:r^3
+R22	43	t^2	3	B:t^2 P:t^2 T:t^2
+R22	44	D^n	3	B:D^n P:D^n T:D
+R22	45	M	3	B:M P:M T:M
+R22	46	2^3	3	B:2^3 P:2^3 T:2^3
+R22	47	Q	3	B:Q P:Q T:Q
+V01	1	x^5	1	B:x^5 A:x^5 P:x^1 Qa:x^5 Qb:x^5 T:x^5
+V01	2	6^5	1	B:6^5 A:6^5 P:6^1 Qa:6^5 Qb:6^1 T:6^5
+V01	3	d	1	B:d A:d P:d Qa:d Qb:d T:d
+V01	4	8^3	2B	B:8^3 A:8^5 P:8^3 Qa:8^3 Qb:G^3 T:8^3
+V01	5	8^5	1	B:8^5 A:8^5 P:8^5 Qa:8^5 Qb:8^5 T:8^5
+V01	6	3^3	1	B:3^3 A:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+V01	7	6	1	B:6 A:6 P:6 Qa:6 Qb:6 T:6
+V01	8	x^5	1	B:x^5 A:x^5 P:x^1 Qa:x^5 Qb:x^1 T:x^5
+V01	9	S^5	1	B:S^5 A:S^5 P:5^1 Qa:S^5 Qb:5^5 T:S^5
+V01	10	x^4	1	B:x^4 A:x^4 P:x^4 Qa:x^4 Qb:x^4 T:x^4
+V01	11	M	1	B:M A:M P:M Qa:M Qb:M T:M
+V01	12	6^1	1	B:6^1 A:6^1 P:6^1 Qa:W^1 Qb:6^1 T:6^1
+V01	13	7	2A	B:O A:7 P:7 Qa:7 Qb:7 T:O
+V01	14	8^5	1	B:8^5 A:8^5 P:8^1 Qa:8^5 Qb:8^5 T:8^5
+V01	15	d	1	B:d A:d P:d Qa:d Qb:d T:d
+V01	16	3^5	1	B:3^5 A:3^5 P:3^5 Qa:3^5 Qb:3^5 T:3^5
+V01	17	7^4	1	B:7^4 A:7^4 P:7^4 Qa:7^4 Qb:7^4 T:7^4
+V01	18	h	1	B:h A:h P:h Qa:h Qb:h T:h
+V01	19	9^4	1	B:9^4 A:9^4 P:9^4 Qa:9^4 Qb:9^4 T:9^4
+V01	20	t^5	1	B:t^5 A:t^5 P:t^3 Qa:t^3 Qb:t^3 T:t^3
+V01	21	7^4	1	B:7^4 A:7^4 P:7^4 Qa:7^4 Qb:7^4 T:7^4
+V01	22	{None/Qp}	2?	B:Qp P:a Qa:a Qb:Qu T:a
+V01	23	{Qu^1/z^1}	2?	B:z^1 A:Qu^1 P:5^1 Qa:w^1 Qb:?^1 T:S^1
+V01	24	9^4	1	B:9^4 A:9^4 P:9^4 Qa:9^4 Qb:9^4 T:9^4
+V01	25	n#	1	B:n# A:n# P:n Qa:n Qb:n# T:n#
+V01	26	Q	1	B:Q A:Q P:Q Qa:Q Qb:Q T:Q
+V01	27	t^1	1	B:t^1 A:t^1 P:t^1 Qa:t^1 Qb:t^1 T:t^1
+V01	28	O	1	B:O A:O P:O^5 Qa:O Qb:O T:O
+V01	29	9^5	1	B:9^5 A:9^5 P:9 Qa:9^5 Qb:9^5 T:9^5
+V01	30	3	1	B:3 A:3 P:3 Qa:3 Qb:3 T:3
+V01	31	4	2A	B:9 A:4 P:7 Qa:4 Qb:4 T:4
+V01	32	D^e	1	B:D^e A:D^e P:D^e Qa:D^e Qb:D^e T:D^e
+V01	33	S^4	1	B:S^4 A:S^4 P:S^4 Qa:S^4 Qb:S^4 T:S^4
+V01	34	L	1	B:L A:L P:4 Qa:L Qb:L T:L
+V01	35	3	1	B:3 A:3 P:3 Qa:3 Qb:3 T:3
+V01	36	5^5	1	B:5^5 A:5^5 P:5^1 Qa:5^5 Qb:5^5 T:5^5
+V01	37	Q	1	B:Q A:Q P:Q Qa:Q Qb:Q T:Q
+V01	38	s	1	B:s A:s P:0 Qa:s Qb:s T:6
+V01	39	8^1	2A	B:8^5 A:8^1 P:8^1 Qa:8^5 Qb:8^1 T:8^5
+V01	40	r^3	1	B:r^3 A:r^3 P:2^3 Qa:r^3 Qb:r^3 T:r^3
+V01	41	Z	1	B:Z A:Z P:Z Qa:Z Qb:Z^2 T:Z
+V01	42	O^2	1	B:O^2 A:O^2 P:7^2 Qa:7^2 Qb:O T:7^2
+V01	43	9^5	1	B:9^5 A:9^5 P:9^5 Qa:9^5 Qb:9^5 T:9^5
+V01	44	9^5	1	B:9^5 A:9^5 P:9^5 Qa:9^5 Qb:9^5 T:9^5
+V01	45	h	1	B:h A:h P:h Qa:h Qb:h T:h
+V01	46	t^5	1	B:t^5 A:t^5 P:t^4 Qa:t^4 Qb:t^4 T:t^4
+V01	47	p	2B	B:p A:p^2 P:p Qa:p Qb:p T:p
+V01	48	6^2	2B	B:6^2 A:6 P:6^2 Qa:6^2 Qb:8^2 T:6^2
+V01	49	?	2B	B:? A:del P:? Qa:? Qb:del
+V02	1	F	1	B:F A:F P:F T:F
+V02	2	3^3	1	B:3^3 A:3^3 P:3^3 T:3^3
+V02	3	{4^3/9^3}	2?	B:9^3 A:4^3 P:7^3 T:4^5
+V02	4	h	1	B:h A:h P:5^1
+V02	5	T	1	B:T A:T P:T T:r
+V02	6	3	1	B:3 A:3 P:3 T:h
+V02	7	9^4	1	B:9^4 A:9^4 P:9^4 T:9^4
+V02	8	9^5	1	B:9^5 A:9^5 P:9^5 T:9^5
+V02	9	W	1	B:W A:W P:W T:W
+V02	10	A^1	2A	B:A A:A^1 P:A^1 T:A
+V02	11	2^5	1	B:2^5 A:2^5 P:2^5 T:2^5
+V02	12	d	1	B:d A:d P:d T:d
+V02	13	z^5	1	B:z^5 A:z^5 P:2^5 T:2^5
+V02	14	8^2	1	B:8^2 A:8^2 P:8^2 T:8^2
+V02	15	Q	1	B:Q A:Q P:p T:Q
+V02	16	r	2A	B:c A:r P:r T:p
+V02	17	x^4	1	B:x^4 A:x^4 P:x^4 T:x^4
+V02	18	0	1	B:0 A:0 P:0 T:0
+V02	19	8^2	1	B:8^2 A:8^2 P:8^2 T:8^2
+V02	20	F	2B	B:F A:T P:F T:F
+V02	21	8^1	1	B:8^1 A:8^1 P:8^1 T:8^1
+V02	22	0	1	B:0 A:0 P:0 T:0
+V02	23	8^3	1	B:8^3 A:8^3 P:8^3 T:8^3
+V02	24	x^3	1	B:x^3 A:x^3 P:7^5 T:x^5
+V02	25	h	1	B:h A:h P:h^1 T:h
+V02	26	d	1	B:d A:d P:d T:d
+V02	27	t^4	1	B:t^4 A:t^4 P:t^4 T:t^4
+V02	28	rf^3	1	B:rf^3 A:rf^3 P:x^3 T:r^3
+V02	29	t^4	1	B:t^4 A:t^4 P:t^4 T:t^4
+V02	30	5^5	1	B:5^5 A:5^5 P:5^5 T:5^5
+V02	31	y	1	B:y A:y P:y T:y
+V02	32	z^5	1	B:z^5 A:z^5 P:2 T:2
+V02	33	9^5	1	B:9^5 A:9^5 P:9^5 T:9^5
+V02	34	r^4	1	B:r^4 A:r^4 P:7^4 T:r^4
+V02	35	M	1	B:M A:M P:M T:M
+V02	36	x^5	1	B:x^5 A:x^5 P:x^5 T:x^5
+V02	37	r^1	1	B:r^1 A:r^1 P:r^1 T:r^1
+V02	38	h	1	B:h A:h P:h^1 T:h
+V02	39	a	1	B:a A:a P:a T:a
+V02	40	z^2	2A	B:rf^2 A:z^2 P:2^2 T:r^2
+V02	41	t^5	1	B:t^5 A:t^5 P:t^5 T:t^5
+V02	42	8^5	1	B:8^5 A:8^5 P:8^5 T:8^5
+V02	43	x^4	1	B:x^4 A:x^4 P:x^4 T:x^4
+V02	44	2^2	1	B:2^2 A:2^2 P:2^2 T:2^2
+V02	45	Oslash	1	B:Oslash A:Oslash P:phix T:phix
+V02	46	t^4	1	B:t^4 A:t^4 P:t^4 T:t^4
+V02	47	Q	1	B:Q A:Q P:Q T:Q
+V02	48	r^5	1	B:r^5 A:r^5 P:7^5 T:7^5
+V02	49	3	1	B:3 A:3 P:3 T:3
+V02	50	y	1	B:y A:y P:y T:y
+V02	51	3^1	1	B:3^1 A:3^1 P:3^1 T:3^1
+V02	52	8^2	1	B:8^2 A:8^2 P:8^2 T:8^2
+V03	1	h	1	B:h A:h P:h T:h
+V03	2	z^5	1	B:z^5 A:z^5 P:2^5 T:2^5
+V03	3	x^4	1	B:x^4 A:x^4 P:x^4 T:x^4
+V03	4	s	1	B:s A:s P:G T:6
+V03	5	F	1	B:F A:F P:F T:F
+V03	6	S^3	1	B:S^3 A:S^3 P:S^3 T:S^3
+V03	7	9^3	2B	B:9^3 A:9^5 P:9^3 T:9^3
+V03	8	r^4	1	B:r^4 A:r^4 P:r^4 T:r^4
+V03	9	7^5	1	B:7^5 A:7^5 P:7^5 T:7^5
+V03	10	w	1	B:w A:w P:w T:w
+V03	11	A	1	B:A A:A P:A T:A
+V03	12	2	2T	B:2^? A:2 P:t T:2
+V03	13	d	1	B:d A:d P:d T:d
+V03	14	{z^5/z^3}	2?	B:z^3 A:z^5 P:2^1 T:2
+V03	15	8^2	2T	B:5^2 A:8^2 P:E T:8^2
+V03	16	D^n	1	B:D^n A:D^n P:D^n T:D^n
+V03	17	p	1	B:p A:p P:p T:p
+V03	18	t^1	1	B:t^1 A:t^1 P:t^1 T:t^5
+V03	19	6^5	1	B:6^5 A:6^5 P:6^5 T:6^5
+V03	20	d	1	B:d A:d P:d T:d
+V03	21	8^4	1	B:8^4 A:8^4 P:8^4 T:8^4
+V03	22	3^4	1	B:3^4 A:3^4 P:3^4 T:3^4
+V03	23	L	1	B:L A:L P:ss T:4
+V03	24	Q	1	B:Q A:Q P:Q T:Q
+V03	25	4^4	2A	B:9^4 A:4^4 P:4^4 T:4^4
+V03	26	y	1	B:y A:y P:y T:y
+V03	27	8^4	1	B:8^4 A:8^4 P:8^4 T:8^4
+V03	28	F	1	B:F A:F P:F T:F
+V03	29	p	1	B:p A:p P:p T:p
+V03	30	t^5	1	B:t^5 A:t^5 P:t^5 T:t^5
+V03	31	c	1	B:c A:c P:c T:c
+V03	32	Oslash	1	B:Oslash A:Oslash P:phix T:Oslash
+V03	33	7^5	1	B:7^5 A:7^5 P:7^5 T:7^5
+V03	34	6^5	1	B:6^5 A:6^5 P:6^1 T:6^5
+V03	35	d	1	B:d A:d P:d T:d
+V03	36	8^4	1	B:8^4 A:8^4 P:8^4 T:8^4
+V03	37	r^4	1	B:r^4 A:r^4 P:x^4 T:r^4
+V03	38	t^4	1	B:t^4 A:t^4 P:t^4 T:t^4
+V03	39	7^5	1	B:7^5 A:7^5 P:7^5 T:7^5
+V03	40	W	1	B:W A:W P:W T:W
+V03	41	A	1	B:A A:A P:A T:A
+V03	42	2^5	1	B:2^5 A:2^5 P:2^5 T:2^5
+V03	43	d	1	B:d A:d P:d T:d
+V03	44	z^5	1	B:z^5 A:z^5 P:2^5 T:2^5
+V03	45	8^2	1	B:8^2 A:8^2 P:8^2 T:8^2
+V03	46	W	1	B:W A:W P:W T:W
+V03	47	y	1	B:y A:y P:y T:y
+V04	1	?	1	B:? A:? P:? Qb:? T:w
+V04	2	t^5	1	B:t^5 A:t^5 P:t^5 Qa:L^r^5 Qb:t^5 T:t^5
+V04	3	c	1	B:c A:c P:c Qa:c Qb:c T:c
+V04	4	Z	1	B:Z A:Z P:Z Qa:Z Qb:Z T:Z
+V04	5	7^2	1	B:7^2 A:7^2 P:7^2 Qa:7^2 Qb:7^2 T:7^2
+V04	6	6^2	1	B:6^2 A:6^2 P:6^2 Qa:6^2 Qb:6^2 T:6^2
+V04	7	d	1	B:d A:d P:d Qa:d Qb:d T:d
+V04	8	8^2	1	B:8^2 A:8^2 P:8^2 Qa:8^2 Qb:8^2 T:8^2
+V04	9	3^3	1	B:3^3 A:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+V04	10	y^3	1	B:y^3 A:y^3 P:y^3 Qa:y^3 Qb:y^3 T:y^3
+V04	11	h	1	B:h A:h P:h Qa:h Qb:h T:h
+V04	12	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V04	13	rf	1	B:rf A:rf P:x Qa:x Qb:x T:x
+V04	14	7^5	1	B:7^5 A:7^5 P:7^5 Qa:7^5 Qb:7^3 T:7^5
+V04	15	D	1	B:D A:D P:D Qa:D Qb:D T:D
+V04	16	9^4	1	B:9^4 A:9^4 P:9^4 Qa:9^4 Qb:9^4 T:9^4
+V04	17	y	2B	B:y A:O P:7 Qa:y Qb:7 T:y
+V04	18	4^2	2A	B:9^2 A:4^2 P:4^2 Qa:4^2 Qb:4^2 T:4^2
+V04	19	t^2	1	B:t^2 A:t^2 P:t^2 Qa:t^2 Qb:t^2 T:t^2
+V04	20	T	1	B:T A:T P:T Qa:T Qb:T T:r
+V04	21	3	1	B:3 A:3 P:3 Qa:3 Qb:3 T:3
+V04	22	9^4	1	B:9^4 A:9^4 P:9^4 Qa:9^4 Qb:9^4 T:9^4
+V04	23	7^4	1	B:7^4 A:7^4 P:7^4 Qa:7^4 Qb:7^4 T:7^4
+V04	24	3^3	1	B:3^3 A:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+V04	25	s	1	B:s A:s P:0 Qa:s Qb:s T:6
+V04	26	Oslash	1	B:Oslash A:Oslash P:phix Qa:phix Qb:phix T:Oslash
+V04	27	7^3	1	B:7^3 A:7^3 P:7^3 Qa:7^3 Qb:7^3 T:7^3
+V04	28	2^1	1	B:2^1 A:2^1 P:2 Qa:2^1 Qb:2^1 T:2^1
+V04	29	W	1	B:W A:W P:W^1 Qa:W Qb:W T:W
+V04	30	8^2	1	B:8^2 A:8^2 P:8^2 Qa:8^2 Qb:8^2 T:8^2
+V04	31	Q	1	B:Q A:Q P:Q Qa:Q Qb:Q T:Q
+V04	32	c	1	B:c A:c P:c Qa:c Qb:c T:c
+V04	33	6^5	1	B:6^5 A:6^5 P:6^1 Qa:6^5 Qb:6^5 T:6^5
+V04	34	ss	1	B:ss A:ss P:ss Qa:ss Qb:F T:ss
+V04	35	3	1	B:3 A:3 P:3 Qa:3 Qb:3 T:3
+V04	36	g#	1	B:g# A:g# P:t# Qa:t# Qb:g^n T:g#
+V04	37	w	1	B:w A:w P:w Qa:w Qb:w T:w
+V04	38	O	1	B:O A:O P:O Qa:O Qb:O T:O
+V04	39	x^2	1	B:x^2 A:x^2 P:x^2 Qa:x^2 Qb:x^2 T:x^2
+V04	40	7^2	1	B:7^2 A:7^2 P:7^2 Qa:7^2 Qb:7^2 T:7^2
+V04	41	W	1	B:W A:W P:W Qa:W Qb:W T:W
+V04	42	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V04	43	Z^1	1	B:Z^1 A:Z^1 P:Z Qa:Z Qb:Z T:Z
+V04	44	7^4	1	B:7^4 A:7^4 P:7^4 Qa:7^4 Qb:7^4 T:7^4
+V04	45	6^5	1	B:6^5 A:6^5 P:6 Qa:6^5 Qb:6^5 T:6^5
+V04	46	d	1	B:d A:d P:d Qa:d Qb:d T:d
+V04	47	8^4	1	B:8^4 A:8^4 P:8^4 Qa:8^4 Qb:8^4 T:8^4
+V04	48	a	1	B:a A:a P:a Qa:a Qb:a T:a
+V04	49	Qu	1	B:Qu A:Qu P:Qu Qa:Qu Qb:Qu T:Qu
+V05	1	D^n	1	B:D^n A:D^n P:D^n Qa:D^n Qb:D^n T:D^n
+V05	2	5^2	1	B:5^2 A:5^2 P:5^2 Qa:5^2 Qb:5^2 T:5^2
+V05	3	3^3	1	B:3^3 A:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+V05	4	8^5	1	B:8^5 A:8^5 P:8^5 Qa:8^5 Qb:8^5 T:8^5
+V05	5	F	1	B:F A:F P:F Qa:F Qb:F T:F
+V05	6	z^2	1	B:z^2 A:z^2 P:2^2 Qa:2^2 Qb:2^2 T:2^2
+V05	7	r^1	2A	B:r^3 A:r^1 P:7^1 Qa:r^1 Qb:7^1 T:r^1
+V05	8	?^4	1	B:?^4 A:?^4 P:?^4 Qa:?^4 Qb:?^4 T:?
+V05	9	?	2B	B:? A:z^? P:? Qa:? Qb:2 T:?
+V05	10	t^2	1	B:t^2 A:t^2 P:?^2 Qa:t^2 Qb:t^2 T:t^2
+V05	11	x^4	1	B:x^4 A:x^4 P:x^4 Qa:x^4 Qb:x^4 T:x^4
+V05	12	z^4	2B	B:z^4 A:r^4 P:7^4 Qa:2^4 Qb:2^4 T:2^4
+V05	13	r^4	1	B:r^4 A:r^4 P:r^4 Qa:r^4 Qb:r^4 T:r^4
+V05	14	3^4	1	B:3^4 A:3^4 P:3^4 Qa:3^4 Qb:3^4 T:3^4
+V05	15	7	1	B:7 A:7 P:2 Qa:7 Qb:7 T:7
+V05	16	7^4	1	B:7^4 A:7^4 P:7^4 Qa:7^4 Qb:7^4 T:7^4
+V05	17	r^4	1	B:r^4 A:r^4 P:x^4 Qa:r^4 Qb:r^4 T:r^4
+V05	18	z^1	1	B:z^1 A:z^1 P:2^1 Qa:2^1 Qb:2^1 T:2^1
+V05	19	7^4	1	B:7^4 A:7^4 P:7^4 Qa:7^4 Qb:7^4 T:7^4
+V05	20	F	1	B:F A:F P:ss Qa:F Qb:F T:F
+V05	21	x^4	1	B:x^4 A:x^4 P:x^4 Qa:x^4 Qb:x^4 T:x^4
+V05	22	y^2	1	B:y^2 A:y^2 P:y^2 Qa:y^2 Qb:7^2 T:y^2
+V05	23	d	1	B:d A:d P:d Qa:d Qb:d T:d
+V05	24	g^4	1	B:g^4 A:g^4 P:g^4 Qa:g^4 Qb:g^4 T:g^4
+V05	25	3^3	1	B:3^3 A:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+V05	26	T^m	1	B:T^m A:T^m P:T^m Qa:T^m Qb:T^m T:T^m
+V05	27	w	1	B:w A:w P:w Qa:w Qb:w T:w
+V05	28	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V05	29	8^5	1	B:8^5 A:8^5 P:8^5 Qa:8^5 Qb:8^5 T:8^5
+V05	30	x^4	1	B:x^4 A:x^4 P:x^4 Qa:x^4 Qb:x^4 T:x^4
+V05	31	F^e	1	B:F^e A:F^e P:F Qa:F^5 Qb:F^5 T:F^5
+V05	32	D	1	B:D A:D P:D Qa:D Qb:D T:D
+V05	33	M	1	B:M A:M P:M Qa:M Qb:M T:M
+V05	34	T	1	B:T A:T P:T Qa:T Qb:T T:r
+V05	35	3	1	B:3 A:3 P:3 Qa:3 Qb:3 T:h
+V05	36	3^5	1	B:3^5 A:3^5 P:3^5 Qa:3^5 Qb:3^5 T:3^5
+V05	37	3^1	1	B:3^1 A:3^1 P:3^1 Qa:3^1 Qb:3^1 T:3^1
+V05	38	{2^3/z^3}	2?	B:z^3 A:2^3 P:2^3 Qa:2^3 Qb:2^3 T:2^3
+V05	39	8^5	1	B:8^5 A:8^5 P:8^5 Qa:8^5 Qb:8^5 T:8^5
+V05	40	7^4	1	B:7^4 A:7^4 P:7^4 Qa:7^4 Qb:7^4 T:7^4
+V05	41	3^3	1	B:3^3 A:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+V06	1	t^3	1	B:t^3 A:t^3 P:t^3 T:t^3
+V06	2	Q	1	B:Q A:Q P:Q T:Q
+V06	3	y	1	B:y A:y P:y T:y
+V06	4	8^4	1	B:8^4 A:8^4 P:8^4 T:8^4
+V06	5	F	1	B:F A:F P:F T:F
+V06	6	R	1	B:R A:R P:R T:R
+V06	7	2	1	B:2 A:2 P:2 T:2
+V06	8	0	1	B:0 A:0 P:0 T:0
+V06	9	W	1	B:W A:W P:W T:W
+V06	10	y	1	B:y A:y P:y T:y
+V06	11	r^1	1	B:r^1 A:r^1 P:r^1 T:r^1
+V06	12	c	1	B:c A:c P:c T:c
+V06	13	8^5	1	B:8^5 A:8^5 P:8^5 T:8^5
+V06	14	ss	1	B:ss A:ss P:ss T:ss
+V06	15	w	1	B:w A:w P:w T:w
+V06	16	t^2	1	B:t^2 A:t^2 P:t^2 T:t^2
+V06	17	3^3	1	B:3^3 A:3^3 P:3^3 T:3^3
+V06	18	S^1	1	B:S^1 A:S^1 P:5^1 T:5^5
+V06	19	h	1	B:h A:h P:h T:h
+V06	20	S^4	1	B:S^4 A:S^4 P:S^4 T:S^4
+V06	21	s	1	B:s A:s P:0 T:6
+V06	22	8^3	1	B:8^3 A:8^3 P:8^3 T:8^3
+V06	23	8^4	1	B:8^4 A:8^4 P:8^4 T:8^4
+V06	24	A	1	B:A A:A P:A T:A
+V06	25	6^3	1	B:6^3 A:6^3 P:6^3 T:6^3
+V06	26	Z	1	B:Z A:Z P:Z T:Z
+V06	27	7^2	1	B:7^2 A:7^2 P:7^2 T:7^2
+V06	28	9^4	1	B:9^4 A:9^4 P:9^4 T:9^4
+V06	29	r#	1	B:r# A:r# P:t# T:t#
+V06	30	3	1	B:3 A:3 P:3 T:3
+V06	31	n#	1	B:n# A:n# P:n T:n#
+V06	32	Y	1	B:Y A:Y P:+ T:Y
+V06	33	p	1	B:p A:p P:p T:p
+V06	34	y	1	B:y A:y P:y T:y
+V06	35	7^3	1	B:7^3 A:7^3 P:7^3 T:7^3
+V06	36	s	1	B:s A:s P:0 T:6
+V06	37	z^2	1	B:z^2 A:z^2 P:2^2 T:2^2
+V06	38	y	1	B:y A:y P:y T:y
+V06	39	Oslash	1	B:Oslash A:Oslash P:phix T:Oslash
+V06	40	7^2	1	B:7^2 A:7^2 P:7^2 T:7^2
+V06	41	3^3	1	B:3^3 A:3^3 P:3^3 T:3^3
+V06	42	2	1	B:2 A:2 P:2 T:2
+V06	43	5^3	1	B:5^3 A:5^3 P:5^3 T:5^3
+V06	44	x^5	1	B:x^5 A:x^5 P:x^5 T:x^5
+V06	45	5	1	B:5 A:5 P:5 T:5
+V06	46	z^4	1	B:z^4 A:z^4 P:2^4 T:2^4
+V06	47	y	1	B:y A:y P:y T:y
+V06	48	8^2	1	B:8^2 A:8^2 P:8^2 T:8^2
+V07	1	x^5	1	B:x^5 A:x^5 P:x^1 T:x^5
+V07	2	y	1	B:y A:y P:y T:y
+V07	3	z^4	1	B:z^4 A:z^4 P:2^4 T:2^4
+V07	4	F	1	B:F A:F P:F T:F
+V07	5	?	1	B:? A:? P:1 T:1
+V07	6	4	2A	B:9 A:4 P:4 T:4
+V07	7	5^3	1	B:5^3 A:5^3 P:5^3 T:5^3
+V07	8	x^5	1	B:x^5 A:x^5 P:x^5 T:x^5
+V07	9	2	1	B:2 A:2 P:2 T:2
+V07	10	2	1	B:2 A:2 P:2 T:2
+V07	11	Q	1	B:Q A:Q P:Q T:Q
+V07	12	c	1	B:c A:c P:c T:c
+V07	13	S^5	1	B:S^5 A:S^5 P:S^1 T:S^5
+V07	14	x^4	1	B:x^4 A:x^4 P:x^4 T:x^4
+V07	15	Q	1	B:Q A:Q P:Q T:Q
+V07	16	phix	1	B:phix A:phix P:phix T:phix
+V07	17	Q	1	B:Q A:Q P:Q T:Q
+V07	18	d	1	B:d A:d P:d T:d
+V07	19	z^3	1	B:z^3 A:z^3 P:2^3 T:2^3
+V07	20	8^2	1	B:8^2 A:8^2 P:8^2 T:8^2
+V07	21	M	1	B:M A:M P:M T:M
+V07	22	Q	1	B:Q A:Q P:Q T:Q
+V07	23	a	1	B:a A:a P:a T:a
+V07	24	3^3	1	B:3^3 A:3^3 P:3^3 T:3^3
+V07	25	5^3	1	B:5^3 A:5^3 P:5^3 T:5^3
+V07	26	t^1	1	B:t^1 A:t^1 P:t^1 T:t^1
+V07	27	w	1	B:w A:w P:w T:w
+V07	28	d	1	B:d A:d P:d T:d
+V07	29	r^3	1	B:r^3 A:r^3 P:r^3 T:r^3
+V07	30	t^4	1	B:t^4 A:t^4 P:t^4 T:t^4
+V07	31	x^3	1	B:x^3 A:x^3 P:x^3 T:x^3
+V07	32	z^4	1	B:z^4 A:z^4 P:2^4 T:2^4
+V07	33	y	1	B:y A:y P:y T:y
+V07	34	8^3	1	B:8^3 A:8^3 P:8^3 T:8^3
+V07	35	h	1	B:h A:h P:h T:h
+V07	36	d	1	B:d A:d P:d T:d
+V07	37	r^3	1	B:r^3 A:r^3 P:7^3 T:r^3
+V07	38	F	1	B:F A:F P:F T:F
+V07	39	8^1	1	B:8^1 A:8^1 P:8^1 T:8^1
+V07	40	0	1	B:0 A:0 P:0 T:0
+V07	41	8^3	1	B:8^3 A:8^3 P:8^3 T:8^3
+V07	42	r^3	1	B:r^3 A:r^3 P:7^3 T:r^3
+V07	43	5^4	1	B:5^4 A:5^4 P:5^4 T:5^4
+V07	44	t#	1	B:t# A:t# P:t# T:t#
+V07	45	Q	1	B:Q A:Q P:Q T:Q
+V07	46	7^5	1	B:7^5 A:7^5 P:7^1 T:7^5
+V07	47	n#	1	B:n# A:n# P:n T:n#
+V07	48	O	1	B:O A:O P:7 T:O
+V08	1	3^5	1	B:3^5 A:3^5 P:3^5 Qa:3^5 Qb:3^5 T:3^5
+V08	2	6^2	1	B:6^2 A:6^2 P:6^2 Qa:6^2 Qb:6^2 T:6^2
+V08	3	D^1	1	B:D^1 A:D^1 P:D^1 Qa:D^1 Qb:D^1 T:D^1
+V08	4	4^3	2A	B:9^3 A:4^3 P:4^3 Qa:4^3 Qb:4^3 T:4^3
+V08	5	O	1	B:O A:O P:7 Qa:7 Qb:7 T:O
+V08	6	d	1	B:d A:d P:d Qa:d Qb:d T:d
+V08	7	t^3	1	B:t^3 A:t^3 P:t^3 Qa:t^3 Qb:t^3 T:t^3
+V08	8	W	1	B:W A:W P:W Qa:W Qb:W T:W
+V08	9	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V08	10	x^5	1	B:x^5 A:x^5 P:x^1 Qa:x^5 Qb:x^5 T:x^5
+V08	11	w	1	B:w A:w P:w Qa:w Qb:w T:w
+V08	12	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V08	13	z^3	1	B:z^3 A:z^3 P:2^3 Qa:2^3 Qb:2^3 T:2^3
+V08	14	h	1	B:h A:h P:h Qa:h Qb:h T:h
+V08	15	A	1	B:A A:A P:A Qa:A Qb:A T:A
+V08	16	6^5	1	B:6^5 A:6^5 P:6^1 Qa:6^1 Qb:6^1 T:6^5
+V08	17	G	1	B:G A:G P:d Qa:d Qb:d T:d
+V08	18	t^5	1	B:t^5 A:t^5 P:t^5 Qa:t^5 Qb:t^5 T:t^5
+V08	19	F	1	B:F A:F P:F Qa:F Qb:F T:F
+V08	20	2^2	1	B:2^2 A:2^2 P:2^2 Qa:2^2 Qb:2^2 T:2^2
+V08	21	d	1	B:d A:d P:d Qa:d Qb:d T:d
+V08	22	4^2	2A	B:9^2 A:4^2 P:4^2 Qa:4^2 Qb:4^2 T:4^2
+V08	23	G	1	B:G A:G P:d Qa:G Qb:G T:G
+V08	24	t^2	1	B:t^2 A:t^2 P:t^2 Qa:t^2 Qb:t^2 T:t^5
+V08	25	Q	1	B:Q A:Q P:Q Qa:Q Qb:Q T:Q
+V08	26	c	1	B:c A:c P:c Qa:c Qb:c T:c
+V08	27	7^4	1	B:7^4 A:7^4 P:7 Qa:7^4 Qb:7^4 T:7^4
+V08	28	s	1	B:s A:s P:0^4 Qa:s Qb:s T:6
+V08	29	8^2	1	B:8^2 A:8^2 P:8^2 Qa:8^2 Qb:8^2 T:8^2
+V08	30	3^4	1	B:3^4 A:3^4 P:3^4 Qa:3^4 Qb:3^4 T:3^4
+V08	31	L	1	B:L A:L P:+ Qa:L Qb:L T:L
+V08	32	Q	1	B:Q A:Q P:Q Qa:Q Qb:Q T:Q
+V08	33	4^4	2A	B:9^4 A:4^4 P:4^4 Qa:4^4 Qb:4^4 T:4^4
+V08	34	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V08	35	8^4	1	B:8^4 A:8^4 P:8^4 Qa:8^4 Qb:8^4 T:8^4
+V08	36	3^5	1	B:3^5 A:3^5 P:3 Qa:3^5 Qb:3^5 T:3^5
+V08	37	d	1	B:d A:d P:d^5 Qa:d Qb:d T:d
+V08	38	{5^4/5^2}	2?	B:5^2 A:5^4 P:5 Qa:5 Qb:5 T:5
+V08	39	r^5	1	B:r^5 A:r^5 P:7^5 Qa:7^5 Qb:r^5 T:r^5
+V08	40	7^5	1	B:7^5 A:7^5 P:7^5 Qa:7^5 Qb:7^5 T:7^5
+V08	41	5^4	1	B:5^4 A:5^4 P:5^4 Qa:5^4 Qb:5^4 T:5^4
+V08	42	ss	1	B:ss A:ss P:ss Qa:ss Qb:ss T:ss
+V08	43	3	1	B:3 A:3 P:3 Qa:3 Qb:3 T:3
+V08	44	W	1	B:W A:W P:W Qa:W Qb:W T:W
+V08	45	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V08	46	r^1	1	B:r^1 A:r^1 P:r^1 Qa:r^1 Qb:r^1 T:r^1
+V08	47	S^4	1	B:S^4 A:S^4 P:S^4 Qa:S^4 Qb:S^4 T:S^4
+V08	48	s	1	B:s A:s P:0 Qa:s Qb:s T:6
+V08	49	8^4	1	B:8^4 A:8^4 P:8^4 Qa:8^1 Qb:8^1 T:8^4
+V08	50	t	1	B:t A:t P:t Qa:t Qb:t T:t
+V08	51	7^2	1	B:7^2 A:7^2 P:7^2 Qa:7^2 Qb:7^2 T:7^2
+V08	52	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V09	1	8^3	1	B:8^3 A:8^3 P:8^3 Qa:8^3 Qb:8^3 T:8^3
+V09	2	Q	1	B:Q A:Q P:Q Qa:Q Qb:Q T:Q
+V09	3	7^4	1	B:7^4 A:7^4 P:7^4 Qa:7^4 Qb:7^4 T:7^4
+V09	4	F	1	B:F A:F P:F Qa:F Qb:F T:F
+V09	5	G^1	1	B:G^1 A:G^1 P:G^1 Qa:G^1 Qb:G^1 T:G^1
+V09	6	4	2A	B:9 A:4 P:4 Qa:4 Qb:4 T:4
+V09	7	5^3	1	B:5^3 A:5^3 P:5^3 Qa:5^3 Qb:5^3 T:5^3
+V09	8	3^3	1	B:3^3 A:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+V09	9	phix	1	B:phix A:phix P:phix Qa:phix Qb:phix T:phix
+V09	10	Q	1	B:Q A:Q P:Q Qa:Q Qb:Q T:Q
+V09	11	s	1	B:s A:s P:0 Qa:s Qb:s T:6
+V09	12	0	1	B:0 A:0 P:0 Qa:0 Qb:0 T:0
+V09	13	7^3	1	B:7^3 A:7^3 P:7^3 Qa:7^3 Qb:7^3 T:7^3
+V09	14	9^4	1	B:9^4 A:9^4 P:9^4 Qa:9^4 Qb:9^4 T:9^4
+V09	15	8^4	1	B:8^4 A:8^4 P:8^4 Qa:8^4 Qb:8^4 T:8^4
+V09	16	g	2A	B:9 A:g P:g^4 Qa:g Qb:g T:g
+V09	17	2	1	B:2 A:2 P:2 Qa:2 Qb:2 T:2
+V09	18	x^3	1	B:x^3 A:x^3 P:x^3 Qa:x^3 Qb:x^3 T:x^3
+V09	19	2^4	1	B:2^4 A:2^4 P:2^4 Qa:2^4 Qb:2^4 T:2^4
+V09	20	7^5	1	B:7^5 A:7^5 P:7^5 Qa:7^5 Qb:7^5 T:7^5
+V09	21	5^4	1	B:5^4 A:5^4 P:5^4 Qa:5^4 Qb:5^4 T:5^4
+V09	22	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V09	23	8^4	1	B:8^4 A:8^4 P:8^4 Qa:8^4 Qb:8^4 T:8^4
+V09	24	D	1	B:D A:D P:D Qa:D Qb:D T:D
+V09	25	W	1	B:W A:W P:W Qa:W Qb:W T:W
+V09	26	O	1	B:O A:O P:O Qa:7 Qb:O T:O
+V09	27	rf^2	1	B:rf^2 A:rf^2 P:x^2 Qa:x^2 Qb:x^2 T:x^2
+V09	28	t^2	1	B:t^2 A:t^2 P:t^2 Qa:t^2 Qb:t^2 T:t^2
+V09	29	h	1	B:h A:h P:h Qa:h Qb:h T:h
+V09	30	c	1	B:c A:c P:c Qa:c Qb:c T:c
+V09	31	r^4	1	B:r^4 A:r^4 P:r^4 Qa:7^4 Qb:r^4 T:r^4
+V09	32	z^1	1	B:z^1 A:z^1 P:2^1 Qa:2^1 Qb:2^1 T:2^1
+V09	33	7^2	1	B:7^2 A:7^2 P:7^2 Qa:7^2 Qb:7^2 T:7^2
+V09	34	F	1	B:F A:F P:F Qa:F Qb:F T:F
+V09	35	r^4	1	B:r^4 A:r^4 P:r^4 Qa:r^4 Qb:r^4 T:r^4
+V09	36	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V09	37	g^5	1	B:g^5 A:g^5 P:9^5 Qa:g^5 Qb:g^5 T:g^5
+V09	38	r^1	1	B:r^1 A:r^1 P:r^1 Qa:r^1 Qb:r^1 T:r^1
+V09	39	s	1	B:s A:s P:0 Qa:s Qb:s T:6
+V09	40	6^4	1	B:6^4 A:6^4 P:6^4 Qa:6^4 Qb:6^4 T:6^4
+V09	41	w	1	B:w A:w P:del Qa:w Qb:w T:0
+V09	42	8^2	1	B:8^2 A:8^2 P:8^2 Qa:8^2 Qb:8^2 T:8^2
+V09	43	F	1	B:F A:F P:F Qa:F Qb:F T:F
+V09	44	r^4	1	B:r^4 A:r^4 P:r^4 Qa:r^4 Qb:r^4 T:r^4
+V09	45	x^3	1	B:x^3 A:x^3 P:x^3 Qa:x^3 Qb:x^3 T:x^3
+V09	46	2	1	B:2 A:2 P:2 Qa:2 Qb:2 T:2
+V09	47	0	1	B:0 A:0 P:0 Qa:0 Qb:0 T:0
+V10	1	rf^3	1	B:rf^3 A:rf^3 P:x^3 Qa:2^3 Qb:2^3 T:2^3
+V10	2	5^2	1	B:5^2 A:5^2 P:5^2 Qa:5^2 Qb:5^2 T:5^2
+V10	3	9^2	1	B:9^2 A:9^2 P:9^2 Qa:9^2 Qb:9^2 T:9^2
+V10	4	t^2	1	B:t^2 A:t^2 P:t^2 Qa:t^2 Qb:t^2 T:t^2
+V10	5	a	1	B:a A:a P:a Qa:a Qb:Qu T:a
+V10	6	3	1	B:3 A:3 P:3 Qa:3 Qb:3 T:3
+V10	7	ss	1	B:ss A:ss P:ss Qa:ss Qb:ss T:ss
+V10	8	h	1	B:h A:h P:h Qa:h Qb:h T:h
+V10	9	c	1	B:c A:c P:c Qa:c Qb:c T:c
+V10	10	8^5	1	B:8^5 A:8^5 P:8^5 Qa:8^5 Qb:8^1 T:8^5
+V10	11	d	1	B:d A:d P:d Qa:d Qb:d T:d
+V10	12	r^3	1	B:r^3 A:r^3 P:r^3 Qa:r^3 Qb:r^3 T:r^3
+V10	13	t^2	1	B:t^2 A:t^2 P:t^2 Qa:t^2 Qb:t^2 T:t^2
+V10	14	W	1	B:W A:W P:W Qa:W Qb:W T:W
+V10	15	z^3	1	B:z^3 A:z^3 P:2^3 Qa:2^3 Qb:2^3 T:2^3
+V10	16	2^5	1	B:2^5 A:2^5 P:2^5 Qa:2^5 Qb:2^5 T:2^5
+V10	17	t#	1	B:t# A:t# P:t# Qa:t# Qb:t# T:t#
+V10	18	Q	1	B:Q A:Q P:Q Qa:Q Qb:Q T:Q
+V10	19	7^4	1	B:7^4 A:7^4 P:7^4 Qa:7^4 Qb:7^4 T:7^4
+V10	20	t^2	1	B:t^2 A:t^2 P:t^2 Qa:t^2 Qb:t^2 T:t^2
+V10	21	h	1	B:h A:h P:h Qa:h Qb:h T:h
+V10	22	rf	1	B:rf A:rf P:x Qa:x Qb:x T:c
+V10	23	O	1	B:O A:O P:O Qa:O Qb:O T:O
+V10	24	G	1	B:G A:G P:d Qa:G Qb:G T:G
+V10	25	t^3	1	B:t^3 A:t^3 P:t^3 Qa:t^3 Qb:4^3 T:t^3
+V10	26	5^2	1	B:5^2 A:5^2 P:5^2 Qa:5^2 Qb:5^2 T:5^2
+V10	27	3^2	1	B:3^2 A:3^2 P:3^2 Qa:3^2 Qb:3^2 T:3^2
+V11	1	z^3	1	B:z^3 A:z^3 T:?^3
+V11	2	d	1	B:d A:d P:d T:d
+V11	3	z^5	1	B:z^5 A:z^5 P:2^5 T:2^5
+V11	4	x^2	1	B:x^2 A:x^2 P:x^2 T:x^2
+V11	5	s	1	B:s A:s P:0 T:6
+V11	6	6^3	1	B:6^3 A:6^3 P:6^5 T:6^3
+V11	7	r^3	1	B:r^3 A:r^3 P:7^3 T:7^3
+V11	8	8^1	1	B:8^1 A:8^1 P:8^1 T:8^1
+V11	9	3	1	B:3 A:3 P:3 T:3
+V11	10	x^4	1	B:x^4 A:x^4 P:x^4 T:x^4
+V11	11	M	1	B:M A:M P:M T:M
+V11	12	r^3	1	B:r^3 A:r^3 P:r^3 T:r^3
+V11	13	6	2A	B:6^1 A:6 P:6 T:6
+V11	14	O	1	B:O A:O P:O T:O
+V11	15	3^3	1	B:3^3 A:3^3 P:3^3 T:3^3
+V11	16	d	1	B:d A:d P:d T:d
+V11	17	t^4	1	B:t^4 A:t^4 P:t^4 T:t^4
+V11	18	h	1	B:h A:h P:h T:h
+V11	19	c	1	B:c A:c P:c T:c
+V11	20	Z	1	B:Z A:Z P:Z T:Z
+V11	21	7^2	1	B:7^2 A:7^2 P:7^2 T:7^2
+V11	22	r^4	1	B:r^4 A:r^4 P:r^4 T:r^4
+V11	23	M	1	B:M A:M P:M T:M
+V11	24	D	1	B:D A:D P:D T:D
+V11	25	{r^3/rf^3}	2?	B:rf^3 A:r^3 P:x^3 T:r^3
+V11	26	y^5	1	B:y^5 A:y^5 P:y^5 T:y^5
+V11	27	x^2	1	B:x^2 A:x^2 P:x^2 T:x^2
+V11	28	d	1	B:d A:d P:d T:d
+V11	29	3^3	1	B:3^3 A:3^3 P:3^3 T:3^3
+V11	30	t^5	1	B:t^5 A:t^5 P:t^5 T:t^5
+V11	31	8^3	1	B:8^3 A:8^3 P:8^3 T:8^2
+V11	32	Y	1	B:Y A:Y P:8 T:8^4
+V11	33	t^4	1	B:t^4 A:t^4 P:t^4 T:t^4
+V11	34	3^4	1	B:3^4 A:3^4 P:3^4 T:3^5
+V11	35	c	1	B:c A:c P:? T:c
+V11	36	5^5	1	B:5^5 A:5^5 P:5^5 T:5^5
+V11	37	y	1	B:y A:y P:y T:y
+V11	38	3^5	1	B:3^5 A:3^5 P:3^5 T:3^5
+V11	39	7^4	1	B:7^4 A:7^4 P:7^4 T:7^4
+V11	40	Q	1	B:Q A:Q P:Q T:Q
+V11	41	n	1	B:n A:n P:n T:n
+V11	42	7^4	1	B:7^4 A:7^4 P:7^4 T:7^4
+V11	43	x^1	1	B:x^1 A:x^1 P:x^1 T:x^5
+V11	44	8^3	1	B:8^3 A:8^3 P:8^3 T:8^3
+V11	45	h	1	B:h A:h P:h T:h
+V11	46	7^2	1	B:7^2 A:7^2 P:w^2 T:7^2
+V11	47	5^5	1	B:5^5 A:5^5 P:5^5 T:5^5
+V11	48	F	1	B:F A:F P:F T:F
+V11	49	M	1	B:M A:M P:M T:M
+V12	1	x	1	B:x A:x P:x T:0
+V12	2	7^4	1	B:7^4 A:7^4 P:7^4 T:7^4
+V12	3	3^2	1	B:3^2 A:3^2 P:3^2 T:3^2
+V12	4	6^5	1	B:6^5 A:6^5 P:6^5 T:6^5
+V12	5	ss	1	B:ss A:ss P:ss T:ss
+V12	6	W	1	B:W A:W P:W T:W
+V12	7	t^2	1	B:t^2 A:t^2 P:t^2 T:t^2
+V12	8	5^2	1	B:5^2 A:5^2 P:5^2 T:5^2
+V12	9	c	1	B:c A:c P:c T:c
+V12	10	8^3	1	B:8^3 A:8^3 P:8^3 T:8^3
+V12	11	4^3	2A	B:9^3 A:4^3 P:4^3 T:4^3
+V12	12	Y	1	B:Y A:Y P:V T:O
+V12	13	d	1	B:d A:d P:d T:d
+V12	14	t^3	1	B:t^3 A:t^3 P:t^3 T:t^3
+V12	15	3^2	1	B:3^2 A:3^2 P:3^2 T:3^2
+V12	16	6^2	1	B:6^2 A:6^2 P:6^2 T:6^2
+V12	17	8^1	1	B:8^1 A:8^1 P:8^1 T:8^1
+V12	18	0	1	B:0 A:0 P:0 T:0
+V12	19	8^1	1	B:8^1 A:8^1 P:8^4 T:8^3
+V12	20	r^5	2A	B:r^1 A:r^5 P:r^5 T:r^5
+V12	21	y	1	B:y A:y P:y T:y
+V12	22	0	1	B:0 A:0 P:0 T:0
+V12	23	8^3	1	B:8^3 A:8^3 P:8^3 T:8^3
+V12	24	D	1	B:D A:D P:D T:D
+V12	25	6^5	1	B:6^5 A:6^5 P:6^5 T:6^5
+V12	26	d	1	B:d A:d P:d T:d
+V12	27	8^3	1	B:8^3 A:8^3 P:8^3 T:8^3
+V12	28	7^5	1	B:7^5 A:7^5 P:7^5 T:7^5
+V12	29	n#	1	B:n# A:n# P:n T:n#
+V12	30	O	1	B:O A:O P:7 T:O
+V12	31	3^3	1	B:3^3 A:3^3 P:3^3 T:3^3
+V12	32	S^5	1	B:S^5 A:S^5 P:5^5 T:S^5
+V12	33	F	1	B:F A:F P:F T:F
+V12	34	4	2T	B:9 A:4 P:+ T:4
+V12	35	M	1	B:M A:M P:M T:M
+V12	36	6^1	1	B:6^1 A:6^1 P:W T:W
+V12	37	Y	1	B:Y A:Y P:V T:Y
+V12	38	Oslash	1	B:Oslash A:Oslash P:phix T:phix
+V12	39	7^2	1	B:7^2 A:7^2 P:7^2 T:7^2
+V12	40	9^5	1	B:9^5 A:9^5 P:9^5 T:9^5
+V12	41	d	1	B:d A:d P:d T:d
+V12	42	r^3	1	B:r^3 A:r^3 P:r^3 T:r^3
+V12	43	5^4	1	B:5^4 A:5^4 P:5^4 T:5^4
+V12	44	G	1	B:G A:G P:d T:G
+V12	45	x^3	1	B:x^3 A:x^3 P:x^3 T:x^3
+V12	46	Y	1	B:Y A:Y P:V T:Y
+V12	47	3^3	1	B:3^3 A:3^3 P:3^3 T:3^3
+V12	48	s	1	B:s A:s P:0
+V12	49	6^2	1	B:6^2 A:6^2 P:6^2 T:6^2
+V12	50	s	1	B:s A:s P:G T:6
+V13	1	8^2	1	B:8^2 A:8^2 P:8^2 T:8^2
+V13	2	D	1	B:D A:D P:D T:D
+V13	3	r^3	1	B:r^3 A:r^3 P:r^3 T:r^3
+V13	4	Z	1	B:Z A:Z P:Z T:Z
+V13	5	7^1	1	B:7^1 A:7^1 P:7^1 T:7^2
+V13	6	O	1	B:O A:O P:O T:O
+V13	7	9^3	1	B:9^3 A:9^3 P:9^3 T:9
+V13	8	h	1	B:h A:h P:h T:h
+V13	9	D^n	1	B:D^n A:D^n P:D^n T:D^n
+V13	10	6^3	1	B:6^3 A:6^3 P:6^3 T:6^3
+V13	11	3	1	B:3 A:3 P:3 T:3
+V13	12	z^4	1	B:z^4 A:z^4 P:2^4 T:2^4
+V13	13	7^4	1	B:7^4 A:7^4 P:7^4 T:7^4
+V13	14	2	1	B:2 A:2 P:2 T:2
+V13	15	3^2	1	B:3^2 A:3^2 P:3^2 T:3^2
+V13	16	G	1	B:G A:G P:d T:G
+V13	17	t^3	2T	B:t^2 A:t^3 P:t T:t^3
+V13	18	z^2	1	B:z^2 A:z^2 P:2^2 T:2^2
+V13	19	rf^5	1	B:rf^5 A:rf^5 P:x^5 T:r^5
+V13	20	F	1	B:F A:F P:F T:F
+V13	21	T^m	1	B:T^m A:T^m P:T^m T:T^m
+V13	22	F	1	B:F A:F P:F T:F
+V13	23	S^4	1	B:S^4 A:S^4 P:S^4 T:S^4
+V13	24	s	1	B:s A:s P:0 T:6
+V13	25	8^3	1	B:8^3 A:8^3 P:8^3 T:8^3
+V13	26	3^4	1	B:3^4 A:3^4 P:3^4 T:3^4
+V13	27	c	1	B:c A:c P:c T:c
+V13	28	D^n	1	B:D^n A:D^n P:D^n T:D^n
+V13	29	r^3	1	B:r^3 A:r^3 P:r^3 T:r^3
+V13	30	G	1	B:G A:G P:d T:G
+V13	31	x^3	1	B:x^3 A:x^3 P:x^3 T:x^3
+V13	32	O	1	B:O A:O P:O T:O
+V13	33	F	1	B:F A:F P:F T:F
+V13	34	8^1	1	B:8^1 A:8^1 P:8^1 T:8^1
+V13	35	0	1	B:0 A:0 P:0 T:0
+V13	36	8^3	1	B:8^3 A:8^3 P:8^3 T:8^3
+V13	37	x^3	1	B:x^3 A:x^3 P:x^3 T:x^3
+V13	38	h	1	B:h A:h P:h T:h
+V13	39	c	1	B:c A:c P:c T:c
+V13	40	Z	1	B:Z A:Z P:Z T:Z
+V13	41	7^3	1	B:7^3 A:7^3 P:7^3 T:7
+V13	42	6^1	1	B:6^1 A:6^1 P:6^1 T:6^3
+V13	43	w	1	B:w A:w P:w T:w
+V13	44	O	1	B:O A:O P:O T:O
+V13	45	t^2	1	B:t^2 A:t^2 P:t^2 T:t^3
+V13	46	3^4	1	B:3^4 A:3^4 P:3^4 T:3^4
+V14	1	x^3	1	B:x^3 A:x^3 P:x^3 T:x^3
+V14	2	2^4	1	B:2^4 A:2^4 P:2^4 T:2^4
+V14	3	7^5	2A	B:7^1 A:7^5 P:7^5 T:7^1
+V14	4	8^3	1	B:8^3 A:8^3 P:8^3 T:8^3
+V14	5	h	1	B:h A:h P:W T:h
+V14	6	S^4	1	B:S^4 A:S^4 P:S^4 T:S^4
+V14	7	s	1	B:s A:s P:0 T:6
+V14	8	8^2	1	B:8^2 A:8^2 P:8^2 T:8^2
+V14	9	5^4	1	B:5^4 A:5^4 P:5^4 T:5^4
+V14	10	3^4	1	B:3^4 A:3^4 P:3^4 T:3^4
+V14	11	r^3	1	B:r^3 A:r^3 P:r^3 T:r^3
+V14	12	5^2	1	B:5^2 A:5^2 P:5^2 T:5^2
+V14	13	F	1	B:F A:F P:F T:F
+V14	14	3^5	1	B:3^5 A:3^5 P:3^5 T:3^5
+V14	15	t^3	1	B:t^3 A:t^3 P:t^3 T:t^3
+V14	16	5^2	1	B:5^2 A:5^2 P:5^2 T:5^2
+V14	17	3^3	1	B:3^3 A:3^3 P:3^5 T:3^5
+V14	18	M	1	B:M A:M P:M T:M
+V14	19	x^3	1	B:x^3 A:x^3 P:x^3 T:x^3
+V14	20	t^4	1	B:t^4 A:t^4 P:t^4 T:t^4
+V14	21	4^5	2A	B:9^5 A:4^5 P:4^5 T:4^5
+V14	22	7^4	1	B:7^4 A:7^4 P:7^4 T:7^4
+V14	23	z^2	1	B:z^2 A:z^2 P:2^2 T:2^2
+V14	24	r^5	1	B:r^5 A:r^5 P:r^5 T:r^5
+V14	25	t^4	1	B:t^4 A:t^4 P:t^4 T:t^4
+V14	26	ss	1	B:ss A:ss P:ss T:ss
+V14	27	p	1	B:p A:p P:p T:p
+V14	28	t^5	1	B:t^5 A:t^5 P:t^5 T:t^5
+V14	29	F	1	B:F A:F P:F T:F
+V14	30	Z	1	B:Z A:Z P:Z T:Z
+V14	31	7^2	1	B:7^2 A:7^2 P:7^2 T:7^2
+V14	32	9^5	1	B:9^5 A:9^5 P:9^5 T:9^5
+V14	33	y	1	B:y A:y P:y T:y
+V14	34	3^2	1	B:3^2 A:3^2 P:3^2 T:3^2
+V14	35	r^3	1	B:r^3 A:r^3 P:r^3 T:r^3
+V14	36	S^4	1	B:S^4 A:S^4 P:S^4 T:S^4
+V14	37	s	1	B:s A:s P:0 T:6
+V14	38	8^3	1	B:8^3 A:8^3 P:8^3 T:8^2
+V14	39	Z	1	B:Z A:Z P:Z T:Z
+V14	40	7^5	1	B:7^5 A:7^5 P:7^5 T:7^2
+V14	41	9^5	1	B:9^5 A:9^5 P:9^5 T:9^5
+V14	42	G	1	B:G A:G P:d T:G
+V14	43	x^3	1	B:x^3 A:x^3 P:x^3 T:x^3
+V14	44	a	1	B:a A:a P:a T:a
+V14	45	G	1	B:G A:G P:G^5 T:G
+V14	46	7^5	1	B:7^5 A:7^5 T:7^5
+V15	1	8^3	1	B:8^3 A:8^3 P:d Qa:8^? Qb:8^? T:8
+V15	2	3	1	B:3 A:3 P:7 Qa:7 Qb:7 T:7
+V15	3	3^3	1	B:3^3 A:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+V15	4	3^3	1	B:3^3 A:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+V15	5	Y	1	B:Y A:Y P:0 Qa:s Qb:0 T:r
+V15	6	W	1	B:W A:W P:W Qa:W Qb:W T:W
+V15	7	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V15	8	B^1	1	B:B^1 A:B^1 P:B^1 Qa:B^1 Qb:B^1 T:B^1
+V15	9	2^1	1	B:2^1 A:2^1 P:2^1 Qa:2^1 Qb:2^1 T:2^1
+V15	10	O	1	B:O A:O P:O Qa:O Qb:O T:O
+V15	11	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V15	12	7^3	1	B:7^3 A:7^3 P:7^3 Qa:7^3 Qb:7^3 T:7^3
+V15	13	6^2	1	B:6^2 A:6^2 P:6^2 Qa:6^2 Qb:6^2 T:6^2
+V15	14	r^2	1	B:r^2 A:r^2 P:r^2 Qa:r^2 Qb:r^2 T:r^2
+V15	15	F	1	B:F A:F P:F Qa:F Qb:F T:F
+V15	16	3^3	1	B:3^3 A:3^3 P:3^3 Qa:3^3 Qb:3^3 T:3^3
+V15	17	del	1	B:del A:del P:4 Qa:phix Qb:phix T:?
+V15	18	V	1	B:V A:V P:V Qa:V Qb:V T:V
+V15	19	8^1	1	B:8^1 A:8^1 P:8^1 Qa:8^1 Qb:8^1 T:8^1
+V15	20	d	1	B:d A:d P:? Qa:d Qb:d T:d
+V15	21	2^5	1	B:2^5 A:2^5 P:2^5 Qa:2^5 Qb:2^5 T:2^5
+V15	22	5^4	1	B:5^4 A:5^4 P:5^4 Qa:5^4 Qb:5^4 T:5^4
+V15	23	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V15	24	8^2	1	B:8^2 A:8^2 P:8^2 Qa:8^2 Qb:8^2 T:8^2
+V15	25	M	1	B:M A:M P:M Qa:M Qb:M T:M
+V15	26	r^4	1	B:r^4 A:r^4 P:r^4 Qa:r^4 Qb:r^4 T:r^4
+V15	27	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V15	28	3^2	1	B:3^2 A:3^2 P:3^2 Qa:3^2 Qb:3^2 T:3^2
+V15	29	r^4	1	B:r^4 A:r^4 P:7^4 Qa:7^4 Qb:7^4 T:7^4
+V15	30	G	1	B:G A:G P:d Qa:G Qb:8 T:G
+V15	31	9^3	1	B:9^3 A:9^3 P:9^3 Qa:9^3 Qb:9^3 T:9^3
+V15	32	8^5	1	B:8^5 A:8^5 P:8^5 Qa:8^5 Qb:8^5 T:8^5
+V15	33	x^5	1	B:x^5 A:x^5 P:x^5 Qa:x^5 Qb:x^5 T:x^5
+V15	34	8^4	1	B:8^4 A:8^4 P:8^4 Qa:8^4 Qb:8^4 T:8^4
+V15	35	A	1	B:A A:A P:A Qa:A Qb:A T:A
+V15	36	6^4	1	B:6^4 A:6^4 P:6^4 Qa:6^4 Qb:6^4 T:6^4
+V15	37	s	1	B:s A:s P:0 Qa:s Qb:s T:6
+V15	38	8^5	1	B:8^5 A:8^5 P:8^5 Qa:8^5 Qb:8^5 T:8^5
+V15	39	F	1	B:F A:F P:F Qa:F Qb:F T:F
+V15	40	6^3	1	B:6^3 A:6^3 P:6^3 Qa:6^3 Qb:6^3 T:6^3
+V15	41	O	1	B:O A:O P:O Qa:7 Qb:O T:O
+V15	42	9^5	1	B:9^5 A:9^5 P:9^5 Qa:9^5 Qb:9^5 T:9^5
+V15	43	D	1	B:D A:D P:D Qa:D Qb:D T:D
+V15	44	r^3	1	B:r^3 A:r^3 P:r^3 Qa:r^3 Qb:7^3 T:r^3
+V15	45	5^2	1	B:5^2 A:5^2 P:5^2 Qa:5^2 Qb:5^2 T:5^2
+V15	46	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V16	1	s	1	B:s A:s P:2 Qa:s T:6
+V16	2	Oslash	1	B:Oslash A:Oslash P:phix Qa:phix Qb:phix T:phix
+V16	3	7^5	1	B:7^5 A:7^5 P:7^5 Qa:7^5 Qb:7^5 T:7^5
+V16	4	9^5	1	B:9^5 A:9^5 P:9^5 Qa:9^5 Qb:9^5 T:9^5
+V16	5	S^5	1	B:S^5 A:S^5 P:S^5 Qa:S^5 Qb:S^5 T:S^5
+V16	6	t#	1	B:t# A:t# P:t# Qa:t# Qb:t# T:t#
+V16	7	7^2	2A	B:r^2 A:7^2 P:7^2 Qa:7^2 Qb:7^2 T:7^2
+V16	8	5^4	1	B:5^4 A:5^4 P:5^4 Qa:5^4 Qb:5^4 T:5^4
+V16	9	rf^3	1	B:rf^3 A:rf^3 P:x^3 Qa:x^3 Qb:x^3 T:x^3
+V16	10	r^2	1	B:r^2 A:r^2 P:r^2 Qa:r^2 Qb:r^2 T:r^2
+V16	11	t^2	1	B:t^2 A:t^2 P:t^2 Qa:t^2 Qb:t^2 T:t^2
+V16	12	W	1	B:W A:W P:W Qa:W Qb:W T:W
+V16	13	n#	1	B:n# A:n# P:n Qa:n# Qb:n# T:n#
+V16	14	O	1	B:O A:O P:O Qa:O Qb:O T:O
+V16	15	7^5	1	B:7^5 A:7^5 P:7^5 Qa:7^5 Qb:7^5 T:7^5
+V16	16	L	1	B:L A:L P:L Qa:L Qb:L T:L
+V16	17	3	1	B:3 A:3 P:3 Qa:3 Qb:3 T:3
+V16	18	d	1	B:d A:d P:d Qa:d Qb:d T:d
+V16	19	9^5	2B	B:9^5 A:4^5 P:9^5 Qa:9^5 Qb:9^5 T:4^5
+V16	20	8^2	1	B:8^2 A:8^2 P:8^2 Qa:8^2 Qb:8^2 T:8^2
+V16	21	B^1	1	B:B^1 A:B^1 P:B^1 Qa:B^1 Qb:B^1 T:B^1
+V16	22	Q	1	B:Q A:Q P:Q Qa:Q Qb:Q T:Q
+V16	23	c	1	B:c A:c P:c Qa:c Qb:c T:c
+V16	24	V^0	1	B:V^0 A:V^0 P:V Qa:V^0 Qb:V^0 T:V^0
+V16	25	F	1	B:F A:F P:F Qa:F Qb:F T:F
+V16	26	7^3	1	B:7^3 A:7^3 P:7^3 Qa:7^3 Qb:7^3 T:7^3
+V16	27	3^2	1	B:3^2 A:3^2 P:3^2 Qa:3^2 Qb:3^2 T:3^2
+V16	28	0	1	B:0 A:0 P:0 Qa:0 Qb:0 T:0
+V16	29	8^4	1	B:8^4 A:8^4 P:8^4 Qa:8^4 Qb:8^4 T:8^4
+V16	30	x^4	1	B:x^4 A:x^4 P:x^4 Qa:x^4 Qb:x^4 T:x^4
+V16	31	z^2	1	B:z^2 A:z^2 P:2^2 Qa:2^2 Qb:2^2 T:2^2
+V16	32	r^4	1	B:r^4 A:r^4 P:7^4 Qa:7^4 Qb:7^4 T:r^4
+V16	33	w	1	B:w A:w P:w Qa:w Qb:w T:w
+V16	34	y	1	B:y A:y P:y Qa:y Qb:y T:y
+V16	35	8^4	1	B:8^4 A:8^4 P:8^4 Qa:8^4 Qb:8^4 T:8^4
+V16	36	d	1	B:d A:d P:d Qa:d Qb:d T:d
+V16	37	5^5	1	B:5^5 A:5^5 P:5^5 Qa:5^3 Qb:5^3 T:5^3
+V16	38	t^4	1	B:t^4 A:t^4 P:t^4 Qa:t^4 Qb:t^4 T:t^4
+V16	39	D	1	B:D A:D P:D Qa:D Qb:D T:D
+V16	40	a	1	B:a A:a P:a Qa:a Qb:a T:a
+V16	41	S^4	1	B:S^4 A:S^4 P:S^4 Qa:S^4 Qb:S^4 T:S^4
+V16	42	s	1	B:s A:s P:0 Qa:s Qb:s T:6
+V16	43	8^2	1	B:8^2 A:8^2 P:8^2 Qa:8^2 Qb:8^2 T:8^2
+V17	1	9^4	1	B:9^4 A:9^4 T:9^4
+V17	2	d	1	B:d A:d P:d T:d
+V17	3	t^2	1	B:t^2 A:t^2 P:t^2 T:t^2
+V17	4	M	1	B:M A:M P:M T:M
+V17	5	r^2	1	B:r^2 A:r^2 P:r^2 T:r^2
+V17	6	t^2	1	B:t^2 A:t^2 P:t^2 T:t^2
+V17	7	a	1	B:a A:a P:a T:a
+V17	8	3	1	B:3 A:3 P:3 T:3
+V17	9	c	1	B:c A:c P:c T:c
+V17	10	8^4	1	B:8^4 A:8^4 P:8^4 T:8^4
+V17	11	7^5	1	B:7^5 A:7^5 P:7^5 T:7^5
+V17	12	d	1	B:d A:d P:d T:d
+V17	13	rf^3	1	B:rf^3 A:rf^3 P:2^3 T:r^3
+V17	14	6^5	1	B:6^5 A:6^5 P:6^5 T:6^5
+V17	15	7^4	1	B:7^4 A:7^4 P:7^4 T:7^4
+V17	16	D	1	B:D A:D P:D T:D
+V17	17	3^3	1	B:3^3 A:3^3 P:3^3 T:3^3
+V17	18	Y	1	B:Y A:Y P:V T:Y
+V17	19	5^2	1	B:5^2 A:5^2 P:5^2 T:5^2
+V17	20	y	1	B:y A:y P:y T:y
+V17	21	s	1	B:s A:s P:0 T:6
+V17	22	Oslash	1	B:Oslash A:Oslash P:phix T:Z
+V17	23	7^3	1	B:7^3 A:7^3 P:7^3 T:7^3
+V17	24	x^5	1	B:x^5 A:x^5 P:x^5 T:x^5
+V17	25	9^3	1	B:9^3 A:9^3 P:9^3 T:9^3
+V17	26	3	1	B:3 A:3 P:3
+V17	27	h	1	B:h A:h P:h T:h
+V17	28	M^0	1	B:M^0 A:M^0 P:M T:M^0
+V17	29	r^1	1	B:r^1 A:r^1 P:r^1 T:r^1
+V17	30	G	1	B:G A:G P:d T:d
+V17	31	t^2	1	B:t^2 A:t^2 P:t^2 T:t^2
+V17	32	7^4	1	B:7^4 A:7^4 P:7^4 T:7^4
+V17	33	3^5	1	B:3^5 A:3^5 P:3^5 T:3
+V17	34	a	1	B:a A:a P:a T:a
+V17	35	9^4	1	B:9^4 A:9^4 P:9^4 T:9^4
+V17	36	t^3	1	B:t^3 A:t^3 P:t^3 T:t^3
+V17	37	7^4	1	B:7^4 A:7^4 P:7^4 T:7^4
+V17	38	3	1	B:3 A:3 P:3 T:3
+V17	39	c	1	B:c A:c P:c T:c
+V17	40	r^1	1	B:r^1 A:r^1 P:r T:7
+V17	41	O	1	B:O A:O P:3 T:O
+V17	42	y^3	1	B:y^3 A:y^3 P:y^3 T:y^3
+V17	43	t^4	2B	B:t^4 A:t^2 P:t^4 T:t^4
+V17	44	3^4	1	B:3^4 A:3^4 P:3^4 T:3^4
+V17	45	{r^3/rf^3}	2?	B:rf^3 A:r^3 P:r^3 T:r^3
+V17	46	3^4	1	B:3^4 A:3^4 P:3^4 T:3^4
+V17	47	7^5	1	B:7^5 A:7^5 P:7^5 T:7^5
+V17	48	8^2	1	B:8^2 A:8^2 P:8^2 T:8^2
+V17	49	3^3	1	B:3^3 A:3^3 P:3^3 T:3^3
+V18	1	S^3	1	B:S^3 A:S^3 T:S^3
+V18	2	Q	1	B:Q A:Q P:Q T:Q
+V18	3	8^5	1	B:8^5 A:8^5 P:8^5 T:8^5
+V18	4	7^4	1	B:7^4 A:7^4 P:7^4 T:7^4
+V18	5	x^1	2A	B:x^5 A:x^1 P:x^1 T:x^5
+V18	6	0	1	B:0 A:0 P:0 T:0
+V18	7	7^3	1	B:7^3 A:7^3 P:7^3 T:7^3
+V18	8	s	1	B:s A:s P:0 T:6
+V18	9	8^3	1	B:8^3 A:8^3 P:8^3 T:8^3
+V18	10	h	1	B:h A:h P:h T:h
+V18	11	t^3	1	B:t^3 A:t^3 P:t^3 T:t^3
+V18	12	8^5	1	B:8^5 A:8^5 P:8^5 T:8^5
+V18	13	3^3	1	B:3^3 A:3^3 P:3^3 T:3
+V18	14	D	1	B:D A:D P:D T:D
+V18	15	3^3	1	B:3^3 A:3^3 P:3^3 T:3^3
+V18	16	Y	1	B:Y A:Y P:V T:Y
+V18	17	x^3	1	B:x^3 A:x^3 P:x^3 T:x^3
+V18	18	D^n	1	B:D^n A:D^n P:D^n T:D^n
+V18	19	z^4	1	B:z^4 A:z^4 P:2^4 T:2^4
+V18	20	3^5	1	B:3^5 A:3^5 P:3^5 T:3^5
+V18	21	G	1	B:G A:G P:d T:G
+V18	22	7^5	1	B:7^5 A:7^5 P:7^5 T:7^5
+V18	23	8^3	1	B:8^3 A:8^3 P:8^3 T:8^3
+V18	24	h	1	B:h A:h P:h T:h
+V18	25	D	1	B:D A:D P:D T:D
+V18	26	3^3	1	B:3^3 A:3^3 P:3^3 T:3^3
+V18	27	S^5	1	B:S^5 A:S^5 P:S^5 T:S^5
+V18	28	0	1	B:0 A:0 P:0 T:0
+V18	29	7^4	1	B:7^4 A:7^4 P:7^4 T:7^4
+V18	30	3^2	1	B:3^2 A:3^2 P:3^2 T:3^2
+V18	31	r^3	1	B:r^3 A:r^3 P:r^3 T:r^3
+V18	32	h	1	B:h A:h P:h T:h
+V18	33	a	1	B:a A:a P:a T:a
+V18	34	Z	1	B:Z A:Z P:Z T:Z
+V18	35	7^2	1	B:7^2 A:7^2 P:7^2 T:7^2
+V18	36	9^5	1	B:9^5 A:9^5 P:9^5 T:9^5
+V18	37	7^4	1	B:7^4 A:7^4 P:7^4 T:7^4
+V18	38	S^4	1	B:S^4 A:S^4 P:S^4 T:S^4
+V18	39	L	1	B:L A:L P:4 T:L
+V18	40	3	1	B:3 A:3 P:3 T:3
+V18	41	y^5	1	B:y^5 A:y^5 P:y^5 T:y^5
+V18	42	z^3	1	B:z^3 A:z^3 P:2^3 T:2^3
+V18	43	x^3	1	B:x^3 A:x^3 P:x^3 T:x^3
+V18	44	8^5	1	B:8^5 A:8^5 P:8^1 T:8^5
+V18	45	D	1	B:D A:D P:D T:D
+V18	46	3^4	1	B:3^4 A:3^4 P:3^4 T:3^4
+V18	47	r^3	1	B:r^3 A:r^3 P:r^4 T:r^3
+V19	1	3^4	1	B:3^4 A:3^4 P:? T:3^4
+V19	2	7^5	2A	B:O^5 A:7^5 P:7^5 T:7^5
+V19	3	T^t	1	B:T^t A:T^t P:T^4 T:+

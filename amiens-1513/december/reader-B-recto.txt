@@ -1,0 +1,22 @@
+R22: new(fish-shaped-loop-open-to-the-right-like-alpha)^4 4^4 y 8^4 3^3 r^4 G t^5 8^4 a 3 y 3^5 7^4 W y G 9^4 d t^3 4^3 O t^4 M r^2 t^2 B h y 3^5 8^4 t^4 r^2 y a S^2 9^4 d r^3 W y r^3 t^2 D^{n/?} M {2/z}^3 Q
+R21: 7^5 d r^3 W y y^1 8^{1/4} 7^2 D S^4 c n 7^3 y z^3 6^4 M 3^4 ss w x^2 7^2 Qu 7^3 z^4 n 8 3 L W t^3 5^3 z^3 x^2 7^2
+R20: F 9^2 c 8^1 7^4 x^3 h t^3 5^3 h 7^3 6^2 r^5 d r^3 S^4 s 8^2 9^4 d t^2 F 6^2 Z 7^3 h S^4 s 8^2 7^2 5^2 7^4 F 3^4 5^2 y s Oslash 7^5 8^3 O t^4 B y^5 d r^3 a 3 ss w z^1
+R19: M^n del del Q c 7^4 s 6^4 0 8^2 3^4 L h Z 7^3 Q G 9^5 3^3 s 6^5 G t^5 F x^5 s 8^5 4^3 O t^4 3^4 c 9^4 d t^2 6^2 Z 7^3 h 7^5 5^2 d 9^5 7^4 x^2 s 3^4 G t^2
+R18: x^2 T 3^4 9^4 {7/O}^4 O Q new(8-with-a-hooked-tail-to-the-right) r^2 t^4 s 6^4 7^5 ss W t^2 A 5^5 Z 7^2 9^5 y 3^2 T 3 9^4 d x^3 y^5 0 8^2 W y 4^3 p 7^3 3 t^4 Q phix 6^4 0 8^5 ss w t^2 x^5 {Y/new(small-loop-with-a-tall-stem-hooked-left-at-top-and-a-stroke-going-up-right)} t^{3/5} 8^3 O t^4
+R17: D^n s z^3 W r^4 x^3 T 3 9^4 9^2 t^2 y^{5/1} 0 8^2 W y 4^3 p 7^3 h Y t^2 F D Q phix 3 5^3 t^5 ss t^2 x^4 D^n s z^3 Q y {8/0}^3 new(8-with-a-hooked-tail-to-the-right) x^2 7^2 F Z 7^2 9^5 y 3^2 M
+R16: 5^2 y r^3 G t^2 7^4 x^3 new(x-whose-lower-part-is-doubled-two-parallel-strokes-down-left) h 9^4 9^5 7^4 s 6^2 s 8^2 D t^4 ss p t^2 6^2 8^4 9^5 5^4 G x^3 O r^5 6^4 7^4 x^5 t^3 5^2 3^3 4 D x^2 d 5^4 3^4 r^3 5^3 Q S^5 x^3 Q 7^2 t^2
+R15: 9^4 9^2 y 5^5 + 3^5 8^2 p t^2 h 2^5 8^4 3^5 5^2 + r^3 G t^2 7^4 h r Q phix z^1 r^5 d r^3 F a 7^3 Z 7^5 r# Q S^5 c z^2 r^5 3^4 L h t^3 5^2 3^4 c 7^4 F D
+R14: 7^3 G 9^5 d 3^2 3^3 5^4 t# Q d 5^3 Q c 7^4 h 5^4 W y 6^4 7^3 z^2 x^2 t^{4/2} a x^2 7^2 r^3 Q 8^4 t^1 8^2 3^3 y^5 d 5^4 x^2 a 3^4 7^4 F 5^3 3^3 phix Q D T 3
+R13: 3^4 F^e r^1 8^3 y^2 d g^5 8^3 a x^5 6^5 p 7^5 3^4 L O Q phix d z^3 8^2 h y G {x/?}^4 r^4 F r^4 y 3^2 W O x^2 7^2 r^2 n 7^5 t^2 r^3 G t^2 7^4 M T 3 n# O T 3 p 8^2
+R12: Oslash 7^2 x^2 s 3^4 G t^2 D^n Z 7^2 3 2 6 F 4 7 3^4 S^5 x^3 5^3 6^{1/5} d x^2 G^1 5^2 c 8^2 W 7^5 8^5 5^4 y 8^4 3^3 z^4 y 3^2 5^3 Q r^3 Q phix z^1 r^5 t^2 z^2 c 3^3 7^4
+R11: n 7^4 r^4 + 8^4 M 6^5 7^4 A 7^4 r^2 x^1 8^2 Qp 3^5 p y z^5 y 8^2 x^2 n 7^4 5^4 x^5 6^5 p 7^5 3^4 2 0 R 9^4 t^3 ss w t^2 W y 2^2 d 4^2 G t^5 3^5 L h c
+R10: G^1 3 x^1 y 4^2 6^5 d x^{1/5} W r^3 9^4 3^4 x^3 T 3 3^5 8^2 S^4 s 8^5 z^2 r^5 5^2 x^4 s 8^3 h F 7^2 n 8^2 S^5 c D 3^3 r^4 G t^2 F 3^3 R^0 r^3 h a y^5 7^4 3^3
+R09: t^4 z^4 ss 3 {7/r}^3 Y r^3 6^2 y 4^5 3^5 6^5 d 8^4 t^4 r^2 S^4 L Y r^3 Q y a 3^4 x^3 2^4 7^5 d 3^3 t^1 O 9^2 5^5 a x^4 6^5 7^2 x^4 3^4 c 4 z^2 c S^5 x^4
+R08: 5^5 d 8^4 L W r^3 G t^3 y^3 z^5 8^3 9^5 3^4 L h 7^2 n 8^5 3^4 1 5 new(x-whose-lower-part-is-doubled-two-parallel-strokes-down-left) h 7^3 9^2 c 8^2 r^2 new(small-upright-joined-to-a-7-like-arm-like-a-low-h-then-two-short-upright-strokes) O r^2 n 7^5 S^4 s 8^2 3^3 r^4 G t^2 F 6^4 y r^3 Q 7^2 F W y 8^1 0 8^2 new(8-with-a-hooked-tail-to-the-right)
+R07: 6^4 y r^5 d t^4 O G t^3 del del del G 7^5 y y^5 0 8^3 Y t^4 T O 7^5 {r/z}^4 y 3^2 D^n 6^5 d r^5 x^{1/5} L^r 3^4 L W new(two-short-upright-strokes-side-by-side) D^n x^1 z^2 6^3 h 3^4 {L/+} h x^4 t# Q 7^{5/1} 3^{3/?} {6/del}^5 del del
+R06: y^1 ss w 5^4 ss Y W y r^3 Q 5^4 D^n x^4 s 6^5 L Q 3^4 1 5 F D x^5 y^1 d g^5 3^4 L Q new(two-uprights-joined-by-a-crossbar-like-H) t 7^5 y 9^4 r^4 F 3^3 1 2 5^3 x^5 2 2 r^3 6^2 8^4 9^5
+R05: y^4 x^3 z^4 5^4 y 8^4 M r^5 7^3 h r^1 8^2 B 5^5 7^5 9^3 G x^3 h Qp W y new(x-or-small-loop-joined-to-a-small-circle-like-a-lying-8) {4/+}^3 O d new(short-slanted-stroke-like-1-upper-part-faint)^3 6^2 8^4 9^2 t^2 F 6^{1/5} ss h {5/8}^3 F h 9^{3/5} y 8^3 D x^3 A 6^4 8^2 3^4 2 0 r^3
+R04: x^5 s 6^4 r^5 h 3^2 ss O F x^4 y^2 d 8^4 g^4 W y 6^4 7^3 z^2 x^2 r^3 y^1 ss W y^5 0 8^2 p + 6^{3/5} ss 3 g# w 3^3 z^2 0 8^5 3^{5/4} 5^2 y 8^3 F R {y/?}^1 ss w r^1 {n#/r#} Q ss O
+R03: F 1 0 5^3 x^5 2 2 F D R 2 0 M r^3 5^2 9^4 ss W t^2 3^5 z^5 r^5 M r^5 7^3 h {z/2}^1 8^2 5^5 7^5 9^3 G x^{3/5} h D W y Q phix 6^4 0 8^5 8^{5/3} 5^4 y 8^4 Z 7^2 9^1 y 3^2 r^3 del del
+R02: 3^3 s Oslash 7^3 2^1 W 7^4 x^4 G 9^4 d t^3 4^3 O t^4 T 3 9^4 9^5 O d 3^3 t^5 8^2 3^3 5^5 y 3^5 7^4 W y 2^2 d 4^2 G {t/r}^5 5^2 y r^3 G t^2 d 3^3 2^2 d 2^2 t^5 D^n 8 z^4 y 8^2 x^5 y z^4
+R01: a p t^5 6^2 s 0 7^3 n 8^5 3^4 L p c 8^3 5^5 5^3 h 3^4 9^4 y 8^3 W O r^3 G t^3 y^3 z^5 W 3 c new(large-x-with-a-long-tail-down-left)^4 r^3 G t^2 7^3 Q L^r D^e 9 t^4 c

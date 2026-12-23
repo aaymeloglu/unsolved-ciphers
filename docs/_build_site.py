@@ -434,10 +434,10 @@ def index():
       </tr>
       <tr class="substantial">
         <td class="yr">1513</td>
-        <td class="name"><a href="{REPO}/blob/main/amiens-1513/192-reading.txt">The Florentine ambassador at Amiens</a><span class="where">Roberto Acciaiuoli, Amiens, 23 October 1513 · ASF MAP LXXII, doc. 192</span></td>
-        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">about 90% of the words</span></td>
-        <td class="sum">Louis XII has ordered Monsieur de Bourbon into Burgundy with lances and Landsknechte. News of a rout overturns a plan Acciaiuoli had been discussing; the king is torn between fear of the Swiss and anger at people who yielded to the English, sends word that he will fight if the Swiss move, and the prelates are to leave for Rome after All Saints. Acciaiuoli’s own key survives as Gabbrielli’s no. 120 and confirms the values first taken from Brice Dudout’s Pandolfini key. About 90% of the words read as written; about 50 more need a letter or word supplied, about 22 are unread, and codes 15, 26 and 47 are unidentified.</td>
-        <td class="links"><a href="{REPO}/blob/main/amiens-1513/192-reading.txt">Italian reading, line by line</a> · <a href="{REPO}/tree/main/amiens-1513">Write-up, key, transcriptions, scripts</a>.</td>
+        <td class="name"><a href="{REPO}/tree/main/amiens-1513#reading">The Florentine ambassador at Amiens</a><span class="where">Roberto Acciaiuoli, Amiens, 23 October 1513 · ASF MAP LXXII, doc. 192</span></td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">701 of 755 cipher words</span></td>
+        <td class="sum">Louis XII has ordered Monsieur de Bourbon into Burgundy with lances and Landsknechte. News of a rout overturns a plan Acciaiuoli had been discussing; the king is torn between fear of the Swiss and anger at people who yielded to the English, sends word to the pope that he will fight if the Swiss move, and the prelates are to leave for Rome after All Saints. Acciaiuoli’s own key survives as Gabbrielli’s no. 120 and gives nearly every value. Most of the 54 words still open are off by one small raised figure; codes 15, 26 and 47 are unidentified.</td>
+        <td class="links"><a href="{REPO}/tree/main/amiens-1513#reading">Italian and English</a> · <a href="{REPO}/tree/main/amiens-1513">Write-up, key, transcriptions, scripts</a>.</td>
       </tr>
       <tr class="substantial">
         <td class="yr">1544</td>
