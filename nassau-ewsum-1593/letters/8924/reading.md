@@ -7,11 +7,11 @@
 
 ## Dutch reading (clear text in italics; enciphered words upright; `*` = probable, a sign taken in a second reading; `[...]` = letters supplied or changed)
 
-*Wilhelm Ludwig Graue to Nassou, Catzenelnbogen &c., Stadtholder in Vrieslandt. Edele Erentveste lieue besunder,* wy hebben secours uan syn excellentie becomen ende stellen den tueden iuly to Meppel to syn met acht compaignien perden ende uyftyn uendels to uoet, om het huis met gnogsame noetdruft te uersien, nemen oeck mede twe halue corteuwen om den uiant uan Runen ende ter Klenke te doen rumen.
+*Wilhelm Ludwich Graue to Nassouw, Catzenelnbogen &c., Stadthouder in Vrieslandt &c. Edele Erentueste lieue besunder,* wy hebben secours uan syn excellentie becomen ende stellen den tueden iuly to Meppel to syn met acht compaignien perden ende uyftyn uendels to uoet, om het huis met gnogsame noetdruft te uersien, nemen oeck mede twe halue corteuwen om den uiant uan Runen ende ter Klenke te doen rumen.
 
 *Wilt ons datelick aduerteren* of die uiant den wech by Schonebeck als[o] gemaeckt heft [o]m daer ouer te konnen* marcheren ende daer deur ons enic[h] belet solde connen gesc[?]hieden.
 
-*Oock wat middeler wijl bij den viandt aldaer is verleden,* ofte hy sich oeck by Schonebec uersterckt heft, schickende ons tegen die tyt* enige condigen luiden te gemoet die ons met het conuoy uerby Steinwycks moders huis deurbrengen; *dese soldaten wat wech sij best to rugge comende, nemen, op dat sij onser niet failleren. Hiermede blijfft Gode beuolen. Datum Leewarden den 26 Junij 1593. Vwer E. goede vrundt, Wilhelm Ludwig Graff zu Nassaw.*
+*Oock wat middeler wijl bij den viandt aldaer is verloepen,* ofte hy sich oeck by Schonebec uersterckt heft, schickende ons tegen die tyt* enige condigen luiden te gemoet die ons met het conuoy uerby Steinwycks moders huis deurbrengen. *Beueelt dese soldaten wat wech sij best, to rugge comende, nemen, op dat sij onser niet failleren. Hiermede blijfft Gode beuolen. Datum Lewarden den 26 Junij 1593. V[wer] sehr [goede vrundt], Wilhelm Ludwig Graff zu Nassaw.*
 
 ## English translation
 

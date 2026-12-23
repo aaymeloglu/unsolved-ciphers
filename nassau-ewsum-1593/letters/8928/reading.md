@@ -7,8 +7,8 @@
 
 ## Dutch reading (clear text in italics; enciphered words upright; `*` = probable, a sign taken in a second reading; `[...]` = letters supplied or changed)
 
-*... wilt niet laten, ons alle uyren t aduerteren, wat ghij van des viandts ouercompste ouer Rhijn verneemt,* dewyl wy gedenken met het leger derwerts te comen. *Ende schrijft ons noch desen dach* of wy daer met den leger des uiants deurtocht na Groningen oeck sullen beletten connen. *Daerto wij ons verlaten ende v hiermede Gode beuelen. Datum Wedde den 28 Augusti 1593.*
+*Edele, Erentueste, lieue besunder. Wij begeren ghij wilt niet laten, ons alle uyren t'aduerteren, wat ghij van des viandts ouercompste ouer Rhijn verneemt,* dewyl wy gedenken met het leger derwerts te comen. *Ende schryfft ons noch desen dach* of wy daer met den leger des uiants deurtocht na Groningen oeck sullen beletten connen. *Daerto wij ons verlaten ende v hiermede Gode beuelen. Datum Wedde den 28 Augusti 1593. V goede vrundt, Wilhelm Graff zu Nassaw.*
 
 ## English translation
 
-*... do not fail to inform us every hour what you learn of the enemy's crossing over the Rhine,* since we intend to come thitherwards with the army. *And write to us still this very day* whether we with the army there shall also be able to block the enemy's passage to Groningen. *On which we rely, and herewith commend you to God. Dated Wedde, 28 August 1593.*
+*Noble, honourable, dear friend. We desire that you do not fail to inform us every hour what you learn of the enemy's crossing over the Rhine,* since we intend to come thitherwards with the army. *And write to us still this very day* whether we with the army there shall also be able to block the enemy's passage to Groningen. *On which we rely, and herewith commend you to God. Dated Wedde, 28 August 1593. Your good friend, Wilhelm, Count of Nassau.*

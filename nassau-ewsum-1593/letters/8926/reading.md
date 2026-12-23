@@ -7,9 +7,9 @@
 
 ## Dutch reading (clear text in italics; enciphered words upright; `*` = probable, a sign taken in a second reading; `[...]` = letters supplied or changed)
 
-*Wilhelm Ludwig Graue to Nassou, Catzenelnbogen &c., Stadtholder in Vrieslandt. Edele Erentveste lieue besunder,* wy syn* uan meninge den uierden hier op te syn*, om den negenden deses tot Swol an te comen, waertegen gy niet sult laten die [l]iden wt die graefschap Bentem by u te bescheiden, die ons die anwysinge uan de wech op Lingen doen mogen; *ende voort alle gelegentheit, na luyt onse vorige schriuen,* op Swol laten weten.
+*Wilhelm Ludwich Graue to Nassou, Catzenelnbogen &c., Stadtholder in Vrieslandt &c. Edele Erentueste lieue besunder,* wy syn* uan meninge den uierden hier op te syn*, om den negenden deses tot Swol an te comen, waertegen gy niet sult laten die [l]iden wt die graefschap Bentem by u te bescheiden, die ons die anwysinge uan de wech op Lingen doen mogen; *ende voort alle gelegenheit, na luyt onse vorige schriuen,* op Swol laten weten.
 
-*Wij hebben* oick bes[t]elt diuerse personen die ons alle contschap wt het Oldamt na Couoorden ende an u sullen brengen; *wat ghij daervan ende sunst van den viandt verneemt, sult ghij ons* datelich op Swol te gemote schicken; *insonderheit oock* so die uiant met enige ruterie ouer het moer passeerde, holt twe uan die beste stucken ge[s]chuts tegen onse ancomste gereet. *Hiermede blijfft Gode beuolen. Datum Leewarden den 3 Augusti 1593. U goede vrundt, Wilhelm Ludwig Graff zu Nassaw.*
+*Wij hebben* oick bes[t]elt diuerse personen die ons alle contschap wt het Oldamt na Couoorden ende an u sullen brengen; *wat ghij daervan ende sunst van den viandt verneemt, sult ghij ons* datelich op Swol te gemote schicken; *insonderheyt oock* so die uiant met enige ruterie ouer het moer passeerde, holt twe uan die beste stucken ge[s]chuts tegen onse ancomste gereet. *Hiermede blijfft Gode beuolen. Datum Lewarden den 3 Augusti 1593. U goede vrundt, Wilhelm Ludwig Graff zu Nassaw.*
 
 ## English translation
 
