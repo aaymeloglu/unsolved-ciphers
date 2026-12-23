@@ -48,11 +48,11 @@ This is lightly normalized from the manuscript's cleartext. *Gehörig* and some 
 
 > So stattlich, als ich nun den Innhalt derselben gefunden, so große Hoffnun[g] mache mir, daß es deroselben annoch gelingen werde, die durch das dem Statssecretario Wall behändigte sehr treflich gefasste Memoir so geschickt als vorsichti[g] eingeleitete Handlung nunmehro immer offen zu behalten und dem spanischen Hof nach [und] nach zu solchen Resolutionen zu vermögen, die entweder dem Krieg eine vergnüglichere, als die dermahlige Gestalt ist, geben oder uns einen ersp[rie]ßlichen [und] honorablen Frieden verschaffen könnten;
 >
-> und gibt mir zumahlen die von dem **Farinelli gegen Euer Hochgebohrn** und von dem **Wall gegen den französischen Botschafter** fast zu gleicher Zeit gemachte, gäntz gleichförmige Äusserung sehr große Hoffnun[g], daß schon Minorca an Spanien überlassen würde, worzu sich Frankreich bey itzigen Umständen wohl leicht entschließen wird, alsdann dieser Hof an den Krieg mit Theil nehmen und andurch den engelländischen und preußischen Hof in sehr große Verlegenheit setzen würde.
+> und gibt mir zumahlen die von dem **Farinelli gegen Euer Hochgebohrn** und von dem **Wall gegen den französischen Botschafter** fast zu gleicher Zeit gemachte, gäntzlich gleichförmige Äusserung sehr große Hoffnun[g], daß schon Minorca an Spanien überlassen würde, worzu sich Frankreich bey itzigen Umständen wohl leicht entschließen wird, alsdann dieser Hof an den Krieg mit Theil nehmen und andurch den engelländischen und preußischen Hof in sehr große Verlegenheit setzen würde.
 >
 > Da ich nun Euer Hochgebohrn durch den Courier Zinner zu erstattenden Berichten mit vielem Verlangen entgegensehe, so könte indessen nichts Beseres einrathen, als in dem bereits eingeschlagenen Weeg fortzufahren und den Wall so viel nur immer möglich durch dero [g]schicktes Benehmen zu weiteren Vertrauenausserungen zu vermögen.
 
-Endings, capitals, punctuation, word division and doubled consonants are editorial. The key prints many entries with a choice of endings (*Stat-e/t/n*, *könte-n*), and the writer leaves the choice to the reader.
+Endings, capitals, punctuation, word division and doubled consonants are editorial. The key gives many entries a choice of endings (*hand-lung/en*, *me-t/n/r*, *nicht-s*, *Gänz-lich*), and the writer leaves the choice to the reader. A word that uses one of the listed endings counts as read.
 
 ### Cleartext closing
 
@@ -74,11 +74,11 @@ The recipient's name is not given. The identification with Rosenberg is contextu
 >
 > I have duly received Your Lordship's latest reports to the court sent by post, and the one you sent through a French courier who had come from Cadiz. I forwarded them to His Excellency the Court Chancellor. In particular, I sent the latter onward without delay on the very day I received it, through a courier who was already ready to depart.
 >
-> As splendid as I found their contents, so great are my hopes that you will still succeed in keeping open the negotiation so skillfully and cautiously begun through the excellently drafted memorandum delivered to Secretary of State Wall, and in bringing the Spanish court little by little to resolutions that would either give the war a more favorable turn than its present one or secure for us an advantageous and honorable peace.
+> As splendid as I found their contents, so great are my hopes that you will still succeed in keeping always open the negotiation, begun as skillfully as cautiously through the excellently drafted memorandum delivered to Secretary of State Wall, and in bringing the Spanish court little by little to resolutions that would either give the war a more favorable turn than its present one or secure for us an advantageous and honorable peace.
 >
-> In particular, the entirely matching statement made by **Farinelli to Your Lordship** and by **Wall to the French ambassador**, at nearly the same time, gives me very great hope that Minorca would indeed be ceded to Spain. In the present circumstances France will probably agree to this readily. This court would then take part in the war and so put the English and Prussian courts in very great difficulty.
+> In particular, the entirely matching statement made by **Farinelli to Your Lordship** and by **Wall to the French ambassador**, at nearly the same time, gives me very great hope that Minorca would indeed be ceded to Spain. In the present circumstances France will probably agree to this readily. This court would then join in the war and so put the English and Prussian courts in very great difficulty.
 >
-> As I await with great eagerness the reports Your Lordship is to send through the courier Zinner, I could meanwhile advise nothing better than to continue along the course already taken and, through your skillful dealings, to move Wall as far as possible to further confidential disclosures.
+> As I now await with great eagerness the reports Your Lordship is to send through the courier Zinner, I could meanwhile advise nothing better than to continue along the course already taken and, through your skillful dealings, to move Wall as far as at all possible to further confidences.
 >
 > I remain, with the greatest respect, Your Lordship's most obedient servant,
 >
@@ -112,5 +112,7 @@ The recipient's name is not given. The identification with Rosenberg is contextu
 Photographs supplied by **Satoshi Tomokiyo**, with **Alexandre Pillon's permission**, 21 September 2026. Neither they nor the DECODE images are redistributed.
 
 Sources: [Cryptiana's transcription](https://cryptiana.web.fc2.com/code/variable2.htm#Starhemberg); [DECODE R1695](https://de-crypt.org/decrypt-web/RecordsView/1695) and [R1698](https://de-crypt.org/decrypt-web/RecordsView/1698), the two copies of the key; [R1696](https://de-crypt.org/decrypt-web/RecordsView/1696) and [R1697](https://de-crypt.org/decrypt-web/RecordsView/1697), instructions and worked example; [Antal, Mírka and Kováč](https://doi.org/10.1080/01611194.2025.2457096), a study of the cipher system; [Wille's journal](https://archive.org/stream/mmoiresetjournal01will/mmoiresetjournal01will_djvu.txt), 5 September 1759, vol. 1, p. 120, for a courier Zinner, possibly the same man.
+
+Gemini (through Antigravity) reviewed this edition from the text files on 23 December 2026. It questioned sixteen words whose endings or letters the older working tables did not show. Each was looked up again on the key images; all are given by the key, and the values are now in `key-corrections.tsv`. The review also corrected *gäntzlich* and four places in the English.
 
 Research and edition: Andy Aymeloglu with OpenAI Codex, 17-21 September 2026, and Claude (Opus 5.6), 23 December 2026. This is not a claim of a first decipherment.

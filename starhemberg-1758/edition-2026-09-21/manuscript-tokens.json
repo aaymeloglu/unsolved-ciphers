@@ -666,9 +666,9 @@
       "table": "A",
       "code": "31181",
       "kind": "ordinary",
-      "value": "werden",
+      "value": "werde",
       "grade": "H",
-      "basis": "1752 Clavis Prima, numeric (R1698 I7484 P1)"
+      "basis": "1752 key: R1698 P1"
     },
     {
       "offset": 171,
@@ -889,7 +889,7 @@
       "kind": "ordinary",
       "value": "hand",
       "grade": "H",
-      "basis": "1752 Clavis Prima, numeric (R1698 I7484 P1)"
+      "basis": "1752 key: R1698 P1"
     },
     {
       "offset": 227,
@@ -1467,7 +1467,7 @@
       "kind": "ordinary",
       "value": "hand",
       "grade": "H",
-      "basis": "1752 Clavis Prima, numeric (R1698 I7484 P1)"
+      "basis": "1752 key: R1698 P1"
     },
     {
       "offset": 373,
@@ -1501,7 +1501,7 @@
       "kind": "ordinary",
       "value": "me",
       "grade": "H",
-      "basis": "1752 key: R1698 P1"
+      "basis": "1752 key: R1698 P1; list R1698 P2"
     },
     {
       "offset": 383,
@@ -1569,7 +1569,7 @@
       "kind": "ordinary",
       "value": "me",
       "grade": "H",
-      "basis": "1752 key: R1698 P1"
+      "basis": "1752 key: R1698 P1; list R1698 P2"
     },
     {
       "offset": 403,
@@ -1686,9 +1686,9 @@
       "table": "A",
       "code": "31471",
       "kind": "ordinary",
-      "value": "Spanien",
+      "value": "spani",
       "grade": "H",
-      "basis": "1752 Clavis Prima, numeric (R1698 I7484 P1)"
+      "basis": "1752 key: R1698 P1"
     },
     {
       "offset": 438,
@@ -3454,9 +3454,9 @@
       "table": "B",
       "code": "31010",
       "kind": "ordinary",
-      "value": "ge/gn/gen",
+      "value": "ge",
       "grade": "H",
-      "basis": "1752 Clavis Secunda, numeric (R1698 I7486 P3)"
+      "basis": "1752 key: R1698 P3"
     },
     {
       "offset": 874,
@@ -3488,7 +3488,7 @@
       "table": "B",
       "code": "63",
       "kind": "ordinary",
-      "value": "gäntz",
+      "value": "gänzlich",
       "grade": "H",
       "basis": "1752 key: R1698 P3; list R1698 P4, R1695 P3"
     },
@@ -3607,9 +3607,9 @@
       "table": "B",
       "code": "31126",
       "kind": "ordinary",
-      "value": "gn/gen",
+      "value": "ge",
       "grade": "H",
-      "basis": "1752 Clavis Secunda, numeric (R1698 I7486 P3)"
+      "basis": "1752 key: R1698 P3"
     },
     {
       "offset": 916,
@@ -3675,9 +3675,9 @@
       "table": "B",
       "code": "31500",
       "kind": "ordinary",
-      "value": "seh[r]",
+      "value": "sehr",
       "grade": "H",
-      "basis": "1752 Clavis Secunda, numeric (R1698 I7486 P3)"
+      "basis": "1752 key: R1698 P3"
     },
     {
       "offset": 936,
@@ -3726,9 +3726,9 @@
       "table": "B",
       "code": "31089",
       "kind": "ordinary",
-      "value": "nu",
+      "value": "nun",
       "grade": "H",
-      "basis": "1752 Clavis Secunda, numeric (R1698 I7486 P3)"
+      "basis": "1752 key: R1698 P3"
     },
     {
       "offset": 948,
@@ -3947,9 +3947,9 @@
       "table": "B",
       "code": "31208",
       "kind": "ordinary",
-      "value": "übr",
+      "value": "über",
       "grade": "H",
-      "basis": "1752 Clavis Secunda, numeric (R1698 I7486 P3)"
+      "basis": "1752 key: R1698 P3"
     },
     {
       "offset": 998,
@@ -4185,9 +4185,9 @@
       "table": "B",
       "code": "31091",
       "kind": "ordinary",
-      "value": "woll",
+      "value": "wohl",
       "grade": "H",
-      "basis": "1752 Clavis Secunda, numeric (R1698 I7486 P3)"
+      "basis": "1752 key: R1698 P3"
     },
     {
       "offset": 1059,
@@ -4287,9 +4287,9 @@
       "table": "B",
       "code": "31274",
       "kind": "ordinary",
-      "value": "al",
+      "value": "als",
       "grade": "H",
-      "basis": "1752 Clavis Secunda, numeric (R1698 I7486 P3)"
+      "basis": "1752 key: R1698 P3"
     },
     {
       "offset": 1086,
@@ -4627,9 +4627,9 @@
       "table": "B",
       "code": "31397",
       "kind": "ordinary",
-      "value": "Preuss",
+      "value": "preuß",
       "grade": "H",
-      "basis": "1752 Clavis Secunda, numeric (R1698 I7486 P3)"
+      "basis": "1752 key: R1698 P3"
     },
     {
       "offset": 1162,
@@ -4695,9 +4695,9 @@
       "table": "B",
       "code": "31500",
       "kind": "ordinary",
-      "value": "seh[r]",
+      "value": "sehr",
       "grade": "H",
-      "basis": "1752 Clavis Secunda, numeric (R1698 I7486 P3)"
+      "basis": "1752 key: R1698 P3"
     },
     {
       "offset": 1179,
@@ -4950,9 +4950,9 @@
       "table": "B",
       "code": "31089",
       "kind": "ordinary",
-      "value": "nu",
+      "value": "nun",
       "grade": "H",
-      "basis": "1752 Clavis Secunda, numeric (R1698 I7486 P3)"
+      "basis": "1752 key: R1698 P3"
     },
     {
       "offset": 1239,
@@ -5666,7 +5666,7 @@
       "kind": "ordinary",
       "value": "nicht",
       "grade": "H",
-      "basis": "1752 Clavis Prima, numeric (R1698 I7484 P1)"
+      "basis": "1752 key: R1698 P1"
     },
     {
       "offset": 1413,
@@ -6397,7 +6397,7 @@
       "kind": "ordinary",
       "value": "me",
       "grade": "H",
-      "basis": "1752 key: R1698 P1"
+      "basis": "1752 key: R1698 P1; list R1698 P2"
     },
     {
       "offset": 1595,
@@ -6652,7 +6652,7 @@
       "kind": "ordinary",
       "value": "me",
       "grade": "H",
-      "basis": "1752 key: R1698 P1"
+      "basis": "1752 key: R1698 P1; list R1698 P2"
     },
     {
       "offset": 1656,

@@ -37,7 +37,7 @@ A	8		R2	82	R2	82	H	1752 Nota, items 2 and 4 (R1696 I7480 P1): 8 is the errans (n
 A	31334	li	R2	83	R3	2	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31223	ng	R3	3	R3	7	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31113	en	R3	8	R3	12	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
-A	31181	werden	R3	13	R3	17	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
+A	31181	werde	R3	13	R3	17	H	1752 key: R1698 P1
 A	01	die	R3	18	R3	19	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	70	durch	R3	20	R3	21	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31312	das	R3	22	R3	26	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
@@ -50,7 +50,7 @@ A	31099	o	R3	49	R3	53	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31466	wa	R3	54	R3	58	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31136	l	R3	59	R3	63	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31211	be	R3	64	R3	68	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
-A	31408	hand	R3	69	R3	73	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
+A	31408	hand	R3	69	R3	73	H	1752 key: R1698 P1
 A	31228	ig	R3	74	R3	78	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	8		R3	79	R3	79	H	1752 Nota, items 2 and 4 (R1696 I7480 P1): 8 is the errans (null) among two-digit numbers
 A	31262	te	R3	80	R3	84	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
@@ -84,20 +84,20 @@ A	31169	le	R5	20	R5	24	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31119	i	R5	25	R5	29	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31164	te	R5	30	R5	34	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31262	te	R5	35	R5	39	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
-A	31408	hand	R5	40	R5	44	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
+A	31408	hand	R5	40	R5	44	H	1752 key: R1698 P1
 A	31078	nun	R5	45	R5	49	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
-A	31210	me	R5	50	R5	54	H	1752 key: R1698 P1
+A	31210	me	R5	50	R5	54	H	1752 key: R1698 P1; list R1698 P2
 A	31116	h	R5	55	R5	59	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31428	ro	R5	60	R5	64	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31170	im	R5	65	R5	69	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
-A	31210	me	R5	70	R5	74	H	1752 key: R1698 P1
+A	31210	me	R5	70	R5	74	H	1752 key: R1698 P1; list R1698 P2
 A	31383	off	R5	75	R5	79	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31089	zu	R5	80	R5	84	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31211	be	R5	85	R5	89	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31382	halt	R5	90	R5	94	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	30000	und	R5	95	R6	1	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31293	dem	R6	2	R6	6	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
-A	31471	Spanien	R6	7	R6	11	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
+A	31471	spani	R6	7	R6	11	H	1752 key: R1698 P1
 A	31306	hoff	R6	12	R6	16	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	73	nach	R6	17	R6	18	H	1752 key: R1698 P1; list R1698 P2
 A	119	[und]	R6	19	R6	21	I	119 written for 49; the 4 of the list in R1698 is open and can be taken for 11
@@ -201,23 +201,23 @@ B	31218	gl	V3	56	V3	60	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31299	ei	V3	61	V3	65	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	02	ch	V3	66	V3	67	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31014	zeit	V3	68	V3	72	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
-B	31010	ge/gn/gen	V3	73	V3	77	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
+B	31010	ge	V3	73	V3	77	H	1752 key: R1698 P3
 B	31403	mach	V3	78	V3	82	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
-B	63	gäntz	V3	83	V4	1	H	1752 key: R1698 P3; list R1698 P4, R1695 P3
+B	63	gänzlich	V3	83	V4	1	H	1752 key: R1698 P3; list R1698 P4, R1695 P3
 B	31218	gl	V4	2	V4	6	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31299	ei	V4	7	V4	11	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31286	ch	V4	12	V4	16	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31006	fo	V4	17	V4	21	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31334	r	V4	22	V4	26	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31031	mi	V4	27	V4	31	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
-B	31126	gn/gen	V4	32	V4	36	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
+B	31126	ge	V4	32	V4	36	H	1752 key: R1698 P3
 B	31075	aus	V4	37	V4	41	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31225	ser	V4	42	V4	46	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31291	ung	V4	47	V4	51	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
-B	31500	seh[r]	V4	52	V4	56	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
+B	31500	sehr	V4	52	V4	56	H	1752 key: R1698 P3
 B	31449	groß	V4	57	V4	61	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	41	hof	V4	62	V4	63	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
-B	31089	nu	V4	64	V4	68	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
+B	31089	nun	V4	64	V4	68	H	1752 key: R1698 P3
 B	99	[g]	V4	69	V4	70	I	the G line of the lists is written gg. 31114 (A), gg 31004 (B), and gg looks like 99
 B	841	,	V4	71	V4	73	H	1752 Clavis Secunda, numeric (R1698 I7486 P3), 800 column: 841 coma
 B	12	daß	V4	74	V4	75	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
@@ -230,7 +230,7 @@ B	31334	r	V5	13	V5	17	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31278	ca	V5	18	V5	22	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	44	an	V5	23	V5	24	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31345	Spanien	V5	25	V5	29	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
-B	31208	übr	V5	30	V5	34	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
+B	31208	über	V5	30	V5	34	H	1752 key: R1698 P3
 B	31361	laß	V5	35	V5	39	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	09	würde	V5	40	V5	41	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31437	wor	V5	42	V5	46	H	1752 key: R1698 P3
@@ -244,13 +244,13 @@ B	14	zi	V5	77	V5	78	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31151	gen	V5	79	V5	83	H	1752 key: R1698 P3
 B	54	um	V5	84	V6	1	H	1752 key: R1698 P3; list R1698 P4
 B	31329	Ständen	V6	2	V6	6	H	1752 key: R1698 P3; list R1698 P4
-B	31091	woll	V6	7	V6	11	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
+B	31091	wohl	V6	7	V6	11	H	1752 key: R1698 P3
 B	31304	leicht	V6	12	V6	16	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	55	en	V6	17	V6	18	H	1752 key: list R1698 P4: en 55. 31158. 31275
 B	31238	t	V6	19	V6	23	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31201	schließ	V6	24	V6	28	H	1752 key: R1698 P3; list R1698 P4
 B	31456	wird	V6	29	V6	33	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
-B	31274	al	V6	34	V6	38	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
+B	31274	als	V6	34	V6	38	H	1752 key: R1698 P3
 B	06	da	V6	39	V6	40	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31307	n	V6	41	V6	45	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	26	dies	V6	46	V6	47	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
@@ -270,11 +270,11 @@ B	31210	den	V7	13	V7	17	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31389	Engelland	V7	18	V7	22	H	1752 key: R1698 P3; list R1698 P4, R1695 P3
 B	31157	n	V7	23	V7	27	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31167	und	V7	28	V7	32	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
-B	31397	Preuss	V7	33	V7	37	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
+B	31397	preuß	V7	33	V7	37	H	1752 key: R1698 P3
 B	31272	n	V7	38	V7	42	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	41	hof	V7	43	V7	44	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31073	in	V7	45	V7	49	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
-B	31500	seh[r]	V7	50	V7	54	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
+B	31500	sehr	V7	50	V7	54	H	1752 key: R1698 P3
 B	31449	groß	V7	55	V7	59	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31342	ver	V7	60	V7	64	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31330	le	V7	65	V7	69	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
@@ -289,7 +289,7 @@ B	897	.	V8	17	V8	19	H	1752 Clavis Secunda, numeric (R1698 I7486 P3), 800 column:
 B	11	da	V8	20	V8	21	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	30000	ich	V8	22	V8	26	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	8		V8	27	V8	27	H	1752 Nota, items 2 and 4 (R1696 I7480 P1): 8 is the errans (null) among two-digit numbers
-B	31089	nu	V8	28	V8	32	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
+B	31089	nun	V8	28	V8	32	H	1752 key: R1698 P3
 B	31057	Euer	V8	33	V8	37	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31087	ho	V8	38	V8	42	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
 B	31286	ch	V8	43	V8	47	H	1752 Clavis Secunda, numeric (R1698 I7486 P3)
@@ -331,7 +331,7 @@ A	31443	so	V10	18	V10	22	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31264	könte	V10	23	V10	27	H	1752 key: R1698 P1; list R1698 P2, R1695 P6
 A	31130	in	V10	28	V10	32	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	52	des/den	V10	33	V10	34	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
-A	31272	nicht	V10	35	V10	39	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
+A	31272	nicht	V10	35	V10	39	H	1752 key: R1698 P1
 A	8		V10	40	V10	40	H	1752 Nota, items 2 and 4 (R1696 I7480 P1): 8 is the errans (null) among two-digit numbers
 A	31101	be	V10	41	V10	45	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31168	s	V10	46	V10	50	H	1752 key: list R1698 P2: S 31154. 31447. 31168
@@ -374,7 +374,7 @@ A	31443	so	V12	27	V12	31	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31492	viel	V12	32	V12	36	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31218	nur	V12	37	V12	41	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31170	im	V12	42	V12	46	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
-A	31210	me	V12	47	V12	51	H	1752 key: R1698 P1
+A	31210	me	V12	47	V12	51	H	1752 key: R1698 P1; list R1698 P2
 A	8		V12	52	V12	52	H	1752 Nota, items 2 and 4 (R1696 I7480 P1): 8 is the errans (null) among two-digit numbers
 A	31263	mög/lich	V12	53	V12	57	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	70	durch	V12	58	V12	59	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
@@ -389,7 +389,7 @@ A	31447	s	V13	7	V13	11	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	31060	ben	V13	12	V13	16	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
 A	8		V13	17	V13	17	H	1752 Nota, items 2 and 4 (R1696 I7480 P1): 8 is the errans (null) among two-digit numbers
 A	31247	eh	V13	18	V13	22	H	1752 Clavis Prima, numeric (R1698 I7484 P1)
-A	31210	me	V13	23	V13	27	H	1752 key: R1698 P1
+A	31210	me	V13	23	V13	27	H	1752 key: R1698 P1; list R1698 P2
 A	31394	zu	V13	28	V13	32	H	1752 key: R1698 P1
 A	31484	weit	V13	33	V13	37	H	1752 key: R1698 P1
 A	8		V13	38	V13	38	H	1752 Nota, items 2 and 4 (R1696 I7480 P1): 8 is the errans (null) among two-digit numbers
