@@ -344,7 +344,7 @@ def index():
 </header>
 
 <section class="ledger">
-  <p class="legend"><span class="pill solved">Deciphered</span> 2 <span class="pill verified">Verified</span> 10 <span class="pill substantial">Substantially deciphered</span> 9 <span class="pill partial">Partial</span> 4 <span class="pill open">Open</span> 2</p>
+  <p class="legend"><span class="pill solved">Deciphered</span> 2 <span class="pill verified">Verified</span> 10 <span class="pill substantial">Substantially deciphered</span> 11 <span class="pill partial">Partial</span> 4 <span class="pill open">Open</span> 2</p>
   <table class="ciphers">
     <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
@@ -494,6 +494,20 @@ def index():
         <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">21 of 30 cipher words; the key is complete</span></td>
         <td class="sum">Four lines of a pigpen alphabet up the margin of a view of the town, read from the ciphertext alone. She asks him not to write, or to send only cards without secret writing, and says she will soon be back in Vienna. The sense is complete, but nine words are not securely read: three rest on a doubtful sign, three follow a mark outside the alphabet, and three are misspelt.</td>
         <td class="links"><a href="{REPO}/tree/main/deutschlandsberg-1901#reading">German and English</a> · <a href="{REPO}/tree/main/deutschlandsberg-1901">Write-up, transcription, key, scripts</a>.</td>
+      </tr>
+      <tr class="substantial">
+        <td class="yr">1920</td>
+        <td class="name"><a href="{REPO}/tree/main/tamez-1920#reading">A warning to General Calles</a><span class="where">E. Tamez, Nogales, April [1920] · Colegio de México, Archivo Calles 0020_2821</span></td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">18 of 22 cipher words</span></td>
+        <td class="sum">Tamez warns Calles of federal troops being sent against General Ángel Flores. Only his source is in cipher: the head of the Intelligence Department in Nogales, who asked not to be named. The key made for the two men survives in the same archive.</td>
+        <td class="links"><a href="{REPO}/tree/main/tamez-1920#reading">Spanish and English</a> · <a href="{REPO}/tree/main/tamez-1920">Write-up, transcription, key</a>.</td>
+      </tr>
+      <tr class="substantial">
+        <td class="yr">1932</td>
+        <td class="name"><a href="{REPO}/tree/main/enriquez-1932#reading">On the way to greet General Calles</a><span class="where">R. E. Enríquez to General Calles, Tapachula, 30 December 1932 · FAPECFT, inv. 567 (5), fol. 555</span></td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">5 of 8 cipher words</span></td>
+        <td class="sum">Enríquez tells Calles that he leaves the next day to greet him and receive his orders. The key comes from the cipher and clear copies of a telegram he sent in April.</td>
+        <td class="links"><a href="{REPO}/tree/main/enriquez-1932#reading">Spanish and English</a> · <a href="{REPO}/tree/main/enriquez-1932">Write-up, transcription, key</a>.</td>
       </tr>
       <tr class="partial">
         <td class="yr">1492</td>
