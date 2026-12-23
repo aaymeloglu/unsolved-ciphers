@@ -35,10 +35,10 @@ def build(root, docs, repo, page):
 </header>
 <section class="wide"><h2>Reading and evidence</h2><div class="two"><div>
 <p>The surviving Austrian key of 1752, with its two tables Prima and Secunda, reads the letter from beginning to end. The central sentence pairs <strong>Farinelli speaking to the recipient</strong> with <strong>Wall speaking to the French ambassador</strong>: their closely agreeing statements raise hopes of Spanish participation. The letter also concerns forwarding reports, the memorandum delivered to Wall, and further confidential negotiations.</p>
-<p><strong>{verification['words_read']} of {verification['words']} cipher words</strong> ({verification['percent_read']}%) read from the key with the digits as Starhemberg’s clerk wrote them. The other seven are in square brackets. Spelling, word division, endings and the expansion of abbreviated key entries are editorial throughout.</p>
+<p><strong>{verification['words_read']} of {verification['words']} cipher words</strong> ({verification['percent_read']}%) read from the key with the digits as Starhemberg’s clerk wrote them. The other eight are in square brackets. Spelling, word division, endings and the expansion of abbreviated key entries are editorial throughout.</p>
 </div><div>
 <p>The cipher lines are collated with photographs of the manuscript supplied by <strong>Satoshi Tomokiyo</strong>, with <strong>Alexandre Pillon’s permission</strong>, on 21 September 2026. The margin shows five digits missing from the transcription on Tomokiyo’s site Cryptiana: 5 at the end of V1, 11 at V2, and 31 at V9.</p>
-<p>R is recto and V verso. Where a cipher paragraph ends partway through a manuscript line, the line is shown under both paragraphs. Spacing and punctuation in the digits follow the transcription. The last digit of 31405 (<em>bey</em>) in V5 could be a 6.</p>
+<p>R is recto and V verso. Where a cipher paragraph ends partway through a manuscript line, the line is shown under both paragraphs. Spacing and punctuation in the digits follow the transcription.</p>
 <p>{link('README.md', 'Full edition')} · {link('manuscript-tokens.json', 'Key output')} · {link('alignment.tsv', 'Line-by-line alignment')}</p>
 </div></div></section>'''
     for i, p in enumerate(passages):
@@ -59,12 +59,13 @@ def build(root, docs, repo, page):
 <tr><td>R4–R5</td><td><code>30073</code></td><td>sich: 30073</td><td>sich: 31073</td><td lang="de">vorsichtig</td></tr>
 <tr><td>V6, V8</td><td><code>55</code></td><td>en: 55, 31158, 31275</td><td>en: 95</td><td lang="de">entschließen, setzen</td></tr>
 </tbody></table></div>
-<p>31211 also stands for <span lang="de">be</span> in the letter, and 31168 for <span lang="de">u</span>, their values in the numerical table. Without the lists of R1698 the key reads 178 of the 190 words (93.7%).</p></section>
+<p>31211 also stands for <span lang="de">be</span> in the letter, and 31168 for <span lang="de">u</span>, their values in the numerical table. Without the lists of R1698 the key reads 176 of the 190 words (92.6%).</p></section>
 <section class="wide"><h2>What remains uncertain</h2><div class="two"><div>
 <ul>
 <li><strong>99 for g:</strong> <span lang="de">Hoffnung</span> twice, <span lang="de">vorsichtig</span> and <span lang="de">geschicktes</span> have 99 where g belongs. The key gives 99 as <span lang="de">man</span> or <span lang="de">er</span>. In its lists the G line begins with a doubled letter, gg, that looks just like the number 99, and the clerk probably took it for a code.</li>
-<li><strong>119 for und:</strong> 119 is not in the key. Its short group for <span lang="de">und</span> is 49, and in R1698 the 4 is open and looks like 11.</li>
+<li><strong>119 for und:</strong> 119 is not in the key. Its short group for <span lang="de">und</span> is 49, which the clerk may have misread.</li>
 <li><strong><span lang="de">Ersprießlichen</span>:</strong> the groups give er, sp, s, lich, without the middle of the word.</li>
+<li><strong><span lang="de">Gemachte</span>:</strong> the key has 31403 as <span lang="de">Macht</span> or <span lang="de">Machten</span>, without the final e.</li>
 </ul></div><div><ul>
 <li><strong>Framing:</strong> an unmarked 883 stands at the beginning and at the end. The pair may frame the message; the surviving instructions for the cipher do not mention this.</li>
 <li><strong>Minorca:</strong> the connective is <span lang="de">schon</span>. Its rendering as “indeed,” the punctuation, and the relation of the clauses are editorial.</li>
@@ -82,5 +83,5 @@ def build(root, docs, repo, page):
 <p>Research and edition: Andy Aymeloglu with OpenAI Codex, 17–21 September 2026, and Claude, 23 December 2026. {link('README.md', 'Edition and sources')}.</p></div></footer>'''
     # Ensure the summary and edition counts cannot silently diverge.
     assert verification['grade_counts'] == {'H': 398, 'I': 7, 'M': 2}
-    assert (verification['words_read'], verification['words'], verification['percent_read_by_numeric_tables_alone']) == (183, 190, 93.7)
+    assert (verification['words_read'], verification['words'], verification['percent_read_by_numeric_tables_alone']) == (182, 190, 92.6)
     (docs / 'starhemberg-reading.html').write_text(page('Chiffre aus Paris', 'Starhemberg’s cipher letter from Paris, 23 May 1758, on bringing Spain into the war: cipher lines, German reading and English translation.', body))

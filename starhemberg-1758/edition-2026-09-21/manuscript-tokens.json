@@ -3471,9 +3471,9 @@
       "table": "B",
       "code": "31403",
       "kind": "ordinary",
-      "value": "mach",
+      "value": "macht",
       "grade": "H",
-      "basis": "1752 Clavis Secunda, numeric (R1698 I7486 P3)"
+      "basis": "1752 key: R1698 P3; list R1698 P4"
     },
     {
       "offset": 879,
@@ -5647,9 +5647,9 @@
       "table": "A",
       "code": "52",
       "kind": "ordinary",
-      "value": "des/den",
+      "value": "deß",
       "grade": "H",
-      "basis": "1752 Clavis Prima, numeric (R1698 I7484 P1)"
+      "basis": "1752 key: R1698 P1"
     },
     {
       "offset": 1408,

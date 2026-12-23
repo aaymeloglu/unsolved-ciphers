@@ -127,8 +127,51 @@ with (HERE / 'alignment.tsv').open('w', newline='') as f:
 words = [w for p in read('passages.json') if p['rows']
          for w in re.findall(r"[\w\[\]]+", p['de'].replace('*', ''))]
 holes = [w for w in words if '[' in w]
-# Words that need a value found only in the alphabetical list of R1698.
-from_list = ['es', 'Statssecretario', 'entschließen', 'setzen', 'Beseres']
+# Check the German against the groups, letter by letter. A group gives its value, or one of the
+# forms endings.tsv records from its entry in the key; nothing else may appear outside brackets.
+# Ignored: capitals, umlauts, doubled letters, ß/s, y/i, and the three spellings named here.
+SPELLING = {'gibt': 'giebt', 'gäntzlich': 'gänzlich', 'engelländischen': 'engellandschen'}
+forms = {(r['table'], r['code']): r for r in csv.DictReader((HERE / 'endings.tsv').open(), delimiter='\t')}
+
+
+def letters(s):
+    for a, c in ('äa', 'öo', 'üu', 'ßs', 'yi'):
+        s = s.lower().replace(a, c)
+    return re.sub(r'(.)\1+', r'\1', re.sub('[^a-z]', '', s))
+
+
+text, owner = '', []
+for i, w in enumerate(words):
+    # [g] and [und] stand on a group; other bracketed letters have none.
+    for c in letters(SPELLING.get(w, re.sub(r'\[(?!g\]|und\])\w+\]', '', w))):
+        text, owner = text + c, owner + [i]
+ordinary = [t for t in tokens if t['kind'] == 'ordinary']
+
+
+def options(t):
+    r = forms.get((t['table'], t['code']))
+    return {letters(f) for f in (r['forms'].split() if r else []) + (
+        [] if r and '/' in t['value'] else t['value'].split('/'))}
+
+
+paths = {0: []}          # position in the text -> the forms chosen so far
+for t in ordinary:
+    step = {}
+    for at_, chosen in paths.items():
+        for f in options(t):
+            for g in {f, f[1:]} if at_ and text[at_ - 1] == f[0] else {f}:
+                if text.startswith(g, at_):
+                    step.setdefault(at_ + len(g), chosen + [(at_, f)])
+    if not step:
+        raise SystemExit(f"{t['table']} {t['code']} does not fit the German near "
+                         f"{words[owner[min(max(paths), len(owner) - 1)]]!r}")
+    paths = step
+assert len(text) in paths, 'the German has letters that no group gives'
+used = Counter((t['table'], t['code']) for t, (_, f) in zip(ordinary, paths[len(text)])
+               if (t['table'], t['code']) in forms and f != letters(t['value']))
+
+# Words that need a value or an ending found only in the alphabetical list of R1698.
+from_list = ['es', 'Statssecretario', 'entschließen', 'setzen', 'Beseres', 'gleicher']
 assert all(words.count(w) == 1 for w in from_list)
 write('verification.json', {
     'source_sha256': hashlib.sha256(digits.encode()).hexdigest(),
@@ -138,6 +181,7 @@ write('verification.json', {
     'words_resting_on_the_R1698_list': from_list,
     'percent_read_by_numeric_tables_alone':
         round(100 * (len(words) - len(holes) - len(from_list)) / len(words), 1),
+    'groups_with_a_listed_ending': sum(used.values()),
     'switches': ['A876→B', 'B899→A']})
 print((HERE / 'verification.json').read_text())
 if checking:

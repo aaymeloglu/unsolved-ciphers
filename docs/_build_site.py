@@ -477,7 +477,7 @@ def index():
       <tr class="solved">
         <td class="yr">1758</td>
         <td class="name"><a href="starhemberg-reading.html" lang="de">Chiffre aus Paris</a><span class="where">Starhemberg, Paris, 23 May 1758 · Manuscript collation</span></td>
-        <td class="st"><span class="pill solved">Deciphered</span><span class="note">183 of 190 cipher words</span></td>
+        <td class="st"><span class="pill solved">Deciphered</span><span class="note">182 of 190 cipher words</span></td>
         <td class="sum">A letter about bringing Spain into the Seven Years’ War, read from end to end with the surviving 1752 key. Farinelli’s statement to the recipient agrees with Wall’s to the French ambassador, and raises hopes that ceding Minorca would bring Spain in. The clerk enciphered from a copy of the key with copying errors, and the letter repeats them.</td>
         <td class="links"><a href="starhemberg-reading.html">Cipher rows, German and English</a> · <a href="{REPO}/tree/main/starhemberg-1758">Write-up, keys, scripts and audit</a>.</td>
       </tr>

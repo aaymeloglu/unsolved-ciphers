@@ -1,6 +1,6 @@
 # Starhemberg, Paris, 23 May 1758
 
-**Deciphered: 183 of 190 cipher words (96.3%), read with the surviving 1752 key and no digit changed.** The letter was enciphered from the alphabetical lists of one copy of the key (DECODE R1698), and it repeats the copying errors in those lists. By the key's numerical tables alone the count is 178 of 190 (93.7%). Seven words are holes: four where 99 stands for g, two where 119 stands for *und*, and *ersprießlichen*.
+**Deciphered: 182 of 190 cipher words (95.8%), read with the surviving 1752 key and no digit changed.** The letter was enciphered from alphabetical lists with the copying errors of DECODE R1698, either that book or a copy that shares them. By the key's numerical tables alone the count is 176 of 190 (92.6%). Eight words are holes: four where 99 stands for g, two where 119 stands for *und*, *ersprießlichen* and *gemachte*.
 
 Read the [annotated edition](edition-2026-09-21/README.md) or the [side-by-side public page](https://aaymeloglu.github.io/unsolved-ciphers/starhemberg-reading.html).
 
@@ -10,7 +10,7 @@ Photographs supplied by Satoshi Tomokiyo with Alexandre Pillon’s permission on
 
 The surviving 1752 Austrian Prima/Secunda key supplies the reading: 407 groups, of which 398 come from the key (H), 7 are inferred (I) and 2 are unexplained (M, the 883 at each end). Counts include nulls and controls. Word divisions, spelling and endings are editorial.
 
-Run `python3 run_checks.py` from this folder to reproduce the historical controls and verify the current edition. Run `python3 edition-2026-09-21/build.py --check` to check the edition alone. The [transcription](edition-2026-09-21/manuscript-lines.json), [collation](edition-2026-09-21/collation.json), [key corrections](edition-2026-09-21/key-corrections.tsv), [graded tokens](edition-2026-09-21/manuscript-tokens.json) and [alignment](edition-2026-09-21/alignment.tsv) are separate files.
+Run `python3 run_checks.py` from this folder to reproduce the historical controls and verify the current edition. Run `python3 edition-2026-09-21/build.py --check` to check the edition alone. The [transcription](edition-2026-09-21/manuscript-lines.json), [collation](edition-2026-09-21/collation.json), [key corrections](edition-2026-09-21/key-corrections.tsv), [endings](edition-2026-09-21/endings.tsv), [graded tokens](edition-2026-09-21/manuscript-tokens.json) and [alignment](edition-2026-09-21/alignment.tsv) are separate files.
 
 ## Research audits
 

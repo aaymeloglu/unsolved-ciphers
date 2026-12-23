@@ -15,19 +15,22 @@
     "[und]",
     "ersp[rie]ßlichen",
     "[und]",
+    "gemacht[e]",
     "Hoffnun[g]",
     "[g]schicktes"
   ],
-  "words_read": 183,
-  "percent_read": 96.3,
+  "words_read": 182,
+  "percent_read": 95.8,
   "words_resting_on_the_R1698_list": [
     "es",
     "Statssecretario",
     "entschließen",
     "setzen",
-    "Beseres"
+    "Beseres",
+    "gleicher"
   ],
-  "percent_read_by_numeric_tables_alone": 93.7,
+  "percent_read_by_numeric_tables_alone": 92.6,
+  "groups_with_a_listed_ending": 39,
   "switches": [
     "A876→B",
     "B899→A"

@@ -42,3 +42,5 @@ B	31208	über	numeric	R1698 P3	über, with ige/es endings
 B	31274	als	numeric	R1698 P3	als, with o ending
 B	31397	preuß	numeric	R1698 P3	Preüß, with en/isch endings
 B	31500	sehr	numeric	R1698 P3	
+A	52	deß	numeric	R1698 P1	deß, with ßen ending; not des/den
+B	31403	macht	numeric	R1698 P3; list R1698 P4	Macht, with en ending; mach is 31371
