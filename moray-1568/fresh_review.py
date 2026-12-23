@@ -114,7 +114,7 @@ def main():
     if f'```\n{reading}\n```' not in (HERE / 'README.md').read_text():
         print('README baseline differs from reading.txt', file=sys.stderr)
         return 1
-    print('Review snapshot and conditional readings verified; ending remains unresolved.')
+    print('Review snapshot and conditional readings verified; see README.md for the ending.')
     return 0
 
 
