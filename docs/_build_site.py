@@ -344,7 +344,7 @@ def index():
 </header>
 
 <section class="ledger">
-  <p class="legend"><span class="pill solved">Deciphered</span> 3 <span class="pill verified">Verified</span> 10 <span class="pill substantial">Substantially deciphered</span> 11 <span class="pill partial">Partial</span> 4 <span class="pill open">Open</span> 2</p>
+  <p class="legend"><span class="pill solved">Deciphered</span> 2 <span class="pill verified">Verified</span> 10 <span class="pill substantial">Substantially deciphered</span> 11 <span class="pill partial">Partial</span> 4 <span class="pill open">Open</span> 2</p>
   <table class="ciphers">
     <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
@@ -462,17 +462,10 @@ def index():
       </tr>
       <tr class="substantial">
         <td class="yr">1634</td>
-        <td class="name"><a href="ferdinand-reading.html">Ferdinand correspondence</a><span class="where">Stuttgart, 28 October 1634, and Brussels, 16 November 1635</span></td>
-        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">1634 has unresolved passages; 1635 has a surviving plaintext draft, 62 of 74 cipher words</span></td>
-        <td class="sum">A French Rhine expedition, and winter quarters at Trier. The 1634 letter is in a cipher of its own and has six unread stretches and three conjectural readings. A surviving Latin draft supplies the 1635 alphabet.</td>
+        <td class="name"><a href="ferdinand-reading.html">Ferdinand correspondence</a><span class="where">Stuttgart / Brussels / Vienna, 28 October 1634, 16 November 1635 and 22 February 1640</span></td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">1635 has a surviving draft, 62 of 74 cipher words; 1640, 157 of 172; 1634 has unresolved passages</span></td>
+        <td class="sum">A French Rhine expedition, winter quarters at Trier, and recruitment in Westphalia with a request for 100,000 florins. The 1634 letter is in a cipher of its own and has six unread stretches and three conjectural readings. A surviving Latin draft supplies the 1635 alphabet, and syllable signs worked out from the 1640 letter carry the reading through both of its pages.</td>
         <td class="links"><a href="ferdinand-reading.html">Three letters, their readings and evidence</a> · <a href="{REPO}/tree/main/ferdinand-1635-1640">Readings, key evidence, transcriptions and decoder</a>.</td>
-      </tr>
-      <tr class="solved">
-        <td class="yr">1640</td>
-        <td class="name"><a href="ferdinand-reading.html">Troops for Westphalia</a><span class="where">Ferdinand III to the Cardinal-Infante, Vienna, 22 February 1640 · DECODE R1890</span></td>
-        <td class="st"><span class="pill solved">Deciphered</span><span class="note">166 of 172 cipher words</span></td>
-        <td class="sum">The Elector of Cologne has begun raising troops in the Westphalian Circle. The emperor will raise more of his own there, sends Count Hatzfeldt to do it, and asks for 100,000 florins. The 1635 alphabet, and syllable signs worked out from this letter.</td>
-        <td class="links"><a href="ferdinand-reading.html">Three letters, their readings and evidence</a> · <a href="{REPO}/tree/main/ferdinand-1635-1640#words-read">Count and write-up</a>.</td>
       </tr>
       <tr class="substantial">
         <td class="yr">1593</td>

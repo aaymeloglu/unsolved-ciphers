@@ -66,14 +66,15 @@ Line 4 has seven signs, `k n a u y i s`:
 | L4.2 | n | the curved x of *remane*, *sending* and *freindis* |
 | L4.3 | a | the triangle |
 | L4.4 | u | the crossed x of *cummis* and *oure* |
-| L4.5 | y | a z with a long thin stroke down to the left, ending in a blob: the *y* of *Carlyle* (L1.25) has the same body and the same stroke |
+| L4.5 | y | a z with a long thin stroke from its top left corner down to the left, as in the *y* of *Carlyle* (L1.25). A reader shown nine unlabelled signs, without the text, paired these two and no others |
 | L4.6–7 | is | as in *freindis*, *cummis* |
 
 *Yis* for "this", with y for the old letter thorn, is ordinary in Scots letters of these years:
 the corpus has 13 cases, among them *my sone suld be … nurisched in yis cuntray*. The writer spells
 *thair* with t and h, so he used both ways. No sign has to be left out or changed. *Es* for "as" still
-rests on a sign that occurs once (L3.26), and that word is not counted. *Knau yis* rests on k from
-two words and on matching shapes by eye, so it is a cryptanalytic reading like the rest.
+rests on a sign that occurs once (L3.26), and that word is not counted. The y has one other support, the name *Carlyle*. The sign
+in *haym* (L1.38), which the baseline also labels `Z5`, is a different one: its stroke rises from the bottom right
+corner. It occurs once, so *haym* could equally be *haim*; the word is the same.
 
 The [manuscript review of 18 September](FRESH-MANUSCRIPT-REVIEW.md) compares the signs of the line one by one. It
 reached n, a, u and *is*, and left the fifth sign open.
@@ -139,8 +140,7 @@ glyphs either.
 ## Open points
 
 - **Carlyle** (`4 A c a Z5 a c`): the two c-shapes have to be r and e for the name and are the
-  same shape; the last is read as a slip for e. `Z5` is y (Bain: "Carlyle", "haym") or i
-  ("Carlile", "haim").
+  same shape; the last is read as a slip for e. `Z5` is y here, as in *yis*.
 - **suffering** (`Zh P g x o Ab xd Tb`): `P` is the u/v glyph; the single curl `g` stands for
   f or ff.
 - **haom thair**: the glyphs are in the order h-a-o-m; read as *hame* (home) with a transposed

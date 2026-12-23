@@ -13,13 +13,21 @@ By the rule in [CONVENTIONS.md](../CONVENTIONS.md), section 7, each letter on it
 | Letter | Cipher words | Read | Holes |
 |---|---:|---:|---|
 | 1635 | 74 | 62 (83.8%) | civitas, iam, praesidium, regium, civitate, locisque, circumiacentibus, tum, principis, hactenus, provisum, militi |
-| 1640 | 172 | 166 (96.5%) | orato[r], igitur, Hatzfeldius, materia, expresse, Hatzfeldii |
+| 1640 | 172 | 157 (91.3%) | orato[r], igitur, Hatzfeldius, materia, expresse, Hatzfeldii, and the nine probable words below |
 
-The 1635 letter's own draft survives, so its text is certain even where the cipher copy is faulty. The 1640
-letter has no draft. Four of its words (*comunicabit*, *domus*, *occurrat*, *existentium*) contain a sign that
-occurs once and belongs to no syllable series; without them the count is 162 (94.2%). [Cyphersolver's own
-recovery](https://github.com/dbourdeau/cyphersolver/tree/main/targets/ferdinand3), made before its author opened this
-one, gives the same syllable table, the same four values and the same text. `count.py` recounts both letters.
+The 1635 letter's own draft survives, so its text is certain even where the cipher copy is faulty. No draft of the 1640
+letter is known.
+
+**Nine probable words in 1640.** DECODE's transcriber wrote two options for one sign in each of *quae*, *praeiudicium*,
+*nostrae*, *debeat*, *custodiae*, *praeter*, *aut* (`l` or `z`), *contulimus* (`pla` or `plu`) and *admovere* (`c` or `1`,
+`o` or `0`). The option taken here was chosen on the photograph with the sense in view, so the words are probable, not
+read. If a person who has not seen the text confirms the shapes, the count is 166 (96.5%), over the 95% bar. *Quatinus* is
+counted: the other option gives *quatenus*, the same word.
+
+Four words that are counted (*comunicabit*, *domus*, *occurrat*, *existentium*) contain a sign that occurs once and
+belongs to no syllable series. [Cyphersolver's own recovery](https://github.com/dbourdeau/cyphersolver/tree/main/targets/ferdinand3),
+made before its author opened this key or reading, gives the same four values and the same syllable table. `count.py`
+recounts both letters.
 
 ## Read the results
 
