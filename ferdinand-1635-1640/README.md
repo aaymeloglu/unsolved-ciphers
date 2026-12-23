@@ -13,16 +13,20 @@ By the rule in [CONVENTIONS.md](../CONVENTIONS.md), section 7, each letter on it
 | Letter | Cipher words | Read | Holes |
 |---|---:|---:|---|
 | 1635 | 74 | 62 (83.8%) | civitas, iam, praesidium, regium, civitate, locisque, circumiacentibus, tum, principis, hactenus, provisum, militi |
-| 1640 | 172 | 157 (91.3%) | orato[r], igitur, Hatzfeldius, materia, expresse, Hatzfeldii, and the nine probable words below |
+| 1640 | 172 | 164 (95.3%) | orato[r], igitur, Hatzfeldius, materia, expresse, Hatzfeldii; probable: contulimus, admovere |
 
 The 1635 letter's own draft survives, so its text is certain even where the cipher copy is faulty. No draft of the 1640
 letter is known.
 
-**Nine probable words in 1640.** DECODE's transcriber wrote two options for one sign in each of *quae*, *praeiudicium*,
-*nostrae*, *debeat*, *custodiae*, *praeter*, *aut* (`l` or `z`), *contulimus* (`pla` or `plu`) and *admovere* (`c` or `1`,
-`o` or `0`). The option taken here was chosen on the photograph with the sense in view, so the words are probable, not
-read. If a person who has not seen the text confirms the shapes, the count is 166 (96.5%), over the 95% bar. *Quatinus* is
-counted: the other option gives *quatenus*, the same word.
+**The 1640 letter meets the 95% bar by one word.** It turns on nine signs for which DECODE's transcriber wrote two options.
+
+- Seven are one sign, written `l` or `z`, in *quae*, *praeiudicium*, *nostrae*, *debeat*, *custodiae*, *praeter* and *aut*. On the
+  photograph it is a character of its own, like a stretched 2, and unlike the plain `l` of rows P1.C12 and P1.C23. A reader
+  shown the seven among other signs, without the text, put all seven together and the two plain `l`s apart. It has one
+  value, *a*, in all seven words, so they are read.
+- Two are probable, and counted as holes: *contulimus* (`plu` or `pla`) and *admovere* (`co` or `lo`). The same reader could
+  not settle either by shape. With them the count is 166 (96.5%).
+- *Quatinus* is counted: the other option gives *quatenus*, the same word.
 
 Four words that are counted (*comunicabit*, *domus*, *occurrat*, *existentium*) contain a sign that occurs once and
 belongs to no syllable series. [Cyphersolver's own recovery](https://github.com/dbourdeau/cyphersolver/tree/main/targets/ferdinand3),
