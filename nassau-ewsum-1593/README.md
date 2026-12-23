@@ -6,29 +6,31 @@ The original cipher key survives separately in the Koninklijk Huisarchief (The H
 
 ## Result
 
-**Substantially deciphered: 438 of 481 enciphered words read (91.1%), three of the seven letters in full by the counting rule.** The key applied to the frozen transcription gives almost continuous Dutch. No printed edition is known. [Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/ewsum1593) read the same letters with the same key independently, at 403 of 481 words.
+**Verified: 438 of 481 enciphered words read (91.1%).** The first decipherment is [Craig Vander Galien's reading](https://github.com/dbourdeau/cyphersolver/tree/main/targets/ewsum1593) for Cyphersolver, opened 14 December and merged 18 December 2026, with the same key, at 403 of 481 words. The transcription here was made without it and gives almost continuous Dutch. Three of the seven letters meet the 95% bar, one of them by a single word. No printed edition is known.
 
 Words are counted by `CONVENTIONS.md` section 7: what the key gives from the frozen signs, with nothing repaired. A probable word rests on a reader's second choice of a sign and counts as a hole.
 
-| Catalogue | Date | Place | Archive scan | Signs | Cipher words | Read | Probable | By the 95% bar |
+| Catalogue | Date | Place | Archive scan | Signs | Cipher words | Read | Probable | 95% bar |
 |---|---|---|---|---:|---:|---:|---:|---|
-| 8924 | 26 June 1593 | Leeuwarden | [scan 18](https://proxy.archieven.nl/0/4D49FC55631B4CB7E0630132A8C0DAB3) | 754 | 103 | 97 (94.2%) | 2 | in part |
-| 8925 | 12 July 1593 | Leeuwarden | [scan 1](https://proxy.archieven.nl/0/4D49FC55630A4CB7E0630132A8C0DAB3) | 394 | 81 | 77 (95.1%) | 1 | read, by one word |
-| 8926 | 3 August 1593 [1] | Leeuwarden | [scan 3](https://proxy.archieven.nl/0/4D49FC55630C4CB7E0630132A8C0DAB3) | 551 | 94 | 89 (94.7%) | 2 | in part |
-| 8927 | 3 August 1593 [2] | Leeuwarden | [scan 19](https://proxy.archieven.nl/0/4D49FC55631C4CB7E0630132A8C0DAB3) | 207 | 28 | 26 (92.9%) | 1 | read, by the short-text rule |
-| 8928 | 28 August 1593 | Wedde | [scan 7](https://proxy.archieven.nl/0/4D49FC5563104CB7E0630132A8C0DAB3) | 129 | 24 | 24 (100.0%) | 0 | read |
-| 8929 | 20 September 1593 | Coevorden | [scan 12](https://proxy.archieven.nl/0/4D49FC5563154CB7E0630132A8C0DAB3) | 466 | 80 | 65 (81.2%) | 1 | in part |
-| 8930 | 3 May 1594 | int Leger t'Ommen | [scan 16](https://proxy.archieven.nl/0/4D49FC5563194CB7E0630132A8C0DAB3) | 492 | 71 | 60 (84.5%) | 1 | in part |
+| 8924 | 26 June 1593 | Leeuwarden | [scan 18](https://proxy.archieven.nl/0/4D49FC55631B4CB7E0630132A8C0DAB3) | 754 | 103 | 97 (94.2%) | 2 | not met |
+| 8925 | 12 July 1593 | Leeuwarden | [scan 1](https://proxy.archieven.nl/0/4D49FC55630A4CB7E0630132A8C0DAB3) | 394 | 81 | 77 (95.1%) | 1 | met, by one word |
+| 8926 | 3 August 1593 [1] | Leeuwarden | [scan 3](https://proxy.archieven.nl/0/4D49FC55630C4CB7E0630132A8C0DAB3) | 551 | 94 | 89 (94.7%) | 2 | not met |
+| 8927 | 3 August 1593 [2] | Leeuwarden | [scan 19](https://proxy.archieven.nl/0/4D49FC55631C4CB7E0630132A8C0DAB3) | 207 | 28 | 26 (92.9%) | 1 | met, by the short-text rule |
+| 8928 | 28 August 1593 | Wedde | [scan 7](https://proxy.archieven.nl/0/4D49FC5563104CB7E0630132A8C0DAB3) | 129 | 24 | 24 (100.0%) | 0 | met |
+| 8929 | 20 September 1593 | Coevorden | [scan 12](https://proxy.archieven.nl/0/4D49FC5563154CB7E0630132A8C0DAB3) | 466 | 80 | 65 (81.2%) | 1 | not met |
+| 8930 | 3 May 1594 | int Leger t'Ommen | [scan 16](https://proxy.archieven.nl/0/4D49FC5563194CB7E0630132A8C0DAB3) | 492 | 71 | 60 (84.5%) | 1 | not met |
 | **Total** | **1593-1594** | | **7 letters** | **2,993** | **481** | **438 (91.1%)** | **8** | |
 
 Every hole is marked `?` and every probable word `^` in `letters/<id>/words.txt`.
 
-- **8925 passes by one word.** It depends on *derwers* ("thither", for *derwerts*) being a period form: *derwers te trecken* is printed in the *Bijdragen en mededeelingen van het Historisch Genootschap*. If it is not accepted the letter stands at 76 of 81 (93.8%). *An besten* in the same letter has a parallel in Egbert Alting's Groningen diary (*guederen an besten verwaert*). *Altois* (8929) is in the *Antwerpsch archievenblad*.
+- **8925 passes by one word, and three of its words are open to doubt.** *Derwers* ("thither", for *derwerts*) is printed in *derwers te trecken* in the *Bijdragen en mededeelingen van het Historisch Genootschap*. *An besten* occurs in Egbert Alting's Groningen diary (*guederen an besten verwaert*), where *am besten* is the usual form. *Bekanste* (for *bekantste*) has been found only in later German print (*De bekanste Mischung*, 1802). If any one of the three is rejected the letter stands at 76 of 81 (93.8%) and does not meet the bar.
 - **8924 and 8926 miss by one word each.** Two signs in each are doubtful: in 8924 L13 sign 29 (*konnen*) and L19 sign 12 (*tyt* or *tot*), in 8926 L01 sign 5 and L02 sign 32 (*syn* both times). One of the two, confirmed by a person who does not know the word, takes the letter over the bar.
 - **8929** also has *dat uiant* without its article and *sullen* written twice; both are left as they stand.
 - **8929 and 8930** have torn, patched and faded places. In 8929 the clause before *dat het sonder besettinge* does not divide into words.
 
 **What the holes are.** Some are the clerk's: the signs are sharp and the word is one dot or wall off (*alse* and *em* for *also* and *om*, *enicr* for *enich* in 8924, *edige* for *enige*, *seloe* for *selue* and *kngaende* for *angaende* in 8925, *beslelt* for *bestelt* in 8926, *tet* for *tot* in 8927, *ganilyck* for *ganslyck* in 8929). The rest are damaged or doubtful signs.
+
+*Altois* (8929, "always") is in the *Antwerpsch archievenblad*.
 
 ## Historical summary
 
@@ -49,8 +51,9 @@ The seven letters document Willem Lodewijk's northern front operations between t
 - **Prior-art audit:** Checked 18 December 2026 across:
   - Arnout Zeller (RUG / Groninger Archieven, *Tijdcapsule Van Ewsum*), *"Geheimen op schrift: Geheimschrift in het familiearchief Van Ewsum"*: mentions the 1593-1594 Willem Lodewijk-Caspar van Ewsum letters in one sentence without key, transcription, or decipherment (its decipherment discussion covers Johan van Ewsum's 1533-1536 register, inv. 595).
   - G. Groen van Prinsterer, *Archives ou correspondance inédite de la maison d'Orange-Nassau*, 2e série, tome I (1584-1599), Utrecht 1857: zero mentions of Ewsum (J. A. Feith only discovered the Ewsum chest in Groningen city hall in 1893).
-  - C. P. L. Rutgers (1899 inventory, inv. 224), M. Hartgerink-Koomans (*Het geslacht Ewsum*, 1938), DBNL, *BMHG*, *De Vrije Fries*, *Nieuwe Drentse Volksalmanak*, Karl de Leeuw (*Cryptology and Statecraft in the Dutch Republic*, 2000), DECODE, HistoCrypt, *Cryptologia*, and `dbourdeau/cyphersolver` (catalogue 8924-8930 open, zero PRs or claims).
-  - **Result:** No published decipherment or transcription of any of the seven letters was found.
+  - C. P. L. Rutgers (1899 inventory, inv. 224), M. Hartgerink-Koomans (*Het geslacht Ewsum*, 1938), DBNL, *BMHG*, *De Vrije Fries*, *Nieuwe Drentse Volksalmanak*, Karl de Leeuw (*Cryptology and Statecraft in the Dutch Republic*, 2000), DECODE, HistoCrypt and *Cryptologia*.
+  - `dbourdeau/cyphersolver`: Craig Vander Galien's reading of all seven letters ([PR #2229](https://github.com/dbourdeau/cyphersolver/pull/2229), 14 December 2026).
+  - **Result:** No printed decipherment or transcription of any of the seven letters was found; Cyphersolver's is the only earlier one.
 
 ## The KHA A23-311 "Ewsum" key (`key.tsv`)
 
@@ -101,7 +104,7 @@ Limits: the person directing the readers knew the sense of 8928 from the earlier
 
 ## Period spellings counted as read
 
-Willem Lodewijk's chancery mixes Eastern Dutch and Low German, as the clear passages also show. Forms counted as words include *to*, *tueden*, *uyftyn*, *uerby*, *moders*, *holt*, *gemote*, *wt* (uit), *an* (aan), *heft*, *solde*, *gode*, *gnoch*, *sulx*, *op* (up), *synde* and the place names *Schonebec*, *Swol*, *Couorden* and *Bentem*. Nothing in the text shows whether *moders* in *Steinwycks moders huis* (8924) is a mother or part of a house name.
+Willem Lodewijk's chancery mixes Eastern Dutch and Low German, as the clear passages also show. Forms counted as words include *to*, *tueden*, *uyftyn*, *uerby*, *moders*, *holt*, *gemote*, *wt* (uit), *an* (aan), *heft*, *solde*, *gode*, *sulx*, *op* (up), *synde* and the place names *Schonebec*, *Swol*, *Couorden* and *Bentem*. Nothing in the text shows whether *moders* in *Steinwycks moders huis* (8924) is a mother or part of a house name.
 
 ## Independent review
 

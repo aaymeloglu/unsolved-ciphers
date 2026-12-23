@@ -121,12 +121,12 @@ def build(root, docs, page, crumbs, repo):
   <p class="eyebrow">Leeuwarden, Wedde, Coevorden and Ommen · June 1593 – May 1594 · Groninger Archieven 696, inv. 201</p>
   <h1>{title}</h1>
   <p class="standfirst">{desc}</p>
-  <span class="status">Substantially deciphered · {totals["read_strict"]} of {totals["cipher_words"]} enciphered words read</span>
+  <span class="status">Verified · {totals["read_strict"]} of {totals["cipher_words"]} enciphered words read</span>
 </header>
 
 <section class="wide">
   <h2>Overview</h2>
-  <p>Between June 1593 and May 1594, Willem Lodewijk, Count of Nassau and Stadtholder of Friesland, sent seven partly enciphered dispatches to Caspar van Ewsum concerning troop movements, marsh guides, intelligence from the Oldambt, the defence and demolition of Gramsbergen, and the final convoy toward Coevorden three days before its relief. None of the seven sheets carries a contemporary decipherment, and no printed edition is known. <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ewsum1593">Cyphersolver</a> has read the same letters independently.</p>
+  <p>Between June 1593 and May 1594, Willem Lodewijk, Count of Nassau and Stadtholder of Friesland, sent seven partly enciphered dispatches to Caspar van Ewsum concerning troop movements, marsh guides, intelligence from the Oldambt, the defence and demolition of Gramsbergen, and the final convoy toward Coevorden three days before its relief. None of the seven sheets carries a contemporary decipherment, and no printed edition is known. <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ewsum1593">Craig Vander Galien</a> read them first, for Cyphersolver, with the same key.</p>
   <p>The original key survives in the Koninklijk Huisarchief in The Hague (A23-311, headed <em>Eusum</em> / <em>Ewsum</em>): a twenty-four-letter box-and-dot alphabet, thirty-one barred and stemmed null signs, and a nomenclator covering towns, provinces and commanders. Fifteen of the twenty-four letters differ from another only by a dot, and the clerks sometimes dropped or added one: <em>edige</em> stands for <em>enige</em>, <em>beslelt</em> for <em>bestelt</em>. Other gaps come from worn or torn paper, chiefly in the letters of September 1593 and May 1594. In the texts below, clear cursive passages are set in italics, enciphered words upright, words resting on a doubtful sign are marked with an asterisk (*), and letters supplied or changed by the editor appear in square brackets.</p>
   {overview_table}
 </section>
