@@ -78,7 +78,7 @@ The recipient's name is not given. The identification with Rosenberg is contextu
 >
 > As splendid as I found their contents, so great are my hopes that you will still succeed in keeping always open the negotiation, begun as skillfully as cautiously through the excellently drafted memorandum delivered to Secretary of State Wall, and in bringing the Spanish court little by little to resolutions that would either give the war a more favorable turn than its present one or secure for us an advantageous and honorable peace.
 >
-> In particular, the entirely matching statement made by **Farinelli to Your Lordship** and by **Wall to the French ambassador**, at nearly the same time, gives me very great hope that Minorca would indeed be ceded to Spain. In the present circumstances France will probably agree to this readily, and that this court would then join in the war and so put the English and Prussian courts in very great difficulty.
+> In particular, the entirely matching statement made by **Farinelli to Your Lordship** and by **Wall to the French ambassador**, at nearly the same time, gives me very great hope that Minorca would indeed be ceded to Spain, to which France will probably agree readily in the present circumstances. This court would then join in the war and so put the English and Prussian courts in very great difficulty.
 >
 > As I now await with great eagerness the reports Your Lordship is to send through the courier Zinner, I could meanwhile advise nothing better than to continue along the course already taken and, through your skillful dealings, to move Wall as far as at all possible to further confidences.
 >
