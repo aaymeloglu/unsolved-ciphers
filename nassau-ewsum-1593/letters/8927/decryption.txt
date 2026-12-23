@@ -1,10 +1,10 @@
 # key.tsv applied to transcription.txt after edits.tsv; {words} are clear words on the page
 L01 | {alles bericht,}  {... (crossed out)} tegendennegenden
-L02 | desesopswoldaerwoalsdan
-L03 | synsullen {Verner debbÿl} onstenalerhoechse
-L04 | daerangelegeniidenwech {daervan wij}
+L02 | desesopswoldaerwyalsdan
+L03 | synsullen {Verner debbÿl} onstenallerhoechste
+L04 | daerangelegenisdenwech {daervan wij}
 L05 | {...eelt,} tege
-L06 | briaed {so ...}
+L06 | bruiken {so ...}
 L07 | {...ng} tegenden
-L08 | elftentetcolordenuidenmogen
+L08 | elftentetcouordenuindenmogen
 L09 | {. Hierm...}

@@ -1,9 +1,2 @@
 # line	group	frozen	taken	kind	note
-L01	10	TLB1	TLB2	alt	Reader B read TLB2 (u) -> uan
-L02	10	BOX0	LTR1	alt	Reader A read LTR1 (n) -> syn
-L02	32	LTR0	LTR1	alt	Reader A read LTR1 (n) -> ryn
-L04	16	LTR0	LTR1	alt	Reader A read LTR1 (n) -> enige
-L06	7	LB1	LB2	alt	Reader A read LB2 (w) -> twente
-L07	43	TLB0	TLB1	alt	Reader A read TLB1 (l) -> geleiden
-PS2	8	N_H	LBR1	alt	Reader A read LBR1 (p) -> poerte
-PS3	5	BOX1	BOX0	alt	Reader A read BOX0 (e) -> haest
+PS3	15	LTR2	TL2	alt	TL2 was a reader's second choice or a dissent; the word is probable

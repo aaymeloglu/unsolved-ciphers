@@ -1,14 +1,14 @@
 {
- "groups": 753,
- "groups_with_reader_alternatives": 60,
- "edits_alt": 8,
+ "groups": 754,
+ "groups_with_reader_alternatives": 22,
+ "edits_alt": 2,
  "edits_later": 0,
  "edits_slip": 0,
- "cipher_words": 102,
- "holes": 40,
+ "cipher_words": 103,
+ "holes": 6,
  "words_read_only_with_a_slip_edit": 0,
- "read_share_slips_counted_as_read": 0.608,
- "read_share_slips_counted_as_holes": 0.608,
- "words_read_only_with_a_second_reading": 6,
- "read_share_second_readings_counted_as_read": 0.667
+ "read_share_slips_counted_as_read": 0.942,
+ "read_share_slips_counted_as_holes": 0.942,
+ "words_read_only_with_a_second_reading": 2,
+ "read_share_second_readings_counted_as_read": 0.961
 }

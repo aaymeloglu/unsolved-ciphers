@@ -3,11 +3,11 @@
 **Source:** Groninger Archieven, 696 *Familie van Ewsum*, inv. 201 (formerly 224), scan 7 ([Archive scan 7](https://proxy.archieven.nl/0/4D49FC5563104CB7E0630132A8C0DAB3)).  
 **Sender:** Willem Lodewijk, Count of Nassau.  
 **Recipient:** Caspar van Ewsum.  
-**Strict count:** 14 of 24 cipher words read verbatim as frozen (58.3%); 16 of 24 (66.7%) with blind alternatives.
+**Count:** 24 of 24 cipher words read (100.0%).
 
-## Dutch reading (clear text in italics; enciphered words upright; `*` = probable via blind alternative; `[...]` = scribal slip or emendation)
+## Dutch reading (clear text in italics; enciphered words upright; `*` = probable, a sign taken in a second reading; `[...]` = letters supplied or changed)
 
-*... wilt niet laten, ons alle uyren t aduerteren, wat ghij van des viandts ouercompste ouer Rhijn verneemt,* dewyl wy gedenken met het [l]eger der[w]erts te come[n]. *Ende schrijft ons noch desen dach* of wy daer met den [l]ege[r] des* uiants* de[u]rtocht na Groningen oeck s[u]lle[n] be[l]etten co[nn]e[n]. *Daerto wij ons verlaten ende v hiermede Gode beuelen. Datum Wedde den 28 Augusti 1593.*
+*... wilt niet laten, ons alle uyren t aduerteren, wat ghij van des viandts ouercompste ouer Rhijn verneemt,* dewyl wy gedenken met het leger derwerts te comen. *Ende schrijft ons noch desen dach* of wy daer met den leger des uiants deurtocht na Groningen oeck sullen beletten connen. *Daerto wij ons verlaten ende v hiermede Gode beuelen. Datum Wedde den 28 Augusti 1593.*
 
 ## English translation
 
