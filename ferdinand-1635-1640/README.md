@@ -6,6 +6,21 @@ The 1635 reconstruction has 51 mapped labels. The final comparison passage agree
 
 Applied **unchanged** to 1640, that map covers 416 of 779 imported cipher units. A subsequent **60-value supplement**, mostly syllables, makes both pages readable **without changing any earlier assignment**. It covers 779 of 782 units in the separately reviewed transcription; an obscured sign and two occurrences in Hatzfeld's name remain unmapped. Coverage is not accuracy: singleton assignments and several malformed words remain qualified. This supports a shared observed alphabet and cipher system, not identity of every unused historical key entry.
 
+## Words read
+
+By the rule in [CONVENTIONS.md](../CONVENTIONS.md), section 7, each letter on its own:
+
+| Letter | Cipher words | Read | Holes |
+|---|---:|---:|---|
+| 1635 | 74 | 62 (83.8%) | civitas, iam, praesidium, regium, civitate, locisque, circumiacentibus, tum, principis, hactenus, provisum, militi |
+| 1640 | 172 | 166 (96.5%) | orato[r], igitur, Hatzfeldius, materia, expresse, Hatzfeldii |
+
+The 1635 letter's own draft survives, so its text is certain even where the cipher copy is faulty. The 1640
+letter has no draft. Four of its words (*comunicabit*, *domus*, *occurrat*, *existentium*) contain a sign that
+occurs once and belongs to no syllable series; without them the count is 162 (94.2%). [Cyphersolver's own
+recovery](https://github.com/dbourdeau/cyphersolver/tree/main/targets/ferdinand3), made before its author opened this
+one, gives the same syllable table, the same four values and the same text. `count.py` recounts both letters.
+
 ## Read the results
 
 - [1635 Latin, English translation, and apparatus](READING-1635.md)
