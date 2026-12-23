@@ -1,16 +1,16 @@
 # key.tsv applied to transcription.txt after edits.tsv; {words} are clear words on the page
-L01 | {...den,} wysynuad
-L02 | meningedenliedeehioroftoioomdedneged
-L03 | deddesestotswollanlecomenwaertogedg
-L04 | niotsubtlateddieidedwtdiegraefscha
-L05 | bedtomboltebescheidendieonsdieanwysinge
-L06 | uandewechringefdoenmogen {ende voor}
-L07 | {...} opswoulaten
-L08 | weten {wij hebben} oickbeileltdilerseferioded
-L09 | dieoniallecontschapwthotoldamtacouoor
-L10 | denendeausullenbrengen {dat}
-L12 | datelichopswoltegemoleschicken
-L13 | {...h} sodieuiantmetensgehtorie
-L14 | olerhetmoerpgsseordehobttweandie
-L15 | bestestrckepgeschuxtegenonseancomste
-L16 | geheet {Hierme...}
+L01 | {...den,} wysynuan
+L02 | meningedenuierdenhieroptesynomdennegen
+L03 | dendesestotswolantecomenwaertegengy
+L04 | nietsultlatendieidenwtdiegraefschap
+L05 | bentembyutebescheidendieonsdieanwysinge
+L06 | uandewechoplingendoenmogen {ende voor}
+L07 | {...} opswollaten
+L08 | weten {wij hebben} oickbesleltdiuersepersonen
+L09 | dieonsallecontschapwthetoldamtnacouoor
+L10 | denendeanusullenbrengen {dat}
+L12 | datelichopswoltegemoteschicken
+L13 | {...h} sodieuiantmetenigeruterie
+L14 | ouerhetmoerpasseerdeholttweuandie
+L15 | bestestuckenge_chutstegenonseancomste
+L16 | gereet {Hierme...}

@@ -1,4 +1,1 @@
 # line	group	frozen	taken	kind	note
-L04	2	LBR0	BOX0	alt	Reader B read BOX0 (e) -> des
-L04	6	TL1	TL0	alt	Reader B read TL0 (a) -> uiants
-L04	7	N_M	LTR1	alt	Reader A read LTR1 (n) -> uiants

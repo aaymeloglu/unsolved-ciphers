@@ -9,15 +9,15 @@ LETTERS = [
     ("8924", "26 June 1593", "Leeuwarden", "scan 18", "https://proxy.archieven.nl/0/4D49FC55631B4CB7E0630132A8C0DAB3",
      "Reinforcements from Maurice of Nassau, demi-cannons for Ruinen and Ter Klencke, and the road by Schoonebeek"),
     ("8925", "12 July 1593", "Leeuwarden", "scan 1", "https://proxy.archieven.nl/0/4D49FC55630A4CB7E0630132A8C0DAB3",
-     "Marsh guides across Twente and Drenthe, and a proposed well by the gate"),
+     "Marsh guides across Twente and Drenthe, and a well by the gate"),
     ("8926", "3 August 1593 (letter 1)", "Leeuwarden", "scan 3", "https://proxy.archieven.nl/0/4D49FC55630C4CB7E0630132A8C0DAB3",
-     "Rendezvous at Zwolle, Bentheim guides, Oldambt intelligence, and artillery against enemy cavalry"),
+     "Rendezvous at Zwolle, guides for the road to Lingen, intelligence from the Oldambt, and artillery against enemy cavalry"),
     ("8927", "3 August 1593 (letter 2)", "Leeuwarden", "scan 19", "https://proxy.archieven.nl/0/4D49FC55631C4CB7E0630132A8C0DAB3",
      "An intercepted French billet on Count Herman van den Bergh, and guides at Coevorden by the 11th"),
     ("8928", "28 August 1593", "Wedde", "scan 7", "https://proxy.archieven.nl/0/4D49FC5563104CB7E0630132A8C0DAB3",
      "Blocking the enemy's passage toward Groningen"),
     ("8929", "20 September 1593", "Coevorden", "scan 12", "https://proxy.archieven.nl/0/4D49FC5563154CB7E0630132A8C0DAB3",
-     "Holding or demolishing Gramsbergen to provision Coevorden"),
+     "Holding Gramsbergen until the enemy brings up artillery, or razing it"),
     ("8930", "3 May 1594", "Camp at Ommen", "scan 16", "https://proxy.archieven.nl/0/4D49FC5563194CB7E0630132A8C0DAB3",
      "Scouts to Emlichheim for the final convoy and forewarning Philips van Nassau"),
 ]
@@ -88,7 +88,8 @@ def build(root, docs, page, crumbs, repo):
             f'<h2>{escape(date)}, {escape(place)}</h2>'
             f'<p>{escape(subtitle)}. '
             f'<a href="{escape(url)}">Groninger Archieven, 696 inv. 201, {escape(scan)}</a> · '
-            f'{read_n} of {c["cipher_words"]} enciphered words ({alt_n} with doubtful signs).</p>'
+            f'{read_n} of {c["cipher_words"]} enciphered words read'
+            f'{f" ({alt_n} with the probable ones)" if alt_n > read_n else ""}.</p>'
             f'<div class="two" aria-hidden="true"><h3>Dutch</h3><h3>English</h3></div>'
             f'{pairs}</section>'
         )
@@ -96,7 +97,7 @@ def build(root, docs, page, crumbs, repo):
     overview_table = scroll(
         "Summary of the seven Willem Lodewijk letters to Caspar van Ewsum",
         '<table><thead><tr><th scope="col">Date</th><th scope="col">Place</th><th scope="col">Manuscript</th>'
-        '<th scope="col">Words read directly</th><th scope="col">With doubtful signs</th><th scope="col">Subject</th></tr></thead>'
+        '<th scope="col">Words read</th><th scope="col">With probable words</th><th scope="col">Subject</th></tr></thead>'
         f'<tbody>{"".join(overview_rows)}</tbody></table>'
     )
 
@@ -120,13 +121,13 @@ def build(root, docs, page, crumbs, repo):
   <p class="eyebrow">Leeuwarden, Wedde, Coevorden and Ommen · June 1593 – May 1594 · Groninger Archieven 696, inv. 201</p>
   <h1>{title}</h1>
   <p class="standfirst">{desc}</p>
-  <span class="status">Substantially deciphered · {totals["read_strict"]} of {totals["cipher_words"]} enciphered words read directly</span>
+  <span class="status">Substantially deciphered · {totals["read_strict"]} of {totals["cipher_words"]} enciphered words read</span>
 </header>
 
 <section class="wide">
   <h2>Overview</h2>
-  <p>Between June 1593 and May 1594, Willem Lodewijk, Count of Nassau and Stadtholder of Friesland, sent seven partly enciphered dispatches to Caspar van Ewsum concerning troop movements, marsh guides, intelligence from the Oldambt, the defence and demolition of Gramsbergen, and the final convoy toward Coevorden three days before its relief. None of the seven sheets carries a contemporary decipherment, and no printed edition has been found.</p>
-  <p>The original key survives in the Koninklijk Huisarchief in The Hague (A23-311, headed <em>Eusum</em> / <em>Ewsum</em>): a twenty-four-letter box-and-dot alphabet, thirty-one barred and stemmed null signs, and a nomenclator covering towns, provinces and commanders. Because fifteen of the twenty-four letters differ only by tiny interior dots, both sixteenth-century scribal dot slips and uncertain dots in the manuscript leave scattered words distorted, alongside a paper repair patch in the September 1593 letter. In the texts below, clear cursive passages are set in italics, enciphered words upright, words resting on a doubtful sign are marked with an asterisk (*), and editorial restorations of scribal slips or damaged signs appear in square brackets.</p>
+  <p>Between June 1593 and May 1594, Willem Lodewijk, Count of Nassau and Stadtholder of Friesland, sent seven partly enciphered dispatches to Caspar van Ewsum concerning troop movements, marsh guides, intelligence from the Oldambt, the defence and demolition of Gramsbergen, and the final convoy toward Coevorden three days before its relief. None of the seven sheets carries a contemporary decipherment, and no printed edition is known. <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ewsum1593">Craig Vander Galien</a> read them first, for Cyphersolver, with the same key.</p>
+  <p>The original key survives in the Koninklijk Huisarchief in The Hague (A23-311, headed <em>Eusum</em> / <em>Ewsum</em>): a twenty-four-letter box-and-dot alphabet, thirty-one barred and stemmed null signs, and a nomenclator covering towns, provinces and commanders. Fifteen of the twenty-four letters differ from another only by a dot, and the clerks sometimes dropped or added one: <em>edige</em> stands for <em>enige</em>, <em>beslelt</em> for <em>bestelt</em>. Other gaps come from worn or torn paper, chiefly in the letters of September 1593 and May 1594. In the texts below, clear cursive passages are set in italics, enciphered words upright, words resting on a doubtful sign are marked with an asterisk (*), and letters supplied or changed by the editor appear in square brackets.</p>
   {overview_table}
 </section>
 
@@ -134,7 +135,7 @@ def build(root, docs, page, crumbs, repo):
 
 <section class="wide">
   <h2>The surviving key</h2>
-  <p>Koninklijk Huisarchief A23-311 preserves the alphabet, nulls and nomenclator in three contemporary copies (twenty-three of the twenty-four letters occur in these dispatches; z does not appear). Alongside the box alphabet below, seven nomenclator signs occur: a dotted circle for Groningen, a crossed circle for Coevorden, a looped figure for Drenthe, a stemmed circle for Gramsbergen, a crossed A-shape for Emlichheim, a tilde-topped omega for Jan van den Sande, and a two-digit number read in the key as 98 for the enemy (<em>die viandt</em>, written with an open-top cursive 8 on 3 May 1594 and counted as uncertain).</p>
+  <p>Koninklijk Huisarchief A23-311 preserves the alphabet, nulls and nomenclator in three contemporary copies (twenty-three of the twenty-four letters occur in these dispatches; z does not appear). Alongside the box alphabet below, seven nomenclator signs occur: a dotted circle for Groningen, a crossed circle for Coevorden, a figure 8 for artillery (<em>geschut</em>), a stemmed circle for Gramsbergen, a crossed A-shape for Emlichheim, a tilde-topped omega for Jan van der Stappen, and a two-digit number read in the key as 98 for the enemy (<em>die viandt</em>, written with an open-top cursive 8 on 3 May 1594 and counted as uncertain).</p>
   {key_table}
   <p><a href="https://www.archieven.nl/nl/zoeken?mivast=0&amp;mizig=210&amp;miadt=5&amp;miview=inv2&amp;milang=nl&amp;micode=696&amp;minr=917468&amp;miaet=1">Groninger Archieven inventory and scans</a> · <a href="{source}">Key, transcriptions and full notes</a></p>
 </section>"""

@@ -6,38 +6,43 @@ The original cipher key survives separately in the Koninklijk Huisarchief (The H
 
 ## Result
 
-**Substantially deciphered (all seven letters read substantially with the surviving KHA A23-311 key, 18 December 2026).** No published decipherment or transcription of any of the seven letters was found in print or online.
+**Substantially deciphered: 438 of 481 enciphered words read (91.1%).** The first reading is [Craig Vander Galien's reading](https://github.com/dbourdeau/cyphersolver/tree/main/targets/ewsum1593) for Cyphersolver, opened 14 December and merged 18 December 2026, with the same key, at 403 of 481 words. The reading here is independent: its transcription was finished before the two were compared. It gives almost continuous Dutch. Three of the seven letters meet the 95% bar, one of them by a single word. No printed edition is known.
 
-Following `CONVENTIONS.md` section 7 (`cipherkit/keyread.py` with `probable=True`), every word is counted strictly against the frozen blind transcription without silent repair; words requiring a blind reader's second reading (`alt`) are marked `^` and counted as holes, and words with a scribal dot or wall slip are marked `?` and counted as holes:
+Words are counted by `CONVENTIONS.md` section 7: what the key gives from the frozen signs, with nothing repaired. A probable word rests on a reader's second choice of a sign and counts as a hole.
 
-| Catalogue | Date | Place | Archive scan | Signs | Cipher words | Strict read | With blind alts | Holes (prob) |
-|---|---|---|---|---:|---:|---:|---:|---:|
-| 8924 | 26 June 1593 | Leeuwarden | [scan 18](https://proxy.archieven.nl/0/4D49FC55631B4CB7E0630132A8C0DAB3) | 753 | 102 | 62 (60.8%) | 68 (66.7%) | 40 (6) |
-| 8925 | 12 July 1593 | Leeuwarden | [scan 1](https://proxy.archieven.nl/0/4D49FC55630A4CB7E0630132A8C0DAB3) | 394 | 81 | 55 (67.9%) | 63 (77.8%) | 26 (8) |
-| 8926 | 3 August 1593 [1] | Leeuwarden | [scan 3](https://proxy.archieven.nl/0/4D49FC55630C4CB7E0630132A8C0DAB3) | 550 | 93 | 42 (45.2%) | 54 (58.1%) | 51 (12) |
-| 8927 | 3 August 1593 [2] | Leeuwarden | [scan 19](https://proxy.archieven.nl/0/4D49FC55631C4CB7E0630132A8C0DAB3) | 207 | 28 | 19 (67.9%) | 21 (75.0%) | 9 (2) |
-| 8928 | 28 August 1593 | Wedde | [scan 7](https://proxy.archieven.nl/0/4D49FC5563104CB7E0630132A8C0DAB3) | 129 | 24 | 14 (58.3%) | 16 (66.7%) | 10 (2) |
-| 8929 | 20 September 1593 | Coevorden | [scan 12](https://proxy.archieven.nl/0/4D49FC5563154CB7E0630132A8C0DAB3) | 465 | 81 | 44 (54.3%) | 46 (56.8%) | 37 (2) |
-| 8930 | 3 May 1594 | int Leger t'Ommen | [scan 16](https://proxy.archieven.nl/0/4D49FC5563194CB7E0630132A8C0DAB3) | 488 | 71 | 51 (71.8%) | 53 (74.6%) | 20 (2) |
-| **Total** | **1593-1594** | | **7 letters** | **2,986** | **480** | **287 (59.8%)** | **321 (66.9%)** | **193 (34)** |
+| Catalogue | Date | Place | Archive scan | Signs | Cipher words | Read | Probable | 95% bar |
+|---|---|---|---|---:|---:|---:|---:|---|
+| 8924 | 26 June 1593 | Leeuwarden | [scan 18](https://proxy.archieven.nl/0/4D49FC55631B4CB7E0630132A8C0DAB3) | 754 | 103 | 97 (94.2%) | 2 | not met |
+| 8925 | 12 July 1593 | Leeuwarden | [scan 1](https://proxy.archieven.nl/0/4D49FC55630A4CB7E0630132A8C0DAB3) | 394 | 81 | 77 (95.1%) | 1 | met, by one word |
+| 8926 | 3 August 1593 [1] | Leeuwarden | [scan 3](https://proxy.archieven.nl/0/4D49FC55630C4CB7E0630132A8C0DAB3) | 551 | 94 | 89 (94.7%) | 2 | not met |
+| 8927 | 3 August 1593 [2] | Leeuwarden | [scan 19](https://proxy.archieven.nl/0/4D49FC55631C4CB7E0630132A8C0DAB3) | 207 | 28 | 26 (92.9%) | 1 | met, by the short-text rule |
+| 8928 | 28 August 1593 | Wedde | [scan 7](https://proxy.archieven.nl/0/4D49FC5563104CB7E0630132A8C0DAB3) | 129 | 24 | 24 (100.0%) | 0 | met |
+| 8929 | 20 September 1593 | Coevorden | [scan 12](https://proxy.archieven.nl/0/4D49FC5563154CB7E0630132A8C0DAB3) | 466 | 80 | 65 (81.2%) | 1 | not met |
+| 8930 | 3 May 1594 | int Leger t'Ommen | [scan 16](https://proxy.archieven.nl/0/4D49FC5563194CB7E0630132A8C0DAB3) | 492 | 71 | 60 (84.5%) | 1 | not met |
+| **Total** | **1593-1594** | | **7 letters** | **2,993** | **481** | **438 (91.1%)** | **8** | |
 
-If the 14 singleton period spellings listed below are also counted as holes (until external dictionary citations are attached to every form), the strict total is **273 of 480 (56.9%)**.
+Every hole is marked `?` and every probable word `^` in `letters/<id>/words.txt`.
 
-**Why the frozen counts fall short of the 95% bar:** High-magnification inspection of five scans (`8924`, `8925`, `8927`, `8928`, `8930`) shows two distinct error sources. First, the 1593-1594 clerks themselves omitted or added an interior dot on many letters (for example *secolhi* for *secours*, *encellentie* for *excellentie*, *ceppel* for *Meppel*, *fehden* for *perden* in `8924`; *moninge* for *meninge*, *betanste* for *bekanste*, *schicten* for *schicken* in `8925`; *ii* for *is*, *tet* for *tot* in `8927`; *mert* for *wert*, *preaduehteren* for *preaduerteren* in `8930`). Because 15 of the 24 alphabet signs differ only by interior dot counts (0, 1, or 2 dots) and Dutch words average ~5 letters, even a 3-4% independent per-letter scribal dot-slip rate leaves only ~81.5-85.9% of words unaffected; under `CONVENTIONS.md` section 7 (matching Cyphersolver's precedent on `rauchhaupt1580`), single-letter pigpen dot slips count as holes. Second, many remaining holes are blind machine-reading errors on tiny interior dots and dot-versus-bar distinctions (`TLB1` vs `N_E`, `LTR1` vs `N_A`). No human `sign_check.py` pass has been run yet to separate those two groups systematically across all seven letters.
+- **8925 passes by one word, and three of its words are open to doubt.** *Derwers* ("thither", for *derwerts*) is printed in *derwers te trecken* in the *Bijdragen en mededeelingen van het Historisch Genootschap*. *An besten* occurs in Egbert Alting's Groningen diary (*guederen an besten verwaert*), where *am besten* is the usual form. *Bekanste* (for *bekantste*) has been found only in later German print (*De bekanste Mischung*, 1802). If any one of the three is rejected the letter stands at 76 of 81 (93.8%) and does not meet the bar.
+- **8924 and 8926 miss by one word each.** Two signs in each are doubtful: in 8924 L13 sign 29 (*konnen*) and L19 sign 12 (*tyt* or *tot*), in 8926 L01 sign 5 and L02 sign 32 (*syn* both times). One of the two, confirmed by a person who does not know the word, takes the letter over the bar.
+- **8929** also has *dat uiant* without its article and *sullen* written twice; both are left as they stand.
+- **8929 and 8930** have torn, patched and faded places. In 8929 the clause before *dat het sonder besettinge* does not divide into words.
 
-**Per-group grades (`CONVENTIONS.md` section 1):** Of 2,986 signs across the seven frozen transcriptions, 2,979 are graded **H** (read directly from the surviving KHA A23-311 key tables: 23 of the 24 alphabet cells occur in the primary transcriptions, with `LBR2 = z` unattested, plus attested *nulles* and nomenclator symbols), 6 are graded **M** (five paper-patch losses `?` on `8929` L05 and one unmapped narrow glyph `S_NUM_1` on `8930` L09), and 1 is graded **I** (`S_NUM_96` -> `S_NUM_98` on `8930` L10, an open-top 16th-century cursive `8` matching KHA scan 075 `98 = die viandt`, still counted as two holes `?die ?viandt` in `words.txt`).
+**What the holes are.** Some are the clerk's: the signs are sharp and the word is one dot or wall off (*alse* and *em* for *also* and *om*, *enicr* for *enich* in 8924, *edige* for *enige*, *seloe* for *selue* and *kngaende* for *angaende* in 8925, *beslelt* for *bestelt* in 8926, *tet* for *tot* in 8927, *ganilyck* for *ganslyck* in 8929). The rest are damaged or doubtful signs.
+
+*Altois* (8929, "always") is in the *Antwerpsch archievenblad*.
 
 ## Historical summary
 
 The seven letters document Willem Lodewijk's northern front operations between the summer of 1593 and the relief of Coevorden in May 1594:
 
-1. **26 June 1593, Leeuwarden (`8924`):** Willem Lodewijk reports receiving reinforcements from His Excellency (Maurice of Nassau) and plans to reach **Meppel** on 2 July with eight companies of cavalry, fifteen banners of foot, and two demi-cannons (*halue corteuwen*) to resupply the castle and drive the enemy from **Ruinen** and **Ter Klencke**. He asks whether the enemy has improved or fortified the road by **Schoonebeek**, and requests local guides to bring the convoy past **Steenwijcks huis**.
-2. **12 July 1593, Leeuwarden (`8925`):** Intending to send troops for the defence of the castle as soon as the enemy crosses the Rhine, he orders Ewsum to send trustworthy soldiers who know the marsh paths across **Twente** and **Drenthe** to guide them safely. In a postscript, he approves Ewsum's proposal concerning making a `[pu]t` (probable well; the first two signs of PS2 are blurred) by the gate as soon as the enemy crosses the Rhine.
-3. **3 August 1593 [letter 1], Leeuwarden (`8926`):** Willem Lodewijk plans to leave Leeuwarden on 4 August to reach **Zwolle** on the 9th. He tells Ewsum to summon guides from the **County of Bentheim**, notes that he has arranged intelligence couriers from the **Oldambt** to Coevorden, and instructs him to keep two of the best artillery pieces ready in case enemy cavalry cross the marsh.
+1. **26 June 1593, Leeuwarden (`8924`):** Willem Lodewijk reports receiving reinforcements from His Excellency (Maurice of Nassau) and plans to reach **Meppel** on 2 July with eight companies of cavalry, fifteen banners of foot, and two demi-cannons (*halue corteuwen*) to resupply the castle and drive the enemy from **Ruinen** and **Ter Klencke**. He asks whether the enemy has improved or fortified the road by **Schoonebeek**, and asks for knowledgeable people to bring the convoy past *Steinwycks moders huis*.
+2. **12 July 1593, Leeuwarden (`8925`):** Intending to send troops for the defence of the castle as soon as the enemy crosses the Rhine, he orders Ewsum to send trustworthy soldiers who know the marsh paths across **Twente** and **Drenthe** to guide them safely. In a postscript, he approves Ewsum's proposal to make a well (*put*) by the gate as soon as the enemy crosses the Rhine.
+3. **3 August 1593 [letter 1], Leeuwarden (`8926`):** Willem Lodewijk plans to leave Leeuwarden on 4 August to reach **Zwolle** on the 9th. He tells Ewsum to summon men from the **County of Bentheim** who know the road to **Lingen** (*op Lingen*), notes that he has arranged intelligence couriers from the **Oldambt** to Coevorden, and instructs him to keep two of the best artillery pieces ready in case enemy cavalry cross the marsh.
 4. **3 August 1593 [letter 2], Leeuwarden (`8927`):** Following a clear French billet quoted above the cipher (*"A cest instant m'est venu le billet cy joincte de monseigneur le Conte Herman de Bergues..."*), Willem Lodewijk orders Ewsum (in clear) to interrogate the prisoner and send a full report by the 9th at **Zwolle**, and (in cipher) to have reliable guides waiting at **Coevorden** by the 11th.
 5. **28 August 1593, Wedde (`8928`):** Asking (in clear) for hourly reports on the enemy's crossing of the Rhine, Willem Lodewijk writes that he intends to bring the army thitherwards and asks that same day whether they can block the enemy's passage toward **Groningen**.
-6. **20 September 1593, Coevorden (`8929`):** Willem Lodewijk writes that he has not yet been able to send what Ewsum requested and asks whether **Jan van den Sande** has arrived with the convoy (the verb `is [...g..omen]` crosses a paper repair patch on L05). He urges holding **Gramsbergen** as long as possible to provision **Coevorden**; if it cannot be kept with a garrison, he asks what means there are to demolish Gramsbergen utterly.
-7. **3 May 1594, camp at Ommen (`8930`):** Written three days before the relief of Coevorden, he warns that the last convoy will depart early the next morning and orders scouts sent to **Emlichheim** (*Emlcamp*) as before so that, if any trouble from `[die viandt]` (transcribed as `96` in blind reading and matched to KHA `98 = die viandt`) arises, they can forewarn his brother **Philips van Nassau** with the convoy in all diligence (and likewise notify the cavalry camp).
+6. **20 September 1593, Coevorden (`8929`):** Willem Lodewijk writes that he has not yet been able to send what Ewsum requested and asks whether **Jan van der Stappen** has arrived with the convoy. He wants **Gramsbergen** held as long as possible to provision **Coevorden**, until the enemy brings up artillery (*het geschut*); if the garrison gives up before the guns are planted and seen, it should still get good quarter. If the place could be left without a garrison he will consider it; otherwise he asks what means there are to raze it.
+7. **3 May 1594, camp at Ommen (`8930`):** Written three days before the relief of Coevorden, he warns that the last convoy will depart early the next morning and orders scouts sent to **Emlichheim** (*Emlcamp*) as before so that, if any trouble from `[die viandt]` (one reader saw `98`, the other `96` or `98`; KHA scan 075 has `98 = die viandt`) arises, they can forewarn his brother **Philips van Nassau** with the convoy in all diligence (and likewise notify the cavalry camp).
 
 ## Sources and prior-art check (18 December 2026)
 
@@ -46,8 +51,9 @@ The seven letters document Willem Lodewijk's northern front operations between t
 - **Prior-art audit:** Checked 18 December 2026 across:
   - Arnout Zeller (RUG / Groninger Archieven, *Tijdcapsule Van Ewsum*), *"Geheimen op schrift: Geheimschrift in het familiearchief Van Ewsum"*: mentions the 1593-1594 Willem Lodewijk-Caspar van Ewsum letters in one sentence without key, transcription, or decipherment (its decipherment discussion covers Johan van Ewsum's 1533-1536 register, inv. 595).
   - G. Groen van Prinsterer, *Archives ou correspondance inédite de la maison d'Orange-Nassau*, 2e série, tome I (1584-1599), Utrecht 1857: zero mentions of Ewsum (J. A. Feith only discovered the Ewsum chest in Groningen city hall in 1893).
-  - C. P. L. Rutgers (1899 inventory, inv. 224), M. Hartgerink-Koomans (*Het geslacht Ewsum*, 1938), DBNL, *BMHG*, *De Vrije Fries*, *Nieuwe Drentse Volksalmanak*, Karl de Leeuw (*Cryptology and Statecraft in the Dutch Republic*, 2000), DECODE, HistoCrypt, *Cryptologia*, and `dbourdeau/cyphersolver` (catalogue 8924-8930 open, zero PRs or claims).
-  - **Result:** No published decipherment or transcription of any of the seven letters was found.
+  - C. P. L. Rutgers (1899 inventory, inv. 224), M. Hartgerink-Koomans (*Het geslacht Ewsum*, 1938), DBNL, *BMHG*, *De Vrije Fries*, *Nieuwe Drentse Volksalmanak*, Karl de Leeuw (*Cryptology and Statecraft in the Dutch Republic*, 2000), DECODE, HistoCrypt and *Cryptologia*.
+  - `dbourdeau/cyphersolver`: Craig Vander Galien's reading of all seven letters ([PR #2229](https://github.com/dbourdeau/cyphersolver/pull/2229), 14 December 2026).
+  - **Result:** No printed decipherment or transcription of any of the seven letters was found; Cyphersolver's is the only earlier one.
 
 ## The KHA A23-311 "Ewsum" key (`key.tsv`)
 
@@ -67,40 +73,40 @@ The seven letters document Willem Lodewijk's northern front operations between t
 
 ### Nulls and nomenclator signs attested in the seven letters
 
-- **Nulls (`nulles` on KHA scans 012, 074, 086):** 31 barred, bisected, double-stemmed, and extended-stem box forms listed in `key.tsv`.
-- **Nomenclator signs attested in the seven letters (KHA scans 075, 088, 090, 091):**
+- **Nulls (`nulles` on KHA scans 012, 074, 086):** arches and boxes with a diagonal (scan 086), and 31 barred, bisected, double-stemmed, and extended-stem box forms listed in `key.tsv`.
+- **Nomenclator signs attested in the seven letters (KHA scans 074, 075, 088, 090, 091):**
   - `S_CIRC_DOT` (`⊙`) = **Groningen** (`8928` L04)
   - `S_CIRC_CROSS` (`⊕`) = **Coevorden** (`8929` L08)
-  - `S_DRENTE` (looped figure-8) = **Drente** (`8929` L09)
+  - `S_FIGURE_8` (figure 8, open at the top) = **geschut**, artillery (`8929` L09; KHA scan 074)
   - `S_CIRCLE_DOWN_STEM` (`9`-like circle with descending stem) = **Gramsbergen** (`8929` L07, L16)
-  - `S_OMEGA_TILDE` (omega with tilde) = **Jan van den Sande** (`8929` L05)
+  - `S_OMEGA_TILDE` (omega with tilde) = **Jan van der Stappen** (`8929` L05; KHA scan 075 *Jan van Stappen*, 088 *Jan vand' stappen*)
   - `S_TALL_CROSSED_A` (tall crossed A-like sign) = **Emlcamp** (Emlichheim, `8930` L07)
-  - `S_NUM_98` (`98`, written with 16th-century open-top cursive `8`; blind readers transcribed `S_NUM_96` on `8930` L10, edited as `later` and counted as holes `?die ?viandt`) = **die viandt** (`8930` L10)
+  - `S_NUM_98` (`98`, the 8 open at the top) = **die viandt** (`8930` L10; the readers did not agree, so it is counted as two holes)
 
 ## Method and transcription procedure
 
-1. **Pilot and micro-tile pipeline:** An initial pilot on wide 2x multi-line strips of `8925` and `8928` showed that vision-encoder downsampling dropped ~10% of tiny interior dots. We built an auto-deskewing 3x single-line micro-tile pipeline (~12-14 glyphs per row with 24% overlap) and a completely value-free geometric sign guide before running the canonical blind passes across all seven letters.
-2. **Independent blind passes and freeze:** For each letter, two independent blind readers (given only the neutral shape guide and the 3x micro-tile sheets, with no key and no plaintext) transcribed every line from left to right. A third blind adjudicator resolved disagreements strictly from the ink. Each consensus transcription was frozen and SHA-256 hashed (`FROZEN.sha256`) before applying `key.tsv`. Across the 94 labelled rows of the seven transcriptions, the two blind readers achieved exact line-by-line glyph-count agreement on 93 of 94 rows (differing by one glyph on `8929` L07).
-3. **Mechanical verification:** `uv run python nassau-ewsum-1593/verify.py` verifies all seven frozen SHA-256 hashes, applies `key.tsv` and `edits.tsv` via `cipherkit.keyread.check(..., probable=True)`, checks that `words.txt` reproduces every decoded character identically, and checks `decryption.txt`, `counts.json`, and `summary.json`.
+1. **Images.** Each line was cut into stretches of about eight signs, enlarged four times and given full contrast. At this size every interior dot shows. An earlier transcription (18 December 2026, in the git history) used smaller, paler cuts and lost many dots; it read 287 of 480 words.
+2. **Readers.** Two AI readers transcribed all 563 stretches from [a guide to the shapes](readers/GUIDE.md) that gives no values and does not name the language. They agreed on 2,897 of 2,993 places (96.8%).
+3. **Settling.** A third reader transcribed the 95 stretches where the first two differed or were unsure, mixed with 47 others and not told which was which. Two of three decide. On the 743 agreed signs that the third reader also saw, it gave the same sign for 738. The [rules](readers/RULE.md) say when each was written; [`readers/vote.py`](readers/vote.py) rebuilds the transcriptions from the readers' rows.
+4. **Key.** The transcriptions were hashed (`FROZEN.sha256`) and then read with `key.tsv`. No sign was changed for the sense.
+5. **Check.** `uv run python nassau-ewsum-1593/verify.py` tests the hashes, applies the key and `edits.tsv`, checks that `words.txt` is exactly the key output, and recounts.
+
+Limits: the person directing the readers knew the sense of 8928 from the earlier edition and had looked at its enlarged signs before this transcription; the readers had not. Cyphersolver's text was compared only after the vote. It agrees with this one almost letter for letter; the main differences are the two word-signs *geschut* and *Jan van der Stappen*, which it leaves open, and a few words where the ink has the clerk's slip and its text has the expected form (*enige*, *selue*, *angaende*, *bestelt*, *enich*, *also*, *ganslyck*).
 
 ## Editions and verification files
 
 - [`key.tsv`](key.tsv) - canonical surviving KHA A23-311 key
 - [`FROZEN.sha256`](FROZEN.sha256) - SHA-256 hashes of all seven frozen blind transcriptions
 - [`verify.py`](verify.py) - mechanical verifier (`cipherkit.keyread`, `probable=True`)
+- [`readers/`](readers/) - the readers' rows, their guide, the settling rules and `vote.py`
 - [`summary.json`](summary.json) - aggregated counts across all seven letters
 - Per-letter folders under `letters/<id>/` (`8924` through `8930`): `transcription.txt`, `edits.tsv`, `words.txt`, `decryption.txt`, `counts.json`, and `reading.md` (Dutch edition + English translation).
 
-## Period spellings left unmarked
+## Period spellings counted as read
 
-Willem Lodewijk's chancery mixed 16th-century Eastern Dutch and Low German conventions (also visible in the clear cursive passages, e.g., *Datum Leewarden*, *gantz ernstlich*, *holden*, *oock*, *sulc*, *sult ghij*). Period spellings left unmarked in `words.txt` (attested in WNT/MNW and 16th-century Northern Dutch / Low German chancery usage) include: `heft` (*heeft*, `8924` L13/L18, 2x), `oeck` (*ook*, `8924` L08/L17, `8928` L04, 3x), `wt` (*uit*, `8926` L04/L09, 2x), `an` (*aan*, `8925` L09, `8926` L14, `8930` L04/PS1, 4x), and 14 singleton forms (`gnogsame`, `solde`, `uorby`, `opt`, `sulx`, `oick`, `tytlic`, `gode`, `broder`, `soueel`, `gerne`, `holde`, `sie`, `ruyneren`). Counting those 14 singleton forms as holes yields **273 of 480 (56.9%)** strict.
+Willem Lodewijk's chancery mixes Eastern Dutch and Low German, as the clear passages also show. Forms counted as words include *to*, *tueden*, *uyftyn*, *uerby*, *moders*, *holt*, *gemote*, *wt* (uit), *an* (aan), *heft*, *solde*, *gode*, *sulx*, *op* (up), *synde* and the place names *Schonebec*, *Swol*, *Couorden* and *Bentem*. Nothing in the text shows whether *moders* in *Steinwycks moders huis* (8924) is a mother or part of a house name.
 
 ## Independent review
 
-Read-only review by OpenAI Codex (`gpt-6.3-astra`, 18 December 2026) on the local repository files verified `verify.py` and recounted all seven `words.txt` files. Its findings were applied before the pull request:
-- Split `?oftoio` in `8926` (`[a]f t[e] [gaen]`) into three holes (`?of ?to ?io`), changing `8926` from 42/91 to **42/93** and the corpus total from 287/478 to **287/480 (59.8%)**.
-- Added the strict count with the 14 singleton period spellings treated as holes (**273/480, 56.9%**).
-- Marked probable words (`*`) and explicit holes (`[Couoorden]`, `[e]rst`, `doc[h]`, `[die viandt]`) consistently across all seven `reading.md` editions and qualified `98`, `[pu]t`, and the `8929` paper patch on the public reading page.
-- Corrected README counts to 23 attested alphabet cells (`LBR2 = z` absent), 31 null shapes in `key.tsv`, 94 labelled rows (93/94 exact glyph-count match), and corrected the 3-4% independent dot-slip range to 81.5-85.9%.
-- Removed protocol wording and repeated per-letter caveats from the public pages.
-- **Not verified by Codex:** The original Groninger Archieven and KHA manuscript scans (stored outside git) and external web/dictionary searches were outside Codex's offline read-only sandbox.
+Codex and Antigravity (Gemini) each checked every unmarked word, the marks and the translations, 23 December 2026, from the text only. Both found *em* and *tot* in 8924 wrong in their place; they are now holes, which takes that letter from 99 to 97 of 103 and under the bar. Both accept 8927 and 8928. On 8925 they differ: Antigravity would make *an besten* a hole (76 of 81), Codex accepts it from the parallel in Alting's diary, which was then checked in [the printed text](https://www.dbnl.org/tekst/alti011diar01_01/). Codex would also count *alse* (8924) as read, in the older sense "so"; it is kept as a hole because *em* two words later has the same missing dot. Both find *geschut* and *Jan van der Stappen* sound in 8929. Their corrections to the brackets and the English are in the readings.
+

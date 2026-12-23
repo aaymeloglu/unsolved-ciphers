@@ -2,14 +2,14 @@
   {
     "title": "Cleartext opening",
     "de": "Hochgebohrner Herr Graf!\n\nEw. Hochgebohrn letztere an den Hof erstattete Bericht-Schreiben durch die Post, und jenes, so Dieselbe durch einen aus Cadix gekommenen französischen Courier abgehen lassen, habe richtig erhalten, und an des Herrn Hof-Canzlers Excellenz gehörig eingeschickt, und zumahlen das letztere noch den nämlichen Tag, als ich es überkommen, durch einen eben zur Abreise fertig gestandenen Courier ohne Verzug weiters expediert.",
-    "en": "High-born Count,\n\nI have duly received Your Lordship's latest reports to the court sent by post, and the one you sent through a French courier who had come from Cadiz. I forwarded them to His Excellency the Court Chancellor. In particular, I sent the latter onward without delay on the very day I received it, through a courier who was already ready to depart.",
+    "en": "High-born Count,\n\nI have duly received Your Lordship's latest dispatch to the court, sent by post, and the one you sent through a French courier who had come from Cadiz. I forwarded them to His Excellency the Court Chancellor. In particular, I sent the latter onward without delay on the very day I received it, through a courier who was already ready to depart.",
     "rows": [],
     "note": "Lightly normalized. The word gehörig and some endings are uncertain."
   },
   {
     "title": "The memorandum to Wall",
-    "de": "So [stattlich?], als ich nun den Innhalt derselben gefunden, so große Hoffnun[g] mache mir, daß [es] deroselben annoch gelingen werde, die durch das dem Stat[s]secretario Wall behändigte sehr treflich gefasste Memoir so geschickt als vor[sich]ti[g] eingeleitete Handlung nunmehro immer offen zu behalten und den spanischen Hof [bis zu] solchen Resolutionen zu vermögen, die entweder dem Krieg eine vergnüglichere, als die dermahlige Gestalt ist, geben oder uns einen erspr[ieß]lichen [†] honorablen Frieden verschaffen könnten;",
-    "en": "[Impressive?] as I found their contents, I have great hopes that you will still succeed in keeping open the negotiation so skillfully and cautiously initiated through the excellently drafted memorandum delivered to Secretary of State Wall, and in persuading the Spanish court to adopt decisions that would either give the war a more favorable turn than its present state or secure for us an advantageous and honorable peace.",
+    "de": "So stattlich, als ich nun den Innhalt derselben gefunden, so große Hoffnun[g] mache mir, daß es deroselben annoch gelingen werde, die durch das dem Statssecretario Wall behändigte sehr treflich gefasste Memoir so geschickt als vorsichti[g] eingeleitete Handlung nunmehro immer offen zu behalten und dem spanischen Hof nach [und] nach zu solchen Resolutionen zu vermögen, die entweder dem Krieg eine vergnüglichere, als die dermahlige Gestalt ist, geben oder uns einen ersp[rie]ßlichen [und] honorablen Frieden verschaffen könnten;",
+    "en": "As splendid as I found their contents, so great are my hopes that you will still succeed in keeping always open the negotiation, begun as skillfully as cautiously through the excellently drafted memorandum delivered to Secretary of State Wall, and in bringing the Spanish court little by little to resolutions that would either give the war a more favorable turn than its present one or secure for us an advantageous and honorable peace.",
     "rows": [
       "R1",
       "R2",
@@ -20,12 +20,12 @@
       "R7",
       "V1"
     ],
-    "note": "The first cipher paragraph ends partway through V1. † marks a defective group, 119, where the recto ends. It is either a stray group or a miswritten en; neither adds a word."
+    "note": "The first cipher paragraph ends partway through V1. Twice the letter has 119, which the key does not contain, where the sense wants und. The key’s short group for und is 49, and in one copy of the key its 4 is open and looks like 11. The key spells ersprießlichen without rie."
   },
   {
     "title": "Farinelli, Wall and Minorca",
-    "de": "und gibt mir zumahlen die von dem **Farinelli gegen Euer Hochgebohrn** und von dem **Wall gegen den französischen Botschafter** fast zu gleicher Zeit gemachte, genau gleichförmige Äusserung sehr große Hoffnun[g], daß schon Minorca an Spanien überlassen würde, wozu sich Frankreich [bereit?] zeige un[d] wohl leicht [en]tschließen wird, alsdann dieser Hof an dem Krieg mit Theil nehmen und andurch den [engländischen] und preußischen Hof in sehr große Verlegenheit setz[en] würde.",
-    "en": "In particular, the closely agreeing statement made by **Farinelli to Your Lordship** and by **Wall to the French ambassador**, at nearly the same time, gives me very great hope that Minorca would indeed be ceded to Spain. France shows itself [ready?] to do this and will probably readily resolve upon it. This court would then participate in the war and thereby place the English and Prussian courts in very great difficulty.",
+    "de": "und gibt mir zumahlen die von dem **Farinelli gegen Euer Hochgebohrn** und von dem **Wall gegen den französischen Botschafter** fast zu gleicher Zeit gemacht[e], gäntzlich gleichförmige Äusserung sehr große Hoffnun[g], daß schon Minorca an Spanien überlassen würde, worzu sich Frankreich bey itzigen Umständen wohl leicht entschließen wird, alsdann dieser Hof an den Krieg mit Theil nehmen und andurch den engelländischen und preußischen Hof in sehr große Verlegenheit setzen würde.",
+    "en": "In particular, the entirely matching statement made by **Farinelli to Your Lordship** and by **Wall to the French ambassador**, at nearly the same time, gives me very great hope that Minorca would indeed be ceded to Spain. In the present circumstances France will probably agree to this readily, and that this court would then join in the war and so put the English and Prussian courts in very great difficulty.",
     "rows": [
       "V1",
       "V2",
@@ -36,12 +36,12 @@
       "V7",
       "V8"
     ],
-    "note": "The paragraph begins within V1 and ends within V8. The key gives both Farinelli and no for Secunda 31183. Gegen rests on handwritten variants in the key and is tentative. Schon is rendered as indeed; Starhemberg is voicing a hope, and no Spanish promise is reported."
+    "note": "The paragraph begins within V1 and ends within V8. In the key 31183 is both Farinelli and the syllable no, which is used in Minorca. Schon is rendered as indeed; Starhemberg is voicing a hope, and no Spanish promise is reported."
   },
   {
     "title": "The courier and further negotiations",
-    "de": "Da ich nun Euer Hochgebohrn durch den Courier Zinner zu erstattenden Berichten mit vielem Ver[langen?] entgegensehe, so brauche indessen nichts Be[s]eres einrathen, als in dem bereits eingeschlagenen Weeg fortzufahren und den Wall so viel nur immer möglich durch dero [g]schicktes Benehmen zu weiteren Vertrauenausserungen zu vermögen.",
-    "en": "As I await with great [eagerness?] the reports Your Lordship is to send through the courier Zinner, I can advise nothing better in the meantime than to continue along the course already taken, and through your skillful dealings persuade Wall, as far as possible, to make further confidential disclosures.",
+    "de": "Da ich nun Euer Hochgebohrn durch den Courier Zinner zu erstattenden Berichten mit vielem Verlangen entgegensehe, so könte indessen nichts Beseres einrathen, als in dem bereits eingeschlagenen Weeg fortzufahren und den Wall so viel nur immer möglich durch dero [g]schicktes Benehmen zu weiteren Vertrauenausserungen zu vermögen.",
+    "en": "As I now await with great eagerness the reports Your Lordship is to send through the courier Zinner, I could meanwhile advise nothing better than to continue along the course already taken and, through your skillful dealings, to move Wall as far as at all possible to further confidences.",
     "rows": [
       "V8",
       "V9",
@@ -51,7 +51,7 @@
       "V13",
       "V14"
     ],
-    "note": "Verlangen is uncertain. The two digits 31 at the end of V9 are visible in the photograph. Ziner is normalized to Zinner; here 99 has its ordinary Secunda value er."
+    "note": "The two digits 31 at the end of V9 are visible in the photograph. The key gives the courier’s name as Zi, n, er."
   },
   {
     "title": "Cleartext closing",
