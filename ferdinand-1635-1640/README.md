@@ -21,7 +21,10 @@ letter is known.
 **Nine probable words in 1640.** DECODE's transcriber wrote two options for one sign in each of *quae*, *praeiudicium*,
 *nostrae*, *debeat*, *custodiae*, *praeter*, *aut* (`l` or `z`), *contulimus* (`pla` or `plu`) and *admovere* (`c` or `1`,
 `o` or `0`). The option taken here was chosen on the photograph with the sense in view, so the words are probable, not
-read. If a person who has not seen the text confirms the shapes, the count is 166 (96.5%), over the 95% bar. *Quatinus* is
+read. An AI reader shown the nine without the text put the seven `l`/`z` signs together as one character, apart from the
+plain `l` of rows P1.C12 and P1.C23, and could not settle the other two. By the counting rule that does not make them read.
+If a person who has not seen the text confirms the shapes, the count is 164 (95.3%) with the seven, 166 (96.5%) with all
+nine; either is over the 95% bar. *Quatinus* is
 counted: the other option gives *quatenus*, the same word.
 
 Four words that are counted (*comunicabit*, *domus*, *occurrat*, *existentium*) contain a sign that occurs once and
