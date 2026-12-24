@@ -1,0 +1,24 @@
+# Andrew Aymeloglu's check of the doubtful signs, 23 December 2026. Rules and limits: README.md, "The sign check".
+# t, l, r, b: top, left, right, bottom side; the number is the marks counted as part of the sign; "bar" a stroke from side to side.
+sheet	panel	letter	line	sign	needed by the word	answer	result
+1	A	8924	control		LTR1	tlr1	right
+1	B	8927	L02	29	BOX2	box2	settled
+1	C	8926	L01	5	RB1	rb1	not used: the instructions said to ignore specks outside the shape
+1	D	8925	control		BOX1	box1	right
+1	E	8926	control		RB1	rb1	right
+1	F	8926	control		BOX2	box2	right
+1	G	8924	L13	29	BOX1	box?	not settled
+1	H	8926	L02	32	LTR1	tlr1	not used: the instructions did not mention a bar
+1	I	8924	L19	12	BOX2	box?	not settled
+2	1	8926	control		TLB2	tlb2	right
+2	2	8925	PS3	15	TL2	tl r? 2	not settled
+2	3	8926	control		RB1	rb1	right
+2	4	8930	L12	17	RB0	rb1	against the word
+2	5	8926	L01	5	RB1	rb1, with a dot in the upper left	settled
+2	6	8929	L07	32	BOX2	tlb2 touching, smudge on the right side	against the word
+2	7	8926	control		LTR1	tlr1	right
+2	8	8926	L02	32	LTR1	tlr1 touching	settled
+2	9	8926	control		N_A	tlr bar	right
+2	10	8926	control		N_A	tlr bar	right
+2	11	8926	control		LTR1	tlr1	right
+2	12	8926	control		RB1	rb1	right

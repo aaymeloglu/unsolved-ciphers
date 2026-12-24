@@ -5,7 +5,7 @@ A target folder holds:
     transcription.txt     frozen before decoding; `line | groups`, alternatives after "/", {clear words}
     key.tsv               code <tab> value
     key-corrections.tsv   optional: code <tab> value <tab> value in key.tsv <tab> reason
-    edits.tsv             line, group, frozen, taken, kind (alt | later | slip), note
+    edits.tsv             line, group, frozen, taken, kind (alt | person | later | slip), note
     words.txt             the key output cut into words; ? marks a hole, ~ a word read with a slip,
                           ^ a word read only with a reader's second reading (probable: counted as a hole)
     decryption.txt, counts.json   written by --write
@@ -15,6 +15,8 @@ and a verify.py that calls `main(Path(__file__).parent, "<sha256 of transcriptio
 Checks, all mechanical:
 - the hash of transcription.txt;
 - every edit starts from the frozen first reading; `alt` takes a reading a blind reader gave;
+  `person` takes one of those readings that a person's blind check of the shape settled
+  (tools/sign_check.py), so the word needs no mark; the note says where the check is recorded;
   `slip` changes exactly one digit and keeps the length;
 - the letters of words.txt are exactly the key output;
 - the slip rule (CONVENTIONS.md section 7): a slip counts as read only inside a word that holds at
@@ -83,7 +85,7 @@ def check(here: Path, frozen_sha256: str, probable: bool = False):
                     frozen, taken, kind = edits[(line, n)]
                     if frozen != g:
                         raise Stale(f"{line} group {n}: edit starts from {frozen}, frozen text has {g}")
-                    if kind == "alt" and taken not in alts:
+                    if kind in ("alt", "person") and taken not in alts:
                         raise Stale(f"{line} group {n}: {taken} is not a reader's alternative")
                     if kind == "slip" and (len(taken) != len(g) or sum(a != b for a, b in zip(taken, g)) != 1):
                         raise Stale(f"{line} group {n}: slip edit changes more than one digit")
@@ -148,6 +150,8 @@ def check(here: Path, frozen_sha256: str, probable: bool = False):
               "edits_later": kinds.count("later"), "edits_slip": kinds.count("slip"), "cipher_words": total, "holes": holes,
               "words_read_only_with_a_slip_edit": slips, "read_share_slips_counted_as_read": round((total - holes) / total, 3),
               "read_share_slips_counted_as_holes": round((total - holes - slips) / total, 3)}
+    if "person" in kinds:
+        counts["edits_person"] = kinds.count("person")
     if probable:
         counts["words_read_only_with_a_second_reading"] = prob
         counts["read_share_second_readings_counted_as_read"] = round((total - holes + prob) / total, 3)

@@ -101,3 +101,15 @@ def test_a_group_the_key_has_no_value_for_is_a_blank_in_a_hole(tmp_path):
     assert "d_r" in dec and counts["holes"] == 1
     with pytest.raises(Stale, match="no value in the key"):   # folders without the probable rule keep the old refusal
         check(here, h)
+
+
+def test_a_persons_check_moves_a_second_reading_to_read(tmp_path):
+    here, h = folder(tmp_path, "R01 | 10.31/11.12 21\n", "R01\t2\t31\t11\tperson\tsign-check.tsv\n", "der und\n")
+    _, counts = check(here, h, probable=True)
+    assert (counts["holes"], counts["edits_person"], counts["edits_alt"]) == (0, 1, 0)
+
+
+def test_a_persons_check_cannot_bring_in_a_new_reading(tmp_path):
+    here, h = folder(tmp_path, "R01 | 10.31/30.12 21\n", "R01\t2\t31\t11\tperson\tnot offered\n", "der und\n")
+    with pytest.raises(Stale, match="not a reader's alternative"):
+        check(here, h, probable=True)
