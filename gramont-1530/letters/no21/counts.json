@@ -1,0 +1,36 @@
+{
+ "signs": 567,
+ "cipher_words": 132,
+ "holes": 5,
+ "read": 127,
+ "read_share": 0.962,
+ "if_not_counted": {
+  "words with a sign n": {
+   "read": 126,
+   "share": 0.955
+  },
+  "words with any value fixed by context": {
+   "read": 126,
+   "share": 0.955
+  },
+  "words with any value not in the published tables": {
+   "read": 116,
+   "share": 0.879
+  },
+  "words with a sign a reader doubted, except the one a person settled": {
+   "read": 122,
+   "share": 0.924
+  },
+  "words with a sign a reader doubted": {
+   "read": 121,
+   "share": 0.917
+  }
+ },
+ "hole_list": [
+  "L01 ?",
+  "L08 satasfaire",
+  "L09 ?e",
+  "L14 tavoriser",
+  "L14 <HHW>"
+ ]
+}

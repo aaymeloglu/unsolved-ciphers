@@ -20,6 +20,7 @@ from pathlib import Path
 
 from _dorffler import build as build_dorffler
 from _ferdinand import build as build_ferdinand
+from _gramont import build as build_gramont
 from _lorenzana import build as build_lorenzana
 from _milan1494 import build as build_milan1494
 from _moray import build as build_moray
@@ -344,7 +345,7 @@ def index():
 </header>
 
 <section class="ledger">
-  <p class="legend"><span class="pill solved">Deciphered</span> 3 <span class="pill verified">Verified</span> 10 <span class="pill substantial">Substantially deciphered</span> 10 <span class="pill partial">Partial</span> 4 <span class="pill open">Open</span> 2</p>
+  <p class="legend"><span class="pill solved">Deciphered</span> 3 <span class="pill verified">Verified</span> 10 <span class="pill substantial">Substantially deciphered</span> 11 <span class="pill partial">Partial</span> 4 <span class="pill open">Open</span> 2</p>
   <table class="ciphers">
     <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
@@ -466,6 +467,13 @@ def index():
         <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">1635 has a surviving draft, 62 of 74 cipher words; 1640, 157 of 172; 1634 has unresolved passages</span></td>
         <td class="sum">A French Rhine expedition, winter quarters at Trier, and recruitment in Westphalia with a request for 100,000 florins. The 1634 letter is in a cipher of its own and has six unread stretches and three conjectural readings. A surviving Latin draft supplies the 1635 alphabet, and syllable signs worked out from the 1640 letter carry the reading through both of its pages.</td>
         <td class="links"><a href="ferdinand-reading.html">Three letters, their readings and evidence</a> · <a href="{REPO}/tree/main/ferdinand-1635-1640">Readings, key evidence, transcriptions and decoder</a>.</td>
+      </tr>
+      <tr class="substantial">
+        <td class="yr">1530</td>
+        <td class="name"><a href="gramont-reading.html">The Pope, the King and besieged Florence</a><span class="where">Gabriel de Gramont, Rome, to Francis I and to Villandry, 20 May 1530 · BnF, français 2980, nos. 21 and 22</span></td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">to Villandry, 127 of 132 cipher words; to the King, 389 of 439</span></td>
+        <td class="sum">The French ambassador explains that his other letters were written to content someone else, reports that Clement VII talks of going to Avignon, and advises the King either to hold Florence openly or to help its defenders in secret. George Lasry’s table of 2023 gives most of the cipher; letters deciphered by the recipient’s clerk supply many of the missing signs.</td>
+        <td class="links"><a href="gramont-reading.html">French and English</a> · <a href="{REPO}/tree/main/gramont-1530">Write-up, transcriptions and key</a>.</td>
       </tr>
       <tr class="substantial">
         <td class="yr">1593</td>
@@ -620,6 +628,7 @@ if __name__ == "__main__":
     build_milan1494(ROOT, DOCS, page, CRUMBS, REPO)
     build_dorffler(ROOT, DOCS, page, CRUMBS, REPO)
     build_nassau_ewsum(ROOT, DOCS, page, CRUMBS, REPO)
+    build_gramont(ROOT, DOCS, page, CRUMBS, REPO)
     index()
     (DOCS / ".nojekyll").write_text("")
     print("built", ", ".join(sorted(p.name for p in DOCS.glob("*.html"))))

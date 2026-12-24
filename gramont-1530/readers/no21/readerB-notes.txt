@@ -1,0 +1,36 @@
+Position = sign number in the line, counted from 1.
+
+Labels from chart2.png (they replace my earlier bracketed labels)
+DQ (was [2arc]): L01 #34, L05 #29, L10 #1 (left part cut), L13 #8, L13 #24. Kept apart from AQ, whose lower part is an a/q-like shape joined to the arc.
+ZF (was [Zv]): L01 #12, L02 #7.
+VZ (was [hZ]): L09 #28, tail faint in a stain.
+All 26 signs read as 2 were rechecked against ZF, VZ and DQ; all stay 2.
+L13 #23 2: base stroke longer than usual, but thin and level, and the head is round like the other 2s, not v-shaped like ZF.
+
+Left-edge signs, cut
+L01 #1  [?]: right part only: v/x-like top, Z-like bars, and below them a hook curving down to the left.
+L03 #1  X, left tip cut; no tick at upper right.
+L04 #1  Q/[?]: straight stem with foot to the right, reaching below the baseline; anything left of the stem is lost.
+L05 #1  XP, loop filled with ink.
+L08 #1  LT/LAM: ink-filled head with tail to lower left, small gap, then the diagonal.
+L09 #1  [?]: right part only: small peaked cap with a tail to the right, short bar under it, separate dot below. Perhaps E3 or EH.
+L13 #1  X, left tip cut; no tick.
+L14 #1  y/[?]: loop at upper right, short bar in the middle, base stroke sweeping right. The bar does not fit a normal y.
+
+Other doubtful points
+LAM: many have a short hook at the top left but no closed loop; all read LAM. LT only where there is a small closed loop (L03 #40, L07 #17).
+L10 #35 LAM/LT: small and flat like LT, but no closed loop.
+L08 #15 LAM: the loop at its top is the descender of a 9 in the line above.
+L01 #21 BX: upper bowl filled with ink.
+L01 #40 p: bowl open, does not touch the stem at the top.
+L06 #21 DD: extra small strokes across the upper stem.
+L07 #8 c: smeared stroke leading in from the left.
+L09 #39 S5: top stroke broken, in a stain. Dark blot above DEL (#37) not recorded.
+L12 #31 g: tiny dot above it, about 45 px right of OI (#30); fainter than the dots after m, not recorded. Another speck above OI.
+L03 #7 2: faint smudge (erased or offset ink) above it, not recorded.
+L06 #7 fX: faint speck to its left, not recorded.
+Raised dots recorded, all after m: L02 #5, L05 #9, L06 #13, L07 #29, L08 #23, L08 #37, L10 #22, L10 #27, L12 #24, L14 #30.
+FH and fX: the separate small arc at upper right is taken as part of the sign.
+
+Second pass: every line checked again with the labels printed above the ink. No sign added or dropped.
+Counts L01-L14: 42 46 45 43 42 38 39 40 41 39 40 37 39 36

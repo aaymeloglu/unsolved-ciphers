@@ -1,0 +1,28 @@
+# Values that the two published tables lack or give differently. gloss: read off a passage of another letter in this cipher that the recipient's clerk deciphered (BnF fr. 3019, Gallica btv1b9059994n; fr. 3040, btv1b9059870w). context: fixed by the words of no. 22.
+label	value	published	basis	evidence
+3X	n		gloss	fr. 3019 view 33 "manyement"; fr. 3040 view 22 "l'obstination"
+HB	g		gloss	fr. 3040 views 22 and 24 "d'Orenge"; view 32 "d'Angleterre", "besoing"
+PHI	tt		gloss	fr. 3040 view 24 "attendre" (one gloss)
+4P	h		gloss	fr. 3019 view 39 "touchant", "chouses"; fr. 3040 view 24 "charge"
+EH	t		gloss	fr. 3040 view 33 "fort", "tost"
+mX	nn	ff	gloss	fr. 3040 views 23-24 "donner", "donnee"; fr. 3019 view 37 "bonne"
+BB	con/com	com	gloss	fr. 3019 view 36 "consentira", view 34 "contraint": con as well as com
+VV	m		gloss	fr. 3040 view 24 "moymesmes", view 32 "merveilleusement", "mois"
+CT	z		gloss	fr. 3040 view 22 "reduictz", view 32 "mercyz"
+ST	l		gloss	fr. 3040 view 22 "la parolle", "le me disoit"
+HO	tt		gloss	fr. 3040 view 22 "evitter", view 32 "promette"
+CV	x		gloss	"ceulx" (one gloss, probable); fits noix and mieulx, not the third sign of no. 22 line 10 (faict)
+HA	et		gloss	word sign: "& a sa grande", "& eulx"
+AA	e		gloss	fr. 3040 view 32 "estonne", view 33 "advertir", "gouvernement"
+AR	e		gloss	fr. 3040 view 22 "a telle", view 32 "me dict" (probable)
+4M	ff		gloss	fr. 3019 view 37 "affaire"
+B8	LEMPEREUR		gloss	word sign: "si lempereur luy", "led. empereur"
+n	v		context	19 of 20 places in no. 22 in 10 different words (aultrui, vouldra, pouvés, vous, puisque ...); the 20th is cut at the fold
+BQ	d		context	11 of 11 places (aider, perdés, doibs, dire, du ...)
+PL	c		context	8 of 8 places (conduicte, discours, chouse, chascun ...)
+CS	q		context	8 of 8 places, always before u (que, qu'il)
+HE	v		context	7 of 7 places (vous, sur, aucune, qu'il)
+B2T	i		context	2 of 2 places (raisonnant, croi)
+TP	i		context	2 of 2 places (je, inconvenient)
+ZP			context	null, 15 of 15 places
+FP			context	null, 9 of 9 places
