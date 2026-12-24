@@ -10,7 +10,7 @@ L08 | dedenomdeurdieseluese
 L09 | daerenichongemackuanden
 L10 | dieviandtopstaenmochtebytydegewar
 L11 | schoutteworden {Ende}
-L12 | {alle} inallerdiligentie
+L12 | {alle} inallerdilsgentie
 L13 | onsenbroderphilipsuakd
 L14 | nassoubydenconuoysynde
 L15 | tepreaduerteren {Dse...}

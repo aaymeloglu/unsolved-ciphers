@@ -31,29 +31,31 @@
     "8926": {
       "groups": 551,
       "groups_with_reader_alternatives": 17,
-      "edits_alt": 2,
+      "edits_alt": 0,
       "edits_later": 0,
       "edits_slip": 0,
       "cipher_words": 94,
-      "holes": 5,
+      "holes": 3,
       "words_read_only_with_a_slip_edit": 0,
-      "read_share_slips_counted_as_read": 0.947,
-      "read_share_slips_counted_as_holes": 0.947,
-      "words_read_only_with_a_second_reading": 2,
+      "read_share_slips_counted_as_read": 0.968,
+      "read_share_slips_counted_as_holes": 0.968,
+      "edits_person": 2,
+      "words_read_only_with_a_second_reading": 0,
       "read_share_second_readings_counted_as_read": 0.968
     },
     "8927": {
       "groups": 207,
       "groups_with_reader_alternatives": 3,
-      "edits_alt": 1,
+      "edits_alt": 0,
       "edits_later": 0,
       "edits_slip": 0,
       "cipher_words": 28,
-      "holes": 2,
+      "holes": 1,
       "words_read_only_with_a_slip_edit": 0,
-      "read_share_slips_counted_as_read": 0.929,
-      "read_share_slips_counted_as_holes": 0.929,
-      "words_read_only_with_a_second_reading": 1,
+      "read_share_slips_counted_as_read": 0.964,
+      "read_share_slips_counted_as_holes": 0.964,
+      "edits_person": 1,
+      "words_read_only_with_a_second_reading": 0,
       "read_share_second_readings_counted_as_read": 0.964
     },
     "8928": {
@@ -73,7 +75,7 @@
     "8929": {
       "groups": 466,
       "groups_with_reader_alternatives": 21,
-      "edits_alt": 1,
+      "edits_alt": 0,
       "edits_later": 0,
       "edits_slip": 0,
       "cipher_words": 80,
@@ -81,13 +83,13 @@
       "words_read_only_with_a_slip_edit": 0,
       "read_share_slips_counted_as_read": 0.812,
       "read_share_slips_counted_as_holes": 0.812,
-      "words_read_only_with_a_second_reading": 1,
-      "read_share_second_readings_counted_as_read": 0.825
+      "words_read_only_with_a_second_reading": 0,
+      "read_share_second_readings_counted_as_read": 0.812
     },
     "8930": {
       "groups": 492,
       "groups_with_reader_alternatives": 19,
-      "edits_alt": 1,
+      "edits_alt": 0,
       "edits_later": 1,
       "edits_slip": 0,
       "cipher_words": 71,
@@ -95,18 +97,18 @@
       "words_read_only_with_a_slip_edit": 0,
       "read_share_slips_counted_as_read": 0.845,
       "read_share_slips_counted_as_holes": 0.845,
-      "words_read_only_with_a_second_reading": 1,
-      "read_share_second_readings_counted_as_read": 0.859
+      "words_read_only_with_a_second_reading": 0,
+      "read_share_second_readings_counted_as_read": 0.845
     }
   },
   "totals": {
     "groups": 2993,
     "cipher_words": 481,
-    "holes": 43,
-    "read_strict": 438,
-    "read_share_strict": 0.911,
-    "words_read_only_with_a_second_reading": 8,
-    "read_with_second_readings": 446,
-    "read_share_with_second_readings": 0.927
+    "holes": 40,
+    "read_strict": 441,
+    "read_share_strict": 0.917,
+    "words_read_only_with_a_second_reading": 3,
+    "read_with_second_readings": 444,
+    "read_share_with_second_readings": 0.923
   }
 }

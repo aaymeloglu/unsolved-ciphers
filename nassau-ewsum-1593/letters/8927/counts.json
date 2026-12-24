@@ -1,14 +1,15 @@
 {
  "groups": 207,
  "groups_with_reader_alternatives": 3,
- "edits_alt": 1,
+ "edits_alt": 0,
  "edits_later": 0,
  "edits_slip": 0,
  "cipher_words": 28,
- "holes": 2,
+ "holes": 1,
  "words_read_only_with_a_slip_edit": 0,
- "read_share_slips_counted_as_read": 0.929,
- "read_share_slips_counted_as_holes": 0.929,
- "words_read_only_with_a_second_reading": 1,
+ "read_share_slips_counted_as_read": 0.964,
+ "read_share_slips_counted_as_holes": 0.964,
+ "edits_person": 1,
+ "words_read_only_with_a_second_reading": 0,
  "read_share_second_readings_counted_as_read": 0.964
 }

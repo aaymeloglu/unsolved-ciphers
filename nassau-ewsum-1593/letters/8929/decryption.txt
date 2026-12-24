@@ -5,7 +5,7 @@ L03 | engelegenheythebben
 L04 | {...en,} alsoeck
 L05 | ofjanvanderstappenmettetconuoyisa_gbcomen {alb}
 L06 | {...en} wysoldeng_ernesien_
-L07 | datmengramsbergensolangeholdealswymogen
+L07 | datmengramsbergensolangeholdealswumogen
 L08 | totprouianderingeuancoevordenaltoissolange
 L09 | datuianthetgeschutdaeruoerbregt {ndg...}
 L10 | aleerhetgeplantisendeonsedatee

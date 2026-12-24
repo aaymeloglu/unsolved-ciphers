@@ -1,7 +1,7 @@
 {
  "groups": 466,
  "groups_with_reader_alternatives": 21,
- "edits_alt": 1,
+ "edits_alt": 0,
  "edits_later": 0,
  "edits_slip": 0,
  "cipher_words": 80,
@@ -9,6 +9,6 @@
  "words_read_only_with_a_slip_edit": 0,
  "read_share_slips_counted_as_read": 0.812,
  "read_share_slips_counted_as_holes": 0.812,
- "words_read_only_with_a_second_reading": 1,
- "read_share_second_readings_counted_as_read": 0.825
+ "words_read_only_with_a_second_reading": 0,
+ "read_share_second_readings_counted_as_read": 0.812
 }
