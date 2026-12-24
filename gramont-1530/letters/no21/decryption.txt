@@ -1,0 +1,15 @@
+# no21: the key applied sign by sign, nothing edited; nulls give nothing, ? is an unread sign, <X> a sign without a value
+L01 | ?iaibailleaceportevrvngarticleqveiaimis
+L02 | apartetaifaictladressededessvsavovs(con/com)bienqvecesoit
+L03 | avroietsiledictportevrovblioitdaventvrealevovs
+L04 | baillerievovsprielelvidemandercarcestletotal
+L05 | fondementetiaicefaictdavltantqvenovstresain
+L06 | ctperemafaictgrandeinstancedescriprele
+L07 | (con/com)tenvavlxgrandeslettresdvvingtiesmeetpovr
+L08 | lvisatasfaireiaicefaictetlviaimonstretovt
+L09 | ?e(con/com)tenvpovrle(con/com)tenteretovsterhorsdesvspecon
+L10 | qviestcavseqveiaifaictleditarticleapart
+L11 | povrvovsdonnercognoissancedetovtmaisievovs
+L12 | prieadvertissesbienledictseignevrettovs
+L13 | avltresqvelachovseencasqveleroivovlsist
+L14 | tavoriser<HHW>soitmeneesecretement

@@ -1,0 +1,68 @@
+# Published values of "Gramont's cipher (1530)": George Lasry's table (2023) and Satoshi Tomokiyo's table, both on Cryptiana. An empty value is a null.
+label	value	source	note
+LAM	a	Lasry, Tomokiyo	
+X	a	Lasry, Tomokiyo	
+ZF	a	Tomokiyo	flat z with a long tail, third sign under a
+Q	b	Lasry, Tomokiyo	
+EP	b	Tomokiyo	Lasry has the shape under R
+S5	c	Lasry, Tomokiyo	
+FH	d	Lasry, Tomokiyo	
+E3	d	Lasry, Tomokiyo	
+9	e	Lasry, Tomokiyo	
+OI	e	Lasry, Tomokiyo	
+SL	e	Lasry, Tomokiyo	
+III	e	Tomokiyo	
+SQ	e	Tomokiyo	Lasry has a box under X
+XP	f	Lasry	
+mX	ff	Tomokiyo	
+G2	g	Lasry, Tomokiyo	
+VZ	h	Tomokiyo	
+XT	i	Lasry, Tomokiyo	
+H	i	Lasry, Tomokiyo	also z in Tomokiyo
+Z3	i	Lasry, Tomokiyo	
+AQ	i	Lasry	Tomokiyo has a like shape under y
+U:	i	Lasry	y in Tomokiyo
+c	l	Lasry, Tomokiyo	
+LT	l	Lasry	
+2F	ll	Lasry, Tomokiyo	
+p	m	Lasry, Tomokiyo	
+fX	m	Lasry, Tomokiyo	
+DD	n	Lasry, Tomokiyo	
+r	n	Tomokiyo	
+b	o	Lasry, Tomokiyo	
+LB	o	Lasry, Tomokiyo	
+PB	o	Lasry	
+DEL	p	Lasry, Tomokiyo	
+OQ	p	Lasry, Tomokiyo	circled as doubtful in Tomokiyo (e, f or p)
+DQ	q	Lasry, Tomokiyo	2 under an arch
+NH	q	Lasry, Tomokiyo	
+ZZ	r	Lasry, Tomokiyo	
+BX	r	Lasry, Tomokiyo	
+J	r	Lasry, Tomokiyo	
+2	s	Lasry, Tomokiyo	
+o	s	Lasry, Tomokiyo	
+HR	s	Tomokiyo	
+TT	ss	Lasry, Tomokiyo	
+m	t	Lasry, Tomokiyo	
+y	t	Lasry, Tomokiyo	
+d	v	Lasry, Tomokiyo	
+g	v	Lasry, Tomokiyo	
+h	v	Lasry, Tomokiyo	
+OX	x	Lasry, Tomokiyo	
+BB	com	Lasry, Tomokiyo	
+4T	et	Tomokiyo	marked doubtful by Tomokiyo; reads et four times in the letter of 21 July 1530 (Cyphersolver)
+ZB		Tomokiyo	null
+SS2		Tomokiyo	null
+NX		Tomokiyo	null
+SUN		Tomokiyo	null
+ZT		Tomokiyo	null
+PAR		Tomokiyo	null
+CR	o	Lasry, Tomokiyo	
+HL	s	Tomokiyo	
+CM	g	Lasry	
+C9	p	Lasry, Tomokiyo	
+OB	pp	Tomokiyo	
+TC	con	Lasry, Tomokiyo	
+D8	PAPE	Tomokiyo	
+V2	v	Lasry	
+FF	o	Tomokiyo	

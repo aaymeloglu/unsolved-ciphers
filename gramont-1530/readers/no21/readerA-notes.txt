@@ -1,0 +1,48 @@
+x = approximate pixel position on the joined line (left image 0-2089; right image starts at 1710).
+
+Shapes from chart2.png (all 2, AQ and bracketed signs rechecked side by side)
+DQ     L01 x2690, L05 x2355, L10 x180 (left side cut), L13 x770 and x2180. Previously [2Q].
+ZF     L01 x1110, L02 x690. Previously [Zs]. Angular top with a serif on each side, long swash base.
+VZ     L09 x2310. Previously [new1]. Left hook faded inside a stain.
+No sign written 2 was changed. L13 x2070 and, less so, L12 x2260 have a longer flat base than usual, but the
+top is the round top of 2, without the angular serifed top of ZF. L08 x480 is a large 2.
+AQ x5 all have the A-like lower part, none is DQ.
+
+Left-edge signs, cut or blotted
+L01 x165  [?]: right part only. Above, a small z-like stroke with a horizontal bar; below, a separate hook like the lower half of S5/3X. Taken as one sign, could be two.
+L04 x160  Q/[?]: only a tall stem with a foot to the right; no bowl on the right, so Q rather than p.
+L05 x175  XP/[?]: head is a solid blot; thin descender hooks right at the bottom like other XP.
+L08 x205  LT/LAM: loop filled with ink, right diagonal detached and curling up at its end.
+L09 x175  [?]: arch at top with a wedge to the right, and two short ticks below at the cut edge. Possibly the right side of EP or BX.
+L14 x200  y/[?]: cut stem with small loop at right, a short tick, and a long base stroke to the right.
+L03 x170 and L13 x190 X: extreme left tip cut, reading clear. L11 x205 and L12 x200 DEL: left tail cut.
+
+Doubtful signs
+L01 x850  ZB/Z3: two 2-shapes run together, two parallel bars.
+L10 x3090 LAM/LT: small and flat like LT, but hooked top is not closed into a loop.
+L08 x3100 m./n.: first leg very faint in a stain; dot follows.
+L04 x1545 c: upper end is thick and nearly closed; not E3.
+L07 x810  c: faint smear to its left.
+L03 x640  2: faint smudges above it, not read as a dot.
+L09 x3150 S5: upper stroke mostly lost, only a fragment left.
+L01 x1665 BX: right half filled solid with ink.
+
+Variants merged under one label
+LAM: nearly all have a hooked left tail; only L02 x185 has a plain thin left leg as on the chart. Size varies.
+FH: the raised c is detached in L02 x1330, L03 x2140, L09 x2640; joined to the top of the f as a wedge in L02 x1880, L04 x1755, L05 x1740, L06 x1725 and x2480, L07 x2120, L11 x765.
+fX: both cases (L06 x740, L11 x2535) also have a raised c at upper right.
+Z3: right element is angular in L01 x750, rounded like 3 elsewhere.
+U: the mark above is a bar with a cross stroke and a dot or hook; the cross stroke is clear in L04, L05, L08.
+2F: L04 x430 has the two descenders joined at the foot like a small u.
+OI: L09 x1360 has a long descending right leg, L05 x3015 a shorter one. L07 x910 is the only OX.
+
+Dots
+Raised dot after m: L02 x510, L05 x730, L06 x1295, L07 x2660, L08 x2020 and x3100, L10 x2045 and x2435, L12 x2155, L14 x2550. Other m signs have none.
+L12 x2700: small faint dot directly above g, not recorded in the line.
+L06 x712: tiny speck left of fX, not recorded.
+
+Ink not recorded as signs
+L01 x3390-3440: short dash in the right margin, past the sheet edge line.
+L09 x3040-3080: thick dark blot above and between DEL and SL.
+L02 x1110: tiny dash below m.
+Signs per line, L01-L14: 42 46 45 43 42 38 39 40 41 39 40 37 39 36.

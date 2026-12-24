@@ -1,0 +1,81 @@
+{
+ "signs": 1965,
+ "cipher_words": 439,
+ "holes": 50,
+ "read": 389,
+ "read_share": 0.886,
+ "if_not_counted": {
+  "words with a sign n": {
+   "read": 370,
+   "share": 0.843
+  },
+  "words with any value fixed by context": {
+   "read": 327,
+   "share": 0.745
+  },
+  "words with any value not in the published tables": {
+   "read": 272,
+   "share": 0.62
+  },
+  "words with a sign a reader doubted, except the one a person settled": {
+   "read": 383,
+   "share": 0.872
+  },
+  "words with a sign a reader doubted": {
+   "read": 383,
+   "share": 0.872
+  }
+ },
+ "hole_list": [
+  "L01 iee",
+  "L02 <S0>",
+  "L03 p<DT>r",
+  "L06 <BL2>",
+  "L07 <LAMd>veons",
+  "L08 <G8>tenves",
+  "L09 <B3>",
+  "L09 l<DT>",
+  "L09 qvi",
+  "L10 fxi<PLB>t",
+  "L10 <ZH>lorence",
+  "L11 lv<B3S>",
+  "L11 bai<SLB>er",
+  "L11 qvelcomve",
+  "L12 sem<IS4>last",
+  "L13 <G8>traire",
+  "L14 <B3>",
+  "L14 lentrenant",
+  "L14 <?>",
+  "L17 <BL1>",
+  "L19 avdictz",
+  "L19 <HHW>",
+  "L20 mai",
+  "L22 cevl<CP>",
+  "L22 sembera",
+  "L23 s<?>ervice",
+  "L23 <B2>",
+  "L24 <AST>vsqves",
+  "L25 et",
+  "L25 sembla<IS3>les",
+  "L26 svbg<?>ct",
+  "L27 <?>s",
+  "L28 doi<IS3>s",
+  "L31 mieevlx",
+  "L38 esv",
+  "L40 vovsre",
+  "L40 treshvmbl<?>-ment",
+  "L43 a",
+  "L43 bie<?>",
+  "L44 et",
+  "L47 minisres",
+  "L48 m<LAMd>intenir",
+  "L48 <HHW>",
+  "L48 sa",
+  "L49 p<LAMd>r",
+  "L49 <VVd>oien",
+  "L52 conme",
+  "L53 fan-tas<XM>e",
+  "L54 entr<?>",
+  "L55 <PI>"
+ ]
+}
