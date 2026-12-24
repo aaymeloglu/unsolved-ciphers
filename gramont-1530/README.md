@@ -63,6 +63,8 @@ In the letter of 21 July 1530 (français 3071 no. 7), read for [Cyphersolver](ht
 
 **No. 22** (fifty): 27 hold a sign without an accepted value; 9 are blotted, written over or cut at the fold; about 14 are the writer's slips or doubtful spellings (*iee* for *je*, *mai*, *sembera*, *minisres*, *sa* for *sait*, *et* twice where it is not wanted). Slips and lost signs together come to 23, and the bar allows 21, so better key values alone cannot bring this letter to 95%.
 
+Lines 27 and 28 say "doibs dire que je vous doibs dire que". The repetition is the writer's.
+
 In line 11 *quel?ue* has one sign written over another: con over q. With q it is *quelque*, with con *quelconque*.
 
 ## How it was read
