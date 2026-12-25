@@ -2,28 +2,21 @@
  "signs": 567,
  "cipher_words": 132,
  "holes": 5,
- "read": 127,
- "read_share": 0.962,
+ "probable": 5,
+ "read": 122,
+ "read_share": 0.924,
  "if_not_counted": {
   "words with a sign n": {
-   "read": 126,
-   "share": 0.955
-  },
-  "words with any value fixed by context": {
-   "read": 126,
-   "share": 0.955
-  },
-  "words with any value not in the published tables": {
-   "read": 116,
-   "share": 0.879
-  },
-  "words with a sign a reader doubted, except the one a person settled": {
-   "read": 122,
-   "share": 0.924
-  },
-  "words with a sign a reader doubted": {
    "read": 121,
    "share": 0.917
+  },
+  "words with any value fixed by context": {
+   "read": 121,
+   "share": 0.917
+  },
+  "words with any value not in the published tables": {
+   "read": 111,
+   "share": 0.841
   }
  },
  "hole_list": [
@@ -32,5 +25,12 @@
   "L09 ?e",
   "L14 tavoriser",
   "L14 <HHW>"
+ ],
+ "probable_list": [
+  "L01 baille",
+  "L05 fondement",
+  "L08 lvi",
+  "L08 tovt",
+  "L10 a"
  ]
 }

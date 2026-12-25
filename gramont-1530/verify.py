@@ -5,8 +5,8 @@
     uv run python gramont-1530/verify.py --write    # rewrite decryption.txt and counts.json
 
 Checks: the hashes of the transcriptions; that the letters of words.txt are exactly what the key gives, sign by
-sign; that every word holding an unread or unvalued sign is marked ^ (a hole, CONVENTIONS.md section 7); and the
-counts. cipherkit.keyread is not used because the sign labels here contain dots and one sign has two values
+sign; that every word holding an unread or unvalued sign is marked ^ (a hole, CONVENTIONS.md section 7); that every
+other word with a sign a reader doubted is marked * (probable, also a hole), unless a person settled it; and the counts. cipherkit.keyread is not used because the sign labels here contain dots and one sign has two values
 (BB: con or com). Not checked, because it is a judgement: that an unmarked word is a real word, rightly placed.
 """
 import csv
@@ -94,7 +94,7 @@ def check(letter, key, basis):
         dec.append(f"{line} | " + "".join({"con/com": "(con/com)"}.get(value(s, key), value(s, key)) for s in signs))
         i = 0
         for w in row.split():
-            n = match(w.replace("^", "").rstrip("-").replace("<?>", "?"), signs[i:], key)
+            n = match(re.sub(r"[\^*]", "", w).rstrip("-").replace("<?>", "?"), signs[i:], key)
             if n is None:
                 sys.exit(f"{letter} {line}: {w!r} is not what the key gives at sign {i + 1}")
             used = [(tokens[k], signs[k], line, k + 1) for k in range(i, i + n)]
@@ -114,25 +114,27 @@ def check(letter, key, basis):
     for w in words:
         if "^" not in w["word"] and any(s not in key for _, s, _, _ in w["signs"]):
             sys.exit(f"{letter} {w['line']}: {w['word']} holds a sign without a value and is not marked ^")
+        doubted = any("/" in t and (letter, l, k) not in PERSON for t, _, l, k in w["signs"])
+        if "^" not in w["word"] and doubted != ("*" in w["word"]):
+            sys.exit(f"{letter} {w['line']}: {w['word']}: * must mark exactly the words with a doubted sign")
     n = len(words)
     holes = [w for w in words if "^" in w["word"]]
-    read = [w for w in words if "^" not in w["word"]]
+    probable = [w for w in words if "*" in w["word"]]
+    read = [w for w in words if "^" not in w["word"] and "*" not in w["word"]]
 
     def without(test):
         lost = sum(any(test(*s) for s in w["signs"]) for w in read)
         return {"read": len(read) - lost, "share": round((len(read) - lost) / n, 3)}
 
     counts = {
-        "signs": total, "cipher_words": n, "holes": len(holes), "read": len(read), "read_share": round(len(read) / n, 3),
+        "signs": total, "cipher_words": n, "holes": len(holes), "probable": len(probable), "read": len(read), "read_share": round(len(read) / n, 3),
         "if_not_counted": {
             "words with a sign n": without(lambda t, s, l, k: s == "n"),
             "words with any value fixed by context": without(lambda t, s, l, k: basis.get(s) == "context"),
             "words with any value not in the published tables": without(lambda t, s, l, k: s in basis),
-            "words with a sign a reader doubted, except the one a person settled":
-                without(lambda t, s, l, k: "/" in t and (letter, l, k) not in PERSON),
-            "words with a sign a reader doubted": without(lambda t, s, l, k: "/" in t),
         },
         "hole_list": [f"{w['line']} {w['word'].replace('^', '')}" for w in holes],
+        "probable_list": [f"{w['line']} {w['word'].replace('*', '')}" for w in probable],
     }
     head = f"# {letter}: the key applied sign by sign, nothing edited; nulls give nothing, ? is an unread sign, <X> a sign without a value\n"
     return head + "\n".join(dec) + "\n", counts
@@ -151,7 +153,7 @@ def main(argv):
             elif not path.exists() or path.read_text() != new:
                 sys.exit(f"{letter}/{name} is stale; run with --write")
         print(f"{letter}: {counts['signs']} signs, {counts['read']} of {counts['cipher_words']} words "
-              f"({100 * counts['read_share']:.1f}%)")
+              f"({100 * counts['read_share']:.1f}%), {counts['probable']} probable")
         for k, v in counts["if_not_counted"].items():
             print(f"   {k} as holes: {v['read']} ({100 * v['share']:.1f}%)")
 

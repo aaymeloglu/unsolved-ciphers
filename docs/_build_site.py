@@ -471,7 +471,7 @@ def index():
       <tr class="substantial">
         <td class="yr">1530</td>
         <td class="name"><a href="gramont-reading.html">The Pope, the King and besieged Florence</a><span class="where">Gabriel de Gramont, Rome, to Francis I and to Villandry, 20 May 1530 · BnF, français 2980, nos. 21 and 22</span></td>
-        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">to Villandry, 127 of 132 cipher words; to the King, 389 of 439</span></td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">to Villandry, 122 of 132 cipher words; to the King, 383 of 439</span></td>
         <td class="sum">The French ambassador explains that his other letters were written to content someone else, reports that Clement VII talks of going to Avignon, and advises the King either to hold Florence openly or to help its defenders in secret. George Lasry’s table of 2023 gives most of the cipher; letters deciphered by the recipient’s clerk supply many of the missing signs.</td>
         <td class="links"><a href="gramont-reading.html">French and English</a> · <a href="{REPO}/tree/main/gramont-1530">Write-up, transcriptions and key</a>.</td>
       </tr>

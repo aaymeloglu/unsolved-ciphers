@@ -2,28 +2,21 @@
  "signs": 1965,
  "cipher_words": 439,
  "holes": 50,
- "read": 389,
- "read_share": 0.886,
+ "probable": 6,
+ "read": 383,
+ "read_share": 0.872,
  "if_not_counted": {
   "words with a sign n": {
-   "read": 370,
-   "share": 0.843
+   "read": 364,
+   "share": 0.829
   },
   "words with any value fixed by context": {
-   "read": 327,
-   "share": 0.745
+   "read": 321,
+   "share": 0.731
   },
   "words with any value not in the published tables": {
-   "read": 272,
-   "share": 0.62
-  },
-  "words with a sign a reader doubted, except the one a person settled": {
-   "read": 383,
-   "share": 0.872
-  },
-  "words with a sign a reader doubted": {
-   "read": 383,
-   "share": 0.872
+   "read": 269,
+   "share": 0.613
   }
  },
  "hole_list": [
@@ -77,5 +70,13 @@
   "L53 fan-tas<XM>e",
   "L54 entr<?>",
   "L55 <PI>"
+ ],
+ "probable_list": [
+  "L03 lettres",
+  "L05 affai-res",
+  "L09 affection",
+  "L21 maintenir",
+  "L35 pense",
+  "L41 vovs"
  ]
 }
