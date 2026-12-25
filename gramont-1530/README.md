@@ -2,7 +2,7 @@
 
 Bibliothèque nationale de France, français 2980, nos. 21 and 22 ([Gallica btv1b9059991d](https://gallica.bnf.fr/ark:/12148/btv1b9059991d), views 31 to 33). Gramont, bishop of Tarbes, was Francis I's ambassador to Clement VII, while an imperial and papal army besieged Florence. No. 22 is to the King ("Sire") and closes in clear "Faict a Rome le xxme jour de may M D xxx", with Gramont's signature. No. 21, to the secretary Jean Breton, seigneur de Villandry, covers a separate article for the King, which Gramont kept from the Pope. No. 22 may be that article: it explains away "these letters", written "to content someone else". Nothing on the page proves it.
 
-Satoshi Tomokiyo [lists both](https://cryptiana.web.fc2.com/code/francis.htm) as undeciphered letters that can be read with "Gramont's cipher (1530)". George Lasry recovered that cipher in 2023 and Tomokiyo tabulated part of it from a deciphered letter. No text of either letter was found in print or online.
+Satoshi Tomokiyo [lists both](https://cryptiana.web.fc2.com/code/francis.htm) as undeciphered letters that can be read with "Gramont's cipher (1530)". George Lasry recovered that cipher in 2023 and Tomokiyo tabulated part of it from a deciphered letter. No text of either letter was found in print or online. Both readings were submitted to Cyphersolver on 25 December 2026 ([#3868](https://github.com/dbourdeau/cyphersolver/pull/3868)).
 
 ## Result
 
