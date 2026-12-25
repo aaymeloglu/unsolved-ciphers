@@ -345,7 +345,7 @@ def index():
 </header>
 
 <section class="ledger">
-  <p class="legend"><span class="pill solved">Deciphered</span> 3 <span class="pill verified">Verified</span> 10 <span class="pill substantial">Substantially deciphered</span> 11 <span class="pill partial">Partial</span> 4 <span class="pill open">Open</span> 2</p>
+  <p class="legend"><span class="pill solved">Deciphered</span> 4 <span class="pill verified">Verified</span> 10 <span class="pill substantial">Substantially deciphered</span> 11 <span class="pill partial">Partial</span> 4 <span class="pill open">Open</span> 2</p>
   <table class="ciphers">
     <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
@@ -463,9 +463,9 @@ def index():
       </tr>
       <tr class="substantial">
         <td class="yr">1634</td>
-        <td class="name"><a href="ferdinand-reading.html">Ferdinand correspondence</a><span class="where">Stuttgart / Brussels / Vienna, 28 October 1634, 16 November 1635 and 22 February 1640</span></td>
-        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">1635 has a surviving draft, 62 of 74 cipher words; 1640, 157 of 172; 1634 has unresolved passages</span></td>
-        <td class="sum">A French Rhine expedition, winter quarters at Trier, and recruitment in Westphalia with a request for 100,000 florins. The 1634 letter is in a cipher of its own and has six unread stretches and three conjectural readings. A surviving Latin draft supplies the 1635 alphabet, and syllable signs worked out from the 1640 letter carry the reading through both of its pages.</td>
+        <td class="name"><a href="ferdinand-reading.html">Ferdinand correspondence</a><span class="where">Stuttgart / Brussels, 28 October 1634 and 16 November 1635 · with the 1640 letter on the same page</span></td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">1635 has a surviving draft, 62 of 74 cipher words; 1634 has unresolved passages</span></td>
+        <td class="sum">A French Rhine expedition, and winter quarters at Trier. The 1634 letter is in a cipher of its own and has six unread stretches and three conjectural readings. A surviving Latin draft supplies the 1635 alphabet.</td>
         <td class="links"><a href="ferdinand-reading.html">Three letters, their readings and evidence</a> · <a href="{REPO}/tree/main/ferdinand-1635-1640">Readings, key evidence, transcriptions and decoder</a>.</td>
       </tr>
       <tr class="substantial">
@@ -481,6 +481,13 @@ def index():
         <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">441 of 481 cipher words in seven letters; read independently; first read by Craig Vander Galien for Cyphersolver</span></td>
         <td class="sum">Seven military dispatches read with the box-and-dot key in the Koninklijk Huisarchief (A23-311). Willem Lodewijk writes of two demi-cannons to drive the enemy from Ruinen and Ter Klencke, guides through the marshes and for the road to Lingen, blocking the way to Groningen, holding Gramsbergen until the enemy brings up artillery, and scouts to warn Philips van Nassau, who is with the last convoy to Coevorden. The letter of 28 August 1593 reads without a gap.</td>
         <td class="links"><a href="nassau-ewsum-reading.html">Dutch, English and key</a> · <a href="{REPO}/tree/main/nassau-ewsum-1593">Write-up, transcriptions and key</a>.</td>
+      </tr>
+      <tr class="solved">
+        <td class="yr">1640</td>
+        <td class="name"><a href="ferdinand-reading.html#letter-1640">A hundred thousand florins for Cologne</a><span class="where">Ferdinand III, Vienna, to the Cardinal-Infante Ferdinand, 22 February 1640 · DECODE R1890</span></td>
+        <td class="st"><span class="pill solved">Deciphered</span><span class="note">165 of 172 cipher words</span></td>
+        <td class="sum">The Emperor sends Hatzfeld to Cologne to raise troops against new levies in the Westphalian Circle, and asks for a hundred thousand florins to pay for them. The alphabet comes from the 1635 letter and the syllable signs from this one.</td>
+        <td class="links"><a href="ferdinand-reading.html#letter-1640">Cipher rows, Latin and English</a> · <a href="{REPO}/tree/main/ferdinand-1635-1640">Key evidence, sign check and decoder</a>.</td>
       </tr>
       <tr class="solved">
         <td class="yr">1758</td>

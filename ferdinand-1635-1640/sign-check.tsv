@@ -1,0 +1,22 @@
+# Andrew Aymeloglu, 24 December 2026. Nineteen boxed signs matched to seven numbered samples from the same letter; what was asked and the limits are in README.md, "The sign check".
+# matched = the sign whose sample was chosen; none = no sample; none+group = no sample, and one sign with the other five so marked (given for the case, which holds, that the sample of 2 is typical; otherwise 2).
+box	kind	row	source_position	sign_wanted	matched	result
+A	control	P1.C03		plu	plu	right
+B	control	P1.C19		q	q	right
+C	doubted	P1.C08	11	z	none+group	settled
+D	control	P1.C04		2	2	right
+E	control	P1.C08		q	q	right
+F	doubted	P1.C24	3	co	co	settled
+G	doubted	P1.C09	11	plu	plu	settled
+H	doubted	P2.C11	8	z	none+group	settled
+I	control	P1.C08		co	co	right
+J	control	P1.C10		none	none	right
+K	doubted	P1.C03	8	z	none+group	settled
+L	doubted	P2.C10	7	z	none+group	settled
+M	doubted	P2.C07	3	z	q	not settled
+N	control	P1.C11		none	none	right
+O	doubted	P1.C07	6	z	none+group	settled
+P	doubted	P1.C24	9	z	none+group	settled
+Q	control	P1.C25		l	l	right
+R	control	P1.C02		pla	pla	right
+S	control	P1.C02		plo	plo	right

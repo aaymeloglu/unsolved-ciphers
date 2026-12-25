@@ -6,7 +6,8 @@
 The words of 1635 are in words-1635.txt; those of 1640 are the enciphered part of READING-1640.md. Each word is laid
 against the literal key output. A word is read when the output spells it exactly (u/v/w and i/j alike). The script fails
 if a bracket stands on a word that the output spells, or if any other word has none. A word is probable, not read, when
-one of its signs was chosen between two options of DECODE's transcriber (R1890-review.tsv).
+one of its signs was chosen between two options of DECODE's transcriber (R1890-review.tsv) and a person's blind check
+(sign-check.tsv) did not settle that sign.
 """
 import csv
 import re
@@ -29,6 +30,9 @@ def signs(record):
     if record == 'R1890':
         with open(HERE / 'transcriptions' / 'R1890-review.tsv') as f:
             doubted = {(r['row'], int(r['source_position'])) for r in csv.DictReader(f, delimiter='\t') if '/' in r['before']}
+        with open(HERE / 'sign-check.tsv') as f:
+            doubted -= {(r['row'], int(r['source_position'])) for r in csv.DictReader((l for l in f if l[0] != '#'), delimiter='\t')
+                        if r['result'] == 'settled'}
     with open(HERE / 'results' / f'{record}-token-grades.tsv') as f:
         return [(r['symbol'], '#' if r['literal'].startswith('⟦') else norm(r['literal']), r['grade'],
                  r['grade'] == 'I' and (r['row'], int(r['cipher_position'])) in doubted)
