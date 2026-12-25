@@ -38,8 +38,9 @@ back right. The answers are in [`sign-check.tsv`](sign-check.tsv); the pictures 
 - **`plu` and `co`:** both matched as transcribed.
 - **Six of the seven `l`/`z` signs:** not the plain `l`. He first gave them the numeral 2, on the assumption that the sample of 2 was
   not typical, and added that if it was typical they were none of the samples and all the same sign. It is typical: about twenty
-  other 2s across the letter look like it, and those measured are 40 to 45 pixels high, against 89 to 113 for the six. The second
-  answer is therefore the one used.
+  other 2s across the letter look like it, and the six measured (41, 42 and four of 40 to 45 pixels on the photograph) are about half the height of the six signs or less (89 to 113). The second
+  answer is therefore the one used. The scoring rule had said that two answers for one box do not count. This one is counted
+  because its condition was set before any feedback and was decided by measurement; the table shows the count without it.
 - **The seventh, in *custodiae*:** he matched it to `q`, so it is not settled.
 
 What this rests on:
@@ -48,14 +49,19 @@ What this rests on:
 |---|---:|
 | nothing | 165 (95.9%) |
 | *debeat*, whose sign Codex read as `q` | 164 (95.3%) |
-| the four words that contain a sign seen once (below) | 161 (93.6%) |
+| the four words that contain a sign seen once (above) | 161 (93.6%) |
 | the answer that depended on the sample of 2 | 159 (92.4%) |
 
 The letter has no undoubted `z` to compare. That the six are `z` rests on their not being `l`, `q` or 2, and on `z` = *a* in
 the 1635 key, which gives the word wanted in every place. The checker knew that nine words were in question and that seven were
 needed. Codex had looked at the same nine signs first, as unclear handwriting and without being told that the text is a cipher: it
-agreed on seven, and was unsure of *custodiae* and read *debeat* as `q`. Its answers were not shown to the checker and count for
+agreed firmly on seven, gave `z` for *custodiae* but was unsure, and read *debeat* as `q`. That was with the options named;
+asked to read freely, it called the tall signs 2 or `q`. Its answers were not shown to the checker and count for
 nothing here.
+
+Gemini then matched the same sheet before seeing the key or his answers. It put five of the six, and the *custodiae* sign, in one group
+apart from the samples, and found the *debeat* sign borderline between that group and `q`. It also pointed out that under a strict
+reading of the scoring rule the count is 159.
 
 Cyphersolver has listed this letter as read since its own recovery of 9 October 2026; this reading was published on 18 September.
 
