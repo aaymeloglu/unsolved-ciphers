@@ -57,7 +57,7 @@ Word spaces, capitalization, punctuation, u/v and expansions of cleartext abbrev
 | P2.C02–03 | `... ca ple 52 / hi...` → `materi / di...`. | `[materia]`, with the final *a* supplied. |
 | P2.C08–09 | `p 39 g 51 3 / en` → `expred/se`. The last sign is at the dark right edge. | `[expresse]`. A 1 may be hidden after the 3, which would make 31 = *s*. |
 | P1.C12; P2.C07 | `lx=oc` in *occurrat*, `li=xi` in *existentium*. | Each value rests on a single word and is provisional, as are the readings of the two signs. |
-| Various | Sixteen signs of XZ's transcription are amended from the photographs, notably a looped `l/z?` read as `z` and a joined `c/1?o/0?` read as `co`. | Some of these choices were guided by the sense. |
+| Various | Sixteen signs of XZ's transcription are amended from the photographs, notably a looped `l/z?` read as `z` and a joined `c/1?o/0?` read as `co`. | Some of these choices were guided by the sense. A person's check of 24 December 2026 settled eight of the nine that had two options; the `z` of *custodiae* is not settled ([README](README.md#the-sign-check)). |
 
 The cipher has no demonstrated nulls in this reading. The 41–54 sequence gives *le li lo lu na ne ni no nu ra re ri ro ru*; the unused presumed 40 cell is not assigned. Families such as `pla/ple/pli/plo/plu`→*ta/te/ti/to/tu* and `ap/ep/ip/op/up`→*ca/ce/ci/co/cu* explain repeated groups without splitting them into alphabetic symbols.
 

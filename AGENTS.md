@@ -30,6 +30,10 @@ bad image access, or solvers run without controls.
    state-paper calendars, source-list comment threads, r/codes, and Robert Pitt's repos. If the aim
    is a new Cyphersolver row, verify Cyphersolver does not already hold the same key (they keep one
    entry per key/system).
+   **Repeat the upstream check on work already begun.** Before more work on a text in this repository,
+   and always before asking a person to check signs, look up each letter in `docs/message-audit.csv`
+   and `targets/*/profile.json` on Cyphersolver's current `origin/main`. Tell them first if it is
+   already `complete` or `read` there, because more work then moves no count.
 2. **Check 95%-bar feasibility before committing.** A complete read needs 95% of cipher words read
    verbatim (`N/20` holes; at most two holes under 40 words). Every writer slip and every
    AI-doubted sign (`alt`) counts as a hole. Single-letter pigpen or dot-sensitive ciphers rarely
