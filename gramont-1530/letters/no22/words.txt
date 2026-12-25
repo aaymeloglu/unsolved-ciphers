@@ -1,13 +1,13 @@
-# one line per manuscript line; ^ = hole (CONVENTIONS section 7); - = word runs on; <X> = sign with no accepted value; <GR> opening and closing mark, not counted
+# one line per manuscript line; ^ = hole (CONVENTIONS section 7); * = probable: one reader doubted a sign, counted as a hole; - = word runs on; <X> = sign with no accepted value; <GR> opening and closing mark, not counted
 <GR> sire iee^ pense qve vovs estimeres
 <S0>^ qve ie ne svis si sot de vovs escripre
-de la sorte qve faicts p<DT>r^ ces lettres si ce
+de la sorte qve faicts p<DT>r^ ces lettres* si ce
 nestoit povr contenter avltrvi et esperant qve
 bien en advint povr la condvicte de voz affai-
-res il est vrai qve le PAPE ma <BL2>^ faict tovs ces
+res* il est vrai qve le PAPE ma <BL2>^ faict tovs ces
 discovrs et qve novs <LAMd>veons^ ev les parolles
 <G8>tenves^ en mesdictes lettres en raisonnant par
-ensemble <B3>^ veoiant l<DT>^ grande affection qvi^
+ensemble <B3>^ veoiant l<DT>^ grande affection* qvi^
 a av fxi<PLB>t^ de <ZH>lorence^ ie nai vovlv faillir de
 lv<B3S>^ bai<SLB>er^ le govst de la noix qvelcomve^
 chovse qvil lvi sem<IS4>last^ qven devssies
@@ -19,7 +19,7 @@ vovs svpplie treshvmblement <BL1>^ sire qvil vovs
 plaise vovloir penser qve si vovs monstres
 vovloir avcvnement aider avdictz^ <HHW>^ vovs
 le perdes entierement mai^ vovs povvez
-parler selon ce qvil desire et maintenir
+parler selon ce qvil desire et maintenir*
 cevl<CP>^ qve vovs sembera^ vovs pevvent faire
 s<?>ervice^ <B2>^ me semble qvil ni a inconvenient
 pvisqve vng chascvn vovs a servi <AST>vsqves^
@@ -33,13 +33,13 @@ qvil est impossible de mieevlx^ voire ivsqves
 a sestre ia declare qvil vevlt aller en avignon
 povr recovvrer ce qve ses predecessevrs
 i ont perdv vng chascvn qvi lentend
-pense qvil parle de la repvtation et de ma
+pense* qvil parle de la repvtation et de ma
 part ie croi qvil na avcvne desliberation
 di aller si ce nest qve la declaration de la
 liberte de florence soit en vos mains et sil esv^
 ainsi vovs povves considerer si vovs le mener-
 ez a vovsre^ plaisir et vovs svpplie treshvmbl<?>^-
-ment sire me vovloir pardonner si ie vovs
+ment sire me vovloir pardonner si ie vovs*
 en dicts mon advis qvi est qve le mievlx qve
 vovs savries faire povr commander a^ PAPE est ov bie<?>^
 avoir la ville et et^ la force entre vos mains

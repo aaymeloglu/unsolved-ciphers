@@ -8,24 +8,22 @@ Satoshi Tomokiyo [lists both](https://cryptiana.web.fc2.com/code/francis.htm) as
 
 | Letter | Signs | Cipher words | Read | |
 |---|---:|---:|---:|---|
-| [No. 21, to Villandry](letters/no21/reading.md) | 567 | 132 | 127 (96.2%) | deciphered, over the 95% bar by one word |
-| [No. 22, to the King](letters/no22/reading.md) | 1,965 | 439 | 389 (88.6%) | read in part |
-| **Together** | **2,532** | **571** | **516 (90.4%)** | |
+| [No. 21, to Villandry](letters/no21/reading.md) | 567 | 132 | 122 (92.4%) | read in part |
+| [No. 22, to the King](letters/no22/reading.md) | 1,965 | 439 | 383 (87.2%) | read in part |
+| **Together** | **2,532** | **571** | **505 (88.4%)** | |
 
-Words are counted by [CONVENTIONS.md](../CONVENTIONS.md) section 7.
+Words are counted by [CONVENTIONS.md](../CONVENTIONS.md) section 7. Eleven more words are probable, five in no. 21 and six in no. 22: one AI reader doubted a sign in each, and no person has looked at it. They are marked * in the readings. Four of the five would take no. 21 to the 95% bar.
 
 What the figures rest on (`verify.py` prints these):
 
 | Counted as unread as well | No. 21 | No. 22 |
 |---|---:|---:|
-| nothing more: the count above | 127 (96.2%) | 389 (88.6%) |
-| words with the sign *n* = u | 126 (95.5%) | 370 (84.3%) |
-| words with any value fixed by context | 126 (95.5%) | 327 (74.5%) |
-| words with any value missing from the two published tables | 116 (87.9%) | 272 (62.0%) |
-| words with a sign that a reader doubted | 121 (91.7%) | 383 (87.2%) |
-| the same, but *bailler* as read (a person matched its sign) | 122 (92.4%) | |
+| nothing more: the count above | 122 (92.4%) | 383 (87.2%) |
+| words with the sign *n* = u | 121 (91.7%) | 364 (82.9%) |
+| words with any value fixed by context | 121 (91.7%) | 321 (73.1%) |
+| words with any value missing from the two published tables | 111 (84.1%) | 269 (61.3%) |
 
-No. 21 stays over the bar without *n* = u, or without *bailler*, but not without both (125 of 132, 94.7%), and not if the five other doubted words are refused. Gemini, the outside reviewer, refuses those five and *bailler*. It counted 120 of 132 before *n* was settled.
+*Bailler* in no. 21 is counted because a person matched its doubted sign to the shape wanted.
 
 ## What the letters say
 
@@ -53,15 +51,15 @@ Not accepted, so their words are unread:
 | `PLB`, `ZH`, `B3S`, `SLB`, `XM`, `AST`, `CP`, `VVd` | c, f, i, ll, i, i, x, m | one place each |
 | `S0`, `BL1`, `BL2`, `B2`, `B3`, `PI`, `HHW` | none | stand alone |
 
-`FF` = o (*vous*, *sot*) is Tomokiyo's value. A search of the glosses had matched it to another, horned sign (d); the shapes differ. Without those two words no. 22 has 387.
+`FF` = o (*vous*, *sot*) is Tomokiyo's value. A search of the glosses had matched it to another, horned sign (d); the shapes differ. Without those two words no. 22 has 381.
 
 In the letter of 21 July 1530 (français 3071 no. 7), read for [Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/gramont1530), two signs between *le* and *vouloir* are left without a value. They look like the double long s (`SS2`) and the barred z (`ZB`), which are nulls here in all 90 places. That letter's image was not compared.
 
 ## The unread words
 
-**No. 21** (five): the first sign, cut at the page edge; *satasfaire* for *satisfaire*, a slip of the writer; *le* and *favoriser*, each with its first sign cut; and `HHW`.
+**No. 21** (five, and the probable *baillé*, *fondement*, *lui*, *tout* and *à*): the first sign, cut at the page edge; *satasfaire* for *satisfaire*, a slip of the writer; *le* and *favoriser*, each with its first sign cut; and `HHW`.
 
-**No. 22** (fifty): 27 hold a sign without an accepted value; 9 are blotted, written over or cut at the fold; about 14 are the writer's slips or doubtful spellings (*iee* for *je*, *mai*, *sembera*, *minisres*, *sa* for *sait*, *et* twice where it is not wanted). Slips and lost signs together come to 23, and the bar allows 21, so better key values alone cannot bring this letter to 95%.
+**No. 22** (fifty, and the probable *lettres*, *affaires*, *affection*, *maintenir*, *pense* and *vous*): 27 hold a sign without an accepted value; 9 are blotted, written over or cut at the fold; about 14 are the writer's slips or doubtful spellings (*iee* for *je*, *mai*, *sembera*, *minisres*, *sa* for *sait*, *et* twice where it is not wanted). Slips and lost signs together come to 23, and the bar allows 21, so better key values alone cannot bring this letter to 95%.
 
 Lines 27 and 28 say "doibs dire que je vous doibs dire que". The repetition is the writer's.
 
@@ -73,8 +71,8 @@ In line 11 *quel?ue* has one sign written over another: con over q. With q it is
 2. The transcriptions were fixed before decoding. One line of no. 22 was corrected afterwards: at line 7, signs 20 and 21, a third reader's label had been entered one place too far on, over a sign both readers agree on.
 3. The key was applied without edits. `words.txt` cuts the result into words and marks the unread ones with `^`.
 4. A person matched twelve enlarged signs of no. 21 to a sheet of shapes (`sign-check.tsv`). Seven of eight controls were right. One of the four doubtful signs was settled, the first of *bailler*.
-5. Gemini 4 Neon reviewed both letters read-only. It read 115 signs of no. 21 before opening the transcription, and differs at one, which is cut. It read 78 signs of no. 22 without the main sign chart, and after checking the ink found no error in the transcription. It confirmed that the words follow from the key and that *n* = u is sound. On no. 22 it found that `LAMd`, `DT` and `G8` did not meet the rule for context values, which took the count from 395 to 389, and that the count without context values had left out the two nulls. It holds that no value fixed by context should enter the main count; that count, 327, is in the table.
-6. Codex was asked to review no. 21 and declined, so that letter, which is within two words of the bar, has had one outside review and not the two that [AGENTS.md](../AGENTS.md) asks for. The repository owner accepted this.
+5. Gemini 4 Neon reviewed both letters read-only. It read 115 signs of no. 21 before opening the transcription, and differs at one, which is cut. It read 78 signs of no. 22 without the main sign chart, and after checking the ink found no error in the transcription. It confirmed that the words follow from the key and that *n* = u is sound. On no. 22 it found that `LAMd`, `DT` and `G8` did not meet the rule for context values, which took six words out of the count, and that the count without context values had left out the two nulls. It holds that no value fixed by context should enter the main count; that count is in the table.
+6. Codex declined to review no. 21 as a cipher. Asked instead to match unclear handwriting to samples, and not told that the text is a cipher, it got all seven control signs right. Of the five doubted signs it agreed on those in *baillé*, *fondement* and *tout*, and chose the other of the two shapes in *lui* and *à*. By the counting rule an AI's answer settles none of them.
 
 **Print.** Google Books full text: 19 searches for no. 21 and 10 for no. 22, by phrases and names. Le Grand, *Histoire du divorce*, vol. 3, was scanned in OCR through 17 June 1530. Nothing was found. Molini, Charrière and the archive.org full text were not searched.
 
