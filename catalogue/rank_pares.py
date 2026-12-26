@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sort the PARES sweep into series and flag what the descriptions already say.
 
-    uv run python catalogue/rank_pares.py catalogue/pares-hits.jsonl catalogue/pares-exclude.txt catalogue/pares-pages.jsonl catalogue/pares-images.jsonl > catalogue/pares-ranked.md
+    uv run python catalogue/rank_pares.py catalogue/pares-hits.jsonl catalogue/pares-exclude.txt catalogue/pares-pages.jsonl catalogue/pares-images.jsonl catalogue/upstream-status.tsv > catalogue/pares-ranked.md
 
 Units dated 1800 or later are dropped. A unit whose title says "transcripción", "descifrada",
 "versión descifrada" or "minuta" is a decipherment or a draft, not a target, and is counted
@@ -14,6 +14,8 @@ import collections
 import json
 import re
 import sys
+
+from upstream_status import read_status
 
 DECIPHERED = re.compile(r"transcripci|descifrad|versi[oó]n descifrada|minuta|traducci", re.I)
 CIPHER = re.compile(r"cifrad|en cifra|cifra ", re.I)
@@ -30,7 +32,7 @@ def series(r):
     return f"{r['archive']} · {m.group(1)},{m.group(2)}" if m else f"{r['archive']} · {sig.split(',')[0]}"
 
 
-def main(path, exclude_path, pages_path=None, images_path=None):
+def main(path, exclude_path, pages_path=None, images_path=None, status_path=""):
     rows = [json.loads(ln) for ln in open(path, encoding="utf-8")]
     pages, images = {}, {}
     if pages_path:
@@ -63,7 +65,9 @@ def main(path, exclude_path, pages_path=None, images_path=None):
     targets, deciphered = [], []
     for r in early:
         (deciphered if DECIPHERED.search(r["title"]) or r.get("decipher_note") else targets).append(r)
-    known = [r for r in targets if any(x in r["signatura"] for x in exclude)]
+    status = read_status(status_path, "PARES")
+    held = {i for i, (state, _) in status.items() if state != "listed"}
+    known = [r for r in targets if r["id"] in held or any(x in r["signatura"] for x in exclude)]
     targets = [r for r in targets if r not in known]
     print("# PARES: units described as ciphered, before 1800\n")
     with_pages = [r for r in targets if "images" in r]
@@ -87,15 +91,15 @@ def main(path, exclude_path, pages_path=None, images_path=None):
         ex = min(rs, key=year)
         print(f"| {len(rs)} | {ys[0]}–{ys[-1]} | {s} | {sum(1 for r in rs if r.get('images'))} | [{ex['title'][:70]}]({ex['url']}) |")
     print("\n## Every remaining unit, by date\n")
-    print("| Date | Images | Archive | Signatura | Title | Summary |")
-    print("|---|---|---|---|---|---|")
+    print("| Date | Images | Archive | Signatura | Title | Summary | Cyphersolver |")
+    print("|---|---|---|---|---|---|---|")
     for r in sorted(targets, key=lambda r: (year(r), r["dates"])):
         img = f"{r['n_images']}" if r.get("images") else ("" if "images" in r else "?")
-        print(f"| {r['dates'][:10]} | {img} | {r['archive'].replace('Archivo ', '')[:24]} | {r['signatura'][:34]} | [{r['title'][:95]}]({r['url']}) | {(r.get('alcance') or '')[:120]} |")
+        print(f"| {r['dates'][:10]} | {img} | {r['archive'].replace('Archivo ', '')[:24]} | {r['signatura'][:34]} | [{r['title'][:95]}]({r['url']}) | {(r.get('alcance') or '')[:120]} | {status.get(r['id'], ('', ''))[1]} |")
     print("\n## Already worked elsewhere\n")
     for r in known:
-        print(f"- {r['dates'][:10]} {r['signatura']}: {r['title'][:90]}")
+        print(f"- {r['dates'][:10]} {r['signatura']}: {r['title'][:90]}" + (f" ({status[r['id']][0]}: {status[r['id']][1]})" if r["id"] in status else ""))
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:5])
+    main(*sys.argv[1:6])

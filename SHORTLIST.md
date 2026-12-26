@@ -1,5 +1,23 @@
 # Unsolved ciphers worth attempting: consolidated shortlist (round 2)
 
+**Where these stand, 26 December 2026.** The list below is the September ranking, kept as the reasoning of that date; [TARGETS.md](TARGETS.md) is the live tracker.
+
+| Item | Status, 26 December 2026 |
+|---|---|
+| Forster 1644 | Read ([`forster-1644/`](forster-1644/)); George Lasry and Norbert Biermann had read it earlier |
+| Richelieu to Rancé 1629 | Already printed by Avenel; at Cyphersolver as `richelieu` |
+| Moray 1568 | Read in part, 27 of 36 words ([`moray-1568/`](moray-1568/)) |
+| Confederate Navy 1863 | Solved in August 2026 by offgramercy |
+| Roosevelt 1935 | The digit block is a permutation of the numbers from 1 to 52 and carries no message, by Cyphersolver's analysis |
+| SP 53/16 nos. 78–79 | Not solved, here or at Cyphersolver; needs a key |
+| Burgess, third message | Open ([`burgess-1912/`](burgess-1912/)) |
+| Copenhagen cryptogram | Not solved; ten languages tried at Cyphersolver |
+| Charles II to Hamilton 1650 | Not solved; the keys are at the National Records of Scotland (GD406/1/2197), on site only |
+| Catokwacopa, Debosnys | Not solved, though both have been worked at Cyphersolver |
+| Gun Wa, Furlong, Moustier | Listed as open in Cyphersolver's catalogue (6186; 6187; 6968 and 6969) |
+| Petersen | Not attempted here; nothing found at Cyphersolver |
+| Fair Game, Hooke, Göpel, Grimmelshausen | Nothing found in Cyphersolver's target and catalogue titles; not searched for elsewhere since September |
+
 Date: 2026-09-13. Built from five parallel research passes (Schmeh Top 50 status audit, author-created book ciphers, archival diplomatic ciphers via Cryptiana/DECODE, famous modern ciphers, and recent solves + AI-solve landscape). Complements the earlier `README.md`/`dossier.html` in this folder, which recommended Gun Wa and Hutton Part 5. This round disagrees with that ordering; see "Why not Gun Wa or Hutton first" below.
 
 ## 1. Premise check: the Fable solve is real

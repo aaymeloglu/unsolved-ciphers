@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Render a ciphertext file with a key file of lines 'NUM text' (text may be a letter, word, or 'null').
-Usage: python3 apply_key.py key129.txt f10_ct.txt
+Usage: python3 apply_key.py key.txt f10_ct.txt
 """
 import re, sys
 key={}

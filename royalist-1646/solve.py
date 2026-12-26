@@ -3,7 +3,7 @@
 on cipherkit. Symbols below 100 are letters (unknown except the anchors fixed in the key file);
 codes 100 and above are words (rendered from the key file when known, otherwise a word boundary).
 
-    uv run python solve.py key129.txt f10_ct.txt RESTARTS SEED [--control]
+    uv run python solve.py key.txt f10_ct.txt RESTARTS SEED [--control]
 
 The language model is a character 5-gram over `cipherkit.corpora` en, whose 17th-century half is
 Bruce's Charles I in 1646, Evelyn's correspondence and the Nicholas Papers (the sources the 2026-09

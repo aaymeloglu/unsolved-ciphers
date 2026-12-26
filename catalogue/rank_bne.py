@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Classify the BNE manuscript records that mention cipher.
 
-    uv run python catalogue/rank_bne.py catalogue/bne-records.jsonl > catalogue/bne-ranked.md
+    uv run python catalogue/rank_bne.py catalogue/bne-records.jsonl catalogue/upstream-status.tsv > catalogue/bne-ranked.md
 
 Input is the expanded Primo records from the sweep (fetched 2026-09-18 with the catalogue's
 public pnxs API, manuscripts facet, queries cifra / cifrada / cifrado / descifr / "en cifra").
@@ -17,6 +17,8 @@ by shelfmark.
 import json
 import re
 import sys
+
+from upstream_status import read_status
 
 DECIPHERED = re.compile(r"sobreescrita|sobre escrita|interlin|traducci[oó]n|descifrad|con la transcripci|texto en claro|clave de la cifra")
 CIPHER = re.compile(r"cifrad|en cifra|texto cifrado|papel cifrado")
@@ -38,9 +40,10 @@ def shelfmark(r):
     return m.group(1) if m else ""
 
 
-def main(path):
+def main(path, status_path=""):
+    status = read_status(status_path, "BNE")
     recs = [json.loads(ln) for ln in open(path, encoding="utf-8")]
-    bins = {"open": [], "deciphered": [], "key": []}
+    bins = {"open": [], "held": [], "deciphered": [], "key": []}
     for r in recs:
         t = flat(r)
         low = t.lower()
@@ -49,20 +52,21 @@ def main(path):
         if KEY.search(low):
             bins["key"].append((r, t))
         elif CIPHER.search(low):
-            bins["deciphered" if DECIPHERED.search(low) else "open"].append((r, t))
+            held = status.get(r["id"], ("listed",))[0] != "listed"
+            bins["deciphered" if DECIPHERED.search(low) else "held" if held else "open"].append((r, t))
     print("# BNE: manuscript letters and keys that mention cipher\n")
-    print(f"{len(recs)} records expanded; {len(bins['open'])} ciphered with no decipherment noted, "
+    print(f"{len(recs)} records expanded; {len(bins['open'])} ciphered with no decipherment noted, {len(bins['held'])} more of that kind already worked at Cyphersolver, "
           f"{len(bins['deciphered'])} with the plaintext noted alongside, {len(bins['key'])} keys or treatises. "
           "From the cataloguer's notes only; see `rank_bne.py`.\n")
-    for name, title in (("open", "Ciphered, no decipherment noted"), ("key", "Keys and treatises"), ("deciphered", "Ciphered, plaintext noted alongside (not targets)")):
+    for name, title in (("open", "Ciphered, no decipherment noted"), ("held", "Already worked at Cyphersolver"), ("key", "Keys and treatises"), ("deciphered", "Ciphered, plaintext noted alongside (not targets)")):
         print(f"## {title}\n")
-        print("| Date | Shelfmark | Title | Cataloguer's note |")
-        print("|---|---|---|---|")
+        print("| Date | Shelfmark | Title | Cataloguer's note | Cyphersolver |")
+        print("|---|---|---|---|---|")
         for r, t in sorted(bins[name], key=lambda x: x[0]["date"]):
             note = re.search(r"([^.;|]*(?:cifra|cifrad|descifr)[^.;|]*)", t, re.I)
-            print(f"| {r['date']} | {shelfmark(r)} | [{r['title'][:90]}]({r['link']}) | {(note.group(1).strip() if note else '')[:110]} |")
+            print(f"| {r['date']} | {shelfmark(r)} | [{r['title'][:90]}]({r['link']}) | {(note.group(1).strip() if note else '')[:110]} | {': '.join(status.get(r['id'], ()))} |")
         print()
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(*sys.argv[1:3])
