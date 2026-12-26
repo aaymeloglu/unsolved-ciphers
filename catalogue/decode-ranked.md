@@ -1,155 +1,137 @@
 # DECODE: undeciphered cipher records ranked by catalogue signals
 
-1187 records fetched, 35 excluded as already listed elsewhere, 124 carry a deciphered text in DECODE and are listed at the end, 1038 ranked. Scoring in `rank_decode.py`; nothing here has been looked at on the image.
+1187 records fetched, 25 excluded as already listed elsewhere on 18 September 2026, 866 more held by Cyphersolver since, 51 carry a deciphered text in DECODE and are listed at the end, 245 ranked. Scoring in `rank_decode.py`; nothing here has been looked at on the image.
 
 | Score | R | Date | Holder (archive / collection) | Sender → Receiver | Lang | pp | Signals |
 |---|---|---|---|---|---|---|---|
-| 9 | [5029](https://de-crypt.org/decrypt-web/RecordsView/5029) | 1721 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Windischgrätz, Leopold Viktori → Windischgrätz, Ernst Friedrich | German | 8 | key attached; images public; inline cleartext; 2 keys from the same collection within 20 years |
-| 8 | [2785](https://de-crypt.org/decrypt-web/RecordsView/2785) | 1615 | Bibliothèque nationale de France, Français 18043, f.83-84 | Brulart de Sillery → Brulart de Leon | French | 3 | key attached; images public; inline cleartext |
-| 8 | [2786](https://de-crypt.org/decrypt-web/RecordsView/2786) | 1617 | Bibliothèque nationale de France, Français 18044, f.109-110 | Brulart de Sillery → Brulart de Leon | French | 3 | key attached; images public; inline cleartext |
-| 8 | [413](https://de-crypt.org/decrypt-web/RecordsView/413) | 1628 | The National Archives, State Papers, inv.nr. 106 box 5. | William Boswell (1585-1650) | English and  | 2 | key attached; 11 keys from the same collection within 20 years |
-| 8 | [4736](https://de-crypt.org/decrypt-web/RecordsView/4736) | 1639 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Kurtz von Senftenau, Sigismund → Trauttmansdorff, Maximilian vo | German | 3 | key attached; images public; inline cleartext |
-| 8 | [4645](https://de-crypt.org/decrypt-web/RecordsView/4645) | 1639 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Kurtz von Senftenau, Sigismund → Trauttmansdorff, Maximilian vo | German | 4 | key attached; images public; inline cleartext |
-| 7 | [660](https://de-crypt.org/decrypt-web/RecordsView/660) | 1558 | The National Archives, State Papers, inv.nr. 106 box 10. |  | Italian | 2 | transcription attached; 30 keys from the same collection within 20 years |
 | 7 | [1325](https://de-crypt.org/decrypt-web/RecordsView/1325) | 1600 | Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Staatskan |  |  | 4 | transcription attached; inline cleartext; 180 keys from the same collection within 20 years |
-| 7 | [3812](https://de-crypt.org/decrypt-web/RecordsView/3812) | 1638 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Kurtz von Senftenau, Sigismund → Trauttmansdorff, Maximilian vo | German | 25 | key attached; images public; inline cleartext |
-| 7 | [4734](https://de-crypt.org/decrypt-web/RecordsView/4734) | 1639 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Kurtz von Senftenau, Sigismund → von Schwarzenberg, [Johann Ado | German | 5 | key attached; images public; inline cleartext |
-| 7 | [4625](https://de-crypt.org/decrypt-web/RecordsView/4625) | 1639 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Kurtz von Senftenau, Sigismund → Trauttmansdorff, Maximilian vo | German | 9 | key attached; images public; inline cleartext |
-| 7 | [3815](https://de-crypt.org/decrypt-web/RecordsView/3815) | 1639 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Kurtz von Senftenau, Sigismund → Ferdinand III, Holy Roman Empe | German | 5 | key attached; images public; inline cleartext |
-| 7 | [3814](https://de-crypt.org/decrypt-web/RecordsView/3814) | 1639 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Kurtz von Senftenau, Sigismund → Trauttmansdorff, Maximilian vo | German | 8 | key attached; images public; inline cleartext |
-| 7 | [3813](https://de-crypt.org/decrypt-web/RecordsView/3813) | 1639 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Kurtz von Senftenau, Sigismund → Trauttmansdorff, Maximilian vo | German | 38 | key attached; images public; inline cleartext |
-| 7 | [3811](https://de-crypt.org/decrypt-web/RecordsView/3811) | 1639 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Kurtz von Senftenau, Sigismund → Trauttmansdorff, Maximilian vo | German | 9 | key attached; images public; inline cleartext |
-| 7 | [931](https://de-crypt.org/decrypt-web/RecordsView/931) | 1645 | The National Archives, State Papers, inv.nr. 106 box 10. |  | English | 1 | transcription attached; 50 keys from the same collection within 20 years |
-| 7 | [5023](https://de-crypt.org/decrypt-web/RecordsView/5023) | 1720 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Charles VI, Holy Roman Emperor → Windischgrätz, Leopold Viktori | German | 3 | images public; inline cleartext; 2 keys from the same collection within 20 years |
-| 7 | [5022](https://de-crypt.org/decrypt-web/RecordsView/5022) | 1720 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Charles VI, Holy Roman Emperor → Windischgrätz, Leopold Viktori | German | 4 | images public; inline cleartext; 2 keys from the same collection within 20 years |
-| 7 | [5021](https://de-crypt.org/decrypt-web/RecordsView/5021) | 1720 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Charles VI, Holy Roman Emperor → Windischgrätz, Leopold Viktori | German | 4 | images public; inline cleartext; 2 keys from the same collection within 20 years |
-| 7 | [5020](https://de-crypt.org/decrypt-web/RecordsView/5020) | 1720 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Charles VI, Holy Roman Emperor → Windischgrätz, Leopold Viktori | German | 4 | images public; inline cleartext; 2 keys from the same collection within 20 years |
-| 7 | [5019](https://de-crypt.org/decrypt-web/RecordsView/5019) | 1720 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Charles VI, Holy Roman Emperor → Windischgrätz, Leopold Viktori | German | 4 | images public; inline cleartext; 2 keys from the same collection within 20 years |
-| 7 | [5024](https://de-crypt.org/decrypt-web/RecordsView/5024) | 1722 | Státní oblastní archiv v Plzni, pracoviště Klášter u Nepomuka, Rodinný | Charles VI, Holy Roman Emperor → Windischgrätz, Leopold Viktori | German | 3 | images public; inline cleartext; 2 keys from the same collection within 20 years |
-| 7 | [595](https://de-crypt.org/decrypt-web/RecordsView/595) | 1758 | The National Archives, State Papers, inv.nr. 106 box 7. | Mr. Eichel | English | 1 | transcription attached; 7 keys from the same collection within 20 years |
-| 6 | [10171](https://de-crypt.org/decrypt-web/RecordsView/10171) | 1435 | Archivo de la Corona de Aragón, Cancillería, Registro 3225, fol. 59r. | Queen of Aragon (María de Cast → King Alfonso V. | Spanish | 1 | images public; inline cleartext; 1 keys from the same collection within 20 years |
-| 6 | [8473](https://de-crypt.org/decrypt-web/RecordsView/8473) | 1526 | British Library, Cotton MS Vespanian C III f 245. |  | English | 1 | key attached; inline cleartext |
-| 6 | [8465](https://de-crypt.org/decrypt-web/RecordsView/8465) | 1526 | British Library, Cotton MS Vespanian C III f 238. |  | English | 2 | key attached; inline cleartext |
-| 6 | [8573](https://de-crypt.org/decrypt-web/RecordsView/8573) | 1527 | British Library, Cotton MS Vespanian C IV f 238-239. |  | English? | 4 | key attached; inline cleartext |
-| 6 | [8559](https://de-crypt.org/decrypt-web/RecordsView/8559) | 1527 | British Library, Cotton MS Vespanian C IV f 164. |  | English | 2 | key attached; inline cleartext |
-| 6 | [8533](https://de-crypt.org/decrypt-web/RecordsView/8533) | 1527 | British Library, Cotton MS Vespanian C IV f 120-121. |  | English | 3 | key attached; inline cleartext |
-| 6 | [1212](https://de-crypt.org/decrypt-web/RecordsView/1212) | 1540 | Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Staatskan | Paulo Borne? | Latin | 4 | inline cleartext; 19 keys from the same collection within 20 years |
-| 6 | [8347](https://de-crypt.org/decrypt-web/RecordsView/8347) | 1568 | British Library, Add MS 33531 f 73-74. |  | ... | 4 | key attached; inline cleartext |
-| 6 | [100](https://de-crypt.org/decrypt-web/RecordsView/100) | 1568 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 6/I | Cardinal Alessandrino → The Nuncio | Italian | 1 | key attached; transcription attached; inline cleartext; well-worked collection |
-| 6 | [8348](https://de-crypt.org/decrypt-web/RecordsView/8348) | 1569 | British Library, Add MS 33531 f 79-80. | Lorde Regent of Scotlande | ... | 4 | key attached; inline cleartext |
 | 6 | [107](https://de-crypt.org/decrypt-web/RecordsView/107) | 1569 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 6/II | Cardinals Alessandrino, Rustic → The Nuncio | Italian | 1 | key attached; transcription attached; inline cleartext; well-worked collection |
 | 6 | [103](https://de-crypt.org/decrypt-web/RecordsView/103) | 1569 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 6/II | Cardinals Alessandrino, Rustic → The Nuncio | Italian | 1 | key attached; transcription attached; inline cleartext; well-worked collection |
 | 6 | [12](https://de-crypt.org/decrypt-web/RecordsView/12) | 1574 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 7 | Nuncio Salviati, archbishop of → The secretariat | Italian | 4 | key attached; transcription attached; inline cleartext; well-worked collection |
-| 6 | [54](https://de-crypt.org/decrypt-web/RecordsView/54) | 1588 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 22 | Cardinal Gio Francesco Morosin → Cardinal Montalto | Italian | 1 | key attached; transcription attached; inline cleartext; well-worked collection |
-| 6 | [53](https://de-crypt.org/decrypt-web/RecordsView/53) | 1588 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 22 | Cardinal Gio Francesco Morosin → Cardinal Montalto | Italian | 1 | key attached; transcription attached; inline cleartext; well-worked collection |
-| 6 | [4921](https://de-crypt.org/decrypt-web/RecordsView/4921) | 1645 | British Library, Add MS 18983, f 14. | Prince Rupert | English | 1 | key attached; inline cleartext |
 | 6 | [2223](https://de-crypt.org/decrypt-web/RecordsView/2223) | 1686 | Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Staatskan |  | ... | 2 | inline cleartext; 168 keys from the same collection within 20 years |
-| 6 | [10181](https://de-crypt.org/decrypt-web/RecordsView/10181) | 1718 | Archivo de la Corona de Aragón, Diversos,Legación en Génova y Turín, C |  |  | 4 | images public; 9 keys from the same collection within 20 years |
 | 5 | [10170](https://de-crypt.org/decrypt-web/RecordsView/10170) | 1420 | Archivo de la Corona de Aragón, Reserva, 12. Ca. 1420. |  | Spanish | 1 | images public; inline cleartext |
 | 5 | [1162](https://de-crypt.org/decrypt-web/RecordsView/1162) | 1492 | State Archives of Modena, Amb. Ung. b. 2/20, 6, Envoy reports, Ferrara | Eleonora d'Aragona | Italian | 2 | transcription attached; inline cleartext |
 | 5 | [10179](https://de-crypt.org/decrypt-web/RecordsView/10179) | 1498 | Archivo de la Corona de Aragón, Diversos, Sástago, 193 (Lío B), nº 79/ | Ferdinand II of Aragon | Spanish | 3 | images public; inline cleartext |
-| 5 | [8568](https://de-crypt.org/decrypt-web/RecordsView/8568) | 1527 | British Library, Cotton MS Vespanian C IV f 186-188. |  | English | 5 | key attached; inline cleartext |
-| 5 | [8567](https://de-crypt.org/decrypt-web/RecordsView/8567) | 1527 | British Library, Cotton MS Vespanian C IV f 182-185. |  | English | 8 | key attached; inline cleartext |
-| 5 | [8566](https://de-crypt.org/decrypt-web/RecordsView/8566) | 1527 | British Library, Cotton MS Vespanian C IV f 178-181. |  | English | 7 | key attached; inline cleartext |
-| 5 | [8565](https://de-crypt.org/decrypt-web/RecordsView/8565) | 1527 | British Library, Cotton MS Vespanian C IV f 174-177. |  | English | 7 | key attached; inline cleartext |
-| 5 | [8575](https://de-crypt.org/decrypt-web/RecordsView/8575) | 1528 | British Library, Cotton MS Vespanian C IV f 262-265. |  | English? | 7 | key attached; inline cleartext |
 | 5 | [8345](https://de-crypt.org/decrypt-web/RecordsView/8345) | 1558 | British Library, Add MS 32091 f 213-214. |  | ... | 2 | transcription attached; inline cleartext |
-| 5 | [721](https://de-crypt.org/decrypt-web/RecordsView/721) | 1558 | The National Archives, State Papers, inv.nr. 106 box 10. |  | English | 3 | 30 keys from the same collection within 20 years |
-| 5 | [720](https://de-crypt.org/decrypt-web/RecordsView/720) | 1558 | The National Archives, State Papers, inv.nr. 106 box 10. |  | English | 2 | 30 keys from the same collection within 20 years |
-| 5 | [664](https://de-crypt.org/decrypt-web/RecordsView/664) | 1558 | The National Archives, State Papers, inv.nr. 106 box 10. |  | Italian | 3 | 30 keys from the same collection within 20 years |
-| 5 | [657](https://de-crypt.org/decrypt-web/RecordsView/657) | 1558 | The National Archives, State Papers, inv.nr. 106 box 10. |  | English, Ita | 9 | inline cleartext; 30 keys from the same collection within 20 years |
 | 5 | [2788](https://de-crypt.org/decrypt-web/RecordsView/2788) | 1567 |  | Philibert du Croc | French | 1 | images public; inline cleartext |
-| 5 | [985](https://de-crypt.org/decrypt-web/RecordsView/985) | 1577 | Algemeen Rijksarchief, Secretairerie d'Etat et de Guerre, inv.nr. 2559 | Idem → Balthazar de Fuenmayor, Spanis | spanish | 3 | transcription attached; inline cleartext |
-| 5 | [4284](https://de-crypt.org/decrypt-web/RecordsView/4284) | 1600 | Riksarkivet, The National Archives of Sweden |  | Latin | 2 | images public; inline cleartext |
-| 5 | [1411](https://de-crypt.org/decrypt-web/RecordsView/1411) | 1600 | Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Staatskan |  | German | 18 | inline cleartext; 180 keys from the same collection within 20 years |
-| 5 | [1410](https://de-crypt.org/decrypt-web/RecordsView/1410) | 1600 | Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Staatskan |  |  | 2 | inline cleartext; 180 keys from the same collection within 20 years |
-| 5 | [662](https://de-crypt.org/decrypt-web/RecordsView/662) | 1600 | The National Archives, State Papers, inv.nr. 106 box 10. |  | English | 1 | 13 keys from the same collection within 20 years |
-| 5 | [656](https://de-crypt.org/decrypt-web/RecordsView/656) | 1603 | The National Archives, State Papers, inv.nr. 106 box 10. |  | English | 1 | 14 keys from the same collection within 20 years |
-| 5 | [722](https://de-crypt.org/decrypt-web/RecordsView/722) | 1625 | The National Archives, State Papers, inv.nr. 106 box 10. |  | English | 3 | 11 keys from the same collection within 20 years |
-| 5 | [3816](https://de-crypt.org/decrypt-web/RecordsView/3816) | 1637 | The Swedish National Archive, Riksarkivet | Heusner von Wandersleben, Sigi → Oxenstierna af Södermöre, Axel | German | 3 | images public; inline cleartext |
-| 5 | [8342](https://de-crypt.org/decrypt-web/RecordsView/8342) | 1648 | British Library, Harley MS 6988 f 208. |  | English | 1 | transcription attached; inline cleartext |
-| 5 | [674](https://de-crypt.org/decrypt-web/RecordsView/674) | 1664 | National Archives of Hungary, E199 8. pallium 1. 01. |  | Latin | 1 | transcription attached; inline cleartext |
-| 5 | [1014](https://de-crypt.org/decrypt-web/RecordsView/1014) | 1674 | Algemeen Rijksarchief, Secretairerie d'Etat et de Guerre, inv.nr. 2559 | Idem → Balthazar de Fuenmayor, Spanis | spanish | 3 | transcription attached; inline cleartext |
-| 5 | [1013](https://de-crypt.org/decrypt-web/RecordsView/1013) | 1674 | Algemeen Rijksarchief, Secretairerie d'Etat et de Guerre, inv.nr. 2559 | Idem → Balthazar de Fuenmayor, Spanis | spanish | 4 | transcription attached; inline cleartext |
-| 5 | [974](https://de-crypt.org/decrypt-web/RecordsView/974) | 1676 | Algemeen Rijksarchief, Secretairerie d'Etat et de Guerre, inv.nr. 2559 | Idem → Balthazar de Fuenmayor, Spanis | spanish | 4 | transcription attached; inline cleartext |
-| 5 | [969](https://de-crypt.org/decrypt-web/RecordsView/969) | 1676 | Algemeen Rijksarchief, Secretairerie d'Etat et de Guerre, inv.nr. 2559 | Idem → Balthazar de Fuenmayor, Spanis | spanish | 4 | transcription attached; inline cleartext |
-| 5 | [968](https://de-crypt.org/decrypt-web/RecordsView/968) | 1676 | Algemeen Rijksarchief | Idem → Balthazar de Fuenmayor, Spanis | spanish | 4 | transcription attached; inline cleartext |
-| 5 | [966](https://de-crypt.org/decrypt-web/RecordsView/966) | 1676 | Algemeen Rijksarchief, Secretairerie d'Etat et de Guerre, inv.nr. 2559 | Idem → Balthazar de Fuenmayor, Spanis | spanish | 4 | transcription attached; inline cleartext |
-| 5 | [1015](https://de-crypt.org/decrypt-web/RecordsView/1015) | 1677 | Algemeen Rijksarchief, Secretairerie d'Etat et de Guerre, inv.nr. 2559 | Idem → Balthazar de Fuenmayor, Spanis | spanish | 3 | transcription attached; inline cleartext |
-| 5 | [1011](https://de-crypt.org/decrypt-web/RecordsView/1011) | 1677 | Algemeen Rijksarchief, Secretairerie d'Etat et de Guerre, inv.nr. 2559 | Idem → Balthazar de Fuenmayor, Spanis | spanish | 4 | transcription attached; inline cleartext |
-| 5 | [1010](https://de-crypt.org/decrypt-web/RecordsView/1010) | 1677 | Algemeen Rijksarchief | Idem → Balthazar de Fuenmayor, Spanis | spanish | 2 | transcription attached; inline cleartext |
-| 5 | [1009](https://de-crypt.org/decrypt-web/RecordsView/1009) | 1677 | Algemeen Rijksarchief, Secretairerie d'Etat et de Guerre, inv.nr. 2559 | Idem → Balthazar de Fuenmayor, Spanis | spanish | 2 | transcription attached; inline cleartext |
-| 5 | [1008](https://de-crypt.org/decrypt-web/RecordsView/1008) | 1677 | Algemeen Rijksarchief, Secretairerie d'Etat et de Guerre, inv.nr. 2559 | Idem → Balthazar de Fuenmayor, Spanis | spanish | 1 | transcription attached; inline cleartext |
-| 5 | [1007](https://de-crypt.org/decrypt-web/RecordsView/1007) | 1677 | Algemeen Rijksarchief, Secretairerie d'Etat et de Guerre, inv.nr. 2559 | Idem → Balthazar de Fuenmayor, Spanis | spanish | 3 | transcription attached; inline cleartext |
-| 5 | [1005](https://de-crypt.org/decrypt-web/RecordsView/1005) | 1677 | Algemeen Rijksarchief, Secretairerie d'Etat et de Guerre, inv.nr. 2559 | Idem → Balthazar de Fuenmayor, Spanis | spanish | 3 | transcription attached; inline cleartext |
-| 5 | [1004](https://de-crypt.org/decrypt-web/RecordsView/1004) | 1677 | Algemeen Rijksarchief, Secretairerie d'Etat et de Guerre, inv.nr. 2559 | Idem → Balthazar de Fuenmayor, Spanis | spanish | 3 | transcription attached; inline cleartext |
-| 5 | [1003](https://de-crypt.org/decrypt-web/RecordsView/1003) | 1677 | Algemeen Rijksarchief, Secretairerie d'Etat et de Guerre, inv.nr. 2559 | Idem → Balthazar de Fuenmayor, Spanis | spanish | 4 | transcription attached; inline cleartext |
+| 5 | [1411](https://de-crypt.org/decrypt-web/RecordsView/1411) | 1600 | Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Staatskan |  | German | 18 | inline cleartext; 180 keys from the same collection within 20 years; listed at Cyphersolver (catalogue 506) |
+| 5 | [1410](https://de-crypt.org/decrypt-web/RecordsView/1410) | 1600 | Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Staatskan |  |  | 2 | inline cleartext; 180 keys from the same collection within 20 years; listed at Cyphersolver (catalogue 506) |
+| 4 | [10174](https://de-crypt.org/decrypt-web/RecordsView/10174) | 1496 | Archivo de la Corona de Aragón, Diversos, Sástago, 193 (Lío B), nº 79/ | Ferdinand II of Aragon | Spanish | 6 | images public; inline cleartext |
+| 4 | [10178](https://de-crypt.org/decrypt-web/RecordsView/10178) | 1497 | Archivo de la Corona de Aragón, Diversos, Sástago, 193 (Lío B), nº 79/ | Ferdinand II of Aragon → Joan Escrivà de Romaní i Ram |  | 1 | images public; inline cleartext |
+| 4 | [930](https://de-crypt.org/decrypt-web/RecordsView/930) | 1558 | The National Archives, State Papers, inv.nr. 106 box 10. |  |  | 1 | 30 keys from the same collection within 20 years |
+| 4 | [114](https://de-crypt.org/decrypt-web/RecordsView/114) | 1569 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 6/II | Cardinals Alessandrino, Rustic → The Nuncio |  | 1 | key attached; transcription attached; well-worked collection |
+| 4 | [113](https://de-crypt.org/decrypt-web/RecordsView/113) | 1569 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 6/II | Cardinals Alessandrino, Rustic → The Nuncio |  | 1 | key attached; transcription attached; well-worked collection; listed at Cyphersolver (lead 11335) |
+| 4 | [112](https://de-crypt.org/decrypt-web/RecordsView/112) | 1569 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 6/II | Cardinals Alessandrino, Rustic → The Nuncio |  | 2 | key attached; transcription attached; well-worked collection |
+| 4 | [111](https://de-crypt.org/decrypt-web/RecordsView/111) | 1569 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 6/II | Cardinals Alessandrino, Rustic → The Nuncio |  | 4 | key attached; transcription attached; well-worked collection |
+| 4 | [110](https://de-crypt.org/decrypt-web/RecordsView/110) | 1569 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 6/II | Cardinals Alessandrino, Rustic → The Nuncio |  | 1 | key attached; transcription attached; well-worked collection |
+| 4 | [109](https://de-crypt.org/decrypt-web/RecordsView/109) | 1569 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 6/II | Cardinals Alessandrino, Rustic → The Nuncio |  | 1 | key attached; transcription attached; well-worked collection |
+| 4 | [108](https://de-crypt.org/decrypt-web/RecordsView/108) | 1569 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 6/II | Cardinals Alessandrino, Rustic → The Nuncio |  | 2 | key attached; transcription attached; well-worked collection |
+| 4 | [106](https://de-crypt.org/decrypt-web/RecordsView/106) | 1569 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 6/II | Cardinals Alessandrino, Rustic → The Nuncio |  | 1 | key attached; transcription attached; well-worked collection; listed at Cyphersolver (catalogue 4668) |
+| 4 | [105](https://de-crypt.org/decrypt-web/RecordsView/105) | 1569 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 6/II | Cardinals Alessandrino, Rustic → The Nuncio |  | 1 | key attached; transcription attached; well-worked collection; listed at Cyphersolver (catalogue 11077; catalogue 11079; catalogue 11080; catalogue 11082) |
+| 4 | [104](https://de-crypt.org/decrypt-web/RecordsView/104) | 1569 | Vatican Secret Archive, i. 1025, Segretario di Stato, doss. 6/II | Cardinals Alessandrino, Rustic → The Nuncio |  | 1 | key attached; transcription attached; well-worked collection |
+| 4 | [2787](https://de-crypt.org/decrypt-web/RecordsView/2787) | 1577 | private? | Henry III of France |  | 3 | key attached |
+| 4 | [223](https://de-crypt.org/decrypt-web/RecordsView/223) | 1628 | Bibliotheca Apostolica Vaticana, Barb.lat 6956 | Germania: Giovanni Battista Pa → Nunzio all'Omperatore |  | 2 | key attached; transcription attached; well-worked collection; listed at Cyphersolver (lead 11328) |
+| 4 | [2180](https://de-crypt.org/decrypt-web/RecordsView/2180) | 1670 | Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Staatskan |  |  | 3 | 210 keys from the same collection within 20 years |
+| 4 | [2182](https://de-crypt.org/decrypt-web/RecordsView/2182) | 1684 | Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Staatskan |  |  | 2 | 190 keys from the same collection within 20 years |
+| 4 | [2181](https://de-crypt.org/decrypt-web/RecordsView/2181) | 1684 | Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Staatskan |  |  | 4 | 190 keys from the same collection within 20 years |
+| 4 | [2222](https://de-crypt.org/decrypt-web/RecordsView/2222) | 1686 | Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Staatskan |  |  | 2 | 168 keys from the same collection within 20 years |
+| 4 | [1047](https://de-crypt.org/decrypt-web/RecordsView/1047) | 1763 | Koninklijk Huisarchief (KHA), Prins Willem V, inv.nr. 196. | Idem → Frederick I King of Prussia (1 |  | 1 | transcription attached; inline cleartext; listed at Cyphersolver (catalogue 214) |
+| 4 | [1046](https://de-crypt.org/decrypt-web/RecordsView/1046) | 1763 | Koninklijk Huisarchief,Prins Willem V, inv.nr. 196. | Idem → Frederick I King of Prussia (1 | French | 2 | transcription attached; listed at Cyphersolver (catalogue 223) |
+| 3 | [3783](https://de-crypt.org/decrypt-web/RecordsView/3783) | 1401 | Florence State Archives |  | Latin | 2 | inline cleartext |
+| 3 | [7910](https://de-crypt.org/decrypt-web/RecordsView/7910) | 1446 | Bibliothèque nationale de France (BnF), 1583, f 147. |  | ... | 1 | inline cleartext; listed at Cyphersolver (catalogue 1308) |
+| 3 | [7906](https://de-crypt.org/decrypt-web/RecordsView/7906) | 1446 | Bibliothèque nationale de France (BnF), 1583, f 135. |  | ... | 1 | inline cleartext; listed at Cyphersolver (catalogue 1308; lead 1317) |
+| 3 | [1172](https://de-crypt.org/decrypt-web/RecordsView/1172) | 1478 | National Library of Spain, MSS/20211/123 | King John II of Aragon | Spanish | 2 | inline cleartext; listed at Cyphersolver (lead 1598) |
+| 3 | [1118](https://de-crypt.org/decrypt-web/RecordsView/1118) | 1483 | State Archives of Modena, Ambasciatori b. 1/10, 27, Envoy reports, Fer | Ercole I d'Este | Italian | 1 | inline cleartext |
+| 3 | [1116](https://de-crypt.org/decrypt-web/RecordsView/1116) | 1483 | State Archives of Modena, Ambasciatori b. 1/10, 25, Envoy reports, Fer | Ercole I d'Este | Italian | 1 | inline cleartext |
+| 3 | [1115](https://de-crypt.org/decrypt-web/RecordsView/1115) | 1483 | State Archives of Modena, Ambasciatori b. 1/10, 24a, Envoy reports, Fe | Ercole I d'Este | Italian | 2 | inline cleartext |
+| 3 | [1114](https://de-crypt.org/decrypt-web/RecordsView/1114) | 1483 | State Archives of Modena, Ambasciatori b. 1/10, 21, Envoy reports, Fer | Ercole I d'Este | Italian | 4 | inline cleartext |
+| 3 | [1113](https://de-crypt.org/decrypt-web/RecordsView/1113) | 1483 | State Archives of Modena, Ambasciatori b. 1/10, 20a, Envoy reports, Fe | Ercole I d'Este | Italian | 2 | inline cleartext |
+| 3 | [1112](https://de-crypt.org/decrypt-web/RecordsView/1112) | 1483 | State Archives of Modena, Ambasciatori b. 1/10, 20, Envoy reports, Fer | Ercole I d'Este | Italian | 3 | inline cleartext |
+| 3 | [1109](https://de-crypt.org/decrypt-web/RecordsView/1109) | 1483 | State Archives of Modena, Ambasciatori b. 1/10, 13, Envoy reports, Fer | Ferdinand I | Italian | 3 | inline cleartext |
+| 3 | [1108](https://de-crypt.org/decrypt-web/RecordsView/1108) | 1483 | State Archives of Modena, Ambasciatori b. 1/10, 9a, Envoy reports, Fer | Ferdinand I | Italian | 2 | inline cleartext |
+| 3 | [1107](https://de-crypt.org/decrypt-web/RecordsView/1107) | 1483 | State Archives of Modena, Ambasciatori b. 1/10, 4, Envoy reports, Ferr | Ferdinand I | Italian | 2 | inline cleartext |
+| 3 | [1084](https://de-crypt.org/decrypt-web/RecordsView/1084) | 1490 | State Archives of Milano, Sf. 642/5, 3, Milan correspondence | Giovanni Galeazzo Maria Sforza | Italian | 1 | inline cleartext |
+| 3 | [1166](https://de-crypt.org/decrypt-web/RecordsView/1166) | 1491 | State Archives of Modena, Amb. Ung. b. 2/20, 16, Envoy reports, Ferrar | Eleonora d'Aragona | Italian | 4 | inline cleartext |
+| 3 | [1163](https://de-crypt.org/decrypt-web/RecordsView/1163) | 1491 | State Archives of Modena, Amb. Ung. b. 2/20, 7, Envoy reports, Ferrara | Eleonora d'Aragona | Italian | 4 | inline cleartext |
+| 3 | [1148](https://de-crypt.org/decrypt-web/RecordsView/1148) | 1491 | State Archives of Milano, Sf. Ung. b. 645/1, 1, 7, 5, Milan correspond | Bartolomeo Calco? | Italian, Lat | 1 | inline cleartext |
+| 3 | [1147](https://de-crypt.org/decrypt-web/RecordsView/1147) | 1491 | State Archives of Milano, Sf. 645/1, 1, 7, 1, Milan correspondence | Maffeo da Treviglio | Italian, Lat | 2 | inline cleartext |
+| 3 | [1168](https://de-crypt.org/decrypt-web/RecordsView/1168) | 1492 | State Archives of Modena, Amb. Ung. b. 2/21, 8, Envoy reports, Ferrara | Eleonora d'Aragona | Italian | 4 | inline cleartext |
+| 3 | [1152](https://de-crypt.org/decrypt-web/RecordsView/1152) | 1492 | State Archives of Milano, Sf. Ung. b. 645/2, 4, 3, Milan correspondenc | Nicolo (abbot of Forlí) | Italian | 3 | inline cleartext |
+| 3 | [10173](https://de-crypt.org/decrypt-web/RecordsView/10173) | 1495 | Archivo de la Corona de Aragón, Diversos, Sástago, 193 (Lío B), nº 79/ | Ferdinand II of Aragon |  | 2 | images public |
+| 3 | [10172](https://de-crypt.org/decrypt-web/RecordsView/10172) | 1495 | Archivo de la Corona de Aragón, Diversos, Sástago, 193 (Lío B), nº 79/ | Ferdinand II of Aragon |  | 2 | images public |
+| 3 | [10175](https://de-crypt.org/decrypt-web/RecordsView/10175) | 1496 | Archivo de la Corona de Aragón, Diversos, Sástago, 193 (Lío B), nº 79/ | Ferdinand II of Aragon |  | 2 | images public |
+| 3 | [10177](https://de-crypt.org/decrypt-web/RecordsView/10177) | 1497 | Archivo de la Corona de Aragón, Diversos, Sástago, 193 (Lío B), nº 79/ | Ferdinand II of Aragon |  | 2 | images public |
+| 3 | [10176](https://de-crypt.org/decrypt-web/RecordsView/10176) | 1497 | Archivo de la Corona de Aragón, Diversos, Sástago, 193 (Lío B), nº 79/ | Ferdinand II of Aragon |  | 3 | images public |
+| 3 | [9436](https://de-crypt.org/decrypt-web/RecordsView/9436) | 1500 | Bibliotheque nationale de France (BnF),Français 3616, no 64. | Duke of Nevers | French | 1 | inline cleartext |
+| 3 | [361](https://de-crypt.org/decrypt-web/RecordsView/361) | 1509 | Archivo General de Simancas, España |  | Spanish | 3 | inline cleartext |
+| 3 | [4227](https://de-crypt.org/decrypt-web/RecordsView/4227) | 1520 | Bibliotheque nationale de France (BnF), Français 3040 fol. 18. | Gabriel de Gramont, bishop of  → Anne de Montmorency | French | 3 | inline cleartext |
+| 3 | [3663](https://de-crypt.org/decrypt-web/RecordsView/3663) | 1520 | Bibliotheque nationale de France (BnF), Français 3022 fol. 39. | Charles V. emperor | Spanish | 2 | inline cleartext |
+| 3 | [3662](https://de-crypt.org/decrypt-web/RecordsView/3662) | 1520 | Bibliotheque nationale de France (BnF), Français 3022 fol. 20. | Charles V. emperor | Spanish | 2 | inline cleartext |
+| 3 | [2294](https://de-crypt.org/decrypt-web/RecordsView/2294) | 1520 | Bibliothèque nationale de France, Français 2988, f.2 | Hieronimo Ranzo → Venetian government? |  | 2 | transcription attached |
+| 3 | [9526](https://de-crypt.org/decrypt-web/RecordsView/9526) | 1521 | Biblioteca de la Real Academia de la Historia, Signatura 9/24, f. 147– | Charles V, Holy Roman Emperor | Spanish | 4 | inline cleartext |
+| 3 | [9525](https://de-crypt.org/decrypt-web/RecordsView/9525) | 1521 | Biblioteca de la Real Academia de la Historia, Signatura 9/24, f. 120– | Charles V, Holy Roman Emperor | Spanish | 3 | inline cleartext |
+| 3 | [9521](https://de-crypt.org/decrypt-web/RecordsView/9521) | 1521 | Biblioteca de la Real Academia de la Historia, Signatura 9/24, f. 92–9 | Charles V, Holy Roman Emperor | Spanish? | 3 | inline cleartext |
+| 3 | [9629](https://de-crypt.org/decrypt-web/RecordsView/9629) | 1522 | Biblioteca de la Real Academia de la Historia, Signatura 9/25, f. 158- | Charles V, Holy Roman Emperor | Spanish | 3 | inline cleartext |
+| 3 | [9622](https://de-crypt.org/decrypt-web/RecordsView/9622) | 1522 | Biblioteca de la Real Academia de la Historia, Signatura 9/25, f. 75. | Charles V, Holy Roman Emperor | Spanish | 1 | inline cleartext |
+| 3 | [9619](https://de-crypt.org/decrypt-web/RecordsView/9619) | 1522 | Biblioteca de la Real Academia de la Historia, Signatura 9/25, f. 16-1 | Charles V, Holy Roman Emperor | Spanish | 3 | inline cleartext |
+| 3 | [9615](https://de-crypt.org/decrypt-web/RecordsView/9615) | 1522 | Biblioteca de la Real Academia de la Historia, Signatura 9/24, f. 218- | Charles V, Holy Roman Emperor | Spanish | 4 | inline cleartext |
+| 3 | [9601](https://de-crypt.org/decrypt-web/RecordsView/9601) | 1522 | Biblioteca de la Real Academia de la Historia, Signatura 9/23, f. 217- | Charles V, Holy Roman Emperor | Spanish | 4 | inline cleartext |
+| 3 | [9600](https://de-crypt.org/decrypt-web/RecordsView/9600) | 1522 | Biblioteca de la Real Academia de la Historia, Signatura 9/23, f.198-1 | Charles V, Holy Roman Emperor | Spanish | 4 | inline cleartext |
+| 3 | [9599](https://de-crypt.org/decrypt-web/RecordsView/9599) | 1522 | Biblioteca de la Real Academia de la Historia, Signatura 9/23, f.182. | Charles V, Holy Roman Emperor | Spanish | 2 | inline cleartext |
+| 3 | [9598](https://de-crypt.org/decrypt-web/RecordsView/9598) | 1522 | Biblioteca de la Real Academia de la Historia, Signatura 9/23, f.137-1 | Charles V, Holy Roman Emperor | Spanish | 4 | inline cleartext |
+| 3 | [9595](https://de-crypt.org/decrypt-web/RecordsView/9595) | 1522 | Biblioteca de la Real Academia de la Historia, Signatura 9/23, f. 92–9 | Charles V, Holy Roman Emperor | Spanish | 4 | inline cleartext |
+| 3 | [9839](https://de-crypt.org/decrypt-web/RecordsView/9839) | 1523 | Biblioteca de la Real Academia de la Historia, Signatura 9/29, f. 88–8 |  | Spanish | 4 | inline cleartext |
+| 3 | [9838](https://de-crypt.org/decrypt-web/RecordsView/9838) | 1523 | Biblioteca de la Real Academia de la Historia, Signatura 9/29, f. 86–8 |  | Spanish | 4 | inline cleartext |
+| 3 | [9837](https://de-crypt.org/decrypt-web/RecordsView/9837) | 1523 | Biblioteca de la Real Academia de la Historia, Signatura 9/29, f. 70–7 |  | Spanish | 4 | inline cleartext |
+| 3 | [9787](https://de-crypt.org/decrypt-web/RecordsView/9787) | 1523 | Biblioteca de la Real Academia de la Historia, Signatura 9/28, f. 639– |  | Spanish | 4 | inline cleartext |
 
 ## By collection
 
 | Records | Best score | Nearby keys | Collection |
 |---|---|---|---|
-| 76 | 6 | 0 | vatican secret archive / i. 1025 |
 | 61 | 4 | 0 | bibliotheca apostolica vaticana / barb.lat 6956 |
-| 45 | 5 | 0 | secretairerie d'etat et de guerre / inv.nr. 2559 |
-| 40 | 3 | 0 | biblioteca de la real academia de la historia / signatura 9/28 |
-| 36 | 3 | 0 | florence state archives |
-| 29 | 3 | 0 | bibliotheca apostolica vaticana / barb.lat 6960 |
-| 27 | 3 | 0 | biblioteca de la real academia de la historia / signatura 9/23 |
-| 23 | 3 | 0 | biblioteca de la real academia de la historia / signatura 9/24 |
-| 23 | 3 | 0 | biblioteca de la real academia de la historia / signatura 9/26 |
-| 21 | 8 | 50 | the national archives / state papers |
-| 18 | 3 | 0 | biblioteca de la real academia de la historia / signatura 9/31 |
-| 17 | 3 | 0 | bibliothèque nationale de france (bnf) / 1583 |
-| 16 | 9 | 2 | státní oblastní archiv v plzni / pracoviště klášter u nepomuka |
-| 14 | 7 | 210 | österreichisches staatsarchiv / haus- |
-| 14 | 5 | 0 | the national archives of sweden |
-| 13 | 3 | 0 | biblioteca de la real academia de la historia / signatura 9/25 |
-| 12 | 4 | 0 | prins willem v / inv.nr. 192. |
-| 12 | 3 | 0 | archivo general de simancas / sec. estado |
-| 10 | 6 | 9 | archivo de la corona de aragón / diversos |
+| 25 | 3 | 0 | biblioteca de la real academia de la historia / signatura 9/23 |
+| 16 | 3 | 0 | biblioteca de la real academia de la historia / signatura 9/28 |
+| 14 | 6 | 0 | vatican secret archive / i. 1025 |
+| 11 | 3 | 0 | biblioteca de la real academia de la historia / signatura 9/24 |
+| 10 | 7 | 210 | österreichisches staatsarchiv / haus- |
 | 9 | 3 | 0 | state archives of modena / ambasciatori b. 1/10 |
 | 9 | 3 | 0 | british library / add ms 4200 |
-| 8 | 5 | 0 | prins willem v / inv.nr. 196. |
+| 8 | 5 | 0 | archivo de la corona de aragón / diversos |
 | 8 | 3 | 0 | biblioteca de la real academia de la historia / signatura 9/29 |
-| 8 | 3 | 0 | biblioteca de la real academia de la historia / signatura 9/34 |
-| 7 | 3 | 0 | biblioteca de la real academia de la historia / signatura 9/27 |
-| 7 | 3 | 0 | british library / add ms 32657 |
-| 6 | 5 | 0 | state archives of modena / amb. ung. b. 2/20 |
-| 5 | 4 | 0 | prins willem v / inv.nr. 201. |
-| 5 | 3 | 0 | state archives of modena / ambasciatori b. 4/23 |
+| 7 | 3 | 0 | biblioteca de la real academia de la historia / signatura 9/25 |
 | 5 | 3 | 0 | bibliothèque nationale de france / français 3022 |
-| 5 | 3 | 0 | prins willem v / inventarisnummer 201. |
-| 5 | 3 | 0 | biblioteca de la real academia de la historia / signatura 9/30 |
-| 4 | 5 | 0 |  |
-| 4 | 3 | 0 | state archives of modena / carteggio principi esteri |
-| 4 | 3 | 0 | state archives of modena / ambasciatori b. 1/9 |
-| 4 | 2 | 0 | saxon state archive / saxon main state archive dresden |
-| 3 | 5 | 0 | algemeen rijksarchief |
-| 3 | 5 | 0 | secretairerie d'etat et de guerre / inv.nr. 1236 |
-| 3 | 3 | 0 | state archives of modena / amb. ung. b. 2/22 |
-| 3 | 3 | 0 | state archives of modena / ambasciatori b. 4/12 |
+| 4 | 5 | 0 | state archives of modena / amb. ung. b. 2/20 |
+| 2 | 4 | 0 | prins willem v / inv.nr. 196. |
+| 2 | 3 | 0 | bibliothèque nationale de france (bnf) / 1583 |
+| 2 | 3 | 0 | state archives of milano / sf. ung. b. 645/2 |
+| 2 | 3 | 0 | bibliothèque nationale de france / français 2988 |
+| 2 | 3 | 0 | biblioteca de la real academia de la historia / signatura 9/31 |
+| 2 | 3 | 0 | bibliothèque nationale de france / baluze 156 |
+| 2 | 3 | 0 | beinecke rare book and manuscript library / osborn fc37 box 03 |
+| 2 | 2 | 0 | biblioteca de la real academia de la historia / signatura 9/26 |
+| 1 | 5 | 0 | archivo de la corona de aragón / reserva |
+| 1 | 5 | 0 | british library / add ms 32091 f 213-214. |
+| 1 | 5 | 0 |  |
+| 1 | 4 | 30 | the national archives / state papers |
+| 1 | 4 | 0 | private? |
+| 1 | 3 | 0 | florence state archives |
+| 1 | 3 | 0 | national library of spain / mss/20211/123 |
+| 1 | 3 | 0 | state archives of milano / sf. 642/5 |
+| 1 | 3 | 0 | state archives of milano / sf. ung. b. 645/1 |
+| 1 | 3 | 0 | state archives of milano / sf. 645/1 |
+| 1 | 3 | 0 | state archives of modena / amb. ung. b. 2/21 |
+| 1 | 3 | 0 | bibliotheque nationale de france (bnf) / français 3616 |
+| 1 | 3 | 0 | archivo general de simancas / españa |
+| 1 | 3 | 0 | bibliotheque nationale de france (bnf) / français 3040 fol. 18. |
+| 1 | 3 | 0 | bibliotheque nationale de france (bnf) / français 3022 fol. 39. |
+| 1 | 3 | 0 | bibliotheque nationale de france (bnf) / français 3022 fol. 20. |
+| 1 | 3 | 0 | british library / cotton ms vespanian c iv f 142-143. |
+| 1 | 3 | 0 | bibliotheque nationale de france (bnf) / français 3096 fol. 123. |
+| 1 | 3 | 0 | bibliotheque nationale de france (bnf) / français 3096 fol. 121. |
 
 ## Already carrying a deciphered text in DECODE (not targets)
 
-- R10 1552 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Prospero S Croce → Cardinale del Monte (Partially decrypted)
-- R9 1552 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Prospero S Croce → Cardinale del Monte (Partially decrypted)
-- R8 1552 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Prospero S Croce → Cardinale del Monte (Partially decrypted)
-- R7 1552 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Prospero S Croce → Cardinale del Monte (Partially decrypted)
-- R6 1552 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Prospero S Croce → Cardinale del Monte (Partially decrypted)
-- R99 1568 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Cardinal Alessandrino → The Nuncio (Partially decrypted)
-- R11 1573 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The nuncio → The secretariat (Partially decrypted)
-- R1473 1575 Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv,: Johan Chodkiewicz → Maximilian II (Partially decrypted)
-- R194 1579 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Antonio Sauli and Riario → The Secretariat (Partially decrypted)
-- R193 1579 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Antonio Sauli and Riario → The Secretariat (Partially decrypted)
-- R192 1579 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Antonio Sauli and Riario → The Secretariat (Partially decrypted)
-- R191 1579 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Antonio Sauli and Riario → The Secretariat (Partially decrypted)
-- R190 1579 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Antonio Sauli and Riario → The Secretariat (Partially decrypted)
-- R73 1580 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R72 1580 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R13 1583 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The bishops of Rimini and Berg → The secretariat (Partially decrypted)
-- R119 1584 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Vescovo di Lodi → The Secretariat (Partially decrypted)
-- R16 1585 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The bishop of Bergamo and the  → The secretariat (Partially decrypted)
 - R15 1585 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The bishop of Bergamo and the  → The secretariat (Partially decrypted)
 - R2231 1603 Bibliothèque nationale de France, Français 3541, f.63-65: Henry IV of France → Savary de Breves, ambassador i (Partially decrypted)
 - R2230 1603 Bibliothèque nationale de France, Français 3541, f.60-62: Henry IV of France → Savary de Breves, ambassador i (Partially decrypted)
@@ -172,27 +154,14 @@
 - R217 1628 Bibliotheca Apostolica Vaticana, Barb.lat 6956: Germania: Giovanni Battista Pa → Nunzio all'Omperatore (Partially decrypted)
 - R216 1628 Bibliotheca Apostolica Vaticana, Barb.lat 6956: Germania: Giovanni Battista Pa → Nunzio all'Omperatore (Partially decrypted)
 - R215 1628 Bibliotheca Apostolica Vaticana, Barb.lat 6956: Germania: Giovanni Battista Pa → Nunzio all'Omperatore (Partially decrypted)
-- R84 1632 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Cardinal Barberini → Nuncio Ceva (in Paris) (Partially decrypted)
 - R82 1632 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Cardinal Barberini → Nuncio Ceva (in Paris) (Partially decrypted)
 - R78 1632 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Cardinal Barberini → Nuncio Ceva (in Paris) (Partially decrypted)
 - R77 1632 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Cardinal Barberini → Nuncio Ceva (in Paris) (Partially decrypted)
-- R75 1632 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Cardinal Barberini → Nuncio Ceva (in Paris) (Partially decrypted)
-- R4332 1637 Riksarkivet, The National Archives of Sweden:  → Axel Oxenstierna (Partially decrypted)
-- R932 1645 The National Archives, State Papers, inv.nr. 106 box 10.:  → Lord Goring (Partially decrypted)
 - R928 1645 The National Archives:  → Henrietta-Maria, Queen of Engl (Partially decrypted)
-- R923 1645 The National Archives, State Papers, inv.nr. 106 box 10.:  → Charles I, King of England (Partially decrypted)
-- R790 1645 The National Archives, State Papers, inv.nr. 106 box 10.:  → Charles I, King of England (Partially decrypted)
 - R789 1645 The National Archives, State Papers, inv.nr. 106 box 10.:  → Charles I, King of England? (Partially decrypted)
 - R788 1645 The National Archives:  → Charles I, King of England (Partially decrypted)
-- R787 1645 The National Archives, State Papers, inv.nr. 106 box 10.:  → Henrietta-Maria, Queen of Engl (Partially decrypted)
-- R785 1645 The National Archives, State Papers, inv.nr. 106 box 10.:  → Charles I, King of England (Partially decrypted)
 - R752 1645 The National Archives, State Papers, inv.nr. 106 box 10.:  → Charles I, King of England (Partially decrypted)
-- R929 1646 The National Archives, State Papers, inv.nr. 106 box 10.:  → Henrietta-Maria, Queen of Engl (Partially decrypted)
 - R925 1646 The National Archives, State Papers, inv.nr. 106 box 10.:  → Charles I, King of England (Partially decrypted)
-- R924 1646 The National Archives, State Papers, inv.nr. 106 box 10.:  → Charles I, King of England (Partially decrypted)
-- R176 1717 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R174 1717 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R172 1717 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
 - R153 1717 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
 - R152 1717 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
 - R151 1717 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
@@ -214,45 +183,3 @@
 - R124 1717 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
 - R123 1717 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
 - R122 1717 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R177 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R175 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R171 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R170 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R169 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R168 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R167 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R166 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R165 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R164 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R163 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R162 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R161 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R160 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R159 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R158 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R157 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R156 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R155 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R154 1718 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nuncio (Partially decrypted)
-- R24 1721 Vatican Secret Archive, ARCH, Nunz, doss. 5:  →  (Partially decrypted)
-- R188 1736 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nunciature (Partially decrypted)
-- R187 1736 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nunciature (Partially decrypted)
-- R186 1736 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nunciature (Partially decrypted)
-- R185 1736 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nunciature (Partially decrypted)
-- R184 1736 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nunciature (Partially decrypted)
-- R183 1736 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nunciature (Partially decrypted)
-- R182 1736 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nunciature (Partially decrypted)
-- R181 1736 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nunciature (Partially decrypted)
-- R180 1736 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nunciature (Partially decrypted)
-- R179 1736 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The Secretariat → The Nunciature (Partially decrypted)
-- R26 1736 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : The secretariat → The nunciature (Partially decrypted)
-- R201 1757 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Portuguese nuncio Acciaiuoli a → The Secretariat (Partially decrypted)
-- R200 1757 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Portuguese nuncio Acciaiuoli a → The Secretariat (Partially decrypted)
-- R199 1757 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Portuguese nuncio Acciaiuoli a → The Secretariat (Partially decrypted)
-- R198 1757 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Portuguese nuncio Acciaiuoli a → The Secretariat (Partially decrypted)
-- R197 1757 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Portuguese nuncio Acciaiuoli a → The Secretariat (Partially decrypted)
-- R196 1757 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Portuguese nuncio Acciaiuoli a → The Secretariat (Partially decrypted)
-- R195 1757 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Portuguese nuncio Acciaiuoli a → The Secretariat (Partially decrypted)
-- R25 1757 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Portuguese nuncio Acciaiuoli a → The secretariat (Partially decrypted)
-- R120 1767 Vatican Secret Archive, i. 1025, Segretario di Stato, doss. : Abbot Vincenti and nuncio Luci → The Secretariat (Partially decrypted)
-- R2232 1801 Koninklijk Huisarchief (KHA), Wilhelmina Prinses van Pruisen: idem → Wilhelmina, Princess of Prussi (Non-decrypted)

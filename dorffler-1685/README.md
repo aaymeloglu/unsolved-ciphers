@@ -97,4 +97,4 @@ Not checked: the identifications of the Queen, Béthune, Prince Jakub and King M
 - No person has yet proofread the transcription against the image.
 - The other three pages of the despatch (image 276 right, 277 left, 278 left).
 
-Sent to Cyphersolver as [pull request #2730](https://github.com/dbourdeau/cyphersolver/pull/2730), where the page is `targets/dorffler1682/v101p277/`.
+Sent to Cyphersolver as [pull request #2730](https://github.com/dbourdeau/cyphersolver/pull/2730), where the page is `targets/dorffler1682/v101p277/`. It was merged on 20 December 2026. Cyphersolver counts the ten one-digit slips as holes too, and so lists the page as read in part, 192 of 210 words.

@@ -1,0 +1,1179 @@
+# Cyphersolver origin/main 1ed16c669a, 2026-12-26; written by upstream_status.py
+source	record	state	where
+DECODE	10198	part	desmarets1710
+DECODE	10181	covered	catalogue 355; duran1718; r10181
+DECODE	10180	part	catalogue 349; garcilaso1498
+DECODE	10171	not-read	maria1435
+DECODE	9970	no-target	burgo1527
+DECODE	9967	covered	vargas1552
+DECODE	9966	part	caracciolo1537
+DECODE	9963	covered	cifuentes1534
+DECODE	9962	covered	muxetula1531
+DECODE	9960	covered	mai1531
+DECODE	9959	covered	renard1554
+DECODE	9957	covered	charles1536
+DECODE	9956	read	isabella1531
+DECODE	9955	read	isabella1531
+DECODE	9954	covered	ayala1516
+DECODE	9952	covered	charles1543
+DECODE	9905	covered	sessa1524
+DECODE	9904	covered	sessa1524
+DECODE	9903	covered	sessa1524
+DECODE	9901	covered	sessa1524
+DECODE	9900	covered	sessa1524
+DECODE	9899	covered	sessa1524
+DECODE	9896	covered	sessa1524
+DECODE	9894	covered	sessa1524
+DECODE	9892	covered	sessa1524
+DECODE	9891	covered	sessa1524
+DECODE	9889	covered	sessa1524
+DECODE	9887	covered	sessa1524
+DECODE	9886	covered	sessa1524
+DECODE	9885	covered	sessa1524
+DECODE	9883	covered	sessa1524
+DECODE	9880	covered	sessa1524
+DECODE	9879	covered	sessa1524
+DECODE	9878	part	sessa1524
+DECODE	9877	part	sessa1524
+DECODE	9876	covered	sessa1524
+DECODE	9875	covered	sessa1524
+DECODE	9874	covered	sessa1524
+DECODE	9873	part	sessa1524
+DECODE	9869	part	lopehurtado1523
+DECODE	9868	part	lopehurtado1523
+DECODE	9867	part	lopehurtado1523
+DECODE	9866	part	lopehurtado1523
+DECODE	9846	part	lopehurtado1523
+DECODE	9770	covered	sanchez1523
+DECODE	9769	covered	sanchez1523
+DECODE	9767	covered	sanchez1523
+DECODE	9695	part	lopehurtado1523
+DECODE	9690	covered	sanchez1523
+DECODE	9689	covered	sanchez1523
+DECODE	9683	part	lopehurtado1523
+DECODE	9677	covered	sanchez1523
+DECODE	9674	covered	sanchez1523
+DECODE	9672	covered	sanchez1523
+DECODE	9671	covered	sanchez1523
+DECODE	9670	covered	sanchez1523
+DECODE	9667	part	lopehurtado1523
+DECODE	9666	part	sessa1523
+DECODE	9665	covered	sessa1523
+DECODE	9664	covered	sessa1523
+DECODE	9663	covered	sessa1523
+DECODE	9662	covered	sessa1523
+DECODE	9661	part	sessa1523
+DECODE	9660	part	sessa1523
+DECODE	9658	covered	r9658
+DECODE	9656	part	lopehurtado
+DECODE	9655	part	lopehurtado; sanchez1522
+DECODE	9654	covered	lopehurtado
+DECODE	9653	part	lopehurtado; sanchez1522
+DECODE	9652	covered	lopehurtado
+DECODE	9651	part	lopehurtado; sanchez1522
+DECODE	9649	read	lopehurtado
+DECODE	9648	read	lopehurtado
+DECODE	9647	part	lopehurtado; sanchez1522
+DECODE	9646	part	lopehurtado
+DECODE	9645	part	lopehurtado
+DECODE	9643	part	lopehurtado; sanchez1522
+DECODE	9641	read	lopehurtado; sanchez1522
+DECODE	9640	part	lopehurtado; sanchez1522
+DECODE	9639	part	lopehurtado; sanchez1522
+DECODE	9637	covered	lopehurtado; sanchez1522
+DECODE	9636	part	lopehurtado; sanchez1522
+DECODE	9635	read	lopehurtado; sanchez1522
+DECODE	9634	part	lopehurtado
+DECODE	9633	part	sanchez1522
+DECODE	9631	part	sanchez1522
+DECODE	9630	part	sanchez1522
+DECODE	9628	part	sanchez1522
+DECODE	9623	part	sanchez1522
+DECODE	9621	read	sanchez1522
+DECODE	9620	part	sanchez1522
+DECODE	9618	part	sanchez1522
+DECODE	9617	not-read	sanchez1522
+DECODE	9616	part	sanchez1522
+DECODE	9614	read	sanchez1522
+DECODE	9612	part	sanchez1522
+DECODE	9611	part	sanchez1522
+DECODE	9610	part	sanchez1522
+DECODE	9609	part	sanchez1522
+DECODE	9608	part	sanchez1522
+DECODE	9607	part	sanchez1522
+DECODE	9604	part	sanchez1522
+DECODE	9603	part	sanchez1522
+DECODE	9594	part	sanchez1522
+DECODE	9593	part	sanchez1522
+DECODE	9588	not-read	catalogue 166; r9586
+DECODE	9587	part	castelcicala1816
+DECODE	9586	not-read	catalogue 166; r9586
+DECODE	9585	part	castelcicala1816
+DECODE	9584	part	castelcicala1816
+DECODE	9583	part	castelcicala1816
+DECODE	9582	part	castelcicala1816
+DECODE	9579	part	castelcicala1816
+DECODE	9570	part	castelcicala1816
+DECODE	9567	part	castelcicala1816
+DECODE	9566	part	castelcicala1816
+DECODE	9565	part	castelcicala1816
+DECODE	9564	part	castelcicala1816
+DECODE	9563	part	castelcicala1816
+DECODE	9562	part	castelcicala1816
+DECODE	9561	part	castelcicala1816
+DECODE	9560	part	castelcicala1816
+DECODE	9559	part	castelcicala1816
+DECODE	9558	part	castelcicala1816
+DECODE	9557	part	castelcicala1816
+DECODE	9556	part	castelcicala1816
+DECODE	9555	part	castelcicala1816
+DECODE	9554	part	castelcicala1816
+DECODE	9553	part	castelcicala1816
+DECODE	9498	read	catalogue 1094; catalogue 1095; catalogue 1096; catalogue 1097; catalogue 1098; catalogue 1099
+DECODE	9497	read	soria1523
+DECODE	9496	part	soria1523
+DECODE	9495	read	soria1523
+DECODE	9494	part	soria1523
+DECODE	9493	part	soria1523
+DECODE	9492	read	soria1523
+DECODE	9491	part	soria1523
+DECODE	9490	read	soria1523
+DECODE	9489	read	soria1523
+DECODE	9488	read	catalogue 1094; catalogue 1095; catalogue 1096; catalogue 1097; catalogue 1098; catalogue 1099
+DECODE	9487	part	soria1527
+DECODE	9462	covered	richelieu
+DECODE	9461	covered	richelieu
+DECODE	9460	not-read	champagne1590
+DECODE	9459	part	champagne1590
+DECODE	9451	read	dinteville1592
+DECODE	9449	part	lorraine1592
+DECODE	9427	part	kaa4591
+DECODE	9426	read	ferdinand1619
+DECODE	9424	part	r9424
+DECODE	9417	part	kaa4591b
+DECODE	9416	part	r9416
+DECODE	9415	read	sperantio1534
+DECODE	9414	part	wardein1537
+DECODE	9413	part	kaa4591
+DECODE	9412	part	sperantio1534
+DECODE	9411	part	sperantio1534
+DECODE	9410	part	kaa4591
+DECODE	9409	part	kaa4591
+DECODE	9408	part	kaa4591
+DECODE	9407	part	augurelio1535
+DECODE	9403	read	kaa4591b
+DECODE	9367	part	r9367
+DECODE	9325	part	fulda1576
+DECODE	9323	part	kaa4591b
+DECODE	9322	part	kaa4591b
+DECODE	9319	read	r9319
+DECODE	9291	not-read	kaa4591
+DECODE	9256	not-read	catalogue 87; percy1559
+DECODE	9255	covered	throckmorton
+DECODE	9254	read	smith1562
+DECODE	9253	part	smith1562
+DECODE	9252	read	smith1562
+DECODE	9251	part	norreys1567; smith1562
+DECODE	9250	read	norreys1567; smith1562
+DECODE	9249	read	smith1562
+DECODE	9248	read	smith1562
+DECODE	9247	covered	middelmore1563
+DECODE	9246	covered	middelmore1563
+DECODE	9245	covered	throckmorton
+DECODE	9244	covered	throckmorton
+DECODE	9243	covered	throckmorton
+DECODE	9242	covered	throckmorton
+DECODE	9241	part	foix1563
+DECODE	9240	covered	coligny1563
+DECODE	9239	covered	coligny1563
+DECODE	9238	covered	coligny1563
+DECODE	9237	covered	coligny1563
+DECODE	9236	read	smith1562
+DECODE	9235	covered	lomer1563
+DECODE	9234	covered	throckmorton
+DECODE	9233	covered	throckmorton
+DECODE	9232	covered	throckmorton
+DECODE	9231	covered	throckmorton
+DECODE	9230	covered	throckmorton
+DECODE	9229	covered	throckmorton
+DECODE	9228	covered	throckmorton
+DECODE	9227	covered	throckmorton
+DECODE	9226	covered	throckmorton
+DECODE	9225	covered	throckmorton
+DECODE	9224	covered	throckmorton
+DECODE	9223	covered	throckmorton
+DECODE	9222	covered	throckmorton
+DECODE	9221	covered	throckmorton
+DECODE	9220	covered	throckmorton
+DECODE	9218	covered	jones1753
+DECODE	8871	not-read	catalogue 75; r8871
+DECODE	8870	not-read	catalogue 75; catalogue 76; r8870
+DECODE	8774	no-target	prussia1702
+DECODE	8756	not-read	villars1710
+DECODE	8755	part	geertruidenberg
+DECODE	8624	part	charlesi1646nicholas; rupert
+DECODE	8623	not-read	rupert
+DECODE	8613	read	ghinucci1527
+DECODE	8602	no-target	lee1526
+DECODE	8589	covered	ghinucci1527
+DECODE	8587	no-target	lee1526
+DECODE	8586	no-target	lee1526
+DECODE	8585	no-target	lee1526
+DECODE	8582	covered	lee1526
+DECODE	8578	no-target	lee1526
+DECODE	8575	covered	lee1526
+DECODE	8574	no-target	lee1526
+DECODE	8573	covered	lee1526
+DECODE	8572	part	gilino1527
+DECODE	8568	covered	lee1526
+DECODE	8567	covered	poyntz1527
+DECODE	8566	covered	lee1526
+DECODE	8565	read	poyntz1527
+DECODE	8561	no-target	lee1526
+DECODE	8559	covered	lee1526
+DECODE	8557	no-target	lee1526
+DECODE	8556	no-target	lee1526
+DECODE	8555	no-target	lee1526
+DECODE	8554	no-target	lee1526
+DECODE	8553	no-target	lee1526
+DECODE	8552	no-target	lee1526
+DECODE	8551	no-target	lee1526
+DECODE	8550	no-target	lee1526
+DECODE	8549	no-target	lee1526
+DECODE	8548	no-target	lee1526
+DECODE	8547	no-target	lee1526
+DECODE	8544	no-target	lee1526
+DECODE	8543	no-target	lee1526
+DECODE	8542	no-target	lee1526
+DECODE	8538	no-target	lee1526
+DECODE	8537	no-target	lee1526
+DECODE	8536	no-target	lee1526
+DECODE	8535	no-target	lee1526
+DECODE	8533	part	lee1526
+DECODE	8530	covered	sloane3188
+DECODE	8529	covered	sloane3188
+DECODE	8528	covered	sloane3188
+DECODE	8527	covered	sloane3188
+DECODE	8526	covered	sloane3188
+DECODE	8525	covered	sloane3188
+DECODE	8524	covered	sloane3188
+DECODE	8523	covered	sloane3188
+DECODE	8522	covered	sloane3188
+DECODE	8521	covered	sloane3188
+DECODE	8520	covered	sloane3188
+DECODE	8519	covered	sloane3188
+DECODE	8518	covered	sloane3188
+DECODE	8517	covered	sloane3188
+DECODE	8516	covered	sloane3188
+DECODE	8515	covered	sloane3188
+DECODE	8514	covered	sloane3188
+DECODE	8513	covered	sloane3188
+DECODE	8512	covered	sloane3188
+DECODE	8511	covered	sloane3188
+DECODE	8510	covered	sloane3188
+DECODE	8509	covered	sloane3188
+DECODE	8508	covered	sloane3188
+DECODE	8507	covered	sloane3188
+DECODE	8506	covered	sloane3188
+DECODE	8505	part	catalogue 121; harley1582r8505
+DECODE	8504	read	harley1582r8504
+DECODE	8503	read	stafford1586
+DECODE	8501	listed	catalogue 121
+DECODE	8500	part	harley1582r8500
+DECODE	8499	part	catalogue 2924; catalogue 934; harley1582r8499
+DECODE	8496	part	catalogue 131; cobham1588
+DECODE	8495	part	catalogue 131; cobham1588
+DECODE	8492	part	catalogue 131; cobham1588
+DECODE	8490	part	catalogue 131; cobham1588
+DECODE	8487	part	harley287
+DECODE	8486	part	harley287
+DECODE	8485	part	harley287
+DECODE	8484	part	harley287
+DECODE	8483	part	harley287
+DECODE	8482	part	harley287
+DECODE	8479	read	needham1587
+DECODE	8476	covered	ghinucci1527
+DECODE	8473	covered	lee1526
+DECODE	8472	covered	lee1526
+DECODE	8465	covered	lee1526
+DECODE	8462	no-target	lee1526
+DECODE	8460	no-target	lee1526
+DECODE	8459	no-target	lee1526
+DECODE	8458	no-target	lee1526
+DECODE	8447	listed	catalogue 350
+DECODE	8441	listed	lead 11324
+DECODE	8433	not-read	rupert
+DECODE	8416	part	spinelly1516
+DECODE	8404	listed	lead 11337
+DECODE	8403	listed	lead 11337
+DECODE	8402	listed	lead 11337
+DECODE	8401	listed	lead 11337
+DECODE	8400	listed	lead 11337
+DECODE	8399	listed	lead 11337
+DECODE	8397	listed	lead 11337
+DECODE	8396	listed	lead 11337
+DECODE	8394	listed	catalogue 351
+DECODE	8364	part	r8364
+DECODE	8363	not-read	catalogue 123; walsingham1572
+DECODE	8362	no-target	r8362
+DECODE	8361	not-read	catalogue 125; r8361
+DECODE	8360	covered	walsingham1572nov
+DECODE	8359	covered	walsingham1572nov
+DECODE	8358	not-read	catalogue 127; r8358
+DECODE	8357	not-read	burghley1572; catalogue 128
+DECODE	8356	not-read	catalogue 129; r8356
+DECODE	8348	covered	throck1569
+DECODE	8347	covered	hamilton1569
+DECODE	8342	not-read	charles1648
+DECODE	7931	no-target	visconti1727
+DECODE	7927	part	palm1727
+DECODE	7915	part	lead 1307; visconti1446
+DECODE	7914	part	lead 1307; visconti1446
+DECODE	7913	no-target	contucio1446
+DECODE	7912	no-target	contucio1446
+DECODE	7911	read	contucio1446
+DECODE	7910	listed	catalogue 1308
+DECODE	7909	part	catalogue 1308; visconti1446
+DECODE	7908	not-read	catalogue 1308; lead 1317; tranchedini1446
+DECODE	7907	read	lead 1307; lead 1312; visconti1446
+DECODE	7906	listed	catalogue 1308; lead 1317
+DECODE	7905	part	catalogue 1308; lead 1317; tranchedini1446
+DECODE	7904	part	lead 1307; visconti1446
+DECODE	7903	not-read	lead 1307; visconti1446
+DECODE	7902	part	lead 1307; lead 1312; visconti1446
+DECODE	7901	no-target	contucio1446; lead 1316
+DECODE	7900	covered	contucio1446; lead 1307; lead 1316
+DECODE	7899	part	it1583; lead 1316
+DECODE	7898	part	it1583
+DECODE	7775	read	stowe166
+DECODE	7774	read	stowe166
+DECODE	7773	read	stowe166
+DECODE	7772	read	stowe166
+DECODE	7771	read	stowe166
+DECODE	7770	read	stowe166
+DECODE	7769	not-read	catalogue 137; conley1652
+DECODE	7768	not-read	catalogue 137; conley1652
+DECODE	7766	part	harley7001
+DECODE	7762	covered	harley6345
+DECODE	7761	covered	harley6345
+DECODE	7760	covered	harley6345
+DECODE	7759	part	harley286
+DECODE	7707	not-read	catalogue 77; r7707
+DECODE	5029	part	windischgraetz1721
+DECODE	5024	read	windischgraetz1720b
+DECODE	5023	read	windischgraetz1720b
+DECODE	5022	part	windischgraetz1720b
+DECODE	5021	part	windischgraetz1720b
+DECODE	5020	read	windischgraetz1720
+DECODE	5019	read	windischgraetz1720
+DECODE	5008	part	catalogue 53; zeschau1841
+DECODE	5007	part	catalogue 53; zeschau1841
+DECODE	5006	part	catalogue 53; zeschau1841
+DECODE	5005	part	catalogue 53; zeschau1841
+DECODE	4931	covered	randolph1570
+DECODE	4924	covered	sadler1543
+DECODE	4921	read	rupert1645
+DECODE	4886	listed	catalogue 352
+DECODE	4878	covered	anne1711
+DECODE	4860	covered	burghley1559
+DECODE	4847	covered	burghley1559
+DECODE	4844	part	walsingham1585
+DECODE	4843	read	wotton1585
+DECODE	4842	read	wotton1585
+DECODE	4841	read	wotton1585
+DECODE	4840	part	walsingham1585
+DECODE	4839	read	walsingham1585
+DECODE	4838	read	walsingham1585
+DECODE	4817	covered	r4817
+DECODE	4736	part	kurtz1639
+DECODE	4734	part	kurtz1639
+DECODE	4645	part	kurtz1639
+DECODE	4625	part	kurtz1639
+DECODE	4502	read	andreae1616
+DECODE	4500	part	marburg1635
+DECODE	4450	read	lead 2752; ranzo1528
+DECODE	4350	not-read	catalogue 206; goertz1717
+DECODE	4349	read	r4349
+DECODE	4341	read	catalogue 207; salvius1635
+DECODE	4340	read	oxenstierna1633
+DECODE	4339	read	oxenstierna1633
+DECODE	4338	read	catalogue 207; oxenstierna1633
+DECODE	4337	read	catalogue 207; rusdorff1625
+DECODE	4336	read	catalogue 207; rusdorff1625
+DECODE	4335	read	catalogue 207; rusdorff1628
+DECODE	4334	read	catalogue 207; rusdorff1628
+DECODE	4333	covered	catalogue 207; rusdorff1628
+DECODE	4332	part	heusner1637
+DECODE	4331	read	catalogue 207; riksarkivet1628
+DECODE	4330	read	catalogue 207; riksarkivet1628
+DECODE	4306	part	catalogue 207; sweden4306
+DECODE	4289	not-read	vieuville1587
+DECODE	4286	read	nevers1587
+DECODE	4285	read	nevers1587
+DECODE	4284	part	catalogue 207; lead 2182; riksarkivet4284
+DECODE	4282	read	catalogue 207; decode4282
+DECODE	4256	part	visconti1529
+DECODE	4254	read	dubellay1528
+DECODE	4249	part	rangone1530
+DECODE	4248	read	r4248
+DECODE	4247	part	rome1536
+DECODE	4240	part	rome1536
+DECODE	4239	part	rome1536
+DECODE	4238	part	rome1536
+DECODE	4235	part	rome1536
+DECODE	4234	part	rome1536
+DECODE	4233	part	rome1536
+DECODE	4232	read	selve1535
+DECODE	4230	part	visconti1529
+DECODE	4229	covered	dubellay
+DECODE	4224	part	bizozola1520
+DECODE	4223	part	visconti1528
+DECODE	4176	read	gonzaga1590
+DECODE	4167	not-read	mercoeur1587
+DECODE	4165	covered	guise1587
+DECODE	4162	covered	guise1587
+DECODE	4158	part	mercoeur1587
+DECODE	4157	read	r4157
+DECODE	4155	covered	mercoeur1587
+DECODE	3816	part	heusner1637
+DECODE	3815	part	kurtz1639; lead 2302
+DECODE	3814	part	kurtz1639
+DECODE	3813	part	kurtz1639
+DECODE	3812	part	kurtz1639
+DECODE	3811	part	kurtz1639; lead 2302
+DECODE	3789	no-target	catalogue 337; medici1425
+DECODE	3788	not-read	medici1425; soderini1452
+DECODE	3787	no-target	medici1425
+DECODE	3786	no-target	medici1425
+DECODE	3785	no-target	medici1425
+DECODE	3784	no-target	medici1425
+DECODE	3782	no-target	medici1425
+DECODE	3781	no-target	medici1425
+DECODE	3780	no-target	medici1425
+DECODE	3779	no-target	medici1425
+DECODE	3778	no-target	medici1425
+DECODE	3777	no-target	medici1425
+DECODE	3776	no-target	medici1425
+DECODE	3775	no-target	medici1425
+DECODE	3774	no-target	medici1425
+DECODE	3773	no-target	medici1425
+DECODE	3772	no-target	medici1425
+DECODE	3771	no-target	medici1425
+DECODE	3770	part	alderotti1431; medici1425
+DECODE	3769	part	alderotti1431; medici1425
+DECODE	3768	part	fibindacci1431; medici1425
+DECODE	3767	part	fibindacci1431; medici1425
+DECODE	3766	part	alderotti1431; medici1425
+DECODE	3765	no-target	medici1425
+DECODE	3764	part	fibindacci1431; medici1425
+DECODE	3763	not-read	medici1425
+DECODE	3762	not-read	medici1425
+DECODE	3761	part	medici1425
+DECODE	3760	not-read	medici1425
+DECODE	3759	not-read	medici1425
+DECODE	3758	not-read	catalogue 337; medici1425
+DECODE	3757	covered	florence1429
+DECODE	3756	covered	florence1429
+DECODE	3755	covered	florence1429
+DECODE	3754	covered	florence1429
+DECODE	3708	read	r3708
+DECODE	3705	read	nevers1588
+DECODE	3701	read	fr3092
+DECODE	3700	read	fr3092
+DECODE	3699	read	fr3092
+DECODE	3697	part	selve1535
+DECODE	3691	covered	dubellay
+DECODE	3690	covered	dubellay
+DECODE	3688	covered	dubellay
+DECODE	3687	covered	fr3029
+DECODE	3686	covered	fr3029
+DECODE	3685	covered	fr3029
+DECODE	3684	covered	fr3029
+DECODE	3683	covered	fr3029
+DECODE	3682	covered	fr3029
+DECODE	3681	covered	fr3029
+DECODE	3680	covered	fr3029
+DECODE	3679	covered	fr3029
+DECODE	3678	covered	fr3029
+DECODE	3677	covered	fr3029
+DECODE	3676	covered	fr3029
+DECODE	3675	covered	fr3029
+DECODE	3674	covered	fr3029
+DECODE	3673	covered	fr3029
+DECODE	3672	covered	fr3029
+DECODE	3671	covered	fr3029
+DECODE	3670	covered	fr3029; fr3029f134
+DECODE	3669	covered	fr3029
+DECODE	3668	covered	fr3029
+DECODE	3667	covered	fr3029
+DECODE	3666	covered	fr3029
+DECODE	3026	covered	throck1560
+DECODE	2989	part	catalogue 97; wod1568
+DECODE	2988	part	catalogue 97; throck1559; throck1559margin
+DECODE	2979	part	bl32305
+DECODE	2978	covered	bl32305
+DECODE	2974	listed	catalogue 78
+DECODE	2972	not-read	carre1742; catalogue 70; catalogue 78
+DECODE	2970	not-read	carre1742; catalogue 70; catalogue 78
+DECODE	2968	not-read	carre1742; catalogue 70; catalogue 78
+DECODE	2965	part	bl32305; catalogue 78
+DECODE	2964	part	bl32305; catalogue 78
+DECODE	2963	listed	catalogue 78
+DECODE	2877	not-read	catalogue 169; mellon29
+DECODE	2876	read	heidelberg597
+DECODE	2873	read	mellon136
+DECODE	2864	not-read	stepney
+DECODE	2789	covered	charlesixducroc
+DECODE	2786	part	brulart1615
+DECODE	2785	read	brulart1615
+DECODE	2748	read	sabran1633
+DECODE	2734	not-read	colbert
+DECODE	2733	not-read	colbert
+DECODE	2322	read	marechaux1520
+DECODE	2293	listed	lead 2731
+DECODE	2287	read	dubellay1528
+DECODE	2285	not-read	bayard1526; catalogue 193
+DECODE	2281	not-read	joyeuse
+DECODE	2276	part	r2276
+DECODE	2242	read	r2242
+DECODE	2239	read	catalogue 218; hereditary1796
+DECODE	2238	not-read	catalogue 219; fagel1804
+DECODE	2236	not-read	catalogue 218; r2236; wilhelmina1795
+DECODE	2234	read	r2234
+DECODE	2232	read	r2232
+DECODE	2227	no-target	loeschnen1816
+DECODE	2159	read	lucca
+DECODE	2131	part	dedem1788
+DECODE	2122	part	dedem1788
+DECODE	2120	covered	dedem1788
+DECODE	2115	part	haga1620
+DECODE	2113	read	haga1620
+DECODE	2082	part	kauderbach1754
+DECODE	2081	part	kauderbach1754
+DECODE	2080	part	kauderbach1754
+DECODE	2079	read	kauderbach1754
+DECODE	2078	part	kauderbach1754
+DECODE	2076	part	breves1610
+DECODE	2075	read	breves1610
+DECODE	2067	part	affry1757
+DECODE	2034	not-read	catalogue 230; toulon1803
+DECODE	1959	part	kauderbach1754
+DECODE	1958	part	kauderbach1754
+DECODE	1957	read	michell1751
+DECODE	1955	part	catalogue 36; r1955
+DECODE	1954	part	kauderbach1754
+DECODE	1953	not-read	catalogue 214; catalogue 223; hellen1752
+DECODE	1944	covered	R1944; catalogue 230; catalogue 536
+DECODE	1942	read	R1942
+DECODE	1941	read	spaen1808
+DECODE	1895	read	dedem1799; lead 7051; lead 7280
+DECODE	1894	read	ranzo1528
+DECODE	1893	not-read	catalogue 231; vanreede1793
+DECODE	1892	read	r1892
+DECODE	1890	read	ferdinand3
+DECODE	1889	read	ferdinand3
+DECODE	1887	part	ferdinand3
+DECODE	1875	covered	r1875
+DECODE	1874	covered	r1874
+DECODE	1873	covered	r1873
+DECODE	1871	read	r1871
+DECODE	1862	part	r1862
+DECODE	1854	read	cattanei1430; malatesta1428; mutiliana1428; r1854
+DECODE	1818	not-read	r1818
+DECODE	1579	listed	catalogue 360
+DECODE	1473	covered	catalogue 506; chodkiewicz1575
+DECODE	1470	not-read	catalogue 233; roell1809
+DECODE	1469	not-read	catalogue 233; roell1809
+DECODE	1411	listed	catalogue 506
+DECODE	1410	listed	catalogue 506
+DECODE	1408	covered	catalogue 506; warsaw
+DECODE	1369	not-read	r1369
+DECODE	1212	read	lead 893; r1212
+DECODE	1187	covered	poupet1522
+DECODE	1182	read	nino1522
+DECODE	1172	listed	lead 1598
+DECODE	1167	not-read	costabili1491
+DECODE	1164	part	costabili1491survey
+DECODE	1159	part	treviglio1492
+DECODE	1158	read	treviglio1492
+DECODE	1156	read	beatrice1482
+DECODE	1154	no-target	beatrice1505
+DECODE	1146	covered	forli1492
+DECODE	1143	read	beatrice1486b
+DECODE	1142	read	beatrice1486
+DECODE	1141	read	beatrice1482
+DECODE	1140	read	beatrice1482
+DECODE	1139	part	caprile1520; catalogue 157
+DECODE	1138	read	caprile1520; catalogue 157
+DECODE	1137	part	catalogue 158; catalogue 846; cistarelli1520
+DECODE	1136	part	caprile1520; catalogue 157
+DECODE	1135	part	caprile1519; catalogue 157
+DECODE	1131	covered	caprile1519
+DECODE	1128	part	caprile1519; catalogue 157
+DECODE	1127	part	catalogue 156; jantini1517
+DECODE	1126	part	catalogue 156; jantini1517
+DECODE	1125	covered	bonzagni1512
+DECODE	1124	covered	bonzagni1512
+DECODE	1123	covered	bonzagni1512
+DECODE	1121	part	ferrara1486valentini
+DECODE	1119	part	ferrara1486valentini
+DECODE	1106	part	sadoleto1482
+DECODE	1103	not-read	sadoleto1482
+DECODE	1102	part	sadoleto1482
+DECODE	1101	read	sadoleto1482
+DECODE	1098	part	buda1489
+DECODE	1097	part	costabili1493
+DECODE	1096	part	costabili1493
+DECODE	1095	part	costabili1493
+DECODE	1076	part	affry1757
+DECODE	1074	covered	affry1757
+DECODE	1073	covered	affry1757
+DECODE	1072	part	affry1757
+DECODE	1071	covered	affry1757; affry1757c; catalogue 213; lead 2769
+DECODE	1070	part	affry1757
+DECODE	1068	covered	affry1757
+DECODE	1067	covered	affry1757
+DECODE	1065	covered	affry1757
+DECODE	1064	covered	affry1757
+DECODE	1061	covered	affry1757; catalogue 214; hellen1752
+DECODE	1060	covered	affry1757; catalogue 214; hellen1752
+DECODE	1057	read	affry1757; vanreede1792
+DECODE	1054	part	affry1757
+DECODE	1049	part	catalogue 214; hellen1756
+DECODE	1048	not-read	catalogue 214; hellen1752
+DECODE	1047	listed	catalogue 214
+DECODE	1046	listed	catalogue 223
+DECODE	1045	not-read	catalogue 214; hellen1752
+DECODE	1044	part	kauderbach1754
+DECODE	1043	part	kauderbach1754
+DECODE	1040	part	deswart1782
+DECODE	1039	covered	rechteren1785
+DECODE	1036	part	deswart1782
+DECODE	1027	read	catalogue 231; vanreede1787
+DECODE	1026	read	catalogue 231; vanreede1787
+DECODE	1015	read	hernannunez1674
+DECODE	1014	covered	hernannunez1674
+DECODE	1013	covered	hernannunez1674
+DECODE	1012	read	hernannunez1674
+DECODE	1011	read	carpio1677
+DECODE	1010	read	carpio1677
+DECODE	1009	read	carpio1677
+DECODE	1008	read	carpio1677
+DECODE	1007	read	carpio1677
+DECODE	1006	read	carpio1677
+DECODE	1005	read	carpio1677
+DECODE	1004	read	carpio1677
+DECODE	1003	read	carpio1677
+DECODE	1002	read	carpio1677
+DECODE	1001	read	ronquillo1676
+DECODE	998	covered	balbases1677
+DECODE	997	covered	balbases1677
+DECODE	996	covered	balbases1677
+DECODE	995	read	balbases1677
+DECODE	994	covered	balbases1677
+DECODE	993	read	balbases1677
+DECODE	992	covered	balbases1677
+DECODE	991	read	balbases1677
+DECODE	990	covered	balbases1677
+DECODE	989	covered	balbases1677
+DECODE	988	covered	balbases1677
+DECODE	987	covered	balbases1677
+DECODE	986	covered	balbases1677
+DECODE	985	read	balbases1677
+DECODE	984	read	ronquillo1676
+DECODE	983	read	ronquillo1676
+DECODE	982	read	ronquillo1676
+DECODE	981	read	ronquillo1676
+DECODE	980	covered	ronquillo1676
+DECODE	979	covered	ronquillo1676
+DECODE	978	covered	ronquillo1676
+DECODE	977	covered	ronquillo1676
+DECODE	976	covered	ronquillo1676
+DECODE	975	covered	ronquillo1676
+DECODE	974	covered	ronquillo1676
+DECODE	973	covered	ronquillo1676
+DECODE	972	read	ronquillo1676
+DECODE	971	read	ronquillo1676
+DECODE	970	covered	ronquillo1676
+DECODE	969	covered	ronquillo1676
+DECODE	968	covered	ronquillo1676
+DECODE	967	covered	ronquillo1676
+DECODE	966	read	ronquillo1676
+DECODE	957	read	swieten1759
+DECODE	956	read	swieten1759
+DECODE	955	read	swieten1757
+DECODE	932	covered	catalogue 58; goring1645
+DECODE	931	not-read	catalogue 58; sp106r931
+DECODE	929	part	sp106r929
+DECODE	927	read	sp106r927
+DECODE	924	part	sp106r924
+DECODE	923	part	hm1645
+DECODE	922	read	rakoczi1704
+DECODE	912	part	rakoczi1704
+DECODE	902	read	catalogue 2481; rakoczi1707
+DECODE	852	read	rakoczi1704
+DECODE	823	part	papai1706
+DECODE	805	part	papai1706
+DECODE	796	part	papai1706
+DECODE	793	part	papai1706
+DECODE	790	part	hm1645
+DECODE	787	part	sp106r787
+DECODE	785	part	hm1645
+DECODE	784	read	papai1706
+DECODE	765	part	papai1706
+DECODE	757	part	papai1706
+DECODE	741	part	papai1706
+DECODE	740	part	papai1706
+DECODE	731	not-read	catalogue 46; papai1710
+DECODE	722	part	catalogue 58; catalogue 66; sp106r722
+DECODE	721	part	sp106r704
+DECODE	720	no-target	catalogue 66; sp106r722
+DECODE	704	part	sp106r704
+DECODE	703	part	catalogue 66; sp106r722
+DECODE	702	part	catalogue 66; sp106box10; sp106r722
+DECODE	701	no-target	catalogue 66; sp106box10; sp106r722
+DECODE	688	no-target	catalogue 1230; r688
+DECODE	684	no-target	catalogue 66; sp106r722
+DECODE	674	part	wesselenyi1664
+DECODE	667	no-target	catalogue 66; sp106r722
+DECODE	664	part	sp106box10
+DECODE	663	part	catalogue 66; sp106r722
+DECODE	662	no-target	catalogue 58; catalogue 66; sp106r722
+DECODE	661	no-target	catalogue 66; sp106r722
+DECODE	660	part	sp106box10
+DECODE	658	part	sp106box10
+DECODE	657	part	sp106r725
+DECODE	656	no-target	catalogue 58; catalogue 66; sp106r722
+DECODE	597	covered	sp106r597
+DECODE	595	covered	eichel1758
+DECODE	496	covered	catalogue 2476; henter1707
+DECODE	483	read	lead 2168; lead 2171; rakoczi1711
+DECODE	478	part	bay1706
+DECODE	473	read	vetesi1705
+DECODE	413	covered	boswell1628
+DECODE	366	read	lead 891; malvezzi1548
+DECODE	313	part	pallotto1629
+DECODE	312	covered	pallotto1629
+DECODE	311	covered	pallotto1629
+DECODE	310	covered	pallotto1629
+DECODE	309	covered	pallotto1629
+DECODE	308	covered	pallotto1629
+DECODE	307	covered	pallotto1629
+DECODE	306	covered	pallotto1629
+DECODE	305	covered	pallotto1629
+DECODE	304	part	pallotto1629
+DECODE	303	covered	pallotto1629
+DECODE	302	part	pallotto1629
+DECODE	301	part	pallotto1629
+DECODE	300	part	pallotto1629
+DECODE	299	covered	pallotto1629
+DECODE	298	covered	pallotto1629
+DECODE	297	covered	pallotto1629
+DECODE	296	covered	pallotto1629
+DECODE	295	covered	pallotto1629
+DECODE	294	covered	pallotto1629
+DECODE	293	covered	pallotto1629
+DECODE	292	covered	pallotto1629
+DECODE	291	part	pallotto1629
+DECODE	290	covered	pallotto1629
+DECODE	289	covered	pallotto1629
+DECODE	288	covered	pallotto1629
+DECODE	287	covered	pallotto1629
+DECODE	286	covered	pallotto1629
+DECODE	284	listed	lead 11328
+DECODE	283	listed	lead 11328
+DECODE	282	listed	lead 11328
+DECODE	280	listed	lead 11328
+DECODE	279	listed	lead 11328
+DECODE	278	listed	lead 11328
+DECODE	277	listed	lead 11328
+DECODE	276	listed	lead 11328
+DECODE	275	listed	lead 11328
+DECODE	274	listed	lead 11328
+DECODE	273	listed	lead 11328
+DECODE	272	listed	lead 11328
+DECODE	271	listed	lead 11328
+DECODE	270	listed	lead 11328
+DECODE	269	listed	lead 11328
+DECODE	268	listed	lead 11328
+DECODE	267	listed	lead 11328
+DECODE	266	listed	lead 11328
+DECODE	265	listed	lead 11328
+DECODE	264	listed	lead 11328
+DECODE	263	listed	lead 11328
+DECODE	262	listed	lead 11328
+DECODE	260	listed	lead 11328
+DECODE	259	listed	lead 11328
+DECODE	257	listed	lead 11328
+DECODE	256	listed	lead 11328
+DECODE	255	listed	lead 11328
+DECODE	254	listed	lead 11328
+DECODE	253	listed	lead 11328
+DECODE	252	listed	lead 11328
+DECODE	250	listed	lead 11328
+DECODE	248	listed	lead 11328
+DECODE	246	listed	lead 11328
+DECODE	245	listed	lead 11328
+DECODE	244	listed	lead 11328
+DECODE	242	listed	lead 11328
+DECODE	241	listed	lead 11328
+DECODE	240	listed	lead 11328
+DECODE	239	listed	lead 11328
+DECODE	238	listed	lead 11328
+DECODE	237	listed	lead 11328
+DECODE	235	listed	lead 11328
+DECODE	234	listed	lead 11328
+DECODE	233	listed	lead 11328
+DECODE	232	listed	lead 11328
+DECODE	231	listed	lead 11328
+DECODE	230	listed	lead 11328
+DECODE	229	listed	lead 11328
+DECODE	228	listed	lead 11328
+DECODE	227	listed	lead 11328
+DECODE	226	listed	lead 11328
+DECODE	224	listed	lead 11328
+DECODE	223	listed	lead 11328
+DECODE	222	listed	lead 11328
+DECODE	221	listed	lead 11328
+DECODE	220	listed	lead 11328
+DECODE	219	listed	lead 11328
+DECODE	218	listed	lead 11328
+DECODE	217	listed	lead 11328
+DECODE	216	listed	lead 11328
+DECODE	201	covered	acciaiuoli1757
+DECODE	200	covered	acciaiuoli1757
+DECODE	199	covered	acciaiuoli1757
+DECODE	198	covered	acciaiuoli1757
+DECODE	197	covered	acciaiuoli1757
+DECODE	196	covered	acciaiuoli1757
+DECODE	195	covered	acciaiuoli1757
+DECODE	194	covered	sauli1579
+DECODE	193	covered	sauli1579
+DECODE	192	covered	sauli1579
+DECODE	191	covered	sauli1579
+DECODE	190	covered	sauli1579
+DECODE	188	read	nunzio1736
+DECODE	187	covered	nunzio1736
+DECODE	186	covered	nunzio1736
+DECODE	185	covered	nunzio1736
+DECODE	184	covered	nunzio1736
+DECODE	183	covered	nunzio1736
+DECODE	182	covered	nunzio1736
+DECODE	181	covered	nunzio1736
+DECODE	180	covered	nunzio1736
+DECODE	179	read	nunzio1736
+DECODE	177	covered	nunzio1718
+DECODE	176	covered	nunzio1718
+DECODE	175	covered	nunzio1718
+DECODE	174	covered	nunzio1718
+DECODE	173	covered	nunzio1718
+DECODE	172	covered	nunzio1718
+DECODE	171	covered	nunzio1718
+DECODE	170	covered	nunzio1718
+DECODE	169	covered	nunzio1718
+DECODE	168	covered	nunzio1718
+DECODE	167	covered	nunzio1718
+DECODE	166	covered	nunzio1718
+DECODE	165	covered	nunzio1718
+DECODE	164	covered	nunzio1718
+DECODE	163	covered	nunzio1718
+DECODE	162	covered	nunzio1718
+DECODE	161	covered	nunzio1718
+DECODE	160	covered	nunzio1718
+DECODE	159	covered	nunzio1718
+DECODE	158	covered	nunzio1718
+DECODE	157	covered	nunzio1718
+DECODE	156	covered	nunzio1718
+DECODE	155	covered	nunzio1718
+DECODE	154	covered	nunzio1718
+DECODE	153	listed	lead 11329
+DECODE	151	listed	lead 11329
+DECODE	149	listed	lead 11329
+DECODE	148	listed	lead 11329
+DECODE	147	listed	lead 11329
+DECODE	139	listed	catalogue 6356
+DECODE	138	listed	catalogue 6352
+DECODE	135	listed	lead 11329
+DECODE	134	listed	lead 11329
+DECODE	133	listed	lead 11329
+DECODE	128	listed	lead 11329
+DECODE	126	listed	lead 11329
+DECODE	125	listed	lead 11329
+DECODE	124	listed	lead 11329
+DECODE	123	listed	lead 11329
+DECODE	120	read	lucini1767
+DECODE	119	covered	lodi1584
+DECODE	118	read	lead 882; ormanetto1576
+DECODE	117	covered	ormanetto1576
+DECODE	116	part	ormanetto1573
+DECODE	115	read	alessandrino1568
+DECODE	113	listed	lead 11335
+DECODE	106	listed	catalogue 4668
+DECODE	105	listed	catalogue 11077; catalogue 11079; catalogue 11080; catalogue 11082
+DECODE	102	read	alessandrino1568
+DECODE	101	read	alessandrino1568
+DECODE	100	read	alessandrino1568
+DECODE	99	read	alessandrino1568
+DECODE	98	read	alessandrino1568
+DECODE	97	read	alessandrino1568
+DECODE	96	read	alessandrino1568
+DECODE	95	read	alessandrino1568
+DECODE	94	read	alessandrino1568
+DECODE	93	read	alessandrino1568
+DECODE	92	covered	vatican5
+DECODE	91	part	farnese1541
+DECODE	90	covered	nuncio1566
+DECODE	89	covered	nuncio1566
+DECODE	88	read	nuncio1566
+DECODE	87	read	nuncio1566
+DECODE	86	read	nuncio1566
+DECODE	85	read	nuncio1566
+DECODE	84	read	catalogue 880; ceva1632
+DECODE	75	read	ceva1632
+DECODE	73	read	dandini1580r73
+DECODE	72	read	dandini1580; lead 2157
+DECODE	71	listed	lead 11330
+DECODE	70	listed	lead 11330
+DECODE	69	listed	lead 11330
+DECODE	68	listed	lead 11330
+DECODE	67	listed	lead 11330
+DECODE	66	listed	lead 11330
+DECODE	63	listed	lead 11330
+DECODE	62	listed	lead 11330
+DECODE	61	covered	damiata1624; lead 11331
+DECODE	60	covered	damiata1624
+DECODE	59	covered	damiata1624; lead 11331
+DECODE	58	covered	lead 11332; morosini1588
+DECODE	57	covered	lead 11332; morosini1588
+DECODE	56	covered	lead 11332; morosini1588
+DECODE	55	covered	lead 11332; morosini1588
+DECODE	54	read	morosini1589
+DECODE	53	read	morosini1589
+DECODE	52	covered	lead 11332; morosini1588
+DECODE	51	covered	lead 11332; morosini1588
+DECODE	49	covered	lead 11332; morosini1588
+DECODE	48	covered	lead 11332; morosini1588
+DECODE	47	covered	lead 11332; morosini1588
+DECODE	46	covered	lead 11332; morosini1588
+DECODE	45	covered	lead 11332; morosini1588
+DECODE	44	covered	lead 11332; morosini1588
+DECODE	43	covered	lead 11332; morosini1588
+DECODE	42	covered	lead 11332; morosini1588
+DECODE	41	covered	lead 11332; morosini1588
+DECODE	40	covered	lead 11332; morosini1588
+DECODE	39	covered	morosini1588
+DECODE	38	covered	lead 11332; morosini1588
+DECODE	37	covered	morosini1588
+DECODE	36	covered	lead 11332; morosini1588
+DECODE	35	covered	morosini1588
+DECODE	34	covered	lead 11332; morosini1588
+DECODE	33	covered	morosini1588
+DECODE	32	covered	morosini1588
+DECODE	31	covered	morosini1588
+DECODE	30	covered	morosini1588
+DECODE	29	part	hussey1932; morosini1588
+DECODE	28	covered	lead 11332; morosini1588
+DECODE	27	covered	lead 11332; morosini1588
+DECODE	26	read	nunzio1736
+DECODE	25	covered	acciaiuoli1757
+DECODE	24	covered	colonia1721
+DECODE	22	covered	lead 11332; morosini1588
+DECODE	21	covered	morosini1588
+DECODE	20	covered	morosini1588
+DECODE	19	covered	catalogue 1423; morosini1588
+DECODE	18	covered	lead 11332; morosini1588
+DECODE	17	read	morosini1588
+DECODE	16	read	bergamo1585
+DECODE	14	listed	catalogue 8425; lead 11333
+DECODE	13	part	dorffler1682; lead 11333
+DECODE	11	read	hamel1737; lead 11334
+DECODE	10	covered	santacroce1552
+DECODE	9	covered	santacroce1552
+DECODE	8	covered	santacroce1552
+DECODE	7	covered	santacroce1552
+DECODE	6	covered	santacroce1552
+PARES	2728864	listed	catalogue 722
+PARES	12878263	listed	lead 5446; lead 5449; santacruz1635
+PARES	12877418	listed	santacruz1630
+PARES	12877458	listed	catalogue 5486; lead 4397; santacruz1632
+PARES	12821088	listed	santacruz1624
+PARES	12878189	listed	catalogue 5440; catalogue 5441; catalogue 5442; catalogue 5443; catalogue 5444; catalogue 5445
+PARES	12878118	listed	santacruz1634
+PARES	12742545	listed	santacruz1630
+PARES	12874471	listed	santacruz1624
+PARES	12874290	listed	santacruz1624
+PARES	12877137	listed	santacruz1630
+PARES	12878378	listed	catalogue 5447; catalogue 5448; lead 4408; lead 4409; lead 4410; santacruz1635
+PARES	12877672	listed	santacruz1634
+PARES	12877594	listed	santacruz1634
+PARES	12877555	listed	santacruz1634
+PARES	12877198	listed	santacruz1630
+PARES	12820500	listed	santacruz1624
+PARES	121902	listed	catalogue 4375
+PARES	6449341	listed	ronquillo1646
+PARES	3911378	listed	lead 2702
+PARES	3911374	listed	lead 2702
+PARES	6354614	listed	catalogue 2443
+PARES	67815	listed	lead 737
+PARES	3572428	listed	catalogue 753
+PARES	3572274	listed	catalogue 753
+PARES	3579214	listed	catalogue 745
+PARES	3939398	part	albornoz1648
+PARES	12751418	not-read	vich1515
+PARES	12751405	part	vich1511
+PARES	12751390	part	vich1511
+PARES	12751402	part	vich1511
+PARES	3954500	listed	catalogue 845
+PARES	3665816	listed	catalogue 744
+PARES	3548085	read	catalogue 744; figueroa1534
+PARES	3615615	no-target	catalogue 744; figueroa1534
+PARES	3663165	not-read	catalogue 744; figueroa1534
+PARES	3662788	not-read	catalogue 744; figueroa1534
+PARES	3562080	listed	catalogue 744
+PARES	3662298	not-read	catalogue 744; figueroa1534
+PARES	3660079	not-read	catalogue 744; figueroa1534
+PARES	3578948	listed	catalogue 745
+PARES	3579006	listed	catalogue 745
+PARES	3582510	listed	catalogue 745
+PARES	3554365	listed	catalogue 745
+PARES	6691465	listed	catalogue 745
+PARES	6688267	listed	catalogue 745
+PARES	3586918	read	genes1638
+PARES	3644642	listed	catalogue 745
+PARES	3578468	read	catalogue 754; vivas1603
+PARES	12988891	read	lopehurtado1520
+PARES	6449375	part	ridolfi1646
+PARES	3552745	listed	catalogue 754
+PARES	3579177	part	catalogue 745; sfondrato1582
+PARES	3665845	listed	catalogue 754
+PARES	3580524	listed	catalogue 754
+PARES	3580653	listed	catalogue 754
+PARES	3580775	part	catalogue 754; genova1418
+PARES	3580770	part	catalogue 754; genova1418
+PARES	3549726	listed	catalogue 754
+PARES	3665925	listed	catalogue 754
+PARES	3550871	listed	catalogue 754
+PARES	3549955	listed	catalogue 754
+PARES	3583638	listed	catalogue 754
+PARES	3583631	listed	catalogue 754
+PARES	3550149	listed	catalogue 754
+PARES	3550877	listed	catalogue 754
+PARES	3549587	listed	catalogue 754
+PARES	3576300	listed	catalogue 754
+PARES	3576248	listed	catalogue 754
+PARES	3578480	listed	catalogue 754
+PARES	3578049	listed	catalogue 754
+PARES	3578461	listed	catalogue 754
+PARES	3578918	listed	catalogue 754
+PARES	3666190	part	catalogue 754; vivas1603
+PARES	3666187	part	catalogue 754; vivas1603
+PARES	13002542	covered	adrian1521
+PARES	4151130	part	vanhalen1840
+PARES	3582537	listed	catalogue 753
+PARES	6691278	listed	catalogue 745
+PARES	3661947	listed	catalogue 754
+PARES	6691258	listed	catalogue 745
+PARES	3581202	listed	catalogue 753
+PARES	3581180	listed	catalogue 753
+PARES	3582531	listed	catalogue 745
+PARES	3582760	listed	catalogue 745
+PARES	3582543	listed	catalogue 745
+PARES	3576569	read	catalogue 754; toledo1565
+PARES	3619788	listed	catalogue 744
+PARES	3661635	listed	catalogue 744
+PARES	3578966	listed	catalogue 745
+PARES	3581176	listed	catalogue 745
+PARES	3579013	listed	catalogue 745
+PARES	6694307	listed	catalogue 745
+PARES	6694560	listed	catalogue 745
+PARES	6688306	listed	catalogue 745
+PARES	6691930	listed	catalogue 745
+PARES	3644398	listed	catalogue 745
+PARES	3583823	listed	catalogue 745
+PARES	6691461	listed	catalogue 745
+PARES	3578971	listed	catalogue 745
+PARES	3566204	listed	catalogue 744
+PARES	3586953	no-target	genes1638
+PARES	3579162	part	catalogue 745; sfondrato1582
+PARES	3579171	part	catalogue 745; sfondrato1582
+PARES	3579169	not-read	catalogue 745; sfondrato1582
+PARES	6706518	listed	catalogue 754
+PARES	3549781	listed	catalogue 754
+PARES	3550194	listed	catalogue 754
+PARES	3666370	listed	catalogue 754
+PARES	3550876	listed	catalogue 754
+PARES	3549873	listed	catalogue 754
+PARES	3549716	listed	catalogue 754
+PARES	3550453	listed	catalogue 754
+PARES	3550310	listed	catalogue 754
+PARES	3550229	listed	catalogue 754
+PARES	3551277	listed	catalogue 754
+PARES	3551255	listed	catalogue 754
+PARES	3550051	listed	catalogue 754
+PARES	3549804	listed	catalogue 754
+PARES	3550086	listed	catalogue 754
+PARES	3549944	listed	catalogue 754
+PARES	3665920	listed	catalogue 754
+PARES	3550800	listed	catalogue 754
+PARES	3578922	listed	catalogue 754
+PARES	3578471	listed	catalogue 754
+PARES	3576088	listed	catalogue 754
+PARES	3576259	listed	catalogue 754
+PARES	3578103	listed	catalogue 754
+PARES	3582744	listed	catalogue 753
+PARES	3156392	read	marmont1812
+PARES	1353834	not-read	lead 7042; moderados1856
+PARES	1353948	not-read	moderados1856
+PARES	1353807	not-read	lead 7042; moderados1856
+PARES	3965982	listed	lead 1940; lead 3989
+PARES	3965987	listed	caracena1664; lead 3989
+PARES	300401	not-read	catalogue 2192; sosa1554
+PARES	4735509	listed	catalogue 7043
+PARES	2208053	not-read	ptr4715
+PARES	65951	listed	lead 1531
+PARES	69380	read	alfonso1817
+PARES	62186	listed	lead 1530
+PARES	4638894	listed	catalogue 745
+PARES	12987122	part	adrian1520
+PARES	3576338	listed	catalogue 754
+PARES	3578951	part	catalogue 753; idiaquez1577
+PARES	3941896	listed	lead 2703
+PARES	3560803	no-target	genes1643
+PARES	3735838	part	azuares1837
+PARES	6697827	listed	lead 12321
+PARES	3580807	part	genova1418
+PARES	3666002	read	catalogue 754; genova1580
+PARES	3645975	part	binasco1592
+PARES	3964723	listed	catalogue 1941
+PARES	3938963	listed	lead 2704
+PARES	3576845	read	catalogue 753; idiaquez1577
+PARES	3567239	part	catalogue 744; catalogue 840; eraso1552
+PARES	6063155	listed	lead 2699
+PARES	3666343	listed	catalogue 754
+PARES	3550485	listed	catalogue 754
+PARES	3580743	listed	catalogue 754
+PARES	3552221	listed	catalogue 754
+PARES	3551353	listed	catalogue 754
+PARES	3583832	listed	catalogue 842
+PARES	3588323	part	catalogue 841; philip1638
+PARES	3948678	listed	catalogue 844
+PARES	3688100	part	catalogue 4027; catalogue 4029; catalogue 4030; catalogue 4031; catalogue 4032; lead 4019
+PARES	3528993	read	catalogue 4028; lead 4019; ronquillo1675
+PARES	12925819	listed	catalogue 10886
+PARES	3646230	listed	catalogue 754
+PARES	3560822	no-target	genes1643
+BNE	alma991044116469708606	read	ferdinand1473
+BNE	alma991044114739708606	part	ferdinand1473
+BNE	alma991044234289708606	covered	poupet1522
+BNE	alma991002370669708606	listed	lead 1600
+BNE	alma991002383399708606	part	coloma1622
+BNE	alma991002369859708606	part	leopold1680
+BNE	alma991044178389708606	listed	lead 1598
+BNE	alma991044094979708606	listed	lead 1597
+BNE	alma991045191389708606	read	nino1522
+BNE	alma991036882529708606	listed	lead 1604
+BNE	alma991002383359708606	listed	lead 1602
+BNE	alma991045068529708606	read	moncada1524
+BNE	alma991038992689708606	part	lead 1268; mendoza1548
+BNE	alma991034962329708606	part	sessa1524
+BNE	alma991039247959708606	read	siguenza1554

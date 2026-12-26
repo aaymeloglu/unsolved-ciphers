@@ -6,7 +6,8 @@ needed to reproduce or add a reading lives in this repo:
 - `CONVENTIONS.md`: evidence grades (`H/C/S/M/I`), matched controls, printed-edition checks,
   absolute dates, and section 7's exact word-counting rules and 95% bar.
 - `TARGETS.md`: status and next step for every target touched (`CATALOGUE.md` section 5 holds the
-  DECODE/BNE/PARES lead queue).
+  DECODE/BNE/PARES lead queue; refresh what Cyphersolver has read of it with
+  `catalogue/upstream_status.py` before choosing from it).
 - `cipherkit/README.md`: shared solver, corpus, transcription, and key-verification package.
 
 Every reading here came from external leverage (a surviving key, a clear draft, a contemporary

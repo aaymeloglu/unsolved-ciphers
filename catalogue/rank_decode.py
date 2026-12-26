@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rank the undeciphered DECODE cipher records by how attackable they look from the catalogue.
 
-    uv run python catalogue/rank_decode.py catalogue/decode-catalog.csv catalogue/decode-records.jsonl catalogue/exclude.txt > catalogue/decode-ranked.md
+    uv run python catalogue/rank_decode.py catalogue/decode-catalog.csv catalogue/decode-records.jsonl catalogue/exclude.txt catalogue/upstream-status.tsv > catalogue/decode-ranked.md
 
 Signals, all from public metadata (no image was looked at):
   +3  a Key is attached to the record ("Available Documents: Key") and no deciphered text is
@@ -14,7 +14,9 @@ Signals, all from public metadata (no image was looked at):
   +1  the cleartext language is recorded
   +1 per DECODE Key record from the same archive and collection dated within 20 years, up to +3
   -2  the collection is one the community has worked over (Vatican Barb.lat / Segretario di Stato)
-`exclude.txt` lists record ids already on Tomokiyo's list or in cyphersolver; those are dropped.
+`exclude.txt` lists record ids that were on Tomokiyo's list or in cyphersolver on 18 September 2026;
+`upstream-status.tsv` (upstream_status.py) is what Cyphersolver holds now. Both are dropped, except
+records Cyphersolver only lists, which stay with the entry number beside them.
 The score is a screen, not a judgement: the leaf has not been seen.
 """
 import collections
@@ -22,6 +24,8 @@ import csv
 import json
 import re
 import sys
+
+from upstream_status import read_status
 
 WORKED = ("barb.lat", "segretario di stato", "vatican")
 
@@ -40,7 +44,7 @@ def first_year(s: str):
     return int(m.group(1)) if m else None
 
 
-def main(csv_path, jsonl_path, exclude_path):
+def main(csv_path, jsonl_path, exclude_path, status_path=""):
     rows = list(csv.DictReader(open(csv_path, encoding="utf-8")))
     keys = [(norm_holder(r["c_holder"]), first_year(r["c_cates"])) for r in rows if r["record_type"] == "Key"]
     exclude = set()
@@ -49,9 +53,14 @@ def main(csv_path, jsonl_path, exclude_path):
     except FileNotFoundError:
         pass
     recs = [json.loads(ln) for ln in open(jsonl_path, encoding="utf-8")]
-    ranked, already = [], []
+    status = read_status(status_path, "DECODE")
+    held = {i for i, (state, _) in status.items() if state != "listed"}
+    ranked, already, dropped = [], [], 0
     for r in recs:
         if r["id"] in exclude or "error" in r:
+            continue
+        if r["id"] in held:
+            dropped += 1
             continue
         holder = norm_holder(r.get("Holder", ""))
         year = first_year(r.get("Start Year", "")) or first_year(r.get("list_dates", ""))
@@ -79,11 +88,13 @@ def main(csv_path, jsonl_path, exclude_path):
             score += min(nearby, 3); reasons.append(f"{nearby} keys from the same collection within 20 years")
         if any(w in holder for w in WORKED):
             score -= 2; reasons.append("well-worked collection")
+        if r["id"] in status:
+            reasons.append(f"listed at Cyphersolver ({status[r['id']][1]})")
         ranked.append((score, r, holder, year, nearby, reasons))
     ranked.sort(key=lambda t: (-t[0], t[3] or 9999))
 
     print("# DECODE: undeciphered cipher records ranked by catalogue signals\n")
-    print(f"{len(recs)} records fetched, {len(exclude)} excluded as already listed elsewhere, {len(already)} carry a "
+    print(f"{len(recs)} records fetched, {sum(r["id"] in exclude for r in recs)} excluded as already listed elsewhere on 18 September 2026, {dropped} more held by Cyphersolver since, {len(already)} carry a "
           f"deciphered text in DECODE and are listed at the end, {len(ranked)} ranked. "
           "Scoring in `rank_decode.py`; nothing here has been looked at on the image.\n")
     print("| Score | R | Date | Holder (archive / collection) | Sender → Receiver | Lang | pp | Signals |")
@@ -106,4 +117,4 @@ def main(csv_path, jsonl_path, exclude_path):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])
