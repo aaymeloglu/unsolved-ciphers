@@ -115,7 +115,10 @@ paid databases, OCR stacks, or archive visits are needed.
 - **Human sign check (`tools/sign_check.py`):** Builds a local crop page with no candidate readings
   (`build`) and scores pasted answers (`record` -> `human.tsv` consumed by `verify.py`). Only
   `same` settles a place. See `python3 tools/sign_check.py --help` for the exact box schema.
-- **Different-model review (required before every PR):** Overclaiming is the main failure mode and
+- **Different-model review (only for PRs that add or change a cipher reading):** Required when a PR
+  adds or changes a transcription, key, reading, translation or word count. Skip it for everything
+  else (status updates, documentation, catalogue lists, tooling, site layout): run the tests and CI
+  checks and open the PR. For a reading, overclaiming is the main failure mode and
   models miss it in their own output. Run a second model read-only with shell access on the folder
   and page images, asking it to: recount words from the files, flag non-words or missing letters,
   check every edit, blind-read ~12 groups from the image before opening the transcription, compare
