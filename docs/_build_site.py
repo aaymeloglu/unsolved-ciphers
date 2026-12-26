@@ -345,7 +345,7 @@ def index():
 </header>
 
 <section class="ledger">
-  <p class="legend"><span class="pill solved">Deciphered</span> 4 <span class="pill verified">Verified</span> 10 <span class="pill substantial">Substantially deciphered</span> 11 <span class="pill partial">Partial</span> 5 <span class="pill open">Open</span> 1</p>
+  <p class="legend"><span class="pill solved">Deciphered</span> 4 <span class="pill verified">Verified</span> 10 <span class="pill substantial">Substantially deciphered</span> 11 <span class="pill partial">Partial</span> 6 <span class="pill open">Open</span> 1</p>
   <table class="ciphers">
     <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
@@ -544,6 +544,13 @@ def index():
         <td class="st"><span class="pill partial">Partial</span></td>
         <td class="sum">Three leaves sent to Federico II Gonzaga share one homophonic cipher, with no surviving key. In February Suardino reports from the Imperial court on Carpi, granted to Prospero Colonna without investiture. In January a "we" told not to ride out feigns illness, with urine "made to be dyed on purpose with blood", the deception Federico confessed to Castiglione; its covering letter dates it by 29 January. In April Capino writes that the army will fall back "from river to river, and then to Pavia, Cremona and Milan", "as Barbon says". The key was rebuilt from the text alone, and 148 of 227 segments read with no adjustment. Applied unchanged to more ciphertext in Vat. lat. 8211, transcribed from a poor microfilm, it read 30% of segments, against 11% by chance.</td>
         <td class="links"><a href="{REPO}/blob/main/mantua-1524/reading.md">Italian and English, leaf by leaf</a> · <a href="{REPO}/tree/main/mantua-1524">Write-up, key, transcriptions and tests</a>.</td>
+      </tr>
+      <tr class="partial">
+        <td class="yr">1919</td>
+        <td class="name"><a href="{REPO}/tree/main/chicherin-1919-316#reading">An appeal over Poland to the workers of the Entente</a><span class="where">Georgy Chicherin to Maxim Litvinov in Copenhagen, cable of 20 December 1919 · Polish intercepts, CAW-WBH I.301.8.653/2, radio no. 316</span></td>
+        <td class="st"><span class="pill partial">Partial</span><span class="note">36 of 152 cipher words in the last part; six of its 27 columns were never taken down</span></td>
+        <td class="sum">A Soviet cipher cable in Russian, in a 27-column transposition whose order Cyphersolver had recovered from a cable sent three days earlier. Its last part, on two sheets of a second Polish station, is the close of Chicherin's appeal to the working people of the Entente: their governments want the Polish people to shed its blood for the tsarist reaction, Soviet Russia threatens no one and is ready for peace with Poland at any minute, and it rests with them to put an end to this. The appeal is known in print from <i>Izvestia</i> of 10 February 1920. The cable has it in a different wording, two days before the Soviet peace offer to Poland of 22 December 1919. The station missed the first 240 letters, so most words lack letters and are filled from the sense and the printed text.</td>
+        <td class="links"><a href="{REPO}/tree/main/chicherin-1919-316#reading">Russian and English</a> · <a href="{REPO}/tree/main/chicherin-1919-316">Write-up, transcription, key, scripts</a>.</td>
       </tr>
       <tr class="partial">
         <td class="yr">1920</td>
