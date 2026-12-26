@@ -113,5 +113,5 @@ rule changes, change this section and recount; do not keep a second, looser coun
   second reading must be marked `^` in `words.txt` and is counted as a hole, and the count with
   those words read is written beside it. It cannot tell whether
   an unmarked word is a real word or lacks a letter; that is what the independent review is for
-  (`AGENTS.md`, "Reading with a surviving key").
+  (`AGENTS.md`, "Review").
 
