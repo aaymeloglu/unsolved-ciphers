@@ -105,7 +105,7 @@ Reviewed read-only by Gemini (via `agy`) on 26 December 2026: it reread 18 boxes
 | file | what it holds |
 |---|---|
 | [`transcription.txt`](transcription.txt), `FROZEN.sha256` | the transcription of all five sheets, with every reader's alternative, and its hash |
-| [`readers/`](readers/) | the briefs given to the readers, their transcriptions, the typed relay as transcribed, and the script that cut the pages into lines |
+| [`readers/`](readers/) | the briefs given to the readers, their transcriptions and closing reports, the typed relay as transcribed, and the script that cut the pages into lines |
 | [`key.json`](key.json) | the column order, its source, and which lines belong to which part |
 | [`layout.tsv`](layout.tsv) | where letters are missing in each part |
 | [`edits.tsv`](edits.tsv) | the four groups taken in another reader's reading |
