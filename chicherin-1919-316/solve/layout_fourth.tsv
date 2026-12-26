@@ -1,0 +1,65 @@
+# model sha256 652fda4e9fc7105b1afcfc4b7ab52ef19d8b476171c51a4e52efc3ed791bcb0c
+# part fourth: 143 groups, 715 letters of 945
+run	score	gaps (group index:cells left empty before it; last index = after the last group)
+real	168.5	30:10 90:5 93:5 98:5 105:60 136:30 138:15 141:25 142:55 143:20
+shuffled letters 1	-124.5	27:10 32:5 39:10 48:5 72:10 84:10 91:20 92:10 94:10 97:5 98:5 105:10 113:5 116:10 119:10 127:5 135:10 137:10 139:10 143:60
+shuffled letters 2	-151.6	39:5 41:15 48:10 49:25 71:5 82:5 98:5 100:20 121:30 124:5 127:15 128:5 131:15 137:10 138:20 142:20 143:20
+shuffled letters 3	-151.7	0:5 28:5 35:5 40:10 45:15 83:35 89:10 98:20 99:15 104:15 106:10 119:25 124:20 128:5 135:5 139:10 143:20
+shuffled letters 4	-178.8	28:10 30:5 39:30 46:45 67:30 72:5 74:5 79:5 82:5 87:20 98:5 103:15 111:5 112:10 116:10 118:5 126:10 143:10
+shuffled letters 5	-150.0	0:10 30:10 42:15 46:5 68:10 82:20 84:15 88:10 100:10 106:10 109:40 111:15 116:5 121:15 122:10 123:5 128:10 143:15
+random order 1	-44.1	0:10 22:20 34:60 47:15 69:5 103:5 112:30 126:5 133:20 135:25 143:35
+random order 2	-107.2	28:10 49:15 98:50 101:10 103:10 105:5 113:25 119:45 127:10 140:15 142:15 143:20
+random order 3	-149.3	34:45 65:10 77:5 100:5 108:5 113:5 117:5 124:30 126:35 129:40 139:15 143:30
+random order 4	-156.4	56:10 78:15 86:20 92:15 99:35 108:25 117:30 121:20 124:20 139:25 143:15
+random order 5	-145.8	0:5 47:35 64:25 71:45 87:20 105:20 119:5 129:10 133:5 137:20 138:20 141:20
+random order 6	-108.8	49:20 60:20 69:10 71:15 93:25 99:10 107:5 110:10 119:60 131:5 138:10 143:40
+random order 7	-157.1	0:10 54:10 75:20 98:10 115:45 125:95 128:5 143:35
+random order 8	-129.3	29:20 59:35 69:5 70:5 79:35 80:25 83:15 84:5 103:5 106:10 109:5 125:20 127:5 131:5 135:25 137:5 142:5
+random order 9	-118.7	0:5 46:50 59:10 75:5 81:25 95:5 98:10 102:10 103:20 105:10 117:5 118:10 122:10 136:20 140:10 143:25
+random order 10	-132.0	17:45 44:10 57:15 68:5 97:40 107:10 113:10 130:15 131:10 134:25 137:15 139:10 142:20
+random order 11	-109.0	47:15 69:15 75:20 85:40 93:15 103:25 106:5 109:10 114:5 130:30 131:10 137:40
+random order 12	-111.1	23:5 26:10 65:25 72:15 75:25 93:15 108:15 109:85 120:20 122:10 143:5
+random order 13	-101.3	56:20 62:15 69:40 72:10 97:5 101:20 110:5 112:10 114:20 117:5 122:10 125:25 128:10 137:10 138:15 143:10
+random order 14	-110.0	0:30 46:15 53:10 60:25 72:5 81:5 84:5 87:10 93:10 95:5 97:5 115:15 121:5 122:35 123:15 128:5 137:5 141:5 143:20
+random order 15	-178.9	0:15 22:40 29:15 31:10 32:20 43:15 49:55 97:5 107:15 110:5 120:5 121:5 123:5 132:15 136:5
+random order 16	-127.2	29:20 64:10 65:10 75:15 81:25 92:20 94:15 97:10 107:5 117:15 124:5 130:30 133:5 141:25 143:20
+random order 17	-97.2	0:45 67:5 99:50 103:20 114:40 123:20 125:10 140:40
+random order 18	-91.9	27:5 80:15 107:5 108:15 110:10 116:25 119:15 121:15 123:15 130:5 135:5 136:20 143:80
+random order 19	-120.0	21:35 68:40 84:5 99:15 106:5 113:5 118:10 125:40 132:55 135:10 143:10
+random order 20	-110.1	0:45 102:50 109:25 116:35 136:40 143:35
+# rows under the layout found for the real text
+#  0 nv?ste?er??pd?an??ntepotoev
+#  1 av?mas?ap??ii?no??iudarnann
+#  2 ov?enl?an??en?ch??sanovyint
+#  3 vy?ogi?ae??mi?it??istoveipa
+#  4 nv?hpa?ti??ii?tz??olnovaoiv
+#  5 or?aui?uc??nt?av??padenian?
+#  6 ia?tor?ir??rt?ai??adlivaiu?
+#  7 ha?aas?ih??in?cd??rxotrird?
+#  8 un?liz?es??na?eh??chaianny?
+#  9 us?aia?ko??xy?pr??inaetaot?
+# 10 ?t?isk?ia??il?ma?saiugroiui
+# 11 ?f?sli?nd??tu?es?svaiaeeihi
+# 12 ?b?ial?nu??dk?ap?deniunaeai
+# 13 ?o?tek?sa??oo?he?adnymelymo
+# 14 ?t?ene?sk??nn?er?hamfinxmal
+# 15 ?d?ovo?reo?pashe??miraluiik
+# 16 ?n?vzm?nna?isjel??nomuotdot
+# 17 ?e?nok?czf?liimo??finxmavvi
+# 18 ?s?npg?avx?eaepr??metoncyii
+# 19 ?s?cii?nty?sdipl??atiisthlt
+# 20 ol?nii?are?anamda?odlinn?ih
+# 21 ve?eno?jos?ekahke?vryepr?iz
+# 22 vo?jda?tau?siplxn?erezfr?ny
+# 23 pr?ich?red?llxkot?tctvpa?it
+# 24 ec?eob?imc?ietepx?tothnu?xa
+# 25 olm?uk?vso?ileni??anoshvdv?
+# 26 vim?es?eni?onymk??owagavyc?
+# 27 tob?to?isy?soant??tahocsxt?
+# 28 pan?is?opp?rrnot??erhagdpp?
+# 29 lxs?bx?rga?aekna??adleninv?
+# 30 edo?di?og??tmkot??buiut?ube
+# 31 ssa?xr?su??nnnot??erkog?kfv
+# 32 muf?en?ya??schis??nnymi?amh
+# 33 tvo?mi?no??ietne??oinyi?mna
+# 34 shk?ir?zr??upolx??rodna?vle

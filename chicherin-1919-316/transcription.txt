@@ -1,0 +1,56 @@
+# Chicherin to Litvinov, Polish radio no. 316 of 21 Dec 1919 and the last part of the same cable.
+# CAW-WBH I.301.8.653 part 2: station 16, PDF pp. 118-119; station 9, pp. 47-48; station 9's partial repeat, p. 16.
+# Frozen 26 Dec 2026 from readers/pass_[ABC]_s16.json and pass_[ABC]_s9.json by solve/consolidate.py.
+# line | groups; first reading = letter given by two or three readers, ? = no majority or a dot on the form;
+# every other reading after /, whole; {clear text} not used.
+p118-L01 | esnes/esues sndea/sudea nvlnn/nvlun/nvlmn/uvlmn anrjo/anrig padhk iueuv
+p118-L02 | iiudi erane aopng/aopig imeip hepii/bepii odies/adies
+p118-L03 | vahil aiiat/oiiat iovax/iovaz iiomu oovnr/oovnz snlnh
+p118-L04 | obisn ruruo omrar/onnar/ounar kolky nneci/nneei/nncci ehnno/elmno/chnno/ehmno/chmno
+p118-L05 | vvvyv raans tfbot/tfhot dness/sness/suess leorc/leore lioax/liaax
+p118-L06 | dsuvh tangp/tongp uoaii slaen/sloen vzopi indco/iidco/intco
+p118-L07 | uetib dxemi/dxeni rpnei crhso/crheo aduak enzvt/enzot
+p118-L08 | roaem/rodem snspg/suspg guaor piemi nrinx itdon/itdan
+p118-L09 | piles aesli/oesli iosra tnsiu naovn oihuu
+p118-L10 | ovvpe/avvpe ovtpl/ovtpb esmts eslia irsza kilke
+p118-L11 | omkgi/onkgi ioahb ksosx irnir eaaat uiiek
+p118-L12 | innss rncan ajtri veior/reior osynz/osynx dinii/adimi
+p118-L13 | ttnay/ttnoy lukon asiad/asiod nkile lnore/hcare/lnare/hnore mncep/mucep
+p118-L14 | ancit aacep meahe hempp/henyp mhlke/mllke/nhlke nmnon/nmmcn/nmmen/nmnvn
+p118-L15 | ooinl nisio parci aveda mnfma/nnylna/nnyhca/nmfma ovett
+p119-L01 | aotea benor orvvv nvrat renen
+p119-L02 | lomns/lonns/lonms npfpn/npfon hacgn/hncgn tgiia/tpiia nohtz/uohtz vidhr/vidlr/vialr
+p119-L03 | asper elorl/clorl dkxop iktta ttsex ennpi/envpi
+p119-L04 | nudyt uhama/uhana iovil/ioril iinix vctpv bfmnl/lfmnl
+p119-L05 | vntav iiiol ktiit hzyta/hzytx evhae oaiio
+p119-L06 | airno iieym idvyh dyxpn ukamv/ukanw/ukamo smeoh
+p119-L07 | atala isite ovnnc nejie sjiei/ojiei aapxt
+p119-L08 | eyank knhto tuasl adxhn/udxhn/udxlm/ndxhn/adxhm iannm ioiet
+p119-L09 | drrco nward/mvard/nvard urnio paooo/paoao eitie gaumi
+p119-L10 | auxoi/ouxoi iezvh/ieznh sgoae/sgoac/sgooe uomyn edntn dloaa
+p119-L11 | uiiyf rmnti lyett oahhl ikynd tnyea
+p119-L12 | iaina oealx/ocalx utact/utaet nrrau vvsdi/rvsdi mmbns
+p119-L13 | oafok oafxy esudc/esuac oiypa/aiypa aentx ssdah
+p119-L14 | {ttere rl group after iujgt eeihe grsno here grsvo}
+p047-L01 | ??????/????? noktt wsoas sjoit/sjait irtst artos olebr gtnis vistx
+p047-L02 | acspt/aespt akrsu sssir latsv okibi/ohibi tstth iekim/ickim ilaei/iloei epsua
+p047-L03 | olhrd idjrt/idjit/ioljrt/iojrt hlavo/klavo obocv/oboev uokns ursis/ursio/wrsis ????? iiiea umret/unret/unvet/uwret/uinret
+p047-L04 | ????s nakeo nanst/naust/navst/nonst ltglt stsls ttnvv abura akvav/akvar ireky/iveky
+p047-L05 | lixos irvok/jrvok oiadm/oiadn njvyg/njoyg/njryg epiia nkiia lhang casoy/pasoy/rasoy ienbr/iepbr
+p047-L06 | djivi nesit roeur/poeur/roenr smoat enivr inhli prodi/prvdi yeiai/zeiai aeamt/aeaint/acamt
+p047-L07 | uoedl/uvedl aetav nacxo zituu yempu onoil aoues rtnpd xdtm?/xdtmc/xdtme/xdtmo/xdtnn/xdtmn
+p047-L08 | ltsoi klnvi dejti aaiph rdaeh/rdaoh esrtp/psrtp/ecrtp osori trato/tsato dibae
+p047-L09 | trver/tvver/twer knoks uosnn/uosmn mipei sisey sosts saatc/saate dimoo/dinoo oscmc/oscme
+p048-L01 | snaev/snacv ihtro trntp ctetu/ptetu/ctetn oeehe vervy/verry/verny/veruy lhovg oat?e/oot?e cvtao/pvtao
+p048-L02 | cavti nmmta aivro/oivro/aioro dtehi oshms/vshms ereop/ercop uesoi uoriu/uarue httrh/htbrh/htbih/httnh
+p048-L03 | rvxso/roxso pguit/pgnit caavs/paavs esolb poede/poedo rvrn?e/rvrnoe/rvmoe/rvrnae/rvmae ?????/?????? iytnv emvrk/emvrh/emirk
+p048-L04 | isona msekn hoxrb/hvxrb evseh/evreh nknea ieied onave/onawe/onaoe ntgoo aiumj/aiuny/aoumj
+p048-L05 | anslz/anslr/ansbz tctee egnvp opkep/vpkep aiyts ydare/zdare iiows/iious/iions/iiovs ochka lncsi/lnesi
+p048-L06 | neeai hoiho nanri/nauri/nvnri/nonri patmv otalo/ptalo satnv ntkem vvsse/vvssl/vosse/ovsse/oosse nadnn
+p048-L07 | otens/stens diaat noiaa/nviaa eoaso eopai/evpai hvazr/hvarr/hoarr xsnvi/xsmri/xsnir ?riac/wriac/uriac/nriac hnose
+p048-L08 | oiiii eiotn spiae sasum pntie/putie ceivv/ceiov ddila/dolila {47999}
+p016-L01 | vvvyv/vovyv raans/paans tfbot dness leorc lioax/livax dsuvh rongp/rvngp {47945}
+p016-L02 | uoaii/uvaii sloen vzopi/vropi intco uetib dxemi rpnei/rpnci crhso/erhso lonms/lvnms/lvmns
+p016-L03 | npfpn kvc??/koc?? ????? nohtz/nvhtz iaeyt tliae bfnml/bfmnl vntrb ?????
+p016-L04 | hzyt?/hryt?/hvzyt? evhae oaiio/vaiio dirno iieym idvym dyxpn/dyxpu ukamv/ukamo/ukanw rmeoh/rmeok
+p016-L05 | atala {stop nr 9 8 0315 kutenplan}
