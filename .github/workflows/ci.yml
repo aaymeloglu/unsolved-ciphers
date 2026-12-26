@@ -47,6 +47,7 @@ jobs:
       - run: uv run python nassau-ewsum-1593/verify.py
       - run: python3 nassau-ewsum-1593/readers/vote.py
       - run: uv run python kopp-1920-483/verify.py
+      - run: uv run python chicherin-1919-316/verify.py
       - run: uv run python gramont-1530/verify.py
       - run: uv run python tamez-1920/verify.py
       - run: uv run python enriquez-1932/verify.py
