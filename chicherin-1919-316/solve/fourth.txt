@@ -1,0 +1,17 @@
+# model sha256 652fda4e9fc7105b1afcfc4b7ab52ef19d8b476171c51a4e52efc3ed791bcb0c
+# scores are sums of four-letter log-likelihood ratios over the lines; higher reads more like Russian
+
+placing	score of the lines	losses after the first group	score less 6 a loss
+layout.py on all 143 groups (layout_fourth.tsv)	222.5	9	168.5
+layout.py on the 141 groups without nejie and oafok: 30:10 87:15 88:65 141:150	312.5	3	294.5
+layout.tsv, station 16 alone	394.3	2	382.3
+layout.tsv with station 9's two groups (second.tsv)	414.2		
+
+left out in place of nejie (change in score, best first): nejie +0.0, ovnnc -17.5, sjiei -19.1, aapxt -28.1, isite -29.8, atala -37.4; the worst of the 49 is -292.2
+left out in place of oafok (change in score, best first): oafok +0.0, oafxy -5.2, esudc -22.8, oiypa -52.1, aentx -70.6, ssdah -103.0; the worst of the 6 is -103.0
+
+station 9's iaeyt tliae in the gap of 16 groups, gain by slot of the first: 104 +19.8, 102 -2.2, 103 -7.0 (second.tsv puts it at slot 104)
+  200 shuffles of the ten letters, best place for each: median +2.2, 95th +10.7, highest +16.2
+
+the correction's iujgt eeihe grsvo at each of 40 places in the gaps, gain: slot 177 +5.8, slot 167 -3.4, slot 184 -6.2
+  200 shuffles of the fifteen letters, best place for each: median -2.2, 95th +7.5, highest +15.6
