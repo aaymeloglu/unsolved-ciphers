@@ -64,7 +64,7 @@
    "name": "fourth",
    "indicator": "47945",
    "length": 945,
-   "read": false,
+   "read": true,
    "station": 16,
    "lines": [
     "p118-L05",
