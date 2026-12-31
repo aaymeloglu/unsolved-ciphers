@@ -21,7 +21,7 @@ def value(t, k):
     m = SIGN.match(t)
     if not m: return None
     b, line, above, under = m.groups()
-    v = k["base"].get(b + under) or k["base"].get(b)
+    v = k["base"].get(b + under)
     if v is None: return None
     if ":" in above: v = v[0] + v            # two dots double the consonant
     if line: v += "" if v == "qu" and line == "|" else k["mark"][line]   # q| is qu, not quu
