@@ -10,9 +10,9 @@
  "1414-016": {
   "signs": 1047,
   "cipher_words": 547,
-  "holes": 16,
-  "read": 531,
-  "read_share": 0.9707,
+  "holes": 17,
+  "read": 530,
+  "read_share": 0.9689,
   "holes_that_read_with_another_readers_sign": 4
  },
  "1414-022": {
@@ -146,9 +146,9 @@
  "1414-242": {
   "signs": 874,
   "cipher_words": 490,
-  "holes": 17,
-  "read": 473,
-  "read_share": 0.9653,
+  "holes": 21,
+  "read": 469,
+  "read_share": 0.9571,
   "holes_that_read_with_another_readers_sign": 0
  }
 }

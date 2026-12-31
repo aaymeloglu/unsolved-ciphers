@@ -7,7 +7,7 @@ Archivo General de Simancas, Estado, legajo 1414. Pedro de Mendoza was the King'
 | Letter | Signs | Cipher words | Read | | Clerk's decipherment |
 |---|---:|---:|---:|---|---|
 | [No. 4, 7 January](1414-004/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549587)) | 778 | 418 | 405 (96.9%) | verified | [7](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549613) |
-| [No. 16, 22 January](1414-016/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549726)) | 1,047 | 547 | 531 (97.1%) | verified | [14](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549702) |
+| [No. 16, 22 January](1414-016/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549726)) | 1,047 | 547 | 530 (96.9%) | verified | [14](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549702) |
 | [No. 22, 3 February](1414-022/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549781)) | 938 | 502 | 494 (98.4%) | verified | [20](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549750) |
 | [No. 26, 9 February](1414-026/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549804)) | 848 | 422 | 412 (97.6%) | verified | [23](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549789) |
 | [No. 32, 3 March](1414-032/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549873)) | 810 | 427 | 421 (98.6%) | verified | [31](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549863) |
@@ -24,12 +24,12 @@ Archivo General de Simancas, Estado, legajo 1414. Pedro de Mendoza was the King'
 | [No. 153, 5 November](1414-153/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551255)) | 393 | 227 | 223 (98.2%) | verified | [152](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551254) |
 | [No. 161, 12 November](1414-161/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551277)) | 706 | 402 | 395 (98.3%) | verified | [159](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551268) |
 | [No. 163, 14 November](1414-163/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551353)) | 484 | 268 | 258 (96.3%) | verified | [162](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551378) |
-| [No. 242, 31 December](1414-242/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552221)) | 874 | 490 | 473 (96.5%) | verified | [179](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551644) |
-| Together | 14,198 | 7,530 | 7,325 (97.3%) | | |
+| [No. 242, 31 December](1414-242/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552221)) | 874 | 490 | 469 (95.7%) | verified | [179](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551644) |
+| Together | 14,198 | 7,530 | 7,320 (97.2%) | | |
 
 Mendoza sent each letter in more than one copy, and the King's clerks wrote their decipherment on one of them: between the lines, in the margin or on a separate sheet. For most of the letters PARES does not mention it. Each letter here was read from a copy without a decipherment, and the clerk's was opened afterwards. The clerk worked on no. 93 from its other copy, no. 100, which is dated two days later, 6 August. No. 99 was read rather than no. 98, the other copy of the same letter, because it is the better written.
 
-Words are counted by [CONVENTIONS.md](../CONVENTIONS.md) section 7. The codes for *Vuestra Magestad* and *su Santidad* are two words each. A word whose code was only understood from the clerk's decipherment counts as unread. Of the 205 words not counted, 54 read if the sign is taken as another AI reader saw it. No person has compared the transcription with the images.
+Words are counted by [CONVENTIONS.md](../CONVENTIONS.md) section 7. The codes for *Vuestra Magestad* and *su Santidad* are two words each. A word whose code was only understood from the clerk's decipherment counts as unread. Of the 210 words not counted, 54 read if the sign is taken as another AI reader saw it. No person has compared the transcription with the images.
 
 ## What the letters say
 
@@ -47,7 +47,7 @@ Words are counted by [CONVENTIONS.md](../CONVENTIONS.md) section 7. The codes fo
 
 **No. 40.** Mendoza looks for a Calabrian named by Baron Sfondrato and has spies in Genoa and Savona. The Duke of Savoy demands that Giulio Doria acknowledge him as lord of Dolceacqua. Doria refuses and asks for help, and Mendoza suspects him of wanting to please the Duke. The Pope is satisfied with what is being done about the prisoners.
 
-**No. 46.** The Count of Vimioso has crossed by boat on his way to France, to ask the King for ten thousand men to raise Portugal. A Sardinian friar who crossed with him confessed him, and tells Mendoza what he learned outside confession. The Duke of Nemours is building a house at Turin that "must be meant for more than a house".
+**No. 46.** The Count of Vimioso has crossed by boat on his way to France, to ask the King for ten thousand men to raise Portugal. A Sardinian friar who crossed with him confessed him, and tells Mendoza what he learned outside confession. The Duke of Nemours means to build a house at Turin that "must be meant for more than a house".
 
 **No. 49.** Giulio Centurione, a Genoese captain in French service, goes back to France and offers the King a service before he leaves. The Signoria is meddling with the criminal Rota.
 
@@ -83,9 +83,9 @@ The cipher is the one S. Tomokiyo prints as Philip II's [Cp.30](https://cryptian
 
 > *ça* ciudad · *ce* ciudadano · *do* compañía · *ge* confiança · *lo* cosa · *ma* crédito · *mi* cuenta · *mo* cuidado · *ni* defensa · *qua* dicho · *ra* diligencia · *re* dinero · *ta* duque · *te* duque de Saboya · *bel* effecto · *bul* embaxador · *gol* execución · *mil* Flandes · *pal* francés · *pel* Francia · *pol* fuerça · *qual* fundamento · *quol* galera · *ril* gente · *rul* ginovés · *sal* governador · *sil* gracias · *xol* hermano · *xul* hombre · *zul* información · *bam* Inglaterra · *bim* instancia · *com* isla · *fom* luego · *fum* lugar · *hum* más · *pam* mucho · *quam* muy · *rem* naves · *sem* negocio · *tum* nuncio · *vum* ocasión · *yem* opinión · *Zim* Papa · *Zom* para
 
-The crossed numbers run the same way, from 0 *parte* and 1 *particular* to 137 *virrey*. No. 242 added nine values, each placed by this order and by the sense: 39 *adelante*, 0 *parte*, 66 *rey*, *mil*, *quol*, *fum*, *Zim*, *Zom*, and *ve* in the plural for *dineros*. The clerk's decipherment, no. 179, has every one of them.
+The crossed numbers run the same way, from 0 *parte* and 1 *particular* to 137 *virrey*. No. 242 added nine values. Eight were placed by this order and by the sense: crossed 0 *parte* and 66 *rey*, plain 39 *adelante*, and *mil*, *quol*, *fum*, *Zim* and *Zom*. The ninth, *ve* with a bar for *dineros*, is another way of writing *re*, which was known. The clerk's decipherment, no. 179, has every one of them.
 
-**Two kinds of bar.** A bar crossed by a separate stroke makes a number a word: 60 is *república*. A bar whose own line curls into a loop leaves it a number: "60 galeras y 14 galeotas" in no. 99. The transcription writes the first `60*` and the second `60&`. Five syllable codes that occur once each were placed by this order as well as by the sense (*fundamento*, *ginovés*, *información*, *luego*, *nuncio*), and the clerks' decipherments have the same words.
+**Two kinds of bar.** A bar crossed by a separate stroke makes a number a word: 60 is *república*. A bar whose own line curls into a loop leaves it a number: "60 galeras y 14 galeotas" in no. 99. The transcription writes the first `60*` and the second `60&`. In no. 54, read before the two were told apart, a looped 3 and 8 stand as `3*` and `8*`. Five syllable codes that occur once each were placed by this order as well as by the sense (*fundamento*, *ginovés*, *información*, *luego*, *nuncio*), and the clerks' decipherments have the same words.
 
 **What the clerks' decipherments changed.** They have the word given here for nearly every code. They supplied six that had been left open or misread: 64 *autoridad* (not *audiencia*), 85 *capitán*, 44 *Alemania*, *hum* *más* (not *manera*), *vum* *ocasión*, and *pa* for *franceses* in no. 49, where the other copy has *pal*. Two are less certain:
 
@@ -98,9 +98,9 @@ The crossed numbers run the same way, from 0 *parte* and 1 *particular* to 137 *
 
 ## Transcription
 
-Two AI readers transcribed every line without knowing the text or the key. A third read the lines where the first two differed or the text did not read: 73 of 189 lines in nos. 4, 54 and 93, 121 of 443 in the next eleven, and 76 of 166 in nos. 16, 38, 46, 99 and 242. Where two agree, their sign is taken; otherwise the first reader's. [`merge.py`](merge.py) does this, and `doubts.tsv` in each folder lists every place where they differ.
+Two AI readers transcribed every line without knowing the text or the key. A third read the lines where the first two differed or the text did not read: 73 of 189 lines in nos. 4, 54 and 93, 121 of 443 in the next eleven, and 76 of 166 in nos. 16, 38, 46, 99 and 242. Where two agree, their sign is taken; otherwise the first reader's. The looped bar is the exception: the third reader was asked to tell the two bars apart, and that reading is taken. [`merge.py`](merge.py) does this, and `doubts.tsv` in each folder lists every place where they differ.
 
-The transcriptions of the eleven later letters, with the key as it then stood, were fixed in commit [`eb571eb`](https://github.com/aaymeloglu/unsolved-ciphers/commit/eb571eb8c913fcf3dcceb808aa60d83986a21244) before the clerks' decipherments were opened, and have not been changed since. Those of nos. 16, 38, 46 and 242 were fixed in the same way in [`a492285`](https://github.com/aaymeloglu/unsolved-ciphers/commit/a492285), and that of no. 99 in [`23b49c2`](https://github.com/aaymeloglu/unsolved-ciphers/commit/23b49c2). One mark was added after that, still before the clerk's copy was opened: the two struck-out signs in the last line of no. 242 are now written as cancelled.
+The transcriptions of the eleven later letters, with the key as it then stood, were fixed in commit [`eb571eb`](https://github.com/aaymeloglu/unsolved-ciphers/commit/eb571eb8c913fcf3dcceb808aa60d83986a21244) before the clerks' decipherments were opened, and have not been changed since. Those of nos. 16, 38, 46 and 242 were fixed in the same way in [`f86911b`](https://github.com/aaymeloglu/unsolved-ciphers/commit/f86911b), and that of no. 99 in [`ad3ea8e`](https://github.com/aaymeloglu/unsolved-ciphers/commit/ad3ea8e). One mark was added after that, still before the clerk's copy was opened: the two struck-out signs in the last line of no. 242 are now written as cancelled.
 
 No. 46 is at 95.0%. Its 325 words include *Namuers*, for Nemours, twice: the other copy, no. 45, spells it the same way in both places, so it is the secretary's spelling.
 
@@ -115,10 +115,12 @@ Gemini 4 Neon reviewed nos. 4, 54 and 93 against the images. It read twelve sign
 
 Gemini 4 Neon also reviewed the eleven later letters, with the images of the clerks' copies. It read the first signs of 22 lines before opening the transcription and agreed at 96 of 122; at the other 26 the transcription's sign gives the word the text needs. It found words counted as read that the clerk has differently, among them *traca* for *plaça* in no. 67 and *fe lo* for *zelo* in no. 26, and 21 words became holes or were divided anew. It also corrected ten places in the translations and four statements on this page, and showed that *pel* with a bar, read as *francesas*, had no support beyond the sense.
 
+For nos. 16, 38, 46, 99 and 242 it read the first signs of 14 lines in the same way and agreed at 66 of 83; at the other 17 the transcription's sign gives the word the text needs. Five words became holes (*com*, *ellas*, *esta* and *onela* in no. 242, *dezia* in no. 16), and three places in the translations were corrected.
+
 ## Other letters in this cipher
 
-- In this volume, the other copies of letters read here: [8](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550194) (of no. 4), [39](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549955) (of no. 38), [45](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550032) (of no. 46), [98](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550871) (of no. 99), [100](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550877) (of no. 93) and [180](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551644) (of no. 242).
-- PARES describes nos. 175, [176](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3546378), [177](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551520) and [240](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552199), all of December 1581, as partly in cipher. They are not read here.
+- In this volume, the other copies of letters read here: [8](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550194) (of no. 4), [15](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549716) (of no. 16), [39](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549955) (of no. 38), [45](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550032) (of no. 46), [98](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550871) (of no. 99), [100](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550877) (of no. 93) and [180](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551644) (of no. 242).
+- PARES describes 22 more letters of 1581 in this volume as partly in cipher: nos. 43, 53, 57, 60, 63, 71, 74, 76, 78, 89, 95, 109, 111, 115, 117, 123, 146, 165, 168, 176, 177 and 240. They are not read here.
 - Mendoza's letters of 1582 are in legajo 1416, among them nos. 10, 11, 17, 18, 20, 22, 58, 62, 79, 80 and 81. They are not read here, and whether they use this cipher has not been checked.
 
 Some letters are catalogued in PARES under a range, such as 19-20, 44-45, 83-84, 159-160 and 179-180, and a search for the single number finds nothing. The first number of the pair is usually the clerk's decipherment.

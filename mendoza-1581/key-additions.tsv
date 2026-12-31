@@ -105,7 +105,7 @@ code	{fum}._	lugares	"unos {fum}._ que estan en el camino"; between luego and ma
 code	{mil}	flandes	"las cosas de {mil} y de Portugal"; between execucion and franceses
 code	{quol}	galera	"con una {quol}"; between fundamento and gente
 code	{Zim}	papa	"una galera del {Zim}"; after opinion
-code	{Zom}	para	"para embiar, {Zom} esto ha sido bien"; after papa
+code	{Zom}	para	"havia de embiar {Zom} esto ha ssido bien"; after papa
 code	{ve}_	dineros	"sobornando con {ve}_"; the plural of {ve}
 code	{Ve}	uo	a capital V with the mark for o: "dar {Ve} to"
 code	De^	don	"por De^ Antonio"; the group {de}^ with a capital
