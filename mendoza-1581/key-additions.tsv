@@ -98,3 +98,14 @@ code	85	capitan	from the clerk (no. 66): "un 85 que sirue en Turin"
 code	44.	alemania	from the clerk (no. 152): "a 44. por la dicha isla"
 code	{Pa}._	franceses	from the clerk (no. 48), where the sign is {Pal}._
 code	{vum}	ocasion	from the clerk (no. 159): "a lo menos {vum} es"; between nuncio and opinion
+code	0*	parte	"el por su 0* ha procurado"; before 1* particular
+code	66*	rey	"el 66* cristianisimo"; between respeto and reyna
+code	39	adelante	"embiado 39"; between aca and agora
+code	{fum}._	lugares	"unos {fum}._ que estan en el camino"; between luego and mas
+code	{mil}	flandes	"las cosas de {mil} y de Portugal"; between execucion and franceses
+code	{quol}	galera	"con una {quol}"; between fundamento and gente
+code	{Zim}	papa	"una galera del {Zim}"; after opinion
+code	{Zom}	para	"para embiar, {Zom} esto ha sido bien"; after papa
+code	{ve}_	dineros	"sobornando con {ve}_"; the plural of {ve}
+code	{Ve}	uo	a capital V with the mark for o: "dar {Ve} to"
+code	De^	don	"por De^ Antonio"; the group {de}^ with a capital

@@ -18,6 +18,7 @@ def value(t, k):
     if t in ("/", "//") or "~2" in t or "~3" in t: return ""
     if t[0] == "<": return ""
     if t in k["code"]: return k["code"][t]
+    if re.match(r"^\d+&$", t): return t[:-1]        # a looped bar: the figure itself
     m = SIGN.match(t)
     if not m: return None
     b, line, above, under = m.groups()
