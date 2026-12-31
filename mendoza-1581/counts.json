@@ -55,6 +55,14 @@
   "read_share": 0.9755,
   "holes_that_read_with_another_readers_sign": 5
  },
+ "1414-043": {
+  "signs": 715,
+  "cipher_words": 366,
+  "holes": 13,
+  "read": 353,
+  "read_share": 0.9645,
+  "holes_that_read_with_another_readers_sign": 1
+ },
  "1414-046": {
   "signs": 651,
   "cipher_words": 342,
@@ -71,12 +79,52 @@
   "read_share": 0.9641,
   "holes_that_read_with_another_readers_sign": 0
  },
+ "1414-051": {
+  "signs": 559,
+  "cipher_words": 280,
+  "holes": 9,
+  "read": 271,
+  "read_share": 0.9679,
+  "holes_that_read_with_another_readers_sign": 2
+ },
+ "1414-053": {
+  "signs": 143,
+  "cipher_words": 76,
+  "holes": 1,
+  "read": 75,
+  "read_share": 0.9868,
+  "holes_that_read_with_another_readers_sign": 0
+ },
  "1414-054": {
   "signs": 614,
   "cipher_words": 317,
   "holes": 3,
   "read": 314,
   "read_share": 0.9905,
+  "holes_that_read_with_another_readers_sign": 0
+ },
+ "1414-057": {
+  "signs": 322,
+  "cipher_words": 164,
+  "holes": 4,
+  "read": 160,
+  "read_share": 0.9756,
+  "holes_that_read_with_another_readers_sign": 0
+ },
+ "1414-060": {
+  "signs": 306,
+  "cipher_words": 157,
+  "holes": 6,
+  "read": 151,
+  "read_share": 0.9618,
+  "holes_that_read_with_another_readers_sign": 0
+ },
+ "1414-063": {
+  "signs": 69,
+  "cipher_words": 39,
+  "holes": 1,
+  "read": 38,
+  "read_share": 0.9744,
   "holes_that_read_with_another_readers_sign": 0
  },
  "1414-067": {
@@ -87,6 +135,38 @@
   "read_share": 0.9634,
   "holes_that_read_with_another_readers_sign": 2
  },
+ "1414-071": {
+  "signs": 493,
+  "cipher_words": 247,
+  "holes": 9,
+  "read": 238,
+  "read_share": 0.9636,
+  "holes_that_read_with_another_readers_sign": 0
+ },
+ "1414-074": {
+  "signs": 219,
+  "cipher_words": 105,
+  "holes": 4,
+  "read": 101,
+  "read_share": 0.9619,
+  "holes_that_read_with_another_readers_sign": 0
+ },
+ "1414-076": {
+  "signs": 389,
+  "cipher_words": 210,
+  "holes": 9,
+  "read": 201,
+  "read_share": 0.9571,
+  "holes_that_read_with_another_readers_sign": 0
+ },
+ "1414-078": {
+  "signs": 138,
+  "cipher_words": 74,
+  "holes": 3,
+  "read": 71,
+  "read_share": 0.9595,
+  "holes_that_read_with_another_readers_sign": 0
+ },
  "1414-085": {
   "signs": 824,
   "cipher_words": 397,
@@ -95,6 +175,14 @@
   "read_share": 0.9572,
   "holes_that_read_with_another_readers_sign": 6
  },
+ "1414-089": {
+  "signs": 151,
+  "cipher_words": 85,
+  "holes": 5,
+  "read": 80,
+  "read_share": 0.9412,
+  "holes_that_read_with_another_readers_sign": 1
+ },
  "1414-093": {
   "signs": 1738,
   "cipher_words": 907,
@@ -102,6 +190,14 @@
   "read": 878,
   "read_share": 0.968,
   "holes_that_read_with_another_readers_sign": 16
+ },
+ "1414-095": {
+  "signs": 467,
+  "cipher_words": 248,
+  "holes": 6,
+  "read": 242,
+  "read_share": 0.9758,
+  "holes_that_read_with_another_readers_sign": 0
  },
  "1414-099": {
   "signs": 252,
@@ -118,6 +214,62 @@
   "read": 538,
   "read_share": 0.9835,
   "holes_that_read_with_another_readers_sign": 4
+ },
+ "1414-109": {
+  "signs": 472,
+  "cipher_words": 244,
+  "holes": 8,
+  "read": 236,
+  "read_share": 0.9672,
+  "holes_that_read_with_another_readers_sign": 0
+ },
+ "1414-111": {
+  "signs": 399,
+  "cipher_words": 201,
+  "holes": 6,
+  "read": 195,
+  "read_share": 0.9701,
+  "holes_that_read_with_another_readers_sign": 2
+ },
+ "1414-115": {
+  "signs": 215,
+  "cipher_words": 108,
+  "holes": 6,
+  "read": 102,
+  "read_share": 0.9444,
+  "holes_that_read_with_another_readers_sign": 0
+ },
+ "1414-117": {
+  "signs": 345,
+  "cipher_words": 183,
+  "holes": 4,
+  "read": 179,
+  "read_share": 0.9781,
+  "holes_that_read_with_another_readers_sign": 0
+ },
+ "1414-123": {
+  "signs": 902,
+  "cipher_words": 452,
+  "holes": 13,
+  "read": 439,
+  "read_share": 0.9712,
+  "holes_that_read_with_another_readers_sign": 0
+ },
+ "1414-146": {
+  "signs": 678,
+  "cipher_words": 392,
+  "holes": 11,
+  "read": 381,
+  "read_share": 0.9719,
+  "holes_that_read_with_another_readers_sign": 0
+ },
+ "1414-151": {
+  "signs": 108,
+  "cipher_words": 68,
+  "holes": 1,
+  "read": 67,
+  "read_share": 0.9853,
+  "holes_that_read_with_another_readers_sign": 0
  },
  "1414-153": {
   "signs": 393,
@@ -142,6 +294,54 @@
   "read": 258,
   "read_share": 0.9627,
   "holes_that_read_with_another_readers_sign": 1
+ },
+ "1414-165": {
+  "signs": 505,
+  "cipher_words": 313,
+  "holes": 12,
+  "read": 301,
+  "read_share": 0.9617,
+  "holes_that_read_with_another_readers_sign": 2
+ },
+ "1414-167": {
+  "signs": 312,
+  "cipher_words": 174,
+  "holes": 13,
+  "read": 161,
+  "read_share": 0.9253,
+  "holes_that_read_with_another_readers_sign": 2
+ },
+ "1414-168": {
+  "signs": 348,
+  "cipher_words": 199,
+  "holes": 10,
+  "read": 189,
+  "read_share": 0.9497,
+  "holes_that_read_with_another_readers_sign": 2
+ },
+ "1414-176": {
+  "signs": 630,
+  "cipher_words": 379,
+  "holes": 10,
+  "read": 369,
+  "read_share": 0.9736,
+  "holes_that_read_with_another_readers_sign": 0
+ },
+ "1414-177": {
+  "signs": 377,
+  "cipher_words": 190,
+  "holes": 3,
+  "read": 187,
+  "read_share": 0.9842,
+  "holes_that_read_with_another_readers_sign": 0
+ },
+ "1414-240": {
+  "signs": 230,
+  "cipher_words": 131,
+  "holes": 8,
+  "read": 123,
+  "read_share": 0.9389,
+  "holes_that_read_with_another_readers_sign": 0
  },
  "1414-242": {
   "signs": 874,

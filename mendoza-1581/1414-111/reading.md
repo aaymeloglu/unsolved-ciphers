@@ -1,0 +1,13 @@
+# Genoa, 22 August 1581 (Estado 1414, no. 111)
+
+The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç* and *ñ* added. **Bold** words do not read as the key gives them; the word the sense wants follows in brackets. Clear text is in italics, loosely read or summarised, and is not part of the count. The clerk's decipherment is no. 110.
+
+> **riasio** [Blasio] Acereto, **ciudadino** [ciudadano] deste lugar, partió los meses pasados con dos naves cargadas de vino y armas para las yslas por orden del Conde de Bimioso. Y descontentos sus hermanos y deudos aquí de lo que ha hecho, an venido a mí con mucho sentimiento a darme quenta del negocio y a pedirme que, ya que el dicho Biasio su hermano **pcaydo** [ha caydo] sin **mira** [mirar] lo que hazía en una cosa tan contraria a su voluntad dellos, quiera yo admitir su sentimiento dellos y el arepentimiento del dicho Biasio; que se obligan a que me servirá allá en lo que yo le mandare muy fielmente.
+>
+> Díxeles que me pesava que, siendo todos ellos tan honbres de bien, procediesse su hermano dessa manera; mas pues ellos conoscían lo mal que lo avía hecho y se lo avían afeado, y el otro está arepentido, que yo aceto la disculpa, con que la enmienda sea como ellos **o_cen** [ofrescen], y que vaya dando aviso de lo que fuere entendiendo del dicho Conde y Don Antonio, pues dize que podrá saver lo íntimo; que según se governare yo terné quenta con él. An me **o_cido** [ofrescido] grandes cosas. Estaré a ver, y de todo avisaré a V. Md.
+
+## Translation
+
+Biagio Assereto, a citizen of this place, left some months ago for the islands with two ships laden with wine and arms, by order of the Count of Vimioso. His brothers and kinsmen here, unhappy at what he has done, have come to me with much feeling to give me an account of the affair, and to ask me, since the said Biagio their brother has fallen, without looking to what he was doing, into a thing so contrary to their will, to accept their regret and the repentance of the said Biagio; they bind themselves that he will serve me there very faithfully in whatever I command him.
+
+I told them I was sorry that, when all of them were such honest men, their brother should behave in that way; but since they knew how ill he had done and had reproached him for it, and he is repentant, I accept the excuse, provided the amends are such as they offer, and that he keeps sending word of what he learns of the said Count and Don Antonio, since he says he will be able to know their inmost affairs; and that I will take account of him according to how he behaves. They have offered me great things. I will wait and see, and will report it all to Your Majesty.

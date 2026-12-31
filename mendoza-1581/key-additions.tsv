@@ -109,3 +109,48 @@ code	{Zom}	para	"havia de embiar {Zom} esto ha ssido bien"; after papa
 code	{ve}_	dineros	"sobornando con {ve}_"; the plural of {ve}
 code	{Ve}	uo	a capital V with the mark for o: "dar {Ve} to"
 code	De^	don	"por De^ Antonio"; the group {de}^ with a capital
+code	0*_	partes	the plural of 0*
+code	{xom}	oficio	"este {xom} no se puede escusar"; between ocasion and opinion
+code	{xom}_	oficios	"que haga los {xom}_ que le pareciere"
+code	{rul}_	genoueses	the plural of {rul}, ginoues in no. 67; in no. 146 the clerk has hombres where it stands
+code	{Pa}_	designios	"facilitarles sus quimeras y {Pa}_"; between defensa and dicho
+code	{Ja}	constantinopla	"la buelta de {Ja}, de donde ofrece escriuir"; between confianca and cosa
+code	{bu}	cifra	"me ha pedido {bu}, le hare dar una"; before ciudad
+code	127*	turco	"el 127* por su parte conseruara la suspension de armas"; between tiempo and uirrey
+code	130*	ualor	"ropa de 130* de 200 mil escudos"; between tiempo and uirrey
+code	37*	prouision	"la nueua 37* del duque de Umena"; between portugal and puerto
+code	{tem}	nueua	"la {tem} prouision del duque de Umena"; between negocio and nuncio
+code	{sel}	gouierno	"en el {sel} del Delfinado"; between gouernador and gracias
+code	{Nal}_	foragidos	"los {Nal}_ desta republica"; between flandes and franceses
+code	{bol}	embaxada	"para la dicha {bol}"; between effecto and embaxador
+code	{Ra}	diligencia	"con toda {Ra}"; the singular of {Ra}_
+code	{quol}_	galeras	the plural of {quol}
+code	{xul}_	hombres	"8 mil {xul}_"; the plural of {xul}
+code	{qua}_	dichos	the plural of {qua}
+code	{rem}_	naues	the same group as {vem}_, read with r
+code	7*_	personas	the plural of 7*
+code	{Jel}	facilidad	"8 mil hombres ... leuantarselos con mucha {Jel}"; between execucion and flandes
+code	{eua}	dicho	the group {qua}, as the first reader writes it here
+code	{eua}+	dicha	the same
+code	{eua}_	dichos	the same
+code	o*	parte	the same as 0*: the letter o and the figure 0 are one shape
+code	65+	auisa	65 *auiso* with the mark for a: "auisado"
+code	65+v	auisar	the same with r: "continuando en auisarle"
+code	55.	aqui	55 with a loose dot
+code	{rem}	naue	the singular of {rem}_
+code	{lo}+_	cosas	{lo}_ with the mark for a
+code	{A}`	am	a capital A with the falling tick, which adds m
+code	24+~d	tad	"magestad", with a raised d
+code	145	V.Md.	145* without its cross: "dando auiso a 145"
+code	145.*	V.Md.	145* with a loose dot
+code	80~m&	80 mil	a figure with a raised m under a looped bar
+code	150~m&	150 mil	the same
+code	200~m&	200 mil	the same
+code	{quol}+_	galeras	the same with the mark for a, as in {lo}+_: "3 {quol}+_ que partiran de Marssella"
+code	{Ca}	ciudad	{Ça} without its cedilla: "en esta {Ca} y la de Saona"
+code	{Pam}	mucho	the masculine of {Pam}+: "no ay que fiar {Pam}"
+code	{zil}	infante	from the clerk (no. 166), who has infanteria for {zil} ria; after hombre
+code	{zil}_	infantes	from the clerk (no. 166): "3500 {zil}_"
+code	{bum}	inteligencia	from the clerk (no. 166): "aunque aqui no aya tanta {bum}"
+code	95*_	soldados	from the clerk (no. 166): "con 1000 95*_"; between siempre and sospecha
+code	98_	cauallos	from the clerk (no. 166): "y algunos 98_"
