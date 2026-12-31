@@ -1,4 +1,4 @@
-# Pedro de Mendoza, Genoa, to Philip II, 1581: fourteen letters in cipher
+# Pedro de Mendoza, Genoa, to Philip II, 1581: nineteen letters in cipher
 
 Archivo General de Simancas, Estado, legajo 1414. Pedro de Mendoza was the King's ambassador to the Republic of Genoa. PARES catalogues the letters as *cifrada*, and they belong to Cyphersolver catalogue 754. The images are on PARES and are linked, not kept here. Nos. 4, 54 and 93 were submitted to Cyphersolver as [#5570](https://github.com/dbourdeau/cyphersolver/pull/5570) on 30 December 2026.
 
@@ -7,28 +7,35 @@ Archivo General de Simancas, Estado, legajo 1414. Pedro de Mendoza was the King'
 | Letter | Signs | Cipher words | Read | | Clerk's decipherment |
 |---|---:|---:|---:|---|---|
 | [No. 4, 7 January](1414-004/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549587)) | 778 | 418 | 405 (96.9%) | verified | [7](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549613) |
+| [No. 16, 22 January](1414-016/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549726)) | 1,047 | 547 | 531 (97.1%) | verified | [14](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549702) |
 | [No. 22, 3 February](1414-022/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549781)) | 938 | 502 | 494 (98.4%) | verified | [20](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549750) |
 | [No. 26, 9 February](1414-026/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549804)) | 848 | 422 | 412 (97.6%) | verified | [23](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549789) |
 | [No. 32, 3 March](1414-032/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549873)) | 810 | 427 | 421 (98.6%) | verified | [31](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549863) |
+| [No. 38, 6 March](1414-038/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549944)) | 130 | 62 | 61 (98.4%) | verified | [37](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549933) |
 | [No. 40, 10 March](1414-040/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550229)) | 1,090 | 571 | 557 (97.5%) | verified | [41](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549968) |
+| [No. 46, 22 March](1414-046/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550051)) | 651 | 342 | 325 (95.0%) | verified | [44](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550032) |
 | [No. 49, 2 April](1414-049/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550086)) | 299 | 167 | 161 (96.4%) | verified | [48](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550076) |
 | [No. 54, 29 April](1414-054/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550149)) | 614 | 317 | 314 (99.1%) | verified | [55](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550155) |
 | [No. 67, 31 May](1414-067/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550310)) | 638 | 382 | 368 (96.3%) | verified | [66](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550301) |
 | [No. 85, 28 July](1414-085/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550485)) | 824 | 397 | 380 (95.7%) | verified | [83](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550476) |
 | [No. 93, 4 August](1414-093/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550453)) | 1,738 | 907 | 878 (96.8%) | verified | [104](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550928) |
+| [No. 99, 6 August](1414-099/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550876)) | 252 | 135 | 131 (97.0%) | verified | [105](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550932) |
 | [No. 107, 12 August](1414-107/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550800)) | 1,084 | 547 | 538 (98.4%) | verified | [106](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550948) |
 | [No. 153, 5 November](1414-153/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551255)) | 393 | 227 | 223 (98.2%) | verified | [152](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551254) |
 | [No. 161, 12 November](1414-161/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551277)) | 706 | 402 | 395 (98.3%) | verified | [159](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551268) |
 | [No. 163, 14 November](1414-163/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551353)) | 484 | 268 | 258 (96.3%) | verified | [162](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551378) |
-| Together | 11,244 | 5,954 | 5,804 (97.5%) | | |
+| [No. 242, 31 December](1414-242/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552221)) | 874 | 490 | 473 (96.5%) | verified | [179](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551644) |
+| Together | 14,198 | 7,530 | 7,325 (97.3%) | | |
 
-Mendoza sent each letter in more than one copy, and the King's clerks wrote their decipherment on one of them: between the lines, in the margin or on a separate sheet. For most of the letters PARES does not mention it. Each letter here was read from a copy without a decipherment, and the clerk's was opened afterwards. The clerk worked on no. 93 from its other copy, no. 100, which is dated two days later, 6 August.
+Mendoza sent each letter in more than one copy, and the King's clerks wrote their decipherment on one of them: between the lines, in the margin or on a separate sheet. For most of the letters PARES does not mention it. Each letter here was read from a copy without a decipherment, and the clerk's was opened afterwards. The clerk worked on no. 93 from its other copy, no. 100, which is dated two days later, 6 August. No. 99 was read rather than no. 98, the other copy of the same letter, because it is the better written.
 
-Words are counted by [CONVENTIONS.md](../CONVENTIONS.md) section 7. The codes for *Vuestra Magestad* and *su Santidad* are two words each. A word whose code was only understood from the clerk's decipherment counts as unread. Of the 150 words not counted, 47 read if the sign is taken as another AI reader saw it. No person has compared the transcription with the images.
+Words are counted by [CONVENTIONS.md](../CONVENTIONS.md) section 7. The codes for *Vuestra Magestad* and *su Santidad* are two words each. A word whose code was only understood from the clerk's decipherment counts as unread. Of the 205 words not counted, 54 read if the sign is taken as another AI reader saw it. No person has compared the transcription with the images.
 
 ## What the letters say
 
 **No. 4.** An agent of the Duke of Anjou, whom Mendoza calls Alençon, is in Genoa under cover, trying to raise money on jewels and offering sureties in Lyon and Venice. He has been in England several times "to give good words to that Queen", and says that Alençon means to tour Saluzzo in disguise and wants to break into war, but that his brother the King holds him back for fear of him. One of the two people he approached told Mendoza everything and sent the man away without a loan.
+
+**No. 16.** Pedro Brea, who is with Luchali in Constantinople, asks for a consulate for his father Tomás. Mendoza settles it so that the son will serve willingly. The heir of Stefano Doria is leaning to the Duke of Savoy, and Genoa fears for Ventimiglia. Mendoza offers to send someone to bring him to reason.
 
 **No. 22.** Mendoza has sent Juan Vázquez to Giulio Doria, the new lord of Dolceacqua, whom Genoa fears to lose to the Duke of Savoy. Count Camillo of Novellara tells him that the Countess of Mirandola and her sons are dissatisfied with France and could be won over, and that the Dukes of Ferrara, Mantua and Parma have been treating in secret for three months to make a league. The citizens of Genoa are to wear long robes, in the manner of a Republic.
 
@@ -36,7 +43,11 @@ Words are counted by [CONVENTIONS.md](../CONVENTIONS.md) section 7. The codes fo
 
 **No. 32.** Mendoza urges Genoa to bring its guard up to a thousand Germans and 300 Italians. Galeazzo Fregoso, entangled with the Duke of Alençon, offers to serve the King in the meantime. His man says that if Dom António had held out in Portugal, France would have concluded a league with the Queen of England.
 
+**No. 38.** Gian Andrea Doria sends his galley along the coast to look out for a wanted man.
+
 **No. 40.** Mendoza looks for a Calabrian named by Baron Sfondrato and has spies in Genoa and Savona. The Duke of Savoy demands that Giulio Doria acknowledge him as lord of Dolceacqua. Doria refuses and asks for help, and Mendoza suspects him of wanting to please the Duke. The Pope is satisfied with what is being done about the prisoners.
+
+**No. 46.** The Count of Vimioso has crossed by boat on his way to France, to ask the King for ten thousand men to raise Portugal. A Sardinian friar who crossed with him confessed him, and tells Mendoza what he learned outside confession. The Duke of Nemours is building a house at Turin that "must be meant for more than a house".
 
 **No. 49.** Giulio Centurione, a Genoese captain in French service, goes back to France and offers the King a service before he leaves. The Signoria is meddling with the criminal Rota.
 
@@ -48,6 +59,8 @@ Words are counted by [CONVENTIONS.md](../CONVENTIONS.md) section 7. The codes fo
 
 **No. 93.** The Republic has banished Nicolò Fabiano, the King's postmaster in Genoa, to please its own postmaster and Marco Antonio Sauli. Mendoza protests to two envoys and then to the Senate, and two hours later the banishment is lifted. He names those who took his side, among them Gian Andrea Doria, and asks that all despatches of the King's ministers go through the King's postmaster and that the office never be given to the Republic's man. He would rather it were not known that he had written this.
 
+**No. 99.** Luchali sails for Algiers from Tabarca with sixty galleys, fourteen galliots and seven thousand soldiers. He gives out that the Sultan has made a truce for three years, and burns two small vessels on the way.
+
 **No. 107.** Bartolomeo Corona, in Saluzzo, urges the French to attack Genoa and Monferrato while Luchali's galleys are in these seas; his eye is on Elba and Savona. The Senate is ashamed of having banished the King's postmaster. The Countess of Mirandola has to go to France for her pensions, and Mendoza advises against it. At Finale the party of its lord has killed Captain Masa.
 
 **No. 153.** A merchant of Basel writes that Strasbourg is lending Dom António 400,000 talers and that the Duke of Saxony will pay for ships, to sail to Terceira and turn the Indies trade away from Lisbon. Mendoza doubts it, since Dom António has left almost all his jewels in England.
@@ -56,19 +69,23 @@ Words are counted by [CONVENTIONS.md](../CONVENTIONS.md) section 7. The codes fo
 
 **No. 163.** Filippo Lomellini wants to give up the fortress of Tabarca, now that the French have Mazacares and he can no longer fish there. Nobody in Genoa or Florence will take it. Mendoza advises the King to hold it under some disguise or pull it down.
 
+**No. 242.** Pirro Malvezzi, just landed from a papal galley, has seen letters in which the King of France urges the King of Navarre to take a hand in Flanders and Portugal. The Duke of Savoy is buying places on the road to Oneglia and bribing Genoese senators. The Pope sends the Bishop of Novara to inspect the Church in Genoa.
+
 Carlos Carnicer and Javier Marcos tell the story of Fabiano's banishment and return, with Sauli as his rival, in *Espías de Felipe II* (Madrid, 2005). Only search extracts of the book were seen, not its notes, so whether it draws on this letter is not known.
 
 ## The key
 
 The cipher is the one S. Tomokiyo prints as Philip II's [Cp.30](https://cryptiana.web.fc2.com/code/spanish3.htm), after Devos. [`key.tsv`](key.tsv) is Brice Dudout's table of it, made for a Genoa letter of 1580 ([Cyphersolver, genova1580](https://github.com/dbourdeau/cyphersolver/tree/main/targets/genova1580)). A number or letter gives a consonant or a vowel. The mark after it gives the vowel that follows, the mark above it closes the syllable, and two dots double the consonant. [`key-additions.tsv`](key-additions.tsv) has the values added here, each with the place it comes from.
 
-**Two hands.** Nos. 4, 22, 26, 32, 40, 54, 85, 93 and 107 are in one hand, which spells nearly everything and uses few codes. Nos. 49, 67, 153, 161 and 163 are in another, which writes many words with codes that the first hardly touches: plain or crossed numbers, and syllables such as *fom* or *xul*.
+**Two hands.** Nos. 4, 16, 22, 26, 32, 38, 40, 46, 54, 85, 93, 99 and 107 are in one hand, which spells nearly everything and uses few codes. Nos. 49, 67, 153, 161, 163 and 242 are in another, which writes many words with codes that the first hardly touches: plain or crossed numbers, and syllables such as *fom* or *xul*.
 
 **The syllable codes are in alphabetical order.** There are three runs: syllables that end in a vowel, then those in *-l*, then those in *-m*. Within each run they go by the first letter and then the vowel, and the words they stand for go through the alphabet:
 
-> *ça* ciudad · *ce* ciudadano · *do* compañía · *ge* confiança · *lo* cosa · *ma* crédito · *mi* cuenta · *mo* cuidado · *ni* defensa · *qua* dicho · *ra* diligencia · *re* dinero · *ta* duque · *te* duque de Saboya · *bel* effecto · *bul* embaxador · *gol* execución · *pal* francés · *pel* Francia · *pol* fuerça · *qual* fundamento · *ril* gente · *rul* ginovés · *sal* governador · *sil* gracias · *xol* hermano · *xul* hombre · *zul* información · *bam* Inglaterra · *bim* instancia · *com* isla · *fom* luego · *hum* más · *pam* mucho · *quam* muy · *rem* naves · *sem* negocio · *tum* nuncio · *vum* ocasión · *yem* opinión
+> *ça* ciudad · *ce* ciudadano · *do* compañía · *ge* confiança · *lo* cosa · *ma* crédito · *mi* cuenta · *mo* cuidado · *ni* defensa · *qua* dicho · *ra* diligencia · *re* dinero · *ta* duque · *te* duque de Saboya · *bel* effecto · *bul* embaxador · *gol* execución · *mil* Flandes · *pal* francés · *pel* Francia · *pol* fuerça · *qual* fundamento · *quol* galera · *ril* gente · *rul* ginovés · *sal* governador · *sil* gracias · *xol* hermano · *xul* hombre · *zul* información · *bam* Inglaterra · *bim* instancia · *com* isla · *fom* luego · *fum* lugar · *hum* más · *pam* mucho · *quam* muy · *rem* naves · *sem* negocio · *tum* nuncio · *vum* ocasión · *yem* opinión · *Zim* Papa · *Zom* para
 
-The crossed numbers run the same way, from 1 *particular* to 137 *virrey*. Five syllable codes that occur once each were placed by this order as well as by the sense (*fundamento*, *ginovés*, *información*, *luego*, *nuncio*), and the clerks' decipherments have the same words.
+The crossed numbers run the same way, from 0 *parte* and 1 *particular* to 137 *virrey*. No. 242 added nine values, each placed by this order and by the sense: 39 *adelante*, 0 *parte*, 66 *rey*, *mil*, *quol*, *fum*, *Zim*, *Zom*, and *ve* in the plural for *dineros*. The clerk's decipherment, no. 179, has every one of them.
+
+**Two kinds of bar.** A bar crossed by a separate stroke makes a number a word: 60 is *república*. A bar whose own line curls into a loop leaves it a number: "60 galeras y 14 galeotas" in no. 99. The transcription writes the first `60*` and the second `60&`. Five syllable codes that occur once each were placed by this order as well as by the sense (*fundamento*, *ginovés*, *información*, *luego*, *nuncio*), and the clerks' decipherments have the same words.
 
 **What the clerks' decipherments changed.** They have the word given here for nearly every code. They supplied six that had been left open or misread: 64 *autoridad* (not *audiencia*), 85 *capitán*, 44 *Alemania*, *hum* *más* (not *manera*), *vum* *ocasión*, and *pa* for *franceses* in no. 49, where the other copy has *pal*. Two are less certain:
 
@@ -77,13 +94,15 @@ The crossed numbers run the same way, from 1 *particular* to 137 *virrey*. Five 
 
 **107** crossed is *su Santidad*, from the letters about Rome in nos. 26 and 40; no. 41 has the same. It fills the hole left in no. 93, where Genoa grants the Pope the right to keep its post to Rome in the city. The unread code 88 in Dudout's Genoa letter of 1580 is *señoría*.
 
-**Differences between the copies.** In no. 32 the clerk of no. 31 exchanged *república* and *señoría* in "las cosas desta república ... advertirlo a esta señoría". Tassis's letter is dated the 26th in no. 161 and the 25th in the other copy. No. 40 has *casos* where no. 41 has *materias*. In no. 26 five signs before *se entra* do not read and have nothing to match them in no. 23. The clerk of no. 23 names the Abbot, *Brizeño*; the cipher of both copies has only *al abbad*.
+**Differences between the copies.** In no. 32 the clerk of no. 31 exchanged *república* and *señoría* in "las cosas desta república ... advertirlo a esta señoría". Tassis's letter is dated the 26th in no. 161 and the 25th in the other copy. No. 38 has *por toda la ribera* where no. 37 has *por toda la costa*, and no. 242 has *opinión* where no. 179 has *intención*. No. 242 leaves out a word in "los otros días un tratándose"; no. 179 has *un senador*. No. 40 has *casos* where no. 41 has *materias*. In no. 26 five signs before *se entra* do not read and have nothing to match them in no. 23. The clerk of no. 23 names the Abbot, *Brizeño*; the cipher of both copies has only *al abbad*.
 
 ## Transcription
 
-Two AI readers transcribed every line without knowing the text or the key. A third read the lines where the first two differed or the text did not read: 73 of 189 lines in nos. 4, 54 and 93, and 121 of 443 in the others. Where two agree, their sign is taken; otherwise the first reader's. [`merge.py`](merge.py) does this, and `doubts.tsv` in each folder lists every place where they differ.
+Two AI readers transcribed every line without knowing the text or the key. A third read the lines where the first two differed or the text did not read: 73 of 189 lines in nos. 4, 54 and 93, 121 of 443 in the next eleven, and 76 of 166 in nos. 16, 38, 46, 99 and 242. Where two agree, their sign is taken; otherwise the first reader's. [`merge.py`](merge.py) does this, and `doubts.tsv` in each folder lists every place where they differ.
 
-The transcriptions of the eleven later letters, with the key as it then stood, were fixed in commit [`eb571eb`](https://github.com/aaymeloglu/unsolved-ciphers/commit/eb571eb8c913fcf3dcceb808aa60d83986a21244) before the clerks' decipherments were opened, and have not been changed since.
+The transcriptions of the eleven later letters, with the key as it then stood, were fixed in commit [`eb571eb`](https://github.com/aaymeloglu/unsolved-ciphers/commit/eb571eb8c913fcf3dcceb808aa60d83986a21244) before the clerks' decipherments were opened, and have not been changed since. Those of nos. 16, 38, 46 and 242 were fixed in the same way in [`a492285`](https://github.com/aaymeloglu/unsolved-ciphers/commit/a492285), and that of no. 99 in [`23b49c2`](https://github.com/aaymeloglu/unsolved-ciphers/commit/23b49c2). One mark was added after that, still before the clerk's copy was opened: the two struck-out signs in the last line of no. 242 are now written as cancelled.
+
+No. 46 is at 95.0%. Its 325 words include *Namuers*, for Nemours, twice: the other copy, no. 45, spells it the same way in both places, so it is the secretary's spelling.
 
 - `transcription.txt`: the frozen signs, line by line. The line name gives the PARES image and the line on it. `<...>` is clear text.
 - `words.txt`: the key's output divided into words. `?` marks a hole and `^` a hole that reads with another reader's sign.
@@ -96,15 +115,14 @@ Gemini 4 Neon reviewed nos. 4, 54 and 93 against the images. It read twelve sign
 
 Gemini 4 Neon also reviewed the eleven later letters, with the images of the clerks' copies. It read the first signs of 22 lines before opening the transcription and agreed at 96 of 122; at the other 26 the transcription's sign gives the word the text needs. It found words counted as read that the clerk has differently, among them *traca* for *plaça* in no. 67 and *fe lo* for *zelo* in no. 26, and 21 words became holes or were divided anew. It also corrected ten places in the translations and four statements on this page, and showed that *pel* with a bar, read as *francesas*, had no support beyond the sense.
 
-## The other letters of 1581
+## Other letters in this cipher
 
-PARES catalogues more of Mendoza's letters in this legajo as in cipher, with images. They are not read here.
+- In this volume, the other copies of letters read here: [8](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550194) (of no. 4), [39](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549955) (of no. 38), [45](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550032) (of no. 46), [98](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550871) (of no. 99), [100](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550877) (of no. 93) and [180](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551644) (of no. 242).
+- PARES describes nos. 175, [176](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3546378), [177](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551520) and [240](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552199), all of December 1581, as partly in cipher. They are not read here.
+- Mendoza's letters of 1582 are in legajo 1416, among them nos. 10, 11, 17, 18, 20, 22, 58, 62, 79, 80 and 81. They are not read here, and whether they use this cipher has not been checked.
 
-- Deciphered by the King's clerks, according to PARES: [8](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550194), [16](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549726), [38](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549944), [39](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549955), [46](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550051), [98](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550871), [99](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550876), [100](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550877). No. 8 is the text of no. 4 enciphered again with other signs, and no. 100 is the other copy of no. 93. Nos. 38 and 39 are two copies of one letter, and so are nos. 98 and 99.
-- With none recorded: [242](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552221). It has water damage and uses many code words.
-
-Some letters are catalogued in PARES under a range, such as 19-20, 83-84 and 159-160, and a search for the single number finds nothing.
+Some letters are catalogued in PARES under a range, such as 19-20, 44-45, 83-84, 159-160 and 179-180, and a search for the single number finds nothing. The first number of the pair is usually the clerk's decipherment.
 
 ## Sources searched
 
-On 30 December 2026: Google Books for phrases and names from all fourteen letters, and Cyphersolver's folders, pull requests and issues for legajo 1414. The printed Simancas catalogue *Papeles de Estado: Génova* summarises the volume's contents without giving texts.
+On 30 December 2026: Google Books for phrases and names from fourteen of the letters, and Cyphersolver's folders, pull requests and issues for legajo 1414. The printed Simancas catalogue *Papeles de Estado: Génova* summarises the volume's contents without giving texts.

@@ -9,10 +9,10 @@
  },
  "1414-016": {
   "signs": 1047,
-  "cipher_words": 549,
-  "holes": 14,
-  "read": 535,
-  "read_share": 0.9745,
+  "cipher_words": 547,
+  "holes": 16,
+  "read": 531,
+  "read_share": 0.9707,
   "holes_that_read_with_another_readers_sign": 4
  },
  "1414-022": {
@@ -57,10 +57,10 @@
  },
  "1414-046": {
   "signs": 651,
-  "cipher_words": 343,
-  "holes": 16,
-  "read": 327,
-  "read_share": 0.9534,
+  "cipher_words": 342,
+  "holes": 17,
+  "read": 325,
+  "read_share": 0.9503,
   "holes_that_read_with_another_readers_sign": 1
  },
  "1414-049": {
@@ -146,9 +146,9 @@
  "1414-242": {
   "signs": 874,
   "cipher_words": 490,
-  "holes": 16,
-  "read": 474,
-  "read_share": 0.9673,
+  "holes": 17,
+  "read": 473,
+  "read_share": 0.9653,
   "holes_that_read_with_another_readers_sign": 0
  }
 }
