@@ -15,13 +15,13 @@ def load_key(*names):
 
 def value(t, k):
     """Letters for one sign; '' for a cancelled sign or punctuation; None if the key has no value."""
-    if t in ("/", "//") or "~2" in t: return ""
+    if t in ("/", "//") or "~2" in t or "~3" in t: return ""
     if t[0] == "<": return ""
     if t in k["code"]: return k["code"][t]
     m = SIGN.match(t)
     if not m: return None
     b, line, above, under = m.groups()
-    v = k["base"].get(b + under) or k["base"].get(b)
+    v = k["base"].get(b + under)
     if v is None: return None
     if ":" in above: v = v[0] + v            # two dots double the consonant
     if line: v += "" if v == "qu" and line == "|" else k["mark"][line]   # q| is qu, not quu

@@ -1,0 +1,27 @@
+# Genoa, 12 November 1581 (Estado 1414, no. 161)
+
+The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç* and *ñ* added. **Bold** words do not read as the key gives them; the word the sense wants follows in brackets, and a bold word in brackets alone is a code whose meaning comes from the clerk's decipherment. Clear text is in italics, loosely read or summarised, and is not part of the count. The clerk's decipherment is no. 159, a separate sheet kept with the other copy of the letter.
+
+> Juan Bautista de Tassis me ha escrito a los 26 del pasado que Agustín Mortara, ciudadano de esta República, le ha ofrecido grandes cosas, y particularmente de hazer dessistir a su hermano del servicio de Don Antonio y que no le preste más dineros, y quél y su hermano servirán de espía al dicho Juan Bautista, dándole aviso de todo lo que trata y negocia Don Antonio y el Conde de Vimiosso; y para que lo pueda hazer con más **[verdad]** dessea que yo le alcance aquí suspensión en sus pleytos por tanto tiempo.
+>
+> Hele respondido que lo procuraré y ayudaré muy deveras al dicho Agustín en todo lo que se le ofreciere, como él cumpla lo que dize querer hazer; mas que entienda que es hombre algo peligrosso, **afictionado** [aficionado] a Francia, y muy ligero y doblado, y que está aquí en mala opinión. Y no fiándome de la común, me hasegura la información que me ha dado de sus costumbres al presente Gerónimo Asareto, persona desapasionada en este género **nesgoscisos** [negocios] y muy bien intencionado en el servicio de V. Md. Y assí he escrito a Juan Bautista de Tases que vaya muy sobre aviso en el tratar con el dicho hombre, y sin prendarse ni hazer dél confiança que importe.
+>
+> En el primer consejeto se tratará entre otras cosas de nombrar embaxador a Roma por este negro título, y por unas diferencias que se an atravesado entre la Señoría y el Arçobispo, y otros puntos de juridición, negocios son para ocuparse por buenos meses allá el dicho hombre; y el no **ssennarle** [señalarle] tiempo limitado da mayor sospecha dello, y de olvidársele allá. A lo menos **[ocasión]** es que podrán muy bien servirse los que desean la novedad; de que he dado aviso al Abad Brizeño **a** [y] al Virrey de Nápoles para que ayuden a que le **despacen** [despachen], y a estar sobre aviso si tratasen de embiar nuncio acá con la misma dissimulación, que es todo su fin de los que lo encaminan por esta vía. Tras esto Juan Andrea dize que dexe tales prevenciones, que no le da cuidado, y assí se puede estar sin él.
+>
+> *[In clear: this week the ceremony of the new Doge, and a sumptuary law on dress.]*
+>
+> El Varón Esfondrato me escrive que el Duque de Saboya le ha dicho que el Cristianíssimo ha declarado por Governador del Delfinato al Duque de Umena, que nos porná aquí en algún cuidado, por el que tiene por sus fines en las cosas desta República.
+>
+> *[In clear: the Empress is still in Savona waiting for good weather. Closing formula. Genoa, 12 November 1581.]*
+
+## Translation
+
+Jean-Baptiste de Tassis wrote to me on the 26th of last month that Agostino Mortara, a citizen of this Republic, has offered him great things, and in particular to make his brother leave the service of Dom António and lend him no more money, and that he and his brother will serve the said Jean-Baptiste as spies, advising him of all that Dom António and the Count of Vimioso treat and negotiate; and so that he can do it with more truth he wishes me to obtain for him here a suspension of his lawsuits for that time.
+
+I answered that I would try to do so, and would help the said Agostino in good earnest in all that he may need, as long as he carries out what he says he wants to do; but that he should understand that he is a somewhat dangerous man, attached to France, very light and double, and in bad repute here. Not trusting the common opinion, I am assured of it by what Geronimo Assereto has now told me of his ways, a person without passion in this kind of business and very well intentioned to Your Majesty's service. So I have written to Jean-Baptiste de Tassis to go very warily in dealing with the said man, without pledging himself or placing in him any confidence that matters.
+
+In the first small council they will treat, among other things, of naming an ambassador to Rome on account of this wretched title, and of some differences that have arisen between the Signoria and the Archbishop, and other points of jurisdiction: matters to keep the said man busy there for a good many months. That no fixed term is set him gives the more suspicion of it, and of his being forgotten there. At the least it is an occasion of which those who want a change can very well make use. I have given notice of it to Abbot Briceño and to the Viceroy of Naples, so that they may help to have him dispatched, and be on the watch in case they should treat of sending a nuncio here with the same dissimulation, which is the whole aim of those who are steering it this way. After all this Gian Andrea says that I should leave such precautions, that it gives him no concern, and so one can be easy.
+
+*[In clear: this week the ceremony of the new Doge, and a sumptuary law on dress.]*
+
+Baron Sfondrato writes to me that the Duke of Savoy has told him that the Most Christian King has declared the Duke of Mayenne Governor of Dauphiné, which will put us here in some concern, for the interest he has, for his own ends, in the affairs of this Republic.
