@@ -2,7 +2,7 @@
 
 The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç* and *ñ* added. **Bold** words do not read as the key gives them; the word the sense wants follows in brackets. Clear text is in italics, loosely read or summarised, and is not part of the count. The clerk's decipherment is no. 102.
 
-> Vafón Esfrondrame ha escrito una carta, de la qual será con ésta una copia. Y en lo que toca a Tabarca, he dado ya aviso a V. Md. de como los que la tienen por arendamiento piensan renunciarla en llegando su **prazo** [plazo], que será por Navidad; con que no tengo que añadir a lo dicho en este particular, más de que aguardaré lo que V. Md. resolviere que conviene, añadiendo **soto** [sólo] que de aquel puesto resciben los cristianos que están presos en Argel muchas commodidades, y V. Md. algún servicio, no aviendo otro por allí.
+> **uafon** [Varón] **esfrondra** [Esfrondrato] me ha escrito una carta, de la qual será con ésta una copia. Y en lo que toca a Tabarca, he dado ya aviso a V. Md. de como los que la tienen por arendamiento piensan renunciarla en llegando su **prazo** [plazo], que será por Navidad; con que no tengo que añadir a lo dicho en este particular, más de que aguardaré lo que V. Md. resolviere que conviene, añadiendo **soto** [sólo] que de aquel puesto resciben los cristianos que están presos en Argel muchas commodidades, y V. Md. algún servicio, no aviendo otro por allí.
 >
 > *[On the Empress's departure from Prague, and the search for money for the ships and for Marcelo Doria's galleys.]*
 >
@@ -10,7 +10,7 @@ The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç
 
 ## Translation
 
-Baron Sfondrato has written a letter, of which a copy will come with this. As for Tabarca, I have already told Your Majesty how those who hold it on lease mean to give it up when their term ends, which will be at Christmas. I have therefore nothing to add to what I have said on this, except that I will wait for what Your Majesty decides is fitting, adding only that from that post the Christians who are captive in Algiers receive many comforts, and Your Majesty some service, there being no other thereabouts.
+Baron Sfondrato has written me a letter, of which a copy will come with this. As for Tabarca, I have already told Your Majesty how those who hold it on lease mean to give it up when their term ends, which will be at Christmas. I have therefore nothing to add to what I have said on this, except that I will wait for what Your Majesty decides is fitting, adding only that from that post the Christians who are captive in Algiers receive many comforts, and Your Majesty some service, there being no other thereabouts.
 
 *[On the Empress's departure from Prague, and the search for money for the ships and for Marcelo Doria's galleys.]*
 

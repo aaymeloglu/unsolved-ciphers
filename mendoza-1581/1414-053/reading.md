@@ -10,4 +10,4 @@ The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç
 
 *[On the death of Juan Antonio Fabiano, the King's postmaster, and what passed with the Signoria over the office.]*
 
-The bluster of the French and their high spirits against us are calming, if hands can be laid on Don Antonio, as is to be hoped since he has not left the kingdom, and if work is begun on fortifying the coast of that kingdom, which is what they fear. By the reports they will fall out among themselves, however set the marshal de Retz may be on breaking the peace by way of Italy, making light of the enterprise of Montferrat and of Savona.
+The bluster of the French and their high spirits against us are calming, if hands can be laid on Don Antonio, as is to be hoped since he has not left the kingdom, and if work is begun on fortifying the coast of that kingdom, which is what they fear. By the reports they will fall out among themselves, however set the marshal de Retz may be on breaking the peace by way of Italy, making the enterprise of Montferrat and of Savona out to be very easy.

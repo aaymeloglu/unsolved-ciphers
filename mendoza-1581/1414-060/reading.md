@@ -6,7 +6,7 @@ The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç
 >
 > Alencón ha hecho tentar aquí secretamente si puede aver dineros sobre prendas y crédito; y han le respondido que será dificultoso, estando los más mercaderes obligados para las provisiones de Flandes y para otras cosas del servicio de V. Md. Y assí se bolvió el honbre de **alencon** [Alançón], sin tratar en esta materia más que con una persona, **al** [a] la **gual** [qual] di las gracias del aviso y de su buen proceder.
 >
-> Un gentil honbre francés ha estado aquí cinco días, que pasa a la Mirandola a cunprir, como él dize, con la Señora de aquel lugar con buenas palabras, no pudiéndole levar dineros para pagar aquel presidio y algunas pensiones que le deven. Dixo más a un su amigo aquí: que el Marischal de Res bolverá muy presto a Saluzo, y que so color de fortificar aquellas **pracas** [plaças] seyría entretiniendo por estas partes, adó a dexado traças con que piensa hazer gran servicio a su Rey.
+> Un gentil honbre francés ha estado aquí cinco días, que pasa a la Mirandola a **cunprir** [cunplir], como él dize, con la Señora de aquel lugar con buenas palabras, no pudiéndole **leuar** [llevar] dineros para pagar aquel presidio y algunas pensiones que le deven. Dixo más a un su amigo aquí: que el Marischal de Res bolverá muy presto a Saluzo, y que so color de fortificar aquellas **pracas** [plaças] se yría entretiniendo por estas partes, adó a dexado traças con que piensa hazer gran servicio a su Rey.
 >
 > *[On the bishop of Nola, a galley for this kingdom, and Monaco.]*
 

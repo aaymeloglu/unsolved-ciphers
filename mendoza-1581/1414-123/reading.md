@@ -20,7 +20,7 @@ The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç
 
 The Abbot Briceño writes to me that a person of credit, and one who may well know, has told him that the French have designs on this place, by means of the outlaws of this Republic; and the Grand Duke of Tuscany also tells me that Uluç Ali's coming was only at the instance of the French, for the same reasons. I have warned Juan Andrea and the Doge of all this, charging them as always with the care that is called for.
 
-The woman who was Vela Guarda's has come here, by what she says for some lawsuits she has. She brings with her certain men who do not please me; and it pleases me much less that this Signoria lets all sorts of people into the city, as it does, without inquiring into the quality of the persons, what they come for, and what they are doing and dealing in; for seeing some carelessness in this gives occasion for persons with such dealings to come and go.
+The widow of Bellegarde has come here, by what she says for some lawsuits she has. She brings with her certain men who do not please me; and it pleases me much less that this Signoria lets all sorts of people into the city, as it does, without inquiring into the quality of the persons, what they come for, and what they are doing and dealing in; for seeing some carelessness in this gives occasion for persons with such dealings to come and go.
 
 From Messina, by letters of the first of this month, they report that Uluç Ali has passed Cape Passero with his galleys on the way to the Levant. If that is so, all these talks of the French will soon come undone; and it is confirmed to me by my being told here that from Tabarca they report that galleys have passed.
 

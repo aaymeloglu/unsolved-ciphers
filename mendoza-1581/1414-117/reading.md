@@ -6,13 +6,13 @@ The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç
 >
 > *[On the galleys of Naples and the troops of Don Hernando de Toledo.]*
 >
-> Aquí ay aviso de que la ciudadela de Berceli está ya en defensa, y que será bien fuerte acabada que sea; y temen aquí a los pocos años del Duque de Saboya, y que franceses no le enganen con daño suyo y de los vezinos.
+> Aquí ay aviso de que la ciudadela de Berceli está ya en defensa, y que será bien fuerte acabada que sea; y temen aquí a los pocos años del Duque de Saboya, y que franceses no le **enganen** [engañen] con daño suyo y de los vezinos.
 >
 > *[On the Pope's illness and recovery, and on Uluç Ali.]*
 
 ## Translation
 
-*I will only add to what I wrote on the 26th of this month that* the Duke of Mayenne still lingers in Dauphiné, although he has come to terms with the lady of Quiera, and has a good force of men, both foot and horse. And from what a Genoese, his confidant who does his business, told me yesterday, he will be drawing near to Italy with the intention of starting the war in these parts, for which he waits, he says, only for Alençon to begin in Burgundy; and the French are very confident of entering the state of Milan and taking some place on this Riviera, for they have their eyes on both the one and the other. I have warned this Signoria of it, and they answer me that they are well guarded. I will go on telling them what I learn, and seeing that they do not grow careless.
+*I will only add to what I wrote on the 26th of this month that* the Duke of Mayenne still lingers in Dauphiné, although he has come to terms with Lesdiguières, and has a good force of men, both foot and horse. And from what a Genoese, his confidant who does his business, told me yesterday, he will be drawing near to Italy with the intention of starting the war in these parts, for which he waits, he says, only for Alençon to begin in Burgundy; and the French are very confident of entering the state of Milan and taking some place on this Riviera, for they have their eyes on both the one and the other. I have warned this Signoria of it, and they answer me that they are well guarded. I will go on telling them what I learn, and seeing that they do not grow careless.
 
 *[On the galleys of Naples and the troops of Don Hernando de Toledo.]*
 

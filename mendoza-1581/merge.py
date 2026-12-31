@@ -6,7 +6,7 @@ Shape rules applied to every reading alike, none of them using a value: a lone 5
 cannot be told apart), a dotted y is y, a lone b is 6 (this 6 has a tall stem), a loose dot before a 7 is joined to it (.7e),
 a lone 3 is joined to the figure after it (3 4+ is 34+), `_*` is `*`, one short slash sign is `/`, and a lone stroke 1. is the double slash `//`. 106, and 88 or 77 with a
 vowel mark and no cross, are two signs (10 6, 8 8+). A tick written ~\\ is `, a wavy bar ~m over a sign is ^. With
---second-hand (nos. 49, 67, 89, 115, 146, 153, 161, 163, 165, 168, 176, 240, 242) a g or q with no vowel mark is a 9 with a long straight tail. The sign two readers
+--second-hand (nos. 49, 67, 89, 115, 146, 151, 153, 161, 163, 165, 167, 168, 176, 240, 242) a g or q with no vowel mark is a 9 with a long straight tail. The sign two readers
 share is taken; with no two alike the first reader's. The first two readers had no way to write a looped bar, so where
 they have a crossed bar (15*) and the third a looped one (15&) the third is taken. Every place where the readers differ goes to PREFIX.doubts.tsv.
 With --one-r (the letters in the first hand that are only partly in cipher) an x with a mark after it is r: some readers

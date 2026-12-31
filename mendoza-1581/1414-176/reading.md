@@ -8,7 +8,7 @@ The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç
 >
 > He dado muchas gracias a Gerónimo Assereto por lo que haze y **trocura** [procura] de que su deudo se aparte del servicio de Don Antonio, y tiene desto y de todo lo que es servicio de V. Md. mucho cuidado. Y assí hemos quedado en que escriva al dicho su deudo, agora que es buelto de la Isla Tercera, que se aparte del servicio de Don Antonio, y que vaya a Juan Bautista de Tassis a darle cuenta del estado en que quedan las cosas de la Isla, con todo lo demás que sabe, y que quiera yr continuando en avisarle de lo que fuere haziendo y praticando Don Antonio y sus sequazes; que si se resuelve, como se espera en el buen consejo que le dan, y se encarga de servir, se puede tener por muy buen medio. Y sus deudos aquí lo dessean, porque se retire a su casa, y holgarían que hazertasse ha hazer servicio que mereciesse ser ayudado para ello.
 >
-> De León escriven por hecho en el casamiento de **alanfon** [Alançón] con la Reyna de Inglaterra, por cartas de seys deste, pero aquí no se cree.
+> De León escriven por hecho **en** […] el casamiento de **alanfon** [Alançón] con la Reyna de Inglaterra, por cartas de seys deste, pero aquí no se cree.
 >
 > *[The Empress's galleys are still at Marseilles; the yearly appointments to offices.]*
 
