@@ -1,0 +1,25 @@
+# Genoa, 16 December 1581 (Estado 1414, no. 176)
+
+The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç* and *ñ* added. **Bold** words do not read as the key gives them; the word the sense wants follows in brackets, and a bold word in brackets alone is a code whose meaning comes from the clerk's decipherment. Clear text is in italics, loosely read or summarised, and is not part of the count. The clerk's decipherment is no. 175.
+
+> *Dos cartas he recebido de V. Md., una duplicada de 23 de octubre y otra de 13 de noviembre, en respuesta de otras mías, y quedo advertido de la manera* que havré de hazer los oficios con los desta Señoría de la gente que entra y sale en este lugar, que es conforme a lo que he acostumbrado hasta agora y lo que conviene, para que **rede** [quede] esta Señoría obligada y reconocida del cuidado que se tiene de sus cosas.
+>
+> Gerónimo Assereto me ha mostrado un capítulo de carta que de Inglaterra a 20 del passado escriven **[…]** aquí a un **?** [hermano] de Blasio Assereto, el que fue a la Isla Tercera por Don Antonio, en que dize que ha llegado a Inglaterra el dicho **brasio** [Blasio] con 3 naves de la Isla Tercera, con ropa de valor de 200 mil escudos; y que Don Antonio las hizo pasar con toda diligencia a Roano, con otras dos naves que le han llegado a la **roquela** [Rochela], en que viene también ropa de valor de 80 mil; y que tienen aviso que quedavan de partida de la **dicho** [dicha] Isla otras 2 naves para Don Antonio, que traen ropa por otros 200 mil, y 150 mil en otra nave que ha dexado cassi cargada el dicho Blassio, **qual** [el qual], ssegún dizen, viene muy rico deste viaje.
+>
+> He dado muchas gracias a Gerónimo Assereto por lo que haze y **trocura** [procura] de que su deudo se aparte del servicio de Don Antonio, y tiene desto y de todo lo que es servicio de V. Md. mucho cuidado. Y assí hemos quedado en que escriva al dicho su deudo, agora que es buelto de la Isla Tercera, que se aparte del servicio de Don Antonio, y que vaya a Juan Bautista de Tassis a darle cuenta del estado en que quedan las cosas de la Isla, con todo lo demás que sabe, y que quiera yr continuando en avisarle de lo que fuere haziendo y praticando Don Antonio y sus sequazes; que si se resuelve, como se espera en el buen consejo que le dan, y se encarga de servir, se puede tener por muy buen medio. Y sus deudos aquí lo dessean, porque se retire a su casa, y holgarían que hazertasse ha hazer servicio que mereciesse ser ayudado para ello.
+>
+> De León escriven por hecho en el casamiento de **alanfon** [Alançón] con la Reyna de Inglaterra, por cartas de seys deste, pero aquí no se cree.
+>
+> *[The Empress's galleys are still at Marseilles; the yearly appointments to offices.]*
+
+## Translation
+
+*I have received two letters from Your Majesty, a duplicate of 23 October and another of 13 November, in answer to others of mine, and I note the manner* in which I am to do the offices with those of this Signoria about the people who enter and leave this place; it agrees with what I have been used to do until now and with what is fitting, so that this Signoria may remain obliged and mindful of the care that is taken of its affairs.
+
+Geronimo Assereto has shown me an extract of a letter that they write from England, on the 20th of last month, here to a brother of Biagio Assereto, the one who went to the island of Terceira for Don Antonio. It says that the said Biagio has reached England with 3 ships from the island of Terceira, with goods worth 200 thousand escudos; that Don Antonio had them taken with all speed to Rouen, with two other ships that have come to him at La Rochelle, which also bring goods worth 80 thousand; and that they have word that another 2 ships for Don Antonio were on the point of leaving the said island, bringing goods worth another 200 thousand, and 150 thousand in another ship that the said Biagio, who they say comes back very rich from this voyage, left almost loaded.
+
+I thanked Geronimo Assereto warmly for what he does and seeks to do so that his kinsman may leave Don Antonio's service; he takes great care of this and of everything that is Your Majesty's service. And so we have agreed that he should write to the said kinsman, now that he is back from the island of Terceira, to leave Don Antonio's service and go to Juan Bautista de Tassis to give him an account of the state in which the affairs of the island stand, with everything else he knows, and that he should go on reporting to him what Don Antonio and his followers do and plan. If he makes up his mind to it, as is hoped from the good advice they give him, and undertakes to serve, it can be held a very good channel. His kinsmen here want it, so that he may come back to his home, and they would be glad if he managed to do a service that deserved help towards that.
+
+From Lyon they write of Alençon's marriage to the Queen of England as done, by letters of the sixth of this month, but here it is not believed.
+
+*[The Empress's galleys are still at Marseilles; the yearly appointments to offices.]*

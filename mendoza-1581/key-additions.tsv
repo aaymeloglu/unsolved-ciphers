@@ -123,7 +123,6 @@ code	{tem}	nueua	"la {tem} prouision del duque de Umena"; between negocio and nu
 code	{sel}	gouierno	"en el {sel} del Delfinado"; between gouernador and gracias
 code	{Nal}_	foragidos	"los {Nal}_ desta republica"; between flandes and franceses
 code	{bol}	embaxada	"para la dicha {bol}"; between effecto and embaxador
-code	{num}	merced	"alguna {num} que obligaria a su santidad"; between mas and mucha
 code	{Ra}	diligencia	"con toda {Ra}"; the singular of {Ra}_
 code	{quol}_	galeras	the plural of {quol}
 code	{xul}_	hombres	"8 mil {xul}_"; the plural of {xul}
@@ -147,3 +146,11 @@ code	145.*	V.Md.	145* with a loose dot
 code	80~m&	80 mil	a figure with a raised m under a looped bar
 code	150~m&	150 mil	the same
 code	200~m&	200 mil	the same
+code	{quol}+_	galeras	the same with the mark for a, as in {lo}+_: "3 {quol}+_ que partiran de Marssella"
+code	{Ca}	ciudad	{Ça} without its cedilla: "en esta {Ca} y la de Saona"
+code	{Pam}	mucho	the masculine of {Pam}+: "no ay que fiar {Pam}"
+code	{zil}	infante	from the clerk (no. 166), who has infanteria for {zil} ria; after hombre
+code	{zil}_	infantes	from the clerk (no. 166): "3500 {zil}_"
+code	{bum}	inteligencia	from the clerk (no. 166): "aunque aqui no aya tanta {bum}"
+code	95*_	soldados	from the clerk (no. 166): "con 1000 95*_"; between siempre and sospecha
+code	98_	cauallos	from the clerk (no. 166): "y algunos 98_"
