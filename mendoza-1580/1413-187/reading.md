@@ -6,7 +6,7 @@ The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç
 >
 > *[The five companies of mounted arquebusiers have come in the Grand Duke's galleon. The health commissioners of Milan and Turin have arrived.]*
 >
-> Los que estavan en tienpo de los ruydos dentro de la ciudad andan ahora algo desgustados, y **querossos** [quexosos] de los de **fuelra** [fuera], y en particular el enbaxador Marco Antonio Sauli y su hermano y otros de su **raez** [jaez], **anme** [hanme] hablado, y medio **entrudientes** [entre dientes] sentídose del modo de proceder y de la autoridad que el Dux y otros se han tomado en la governación. Voy procurando quietarlos, y a los otros diziendo lo que me paresce que conviene por conservarse y tener en quietud su República, que es lo que V. Md. desea y les encarga. Si algo se **ofrescier** [ofresciere] yré avisando a V. Md.
+> Los que estavan en tienpo de los ruydos dentro de la ciudad andan ahora algo desgustados, y **querossos** [quexosos] de los de **fuelra** [fuera], y en particular el enbaxador Marco Antonio Sauli y su hermano y otros de su **raez** [jaez], **anme** [hanme] hablado, y medio **entru** [entre] dientes sentídose del modo de proceder y de la autoridad que el Dux y otros se han tomado en la governación. Voy procurando quietarlos, y a los otros diziendo lo que me paresce que conviene por conservarse y tener en quietud su República, que es lo que V. Md. desea y les encarga. Si algo se **ofrescier** [ofresciere] yré avisando a V. Md.
 
 ## Translation
 

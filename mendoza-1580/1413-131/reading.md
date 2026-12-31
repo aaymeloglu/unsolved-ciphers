@@ -4,9 +4,9 @@ The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç
 
 > *[Añadiré a lo que tengo scripto, pues da lugar el correo, cómo ha llegado nueva]* que lo de Saluzo queda por ahora quieto, con aver el Duque de Saboya repartido los cargos de aquel marquesado y Zendal entre Belaguarda, monseñor de la Valeta y **?selmo** [Anselmo], aunque no han dexado las **?mas** [armas] los del dicho Duque.
 >
-> Jorge de Oria ha buelto de su enbaxada al Enperador, y hecho relación de los negocios que levó a cargo en senado, y en particular de la resolución que se ha tomado de lo de Final, y que espera que yrá a la larga la execución del decreto que el Enperador hizo sobre este particular, en el qual tienpo podría ofrescerse cosa que se pusiesse en silencio.
+> Jorge de Oria ha buelto de su enbaxada al Enperador, y hecho relación de los negocios que **levó** [llevó] a cargo en senado, y en particular de la resolución que se ha tomado de lo de Final, y que espera que yrá a la larga la execución del decreto que el Enperador hizo sobre este particular, en el qual tienpo podría ofrescerse cosa que se pusiesse en silencio.
 >
-> *[Un]* gentilhonbre de Saona que suele algunas vezes darme avisos ciertos del Piamonte y Provença, y que platica en casa **dl** [del] Duque de Saboya por los deudos que en ella tiene, me ha dicho que todos los ruydos de Saluzo son fomentados del dicho Duque, procurando con arte **necexitar** [necessitar] aquello, y que cayga en sus manos sin **sospeca** [sospecha] de los vezinos; y que si viviera el difunto Velaguarda, le saliera todo con más disimulación y menos cuydado y ruydo; y que de lo que entendiere de aquí **adelantel** [adelante] me yrá **azisando** [avisando]. **?**
+> *[Un]* gentilhonbre de Saona que suele algunas vezes darme avisos ciertos del Piamonte y Provença, y que platica en casa **dl** [del] Duque de Saboya por los deudos que en ella tiene, me ha dicho que todos los ruydos de Saluzo son fomentados del dicho Duque, procurando con arte **necexitar** [necessitar] aquello, y que cayga en sus manos sin **sospeca** [sospecha] de los vezinos; y que si viviera el difunto Velaguarda, le saliera todo con más disimulación y menos cuydado y ruydo; y que de lo que entendiere de aquí **adelantel** [adelante] me yrá **azisando** [avisando].
 
 ## Translation
 
