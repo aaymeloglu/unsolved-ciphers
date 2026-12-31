@@ -4,7 +4,8 @@ The pieces every solver in this repo needs, written once. Before this package th
 folder held 140 scripts with the same add-0.5 quadgram scorer copied 13 times and the same
 annealing loop 7 times, and matched controls were run on about half the targets.
 
-Python 3.12, managed by uv; Pillow is the one dependency.
+Python 3.12, managed by uv; Pillow is the one dependency. `homophonic` and `shifted` also need a C
+compiler (`cc`), which builds `_search.c` on first use into `~/.cache/cipherkit`.
 
 ## Modules
 
@@ -18,8 +19,10 @@ document the checks added after the Debosnys investigation, including a real-dat
 | `coverage` | `coverage_report`: token, row and window lookup coverage; missing words ranked by windows a correction would recover. JSON CLI. |
 | `normalize` | `normalize(text, alphabet, folds, keep_spaces)` so the model and the decipherment share one alphabet. Folds run before accent stripping (ä to ae, not a). `GERMAN_FOLDS`, `EARLY_MODERN_FOLDS` (j to i, v to u). `strip_gutenberg`. |
 | `lm` | `CharLM` (order-n, add-alpha, log10, cached; `score`, `score_words`, `per_window`). `WordLM` (unigram + bigram, character backoff for unseen words). `BackoffCharLM` (stupid backoff, for scoring a single unseen word). `cached(path, build, loader)` to build once per target. Optional `InterpolatedCharLM` provides normalized conditional interpolation with input-stamped JSON caches. |
-| `segment` | `Segmenter(text, order, oov, min_count, max_word)`: score a letter string by its best split into corpus words, with an order-n character fallback for unseen words. `score`, `segment`, `score_chunks` (any non-letter such as a `#` word-sign breaks a chunk), `from_corpus(lang)`. The Moray scorer; the kit's answer to the wall below. |
+| `segment` | `Segmenter(text, order, oov, min_count, max_word)`: score a letter string by its best split into corpus words, with an order-n character fallback for unseen words. `score`, `segment`, `score_chunks` (any non-letter such as a `#` word-sign breaks a chunk), `from_corpus(lang)`. The Moray scorer; for ciphers that keep their word gaps. |
 | `anneal` | `anneal(symbols, values, score, fixed=, bijective=, iters=, t0=, t1=, seed=, init=)` over a plain dict. `frequency_init` for a ranked homophonic start. `climb` for a greedy finish. `restarts(run, seeds, workers)` for several seeds in parallel. |
+| `homophonic` | `solve(runs, NgramModel(corpus), fixed=, restarts=)`: the search to use for homophonic substitution from the ciphertext alone. Compiled C, about a second for a short letter. `NgramModel.score` is its score in Python. See "A homophonic solve" below. |
+| `shifted` | `solve_rows(runs, model)`: tries every key of a table whose rows each run through the alphabet from their own starting letter. `MEXICAN_ROWS` is the four-row table of Mexican telegrams of about 1912-1932 (456,976 keys, under a second). |
 | `controls` | `matched_control(corpus, target_tokens, design)` builds a synthetic cipher of the same length and symbol count. `mono_control`, `homophonic_control` (homophones apportioned by letter frequency), `spaced_control` (word gaps kept as tokens, whole words replaced by a sign). `key_recovery(found, true, weights)`. Two permutation tests with different nulls: `permutation_z(score, tokens, n)` shuffles the tokens (is the order informative under this key?); `permutation_z_key(score, key, tokens, n, fixed=)` shuffles the key's values among its glyphs (is this key better than a relabelling of the same glyphs?). |
 | `align` | Known plaintext to key. `read_tsv(path)` loads rows of `id`, `cipher` (space-separated units), `plain`, `evidence`; `align_rows(rows, fold=)` pairs one unit with one letter and returns per-symbol `Assignment`s (majority letter, every occurrence as `A01:3`, every disagreement in `conflicts`); `holdout(rows, key, fold=)` scores rows the key never saw; `apply(units, key)`. `literal_crib_scan(units, plaintext)` checks all one-letter placements and reports conflict witnesses. |
 | `tokens` | `parse(text, style)` for the four transcription formats we produce (`groups`, `mixed`, `annotated`, `letters`); `cipher_tokens`, `segments(gaps=...)`, `symbol_counts`, and `transformation_report` for a position-preserving relabelling ledger. |
@@ -147,38 +150,70 @@ from cipherkit import *
 from cipherkit.corpora import text
 
 corpus = normalize(text("fr"), folds=EARLY_MODERN_FOLDS)
-lm = cached("lm_fr.pkl", lambda: CharLM.from_text(corpus, order=4), CharLM.load)
-
-toks = cipher_tokens(parse(open("ciphertext.txt").read()))
-symbols = sorted(set(toks))
-letters = sorted(set(corpus))
-
-def score(m):
-    return lm.score("".join(m[t] for t in toks))
+model = NgramModel(corpus)
+runs = [cipher_tokens(parse(line)) for line in open("ciphertext.txt")]  # split at clear text and gaps
+toks = [t for r in runs for t in r]
 
 # 1. Can the solver read a control of this shape at all? If not, stop here.
-ctl, ctl_key, _ = matched_control(corpus, toks, design="homophonic", seed=0)
-def ctl_score(m):
-    return lm.score("".join(m[t] for t in ctl))
-init = frequency_init(ctl, corpus, letters)
-runs = restarts(lambda s: anneal(sorted(set(ctl)), letters, ctl_score, iters=40000, seed=s, init=init),
-                range(4), workers=1)
-print("control recovery", key_recovery(runs[0][1], ctl_key, symbol_counts(parse(" ".join(ctl)))))
+ctl, ctl_key, plain = matched_control(corpus, toks, design="homophonic", seed=0)
+print("control recovery", key_recovery(solve([ctl], model)[0].key, ctl_key, symbol_counts(parse(" ".join(ctl)))))
 
-# 2. The target, with whatever the archive already fixed.
-fixed = {"31214": "b"}  # a crib, or entries from a surviving key
-init = frequency_init(toks, corpus, letters)
-runs = restarts(lambda s: anneal(symbols, letters, score, fixed=fixed, iters=40000, seed=s, init=init),
-                range(8), workers=1)
-best = runs[0][1]
+# 2. The target, with whatever the archive already fixed (a crib, or entries from a surviving key).
+found = solve(runs, model, fixed={"31214": "b"}, restarts=256)
+best = found[0]
+print([round(s.score, 1) for s in found[:5]], [best.decode(r) for r in runs])
 
 # 3. Is the reading better than chance? Two nulls, two questions; say which one you report.
 #    Token shuffle: is the order of the text informative under this key?
-print(permutation_z(lambda seq: lm.score("".join(best[t] for t in seq)), toks, n=1000))
+print(permutation_z(lambda seq: model.score("".join(best.key[t] for t in seq)), toks, n=1000))
 #    Key shuffle: is this key better than a relabelling of the same glyphs? (word-signs and
 #    `fixed` symbols keep their values)
-print(permutation_z_key(lambda m: lm.score("".join(m[t] for t in toks)), best, toks, n=1000))
+print(permutation_z_key(lambda m: model.score("".join(m[t] for t in toks)), best.key, toks, n=1000))
 ```
+
+Neither shuffle repeats the search. Also run `solve` on the shuffled tokens: a wrong key for a short
+text can still score well, and that run shows how well.
+
+### Why this score, and how short a text it reads
+
+The score is the mean of log(1 + corpus count) over 5-letter windows, divided by the index of
+coincidence of the decoded text. An n-gram score alone rewards a key that turns nearly every sign
+into e, s, n or t, and the reading collapses. Dividing by the index of coincidence charges for that.
+The score is the one in [CTTS](https://github.com/CrypToolProject/CTTS) (George Lasry, Apache 2.0);
+the code here is our own.
+
+Compared on 31 Dec 2026, share of letters right in the best-scoring result, models trained on other text:
+
+| Controls | `anneal` with a quadgram `CharLM` | `solve` | CTTS, 5-letter groups |
+|---|---|---|---|
+| 360 signs, 45 symbols (nine: French, Italian, Spanish) | 0.04 to 0.53 | 0.96 to 0.99 | 0.87 to 0.98 |
+| 207 signs, 34 symbols (three, French) | 0.22 to 0.32 | 0.95 to 1.00 | 0.43 to 0.98 |
+| 186 signs, 46 symbols (three, French) | not run | 0.95, 0.95, 0.22 | 0.13, 0.27, 0.22 |
+| Forster 1644, 207 signs, word gaps dropped | not run | 0.98 | 0.99 |
+
+CTTS had 12 seconds for each text (20 in the third row, 6 for Forster), using its own corpora.
+
+How many of eight passages come out at least 80% right, by signs per symbol
+(`tools/bench_homophonic.py`):
+
+| Signs | French: 6 | 5 | 4 | 3 | Italian: 6 | 5 | 4 | 3 |
+|---|---|---|---|---|---|---|---|---|
+| 100 | 3/3 | 8/8 | 5/8 | 4/8 | 3/3 | 7/8 | 8/8 | 3/8 |
+| 150 | 7/8 | 6/8 | 6/8 | 1/8 | 8/8 | 8/8 | 8/8 | 3/8 |
+| 200 | 7/8 | 8/8 | 4/8 | 0/8 | 8/8 | 8/8 | 7/8 | 0/8 |
+| 300 | 7/8 | 6/8 | 3/8 | 1/8 | 8/8 | 8/8 | 2/8 | 0/8 |
+| 500 | 8/8 | 7/8 | 2/8 | 0/8 | 8/8 | 7/8 | 0/8 | 0/8 |
+
+(At 100 signs and six per symbol, only three passages have few enough different letters.)
+
+These controls are clean: one sign, one letter. With 5% of the signs miscopied, three Italian texts of
+300 signs and 45 symbols still came out 0.91 to 0.96 right.
+
+A real case: from our transcription of Cocquet's letter of 1616 (185 signs, 46 shapes, some of them
+syllables, words, nulls or a doubling sign), `solve` recovers 138 of the 200 letters given by the
+surviving key sheet. It scores 253; the same signs shuffled three times score 210 to 221.
+
+### The two shuffles
 
 The token shuffle is the right test for a claimed *text*: it asks whether the real order
 scores above the same letters in any order, and a homophonic key that maps everything to
@@ -188,8 +223,19 @@ the same glyphs, which is what an annealer was competing against. A word-divided
 scored by `Segmenter.score_chunks` needs the key shuffle, because shuffling the tokens also
 destroys the word gaps. The two z values are not comparable with each other.
 
-`workers=1` is needed when `run` is a lambda; give `restarts` a module-level function to use
-several processes.
+## Shifted rows
+
+```python
+model = NgramModel(normalize(text("es")), alphabet=LATIN)
+for k in solve_rows(runs, model):
+    print(round(k.score, 1), k.starts, [k.decode(r) for r in runs])
+```
+
+Checked on 31 Dec 2026 against 19 telegrams of 1916-1920 whose keys are published at Cyphersolver
+(30 to 491 signs). The first result was the published key for 12. For five more only the fourth letter
+differed: the row 79-00 is little used, so its start can be a tie. Two telegrams, of 30 and 45 signs,
+were not read. On synthetic Spanish, texts of 50 signs or more came out whole in 59 of 60 cases, and
+texts of 25 signs in 15 of 20.
 
 ## A known-plaintext solve
 
@@ -234,8 +280,9 @@ key-shuffle test (`permutation_z_key`) with this scorer and reports z = 17.0.
 
 ## What the control numbers look like
 
-Measured 2026-09-18 on the French corpus (Montaigne, Brantôme, Descartes), quadgram model,
-four seeds, 40,000 iterations each:
+These are for `anneal`, which is still the tool for one-to-one, spaced and custom-scored ciphers; for
+homophonic letters use `solve`, above. Measured 2026-09-18 on the French corpus (Montaigne,
+Brantôme, Descartes), quadgram model, four seeds, 40,000 iterations each:
 
 | Control | Token-weighted key recovery |
 |---|---|
@@ -246,9 +293,9 @@ four seeds, 40,000 iterations each:
 | 134 tokens, spaced, 29 symbols (27 for letters and homophones, two word-signs), Scots, eight seeds, `Segmenter.score_chunks` | 0.27 best, 0.16 median, 0.05 worst |
 | same eight controls, quadgram `CharLM` over the letters with gaps dropped | 0.49 best, 0.13 median, 0.00 worst |
 
-At eight tokens per symbol a character model alone reads about half a homophonic key, and
-the failure mode is the reading collapsing into e, s, n and t. This is the same wall Forster
-hit, where word boundaries and a period lexicon (`WordLM`) carried the solve. Run the control
+At eight tokens per symbol a quadgram score alone reads about half a homophonic key, and
+the failure mode is the reading collapsing into e, s, n and t. Forster hit the same wall, and
+word boundaries and a period lexicon (`WordLM`) carried that solve. Run the control
 first so the target's number means something.
 
 The spaced rows are the Moray 1568 shape, measured 19 September 2026 on the `sco` corpus as
