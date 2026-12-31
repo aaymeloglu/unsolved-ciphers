@@ -15,7 +15,7 @@ def load_key(*names):
 
 def value(t, k):
     """Letters for one sign; '' for a cancelled sign or punctuation; None if the key has no value."""
-    if t in ("/", "//") or "~2" in t: return ""
+    if t in ("/", "//") or "~2" in t or "~3" in t: return ""
     if t[0] == "<": return ""
     if t in k["code"]: return k["code"][t]
     m = SIGN.match(t)
