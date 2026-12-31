@@ -103,6 +103,14 @@
   "read_share": 0.968,
   "holes_that_read_with_another_readers_sign": 16
  },
+ "1414-099": {
+  "signs": 252,
+  "cipher_words": 135,
+  "holes": 4,
+  "read": 131,
+  "read_share": 0.9704,
+  "holes_that_read_with_another_readers_sign": 1
+ },
  "1414-107": {
   "signs": 1084,
   "cipher_words": 547,
