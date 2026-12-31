@@ -44,7 +44,7 @@ def check(d, key):
         where = [a for a in at if a[0] <= i][-1]
         sys.exit(f"{d.name}: words.txt differs at {where[1:]}: words {joined[max(0,i-20):i+20]!r}, key gives {stream[max(0,i-20):i+20]!r}")
     size = lambda ws: sum(2 if w in ("V.Md.", "susantidad") else 1 for w in ws)  # codes 145* and 107* are two words
-    if any("_" in w and w[0] != "?" for w in words): sys.exit(f"{d.name}: a word with an unread sign is not marked ?")
+    if any("_" in w and w[0] not in "?^" for w in words): sys.exit(f"{d.name}: a word with an unread sign is not marked")
     second = sum(w[0] == "^" for w in words); holes = second + sum(w[0] == "?" for w in words)
     return {"signs": n, "cipher_words": size(words), "holes": holes, "read": size(words) - holes,
             "read_share": round((size(words) - holes) / size(words), 4), "holes_that_read_with_another_readers_sign": second}
