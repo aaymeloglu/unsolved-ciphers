@@ -1,7 +1,7 @@
 line	sign	taken	reader 1	reader 2	reader 3
-123_2-L01	2	31@	31@	31@	3 t@
-123_2-L01	6	a'	a	a'	a'
-123_2-L01	10	z.	z.	2.	z.
+123_2-L01	1	s	g	s	s
+123_2-L01	6	a'	a'	a.	a'
+123_2-L01	10	2.	2.	2.	z.
 123_2-L02	13	20|	20|.	20|	20|
 123_2-L03	16	q@	q@	q@	q@'
 123_2-L06	6	a'	a	a'	a'
@@ -14,4 +14,6 @@ line	sign	taken	reader 1	reader 2	reader 3
 123_3-L24	1	n@	n@	n@	m@
 123_3-L24	3	a'	a	a'	a'
 123_3-L24	18	v^	v~2	v^	v^
+123_4-L01	4	o	o	0	o
+123_4-L01	12	m|	m|	me	m|
 123_4-L10	6	z.	z.	2.	z.
