@@ -4,7 +4,7 @@
 
 Shape rules applied to every reading alike, none of them using a value: a lone 5-shape is written s (the two
 cannot be told apart), a dotted y is y, a lone b is 6 (this 6 has a tall stem), a loose dot before a 7 is joined to it (.7e),
-a lone 3 is joined to the figure after it (3 4+ is 34+), `_*` is `*`, and one short slash sign is `/`. 106, and 88 or 77 with a
+a lone 3 is joined to the figure after it (3 4+ is 34+), `_*` is `*`, one short slash sign is `/`, and a lone stroke 1. is the double slash `//`. 106, and 88 or 77 with a
 vowel mark and no cross, are two signs (10 6, 8 8+). A tick written ~\\ is `, a wavy bar ~m over a sign is ^. With
 --second-hand (nos. 49, 67, 153, 161, 163, 242) a g or q with no vowel mark is a 9 with a long straight tail. The sign two readers
 share is taken; with no two alike the first reader's. The first two readers had no way to write a looped bar, so where
@@ -23,7 +23,7 @@ def norm(t):
     t = re.sub(r"^(\d+[+.@e|]?)~m$", r"\1^", t)
     t = re.sub(r"^(\d+@)\.('?)$", r"\1\2", t)
     if SECOND: t = re.sub(r"^[gq](?=[`'^v_:]|$)", "9", t)
-    return {",": "/"}.get(t, t)
+    return {",": "/", "1.": "//"}.get(t, t)
 
 def load(f):
     d = {}
