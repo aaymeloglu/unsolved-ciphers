@@ -1,18 +1,21 @@
 """Merge the blind readings into one frozen transcription.
 
-    python3 merge.py [--second-hand] OUT_PREFIX r1.tsv r2.tsv [r3.tsv]
+    python3 merge.py [--second-hand] [--one-r] OUT_PREFIX r1.tsv r2.tsv [r3.tsv]
 
 Shape rules applied to every reading alike, none of them using a value: a lone 5-shape is written s (the two
 cannot be told apart), a dotted y is y, a lone b is 6 (this 6 has a tall stem), a loose dot before a 7 is joined to it (.7e),
 a lone 3 is joined to the figure after it (3 4+ is 34+), `_*` is `*`, one short slash sign is `/`, and a lone stroke 1. is the double slash `//`. 106, and 88 or 77 with a
 vowel mark and no cross, are two signs (10 6, 8 8+). A tick written ~\\ is `, a wavy bar ~m over a sign is ^. With
---second-hand (nos. 49, 67, 153, 161, 163, 242) a g or q with no vowel mark is a 9 with a long straight tail. The sign two readers
+--second-hand (nos. 49, 67, 89, 115, 146, 153, 161, 163, 165, 168, 176, 240, 242) a g or q with no vowel mark is a 9 with a long straight tail. The sign two readers
 share is taken; with no two alike the first reader's. The first two readers had no way to write a looped bar, so where
 they have a crossed bar (15*) and the third a looped one (15&) the third is taken. Every place where the readers differ goes to PREFIX.doubts.tsv.
+With --one-r (the letters in the first hand that are only partly in cipher) an x with a mark after it is r: some readers
+wrote r for this hooked sign and others x, on the same shape, and the sound x has its own number, 27.
 """
 import collections, difflib, re, sys
 
 SECOND = "--second-hand" in sys.argv
+ONE_R = "--one-r" in sys.argv
 
 def norm(t):
     t = t.replace("?", "").replace("_*", "*")
@@ -22,6 +25,7 @@ def norm(t):
     t = t.replace("_:", ":_").replace("^:", ":^").replace("~\\", "`").replace("^~2", "~2").replace("~P", "~p").replace("~.", ".")
     t = re.sub(r"^(\d+[+.@e|]?)~m$", r"\1^", t)
     t = re.sub(r"^(\d+@)\.('?)$", r"\1\2", t)
+    if ONE_R: t = re.sub(r"^x(?=[+.@e|])", "r", t)
     if SECOND: t = re.sub(r"^[gq](?=[`'^v_:]|$)", "9", t)
     return {",": "/", "1.": "//"}.get(t, t)
 
@@ -34,7 +38,7 @@ def load(f):
             b = re.sub(r"<([^<>]*)>\??", lambda m: "<" + m.group(1).strip().replace(" ", "~") + ">", b)
             b = re.sub(r"(^| )b(?=[+.@e|?_'^:~]|v| |$)", r"\g<1>6", b)
             b = re.sub(r"(^| )3\?? (?=[1-6])", r"\1 3", b)
-            b = re.sub(r"(^| )10\??6(?= |$)", r"\1 10 6", b)
+            b = re.sub(r"(^| )10\??6\??(?= |$)", r"\1 10 6", b)
             b = re.sub(r"(^| )(8|7)\2(?=[+.@e|][^ ]*)(?![^ ]*\*)", r"\1\2 \2", b)
             d[k] = [norm(t) if t[0] != "<" else t for t in b.split() if t not in ("(", ")")]
     return d
@@ -63,7 +67,7 @@ def merge(rs):
     return out, doubts
 
 if __name__ == "__main__":
-    args = [a for a in sys.argv[1:] if a != "--second-hand"]
+    args = [a for a in sys.argv[1:] if a not in ("--second-hand", "--one-r")]
     pre, files = args[0], [load(f) for f in args[1:]]
     with open(pre + ".txt", "w") as o, open(pre + ".doubts.tsv", "w") as q:
         q.write("line\tsign\ttaken\treader 1\treader 2\treader 3\n")
