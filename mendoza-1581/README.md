@@ -30,7 +30,7 @@ The cipher is the one S. Tomokiyo prints as Philip II's [Cp.30](https://cryptian
 
 [`key-additions.tsv`](key-additions.tsv) has the six values these letters add: `.7` *ch*; `30` underlined *bl*, on the pattern of the other underlined numbers; the code words `60` *república* and `88` *señoría*; and `8` and `3` under a flourished bar, which are the figures themselves.
 
-**107**, in no. 93, is a code word not in the table. Genoa granted to 107 the right to keep its post to Rome in the city. In the 1577 Genoa table 108 is *su magestad* and 109 *su alteza*, so *su santidad*, the Pope, would fit. It is left as a hole.
+**107**, in no. 93, is a code word not in the table. Genoa granted to 107 the right to keep its post to Rome in the city. In the table 108 is *su Magestad* and 109 *su alteza*, so *su santidad*, the Pope, would fit. It is left as a hole.
 
 ## Transcription
 
