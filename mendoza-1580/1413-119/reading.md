@@ -1,0 +1,13 @@
+# Genoa, 19 February 1580 (Estado 1413, no. 119)
+
+The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç* and *ñ* added. **Bold** words do not read as the key gives them; the word the sense wants follows in brackets, and **?** stands for a sign without a value. Clear text is in italics, loosely read or summarised, and is not part of the count. The clerk's decipherment is in the margin beside the cipher. Only the passages in cipher are given, with the clear words that lead into them.
+
+> *[Después he rescebido una carta del señor de Cucarelo, y me ha pedido que lo suplique a V. Md.]* Dize bien que **e** [el] Duque de Saboya, como tiene fin de hazer salida a la marina por sus tieras, no dexará de yr sienpre tentando a él y a los **dmas** [demás] de aquel contorno hasta salir con su intento, porque le será de **iean** [gran] beneficio al su estado, y que me dará aviso de lo que se entendiere en esta materia.
+>
+> El Conde Juan Coconato me ha enbiado a dezir que quiere hazer algunos servicios a V. Md. de mucha qualidad, como más particularmente dirá al Marqués de *[Ayamonte, a quien he advertido que mire cómo trata]* con él, porque miente y sirve a **rartos** [ratos] **der** [de] **eppia** [espía] doble. Ofrésceme traer al servicio de V. Md. al Fragoso, y que le hará venir con su galera **al** [a] do yo le señalare. **respondilu** [Respondíle] con el que me habló en su nonbre que, buelto que sea del Marqués de Ayamonte, a quien dará tan bien parte desto, que después hablaremos, y quiçá con más commodidad, pues no se assegura al presente entrar en el lugar por el mal contagioso.
+
+## Translation
+
+*[Since then I have received a letter from the lord of Zuccarello, and he has asked me to beg this of Your Majesty.]* He says, rightly, that the Duke of Savoy, since he aims to make a way out to the coast through his lands, will not stop tempting him and the others of that district until he succeeds in his purpose, because it will be of great benefit to his state; and that he will let me know what is heard on this matter.
+
+Count Giovanni of Cocconato has sent to tell me that he wants to do Your Majesty some services of great quality, as he will say in more detail to the Marquis of *[Ayamonte, whom I have warned to take care how he deals]* with him, because he lies, and serves at times as a double spy. He offers to bring Fregoso into Your Majesty's service, and to have him come with his galley wherever I point out to him. I answered, by the man who spoke to me in his name, that when he is back from the Marquis of Ayamonte, to whom he will also give an account of this, we shall talk afterwards, and perhaps more conveniently, as at present he does not feel safe in entering this place because of the contagion.
