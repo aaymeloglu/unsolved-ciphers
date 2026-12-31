@@ -1,6 +1,6 @@
 # Intercepted royalist letters, May 1646 (BL Add MS 72438 ff. 9-10)
 
-**Status, 26 Dec 2026:** the letter of 13 May (f. 10) is read in part, by warrofua with Claude for Cyphersolver ([issue #4005](https://github.com/dbourdeau/cyphersolver/issues/4005), [reading](https://github.com/dbourdeau/cyphersolver/blob/main/targets/charlesi1646nicholas/reading.md)): 280 of its 399 cipher words by Cyphersolver's count. It is Sir Edward Nicholas writing to Charles I from besieged Oxford. The letter of 21 May (f. 9) is not read. The work in this folder, of 16 Sept 2026, recognised that f. 10 is in the cipher of the King's letters to Nicholas printed in Evelyn, and fixed about 45 values.
+**Status, 31 Dec 2026:** the letter of 13 May (f. 10) is read. Paolo Rosson published the first connected reading on 4 Oct 2026 ([reading, key and notes](https://github.com/pangoleen/cipher-readings/tree/main/oxford-1646)), from the transcription in this folder: 652 of 735 signs without a doubt mark, 43 with one, 20 not read and 20 illegible. warrofua read it with Claude for Cyphersolver on 25 Dec 2026 ([issue #4005](https://github.com/dbourdeau/cyphersolver/issues/4005), [reading](https://github.com/dbourdeau/cyphersolver/blob/main/targets/charlesi1646nicholas/reading.md)): 280 of its 399 cipher words by Cyphersolver's count. It is Sir Edward Nicholas writing to Charles I from besieged Oxford. The letter of 21 May (f. 9) is not read. The work in this folder, of 16 Sept 2026, recognised that f. 10 is in the cipher of the King's letters to Nicholas printed in Evelyn, and fixed about 45 values.
 
 **Item:** two intercepted letters in cipher among the papers of Georg Rudolph Weckherlin, secretary for foreign tongues to Parliament: f. 10, 13 May 1646, "May it please your Majesty", signed in cipher, to Charles I; and f. 9, 21 May 1646, "My Lord". Listed as unsolved on Satoshi Tomokiyo's Cryptiana page. DECODE records 8624 and 8623, status "Non-decrypted". Images were obtained through the DECODE project with permission and are not redistributed; `f10_ct.txt` and `f9_ct.txt` are our own transcriptions from them.
 
@@ -19,6 +19,10 @@ It is not key no. 129 of Digby's cabinet. In that key 562 is Davenant and 572 "M
 
 The letter was written a fortnight after the King left Oxford. Fairfax has finished his bridge at Marston and offers honourable terms, and Oxford has had no word from the King since he left. Parliament's Commons Journal for 25 May 1646 records Fairfax's packet of "several intercepted Letters in Characters" being sent to Sir Walter Erle to decipher; on 30 May Erle reported one of them (Nicholas to Ashburnham, 15 May). The Journals print no decipherment of the 13 May letter.
 
+## The word list
+
+Rosson found that the word list is that of the King's cipher with Captain Titus of 1648, printed with its decipherments in George Hillier, *Narrative of the Attempted Escapes of Charles the First* (1852), pp. 153-161. The numbers of 1646 are those of 1648 with a small shift for each group of initial letters. Rosson's key has 261 codes.
+
 ## Structure
 
 - 0 to 99: letter homophones, roughly three or four per letter. Fixed from Evelyn: s 56, i 40 and 63, r 17 and 18, e 67 and 69, w 78, o 31, d 81, c 90, b 27, n 7.
@@ -36,11 +40,11 @@ Also negative: every other key in the volume against f. 10 (Browne no. 125, the 
 
 ## What would finish it
 
-For f. 10, a second letter in the same cipher, to confirm the values that occur only once, or a contemporary decipherment. Places to look: Add MS 72438 f. 11 (not a DECODE record, so probably plaintext, possibly Weckherlin's decipher of f. 10); Bodleian Tanner MSS 59-60 (intercepted letters of 1646); TNA SP 16/514. The British Library's digitised-manuscripts viewer has been offline since the 2023 cyber attack.
+For f. 10, a sign-by-sign comparison of the two readings, and a second letter in the same cipher or a contemporary decipherment to confirm the values that occur only once. Places to look: Add MS 72438 f. 11 (not a DECODE record, so probably plaintext, possibly Weckherlin's decipher of f. 10); Bodleian Tanner MSS 59-60 (intercepted letters of 1646); TNA SP 16/514. The British Library's digitised-manuscripts viewer has been offline since the 2023 cyber attack.
 
 ## f. 9
 
-Not attacked beyond noting that it uses a different, smaller key (max value 343) in which 226 reads "London" by the key recovered from the deciphered f. 4 intercept of 1645.
+Not attacked beyond noting that it uses a different, smaller key (max value 343) in which 226 reads "London" by the key recovered from the deciphered f. 4 intercept of 1645. Rosson tried the key of f. 10 and the Titus key on it and got no words.
 
 ## Sources
 
