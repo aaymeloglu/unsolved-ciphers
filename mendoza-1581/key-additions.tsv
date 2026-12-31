@@ -118,7 +118,6 @@ code	{Ja}	constantinopla	"la buelta de {Ja}, de donde ofrece escriuir"; between 
 code	{bu}	cifra	"me ha pedido {bu}, le hare dar una"; before ciudad
 code	127*	turco	"el 127* por su parte conseruara la suspension de armas"; between tiempo and uirrey
 code	130*	ualor	"ropa de 130* de 200 mil escudos"; between tiempo and uirrey
-code	23*	principal	"un mercader 23*"; between portugal and puerto
 code	37*	prouision	"la nueua 37* del duque de Umena"; between portugal and puerto
 code	{tem}	nueua	"la {tem} prouision del duque de Umena"; between negocio and nuncio
 code	{sel}	gouierno	"en el {sel} del Delfinado"; between gouernador and gracias
