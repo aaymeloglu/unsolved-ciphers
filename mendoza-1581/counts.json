@@ -1,0 +1,26 @@
+{
+ "1414-004": {
+  "signs": 778,
+  "cipher_words": 418,
+  "holes": 13,
+  "read": 405,
+  "read_share": 0.9689,
+  "holes_that_read_with_another_readers_sign": 4
+ },
+ "1414-054": {
+  "signs": 614,
+  "cipher_words": 317,
+  "holes": 3,
+  "read": 314,
+  "read_share": 0.9905,
+  "holes_that_read_with_another_readers_sign": 0
+ },
+ "1414-093": {
+  "signs": 1738,
+  "cipher_words": 906,
+  "holes": 31,
+  "read": 875,
+  "read_share": 0.9658,
+  "holes_that_read_with_another_readers_sign": 17
+ }
+}

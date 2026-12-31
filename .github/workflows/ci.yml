@@ -49,6 +49,7 @@ jobs:
       - run: uv run python kopp-1920-483/verify.py
       - run: uv run python chicherin-1919-316/verify.py
       - run: uv run python gramont-1530/verify.py
+      - run: uv run python mendoza-1581/verify.py
       - run: uv run python tamez-1920/verify.py
       - run: uv run python enriquez-1932/verify.py
       - run: uv run python venetian-cifer-1624/blind/make_doubts.py --check
