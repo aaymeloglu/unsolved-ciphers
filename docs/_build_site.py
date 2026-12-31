@@ -345,7 +345,7 @@ def index():
 </header>
 
 <section class="ledger">
-  <p class="legend"><span class="pill solved">Deciphered</span> 5 <span class="pill verified">Verified</span> 11 <span class="pill substantial">Substantially deciphered</span> 11 <span class="pill partial">Partial</span> 6 <span class="pill open">Open</span> 2</p>
+  <p class="legend"><span class="pill solved">Deciphered</span> 5 <span class="pill substantial">Substantially deciphered</span> 11 <span class="pill partial">Partial</span> 6 <span class="pill open">Open</span> 2</p>
   <table class="ciphers">
     <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
@@ -356,19 +356,19 @@ def index():
         <td class="sum">Ordered to dismantle five castles, Bernardo questions whether Chianni can be relieved and whether his soldiers are really to plunder the inhabitants. A glossed December letter supplies values for 294 of the 339 cipher signs.</td>
         <td class="links"><a href="lorenzana-reading.html">Italian, English and cipher signs</a> · <a href="{REPO}/tree/main/lorenzana-1432">Key and verification</a>.</td>
       </tr>
-      <tr class="verified">
+      <tr class="solved">
         <td class="yr">1581</td>
-        <td class="name"><a href="{REPO}/blob/main/mendoza-1581/1414-004/reading.md">Alençon’s agent and the jewels</a><span class="where">Pedro de Mendoza, Genoa, to Philip II, 7 January and 29 April 1581 · AGS Estado 1414, nos. 4 and 54</span></td>
-        <td class="st"><span class="pill verified">Verified</span><span class="note">405 of 418 and 314 of 317 cipher words; deciphered by the King’s clerks in nos. 7 and 55</span></td>
-        <td class="sum">In January a Frenchman in the service of the Duke of Alençon tries to borrow money in Genoa on jewels. He says that Alençon means to visit Saluzzo in disguise and wants to break into war, and that the King of France, his brother, holds him back. In April Dom António’s credit has collapsed in Genoa, and a man of the Grand Duke of Tuscany has spent three days secretly inspecting the city before its government knew.</td>
-        <td class="links">Spanish and English: <a href="{REPO}/blob/main/mendoza-1581/1414-004/reading.md">January</a>, <a href="{REPO}/blob/main/mendoza-1581/1414-054/reading.md">April</a> · <a href="{REPO}/tree/main/mendoza-1581">Write-up, transcriptions and key</a>.</td>
+        <td class="name"><a href="{REPO}/blob/main/mendoza-1581/1414-093/reading.md">The King’s postmaster in Genoa</a><span class="where">Pedro de Mendoza, Genoa, to Philip II, 4 August 1581 · AGS Estado 1414, no. 93</span></td>
+        <td class="st"><span class="pill solved">Deciphered</span><span class="note">875 of 906 cipher words</span></td>
+        <td class="sum">The Republic has banished the King’s postmaster, Nicolò Fabiano, to please its own. Mendoza protests to the Senate, and two hours later the banishment is lifted. He asks that all despatches of the King’s ministers pass through the King’s own postmaster. Gian Andrea Doria’s letter on Fabiano’s behalf, which Mendoza enclosed, survives next to it in clear. Read with the published key of a cipher of Philip II and six values added.</td>
+        <td class="links"><a href="{REPO}/blob/main/mendoza-1581/1414-093/reading.md">Spanish and English</a> · <a href="{REPO}/tree/main/mendoza-1581">Write-up, transcription and key</a>.</td>
       </tr>
-      <tr class="verified">
-        <td class="yr">1644</td>
-        <td class="name"><a href="forster-reading.html" lang="fr">Les voyes de prudence</a><span class="where">Sir Richard Forster, 13 May 1644 · AD Val-d'Oise, 68 H 8</span></td>
-        <td class="st"><span class="pill verified">Verified</span><span class="note">read earlier by Lasry and by Biermann</span></td>
-        <td class="sum">A ciphered passage in a letter by the treasurer of Henrietta Maria's household: counsel that preserving one's life is no failing before God. Mixed letter-and-number homophonic substitution, 207 symbols, three repairs. George Lasry and Norbert Biermann had read it earlier, and Robert Pitt published a key on 14 September 2026.</td>
-        <td class="links"><a href="forster-reading.html">Ciphertext, French and English</a> · With the 37 cipher words and the key. <a href="{REPO}/tree/main/forster-1644">Write-up, solver and verification</a>.</td>
+      <tr class="solved">
+        <td class="yr">1640</td>
+        <td class="name"><a href="ferdinand-reading.html#letter-1640">A hundred thousand florins for Cologne</a><span class="where">Ferdinand III, Vienna, to the Cardinal-Infante Ferdinand, 22 February 1640 · DECODE R1890</span></td>
+        <td class="st"><span class="pill solved">Deciphered</span><span class="note">165 of 172 cipher words</span></td>
+        <td class="sum">The Emperor sends Hatzfeld to Cologne to raise troops against new levies in the Westphalian Circle, and asks for a hundred thousand florins to pay for them. The alphabet comes from the 1635 letter and the syllable signs from this one.</td>
+        <td class="links"><a href="ferdinand-reading.html#letter-1640">Cipher rows, Latin and English</a> · <a href="{REPO}/tree/main/ferdinand-1635-1640">Key evidence, sign check and decoder</a>.</td>
       </tr>
       <tr class="solved">
         <td class="yr">1653</td>
@@ -377,68 +377,12 @@ def index():
         <td class="sum">Paulus van de Perre’s twenty ciphered runs, left as numbers in the intercepted English translations: a reasonable disposition to negotiate, the government awaiting orders with impatience, Harrison and the Anabaptists losing influence, the new Council of State “reckoned to our advantage”, ten ships run, want of masts. A 22-letter alphabetical substitution recovered from the printed digits; Birch’s English glosses agree, and they supply five code meanings. In the earliest letter: “a character to open a lockt chest, <em lang="nl">ick segghe een cijffer</em>”, I mean a cipher.</td>
         <td class="links"><a href="vandeperre-reading.html">Digits, Dutch and English</a> · <a href="{REPO}/tree/main/vande-perre-1653">Write-up, transcription, key, verification</a>.</td>
       </tr>
-      <tr class="verified">
-        <td class="yr">1682</td>
-        <td class="name"><a href="dorffler-reading.html">A Swedish resident’s despatch from Kraków</a><span class="where">Simon Dörffler to Charles XI, 6 December 1682 · Riksarkivet, Diplomatica Polonica 19/100, image 303 right</span></td>
-        <td class="st"><span class="pill verified">Verified</span><span class="note">116 of 122 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
-        <td class="sum">One page of a despatch in a numeric code whose original key survives in Stockholm. Dörffler reports that the Imperial ministers at Vienna openly gave out a triple alliance of the Emperor, Sweden and Poland as concluded, alarming the French minister Sébeville, while the Imperial resident kept the Polish talks secret. Six words do not read as written.</td>
-        <td class="links"><a href="dorffler-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1682">Write-up, transcription, key, scripts</a>.</td>
-      </tr>
-      <tr class="verified">
-        <td class="yr">1683</td>
-        <td class="name"><a href="dorffler1683-03-reading.html">The Treasurer’s wife and the burned cipher</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 5 March 1683 · Riksarkivet, Diplomatica Polonica 19/100, image 326 right</span></td>
-        <td class="st"><span class="pill verified">Verified</span><span class="note">197 of 202 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
-        <td class="sum">One page from the middle of a despatch in the same code, read with the surviving key. The Crown Treasurer’s wife drives to the Grand Chancellor and says she threw the cipher that was asked for into the fire with other papers three weeks ago; told that the letter is only fourteen days old, she has no answer. The Imperial ambassador concludes that the King must have the key to the letter. The talk Dörffler reports is that the Treasurer wrote that the King would hardly live two more years and that France should think in time of someone who would depend on it. Five words do not read, one of them begun in the binding fold of the facing page.</td>
-        <td class="links"><a href="dorffler1683-03-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1683-03">Write-up, transcription, key, scripts</a>.</td>
-      </tr>
-      <tr class="verified">
-        <td class="yr">1683</td>
-        <td class="name"><a href="dorffler1683-reading.html">Swedish troops through Lithuania, on a pretext</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 18 June 1683 · Riksarkivet, Diplomatica Polonica 19/100, image 386 right</span></td>
-        <td class="st"><span class="pill verified">Verified</span><span class="note">118 of 123 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
-        <td class="sum">The closing page of a despatch in the same code, read with the surviving key. Sapieha has signed with a clause refusing Swedish troops passage through Lithuania. The advice Dörffler reports: let Sweden give out that it is coming to help Poland against the Turk, and once the troops are in Poland, say they must turn back against Brandenburg and Denmark, so that the expedition to Prussia can go forward.</td>
-        <td class="links"><a href="dorffler1683-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1683">Write-up, transcription, key, scripts</a>.</td>
-      </tr>
-      <tr class="verified">
-        <td class="yr">1684</td>
-        <td class="name"><a href="dorffler1684-reading.html">The post day moved at Lemberg</a><span class="where">Simon Dörffler to Charles XI, Kraków, 9 December 1684 · Riksarkivet, Diplomatica Polonica 19/101, image 209 right</span></td>
-        <td class="st"><span class="pill verified">Verified</span><span class="note">45 of 46 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
-        <td class="sum">The one cipher passage of a despatch in the same code, read with the surviving key. The Polish court has moved the Lemberg post from Wednesday to Monday, and Dörffler reports why it is thought to have done so: to delay the letters of the foreign ministers there, because the court no longer likes what is done at Jaworów or Żółkiew to come out in Vienna at once. The despatch to the Chancellor of the same day carries the same passage, group for group.</td>
-        <td class="links"><a href="dorffler1684-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1684">Write-up, transcription, key, scripts</a>.</td>
-      </tr>
-      <tr class="verified">
-        <td class="yr">1690</td>
-        <td class="name"><a href="dorffler1690-reading.html">Who is breaking the Diet</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 14 February 1690 · Riksarkivet, Diplomatica Polonica 19/103, image 17 right</span></td>
-        <td class="st"><span class="pill verified">Verified</span><span class="note">50 of 50 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
-        <td class="sum">The one cipher passage of a despatch in the same code, read with the surviving key. Dörffler names those he says are working together against the Diet: the Crown Hetman with the Sapiehas, the Crown Marshal, the Voivodes of Posen and Płock and others. It will be a great wonder, he writes, if the King can thwart them all and bring the Diet to its end. Four groups stand in the margin, placed by a sign above the line.</td>
-        <td class="links"><a href="dorffler1690-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1690">Write-up, transcription, key, scripts</a>.</td>
-      </tr>
-      <tr class="verified">
-        <td class="yr">1689</td>
-        <td class="name"><a href="dorffler1689-reading.html">Brandenburg, Prussia and the treaty of Altona</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 22 July 1689 · Riksarkivet, Diplomatica Polonica 19/102, images 540 right and 541 left</span></td>
-        <td class="st"><span class="pill verified">Verified</span><span class="note">113 of 121 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
-        <td class="sum">All the cipher of a despatch in the same code as the page of 1682, read with the surviving key. Dörffler is to go carefully in what touches the Elector of Brandenburg at the Polish court; the lords and the King have declared themselves on the security of Ducal Prussia; and the distrust over Brandenburg’s conduct in the Holstein affair is lifted by the treaty of Altona. Five words are garbled in the cipher itself.</td>
-        <td class="links"><a href="dorffler1689-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1689">Write-up, transcription, key, scripts</a>.</td>
-      </tr>
-      <tr class="verified">
-        <td class="yr">1685</td>
-        <td class="name"><a href="dorffler1685-reading.html">No French queen in Poland</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 9 March 1685 · Riksarkivet, Diplomatica Polonica 19/101, image 277 right</span></td>
-        <td class="st"><span class="pill verified">Verified</span><span class="note">202 of 210 cipher words, with four more that rest on a doubtful digit; 199 if three one-digit slips that two reviewing models disagree on are left out; the Stockholm clerk’s decipherment stands between the lines</span></td>
-        <td class="sum">One page from the middle of a despatch in the same code, read with the surviving key. Dörffler declines to buy friends at his King’s cost. He is then told that the Queen, prompted by Béthune, is pushing an embassy to France, on the pretext that Poland cannot raise infantry enough for the campaign, and that its real aim is to marry Prince Jakub to Mademoiselle de Bourbon. The Emperor and his allies should offer eight to ten thousand men instead, and Dörffler is asked whether he has orders to work against a French queen in Poland. Ten words read only with one digit changed.</td>
-        <td class="links"><a href="dorffler1685-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1685">Write-up, transcription, key, scripts</a>.</td>
-      </tr>
-      <tr class="verified">
-        <td class="yr">1689</td>
-        <td class="name"><a href="dorffler1689-03-reading.html">Ready money for the Lithuanian Grand Hetman</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 25 March 1689 · Riksarkivet, Diplomatica Polonica 19/102, image 468 right</span></td>
-        <td class="st"><span class="pill verified">Verified</span><span class="note">in part: 125 of 143 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
-        <td class="sum">One page from the middle of a despatch in the same code, read in part with the surviving key. At a conference the Imperial minister Zierowski reports that the Lithuanian Grand Hetman still upholds the Pfalzgräfin’s cause but may give way to the King in the end, and urges the neighbouring powers to help him with an advance of ready money, not with troops. Eleven words do not read, three of them at an ink blot, and seven more rest on a doubtful digit.</td>
-        <td class="links"><a href="dorffler1689-03-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1689-03">Write-up, transcription, key, scripts</a>.</td>
-      </tr>
-      <tr class="verified">
-        <td class="yr">1689</td>
-        <td class="name"><a href="dorffler1689-04-reading.html">A subsidy for the Lithuanian Hetman</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 15 April 1689 · Riksarkivet, Diplomatica Polonica 19/102, image 483 right</span></td>
-        <td class="st"><span class="pill verified">Verified</span><span class="note">in part: 189 of 212 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
-        <td class="sum">One page from the middle of a despatch in the same code, read in part with the surviving key. The court’s favourites say the King must call out the nobility and hold a Diet in the field, by which he is feared to mean the enthronement of his son. The Imperial and Electoral ministers want the Lithuanian Hetman, almost the only one left standing against it, helped with a subsidy so that he can break up the dietines. Thirteen words do not read and eight more rest on a doubtful digit.</td>
-        <td class="links"><a href="dorffler1689-04-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1689-04">Write-up, transcription, key, scripts</a>.</td>
+      <tr class="solved">
+        <td class="yr">1758</td>
+        <td class="name"><a href="starhemberg-reading.html" lang="de">Chiffre aus Paris</a><span class="where">Starhemberg, Paris, 23 May 1758 · Manuscript collation</span></td>
+        <td class="st"><span class="pill solved">Deciphered</span><span class="note">182 of 190 cipher words</span></td>
+        <td class="sum">A letter about bringing Spain into the Seven Years’ War, read from end to end with the surviving 1752 key. Farinelli’s statement to the recipient agrees with Wall’s to the French ambassador, and raises hopes that ceding Minorca would bring Spain in. The clerk enciphered from a copy of the key with copying errors, and the letter repeats them.</td>
+        <td class="links"><a href="starhemberg-reading.html">Cipher rows, German and English</a> · <a href="{REPO}/tree/main/starhemberg-1758">Write-up, keys, scripts and audit</a>.</td>
       </tr>
       <tr class="substantial">
         <td class="yr">1513</td>
@@ -446,6 +390,13 @@ def index():
         <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">659 of 755 cipher words, and 32 more probable</span></td>
         <td class="sum">Louis XII has ordered Monsieur de Bourbon into Burgundy with lances and Landsknechte. News of a rout overturns a plan Acciaiuoli had been discussing; the king is torn between fear of the Swiss and anger at people who yielded to the English, sends word to the pope that he will fight if the Swiss move, and the prelates are to leave for Rome after All Saints. Acciaiuoli’s own key survives as Gabbrielli’s no. 120 and gives nearly every value. Most of the 54 words still open are off by one small raised figure; codes 15, 26 and 47 are unidentified.</td>
         <td class="links"><a href="{REPO}/tree/main/amiens-1513#reading">Italian and English</a> · <a href="{REPO}/tree/main/amiens-1513">Write-up, key, transcriptions, scripts</a>.</td>
+      </tr>
+      <tr class="substantial">
+        <td class="yr">1530</td>
+        <td class="name"><a href="gramont-reading.html">The Pope, the King and besieged Florence</a><span class="where">Gabriel de Gramont, Rome, to Francis I and to Villandry, 20 May 1530 · BnF, français 2980, nos. 21 and 22</span></td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">to Villandry, 122 of 132 cipher words; to the King, 383 of 439</span></td>
+        <td class="sum">The French ambassador explains that his other letters were written to content someone else, reports that Clement VII talks of going to Avignon, and advises the King either to hold Florence openly or to help its defenders in secret. George Lasry’s table of 2023 gives most of the cipher; letters deciphered by the recipient’s clerk supply many of the missing signs.</td>
+        <td class="links"><a href="gramont-reading.html">French and English</a> · <a href="{REPO}/tree/main/gramont-1530">Write-up, transcriptions and key</a>.</td>
       </tr>
       <tr class="substantial">
         <td class="yr">1544</td>
@@ -469,46 +420,11 @@ def index():
         <td class="links"><a href="ottobon-reading.html">Page-by-page reading</a> · Manuscript images, Italian and English side by side. <a href="{REPO}/tree/main/ottobon-1589">Write-up, transcription, key excerpt and decoder</a>.</td>
       </tr>
       <tr class="substantial">
-        <td class="yr">1634</td>
-        <td class="name"><a href="ferdinand-reading.html">Ferdinand correspondence</a><span class="where">Stuttgart / Brussels, 28 October 1634 and 16 November 1635 · with the 1640 letter on the same page</span></td>
-        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">1635 has a surviving draft, 62 of 74 cipher words; 1634 has unresolved passages</span></td>
-        <td class="sum">A French Rhine expedition, and winter quarters at Trier. The 1634 letter is in a cipher of its own and has six unread stretches and three conjectural readings. A surviving Latin draft supplies the 1635 alphabet.</td>
-        <td class="links"><a href="ferdinand-reading.html">Three letters, their readings and evidence</a> · <a href="{REPO}/tree/main/ferdinand-1635-1640">Readings, key evidence, transcriptions and decoder</a>.</td>
-      </tr>
-      <tr class="substantial">
-        <td class="yr">1530</td>
-        <td class="name"><a href="gramont-reading.html">The Pope, the King and besieged Florence</a><span class="where">Gabriel de Gramont, Rome, to Francis I and to Villandry, 20 May 1530 · BnF, français 2980, nos. 21 and 22</span></td>
-        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">to Villandry, 122 of 132 cipher words; to the King, 383 of 439</span></td>
-        <td class="sum">The French ambassador explains that his other letters were written to content someone else, reports that Clement VII talks of going to Avignon, and advises the King either to hold Florence openly or to help its defenders in secret. George Lasry’s table of 2023 gives most of the cipher; letters deciphered by the recipient’s clerk supply many of the missing signs.</td>
-        <td class="links"><a href="gramont-reading.html">French and English</a> · <a href="{REPO}/tree/main/gramont-1530">Write-up, transcriptions and key</a>.</td>
-      </tr>
-      <tr class="substantial">
         <td class="yr">1593</td>
         <td class="name"><a href="nassau-ewsum-reading.html">Campaign dispatches around Coevorden and Groningen</a><span class="where">Willem Lodewijk van Nassau to Caspar van Ewsum, Leeuwarden, Wedde, Tolbert and Ommen, June 1593 – May 1594 · Groninger Archieven 696, inv. 201</span></td>
         <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">441 of 481 cipher words in seven letters; read independently; first read by Craig Vander Galien for Cyphersolver</span></td>
         <td class="sum">Seven military dispatches read with the box-and-dot key in the Koninklijk Huisarchief (A23-311). Willem Lodewijk writes of two demi-cannons to drive the enemy from Ruinen and Ter Klencke, guides through the marshes and for the road to Lingen, blocking the way to Groningen, holding Gramsbergen until the enemy brings up artillery, and scouts to warn Philips van Nassau, who is with the last convoy to Coevorden. The letter of 28 August 1593 reads without a gap.</td>
         <td class="links"><a href="nassau-ewsum-reading.html">Dutch, English and key</a> · <a href="{REPO}/tree/main/nassau-ewsum-1593">Write-up, transcriptions and key</a>.</td>
-      </tr>
-      <tr class="solved">
-        <td class="yr">1581</td>
-        <td class="name"><a href="{REPO}/blob/main/mendoza-1581/1414-093/reading.md">The King’s postmaster in Genoa</a><span class="where">Pedro de Mendoza, Genoa, to Philip II, 4 August 1581 · AGS Estado 1414, no. 93</span></td>
-        <td class="st"><span class="pill solved">Deciphered</span><span class="note">875 of 906 cipher words</span></td>
-        <td class="sum">The Republic has banished the King’s postmaster, Nicolò Fabiano, to please its own. Mendoza protests to the Senate, and two hours later the banishment is lifted. He asks that all despatches of the King’s ministers pass through the King’s own postmaster. Gian Andrea Doria’s letter on Fabiano’s behalf, which Mendoza enclosed, survives next to it in clear. Read with the published key of a cipher of Philip II and six values added.</td>
-        <td class="links"><a href="{REPO}/blob/main/mendoza-1581/1414-093/reading.md">Spanish and English</a> · <a href="{REPO}/tree/main/mendoza-1581">Write-up, transcription and key</a>.</td>
-      </tr>
-      <tr class="solved">
-        <td class="yr">1640</td>
-        <td class="name"><a href="ferdinand-reading.html#letter-1640">A hundred thousand florins for Cologne</a><span class="where">Ferdinand III, Vienna, to the Cardinal-Infante Ferdinand, 22 February 1640 · DECODE R1890</span></td>
-        <td class="st"><span class="pill solved">Deciphered</span><span class="note">165 of 172 cipher words</span></td>
-        <td class="sum">The Emperor sends Hatzfeld to Cologne to raise troops against new levies in the Westphalian Circle, and asks for a hundred thousand florins to pay for them. The alphabet comes from the 1635 letter and the syllable signs from this one.</td>
-        <td class="links"><a href="ferdinand-reading.html#letter-1640">Cipher rows, Latin and English</a> · <a href="{REPO}/tree/main/ferdinand-1635-1640">Key evidence, sign check and decoder</a>.</td>
-      </tr>
-      <tr class="solved">
-        <td class="yr">1758</td>
-        <td class="name"><a href="starhemberg-reading.html" lang="de">Chiffre aus Paris</a><span class="where">Starhemberg, Paris, 23 May 1758 · Manuscript collation</span></td>
-        <td class="st"><span class="pill solved">Deciphered</span><span class="note">182 of 190 cipher words</span></td>
-        <td class="sum">A letter about bringing Spain into the Seven Years’ War, read from end to end with the surviving 1752 key. Farinelli’s statement to the recipient agrees with Wall’s to the French ambassador, and raises hopes that ceding Minorca would bring Spain in. The clerk enciphered from a copy of the key with copying errors, and the letter repeats them.</td>
-        <td class="links"><a href="starhemberg-reading.html">Cipher rows, German and English</a> · <a href="{REPO}/tree/main/starhemberg-1758">Write-up, keys, scripts and audit</a>.</td>
       </tr>
       <tr class="substantial">
         <td class="yr">1624</td>
@@ -516,6 +432,13 @@ def index():
         <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">securely read: 81.2% and 52.8%</span></td>
         <td class="sum">An English codebreaker’s working copies of two intercepted letters in a three-figure syllabic cipher, anonymous and undated on the sheets. Read through, they are the Senate’s orders about Captain Scot and the colonels Thinen and Ver, and Valaresso’s report on the French marriage; the Calendar of State Papers, Venice, has English summaries of both. The Senate adds that Contarini’s dispatches, sent in a large packet under a false name, now arrive unopened. Five code groups are open and 35 words rest on inferred values, edits or doubted digits.</td>
         <td class="links"><a href="{REPO}/blob/main/venetian-cifer-1624/reading-r664.txt">Italian</a> · <a href="{REPO}/blob/main/venetian-cifer-1624/translation-en.md">English</a> · <a href="{REPO}/tree/main/venetian-cifer-1624">Write-up, transcription, key, scripts</a>.</td>
+      </tr>
+      <tr class="substantial">
+        <td class="yr">1634</td>
+        <td class="name"><a href="ferdinand-reading.html">Ferdinand correspondence</a><span class="where">Stuttgart / Brussels, 28 October 1634 and 16 November 1635 · with the 1640 letter on the same page</span></td>
+        <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">1635 has a surviving draft, 62 of 74 cipher words; 1634 has unresolved passages</span></td>
+        <td class="sum">A French Rhine expedition, and winter quarters at Trier. The 1634 letter is in a cipher of its own and has six unread stretches and three conjectural readings. A surviving Latin draft supplies the 1635 alphabet.</td>
+        <td class="links"><a href="ferdinand-reading.html">Three letters, their readings and evidence</a> · <a href="{REPO}/tree/main/ferdinand-1635-1640">Readings, key evidence, transcriptions and decoder</a>.</td>
       </tr>
       <tr class="substantial">
         <td class="yr">1901</td>
@@ -560,6 +483,13 @@ def index():
         <td class="links"><a href="{REPO}/blob/main/mantua-1524/reading.md">Italian and English, leaf by leaf</a> · <a href="{REPO}/tree/main/mantua-1524">Write-up, key, transcriptions and tests</a>.</td>
       </tr>
       <tr class="partial">
+        <td class="yr">1646</td>
+        <td class="name"><a href="{REPO}/tree/main/royalist-1646">Intercepted royalist letters</a><span class="where">May 1646 · BL Add MS 72438 ff. 9-10</span></td>
+        <td class="st"><span class="pill partial">Partial</span><span class="note">one letter of two, 280 of 399 cipher words</span></td>
+        <td class="sum">On 13 May Sir Edward Nicholas writes to Charles I from besieged Oxford: Fairfax has finished his bridge at Marston and offers honourable terms, and no word has come from the King since he left. The cipher is that of the King's letters to Nicholas printed with Evelyn's correspondence. warrofua read the letter in part for Cyphersolver in December 2026. The second letter, of 21 May, is in another cipher and is not read.</td>
+        <td class="links"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/charlesi1646nicholas/reading.md">Reading at Cyphersolver</a> · <a href="{REPO}/tree/main/royalist-1646">Notes and transcriptions</a>.</td>
+      </tr>
+      <tr class="partial">
         <td class="yr">1919</td>
         <td class="name"><a href="{REPO}/tree/main/chicherin-1919-316#reading">An appeal over Poland to the workers of the Entente</a><span class="where">Georgy Chicherin to Maxim Litvinov in Copenhagen, cable of 20 December 1919 · Polish intercepts, CAW-WBH I.301.8.653/2, radio no. 316</span></td>
         <td class="st"><span class="pill partial">Partial</span><span class="note">55 of 315 cipher words in the two parts read; six of the 27 columns of each were never taken down</span></td>
@@ -572,13 +502,6 @@ def index():
         <td class="st"><span class="pill partial">Partial</span><span class="note">25 of 71 cipher words; the key is complete</span></td>
         <td class="sum">A Soviet diplomatic radiogram in Russian, in a 25-column transposition whose order was found from the ciphertext alone. As far as it can be read, it appears to report a record of a report by Lenin about some American agreement in Siberia, the arrest of a French communist in Warsaw, and an instruction to the Entente control commission in Berlin to keep a close watch on Russian communists in Germany. The one copy found has a wrong letter in many words, so 46 of the 71 words are not securely read, and much of this summary rests on words the sense supplies.</td>
         <td class="links"><a href="{REPO}/tree/main/kopp-1920-483#reading">Russian and English</a> · <a href="{REPO}/tree/main/kopp-1920-483">Write-up, transcription, key, scripts</a>.</td>
-      </tr>
-      <tr class="partial">
-        <td class="yr">1646</td>
-        <td class="name"><a href="{REPO}/tree/main/royalist-1646">Intercepted royalist letters</a><span class="where">May 1646 · BL Add MS 72438 ff. 9-10</span></td>
-        <td class="st"><span class="pill partial">Partial</span><span class="note">one letter of two, 280 of 399 cipher words</span></td>
-        <td class="sum">On 13 May Sir Edward Nicholas writes to Charles I from besieged Oxford: Fairfax has finished his bridge at Marston and offers honourable terms, and no word has come from the King since he left. The cipher is that of the King's letters to Nicholas printed with Evelyn's correspondence. warrofua read the letter in part for Cyphersolver in December 2026. The second letter, of 21 May, is in another cipher and is not read.</td>
-        <td class="links"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/charlesi1646nicholas/reading.md">Reading at Cyphersolver</a> · <a href="{REPO}/tree/main/royalist-1646">Notes and transcriptions</a>.</td>
       </tr>
       <tr class="open">
         <td class="yr">1782</td>
@@ -597,33 +520,120 @@ def index():
     </tbody>
   </table>
 </section>
+
+<section class="ledger" aria-labelledby="verified">
+  <header class="entry"><h2 id="verified">Verified</h2><p class="where">Texts that had already been deciphered, most of them by the recipient’s clerks.</p></header>
+  <table class="ciphers" aria-labelledby="verified">
+    <thead><tr><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th>Status</th><th>What it says</th><th>Read</th></tr></thead>
+    <tbody>
+      <tr class="verified">
+        <td class="yr">1581</td>
+        <td class="name"><a href="{REPO}/blob/main/mendoza-1581/1414-004/reading.md">Alençon’s agent and the jewels</a><span class="where">Pedro de Mendoza, Genoa, to Philip II, 7 January and 29 April 1581 · AGS Estado 1414, nos. 4 and 54</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">405 of 418 and 314 of 317 cipher words; deciphered by the King’s clerks in nos. 7 and 55</span></td>
+        <td class="sum">In January a Frenchman in the service of the Duke of Alençon tries to borrow money in Genoa on jewels. He says that Alençon means to visit Saluzzo in disguise and wants to break into war, and that the King of France, his brother, holds him back. In April Dom António’s credit has collapsed in Genoa, and a man of the Grand Duke of Tuscany has spent three days secretly inspecting the city before its government knew.</td>
+        <td class="links">Spanish and English: <a href="{REPO}/blob/main/mendoza-1581/1414-004/reading.md">January</a>, <a href="{REPO}/blob/main/mendoza-1581/1414-054/reading.md">April</a> · <a href="{REPO}/tree/main/mendoza-1581">Write-up, transcriptions and key</a>.</td>
+      </tr>
+      <tr class="verified">
+        <td class="yr">1644</td>
+        <td class="name"><a href="forster-reading.html" lang="fr">Les voyes de prudence</a><span class="where">Sir Richard Forster, 13 May 1644 · AD Val-d'Oise, 68 H 8</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">read earlier by Lasry and by Biermann</span></td>
+        <td class="sum">A ciphered passage in a letter by the treasurer of Henrietta Maria's household: counsel that preserving one's life is no failing before God. Mixed letter-and-number homophonic substitution, 207 symbols, three repairs. George Lasry and Norbert Biermann had read it earlier, and Robert Pitt published a key on 14 September 2026.</td>
+        <td class="links"><a href="forster-reading.html">Ciphertext, French and English</a> · With the 37 cipher words and the key. <a href="{REPO}/tree/main/forster-1644">Write-up, solver and verification</a>.</td>
+      </tr>
+      <tr class="verified">
+        <td class="yr">1682</td>
+        <td class="name"><a href="dorffler-reading.html">A Swedish resident’s despatch from Kraków</a><span class="where">Simon Dörffler to Charles XI, 6 December 1682 · Riksarkivet, Diplomatica Polonica 19/100, image 303 right</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">116 of 122 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
+        <td class="sum">One page of a despatch in a numeric code whose original key survives in Stockholm. Dörffler reports that the Imperial ministers at Vienna openly gave out a triple alliance of the Emperor, Sweden and Poland as concluded, alarming the French minister Sébeville, while the Imperial resident kept the Polish talks secret. Six words do not read as written.</td>
+        <td class="links"><a href="dorffler-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1682">Write-up, transcription, key, scripts</a>.</td>
+      </tr>
+      <tr class="verified">
+        <td class="yr">1683</td>
+        <td class="name"><a href="dorffler1683-03-reading.html">The Treasurer’s wife and the burned cipher</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 5 March 1683 · Riksarkivet, Diplomatica Polonica 19/100, image 326 right</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">197 of 202 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
+        <td class="sum">One page from the middle of a despatch in the same code, read with the surviving key. The Crown Treasurer’s wife drives to the Grand Chancellor and says she threw the cipher that was asked for into the fire with other papers three weeks ago; told that the letter is only fourteen days old, she has no answer. The Imperial ambassador concludes that the King must have the key to the letter. The talk Dörffler reports is that the Treasurer wrote that the King would hardly live two more years and that France should think in time of someone who would depend on it. Five words do not read, one of them begun in the binding fold of the facing page.</td>
+        <td class="links"><a href="dorffler1683-03-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1683-03">Write-up, transcription, key, scripts</a>.</td>
+      </tr>
+      <tr class="verified">
+        <td class="yr">1683</td>
+        <td class="name"><a href="dorffler1683-reading.html">Swedish troops through Lithuania, on a pretext</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 18 June 1683 · Riksarkivet, Diplomatica Polonica 19/100, image 386 right</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">118 of 123 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
+        <td class="sum">The closing page of a despatch in the same code, read with the surviving key. Sapieha has signed with a clause refusing Swedish troops passage through Lithuania. The advice Dörffler reports: let Sweden give out that it is coming to help Poland against the Turk, and once the troops are in Poland, say they must turn back against Brandenburg and Denmark, so that the expedition to Prussia can go forward.</td>
+        <td class="links"><a href="dorffler1683-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1683">Write-up, transcription, key, scripts</a>.</td>
+      </tr>
+      <tr class="verified">
+        <td class="yr">1684</td>
+        <td class="name"><a href="dorffler1684-reading.html">The post day moved at Lemberg</a><span class="where">Simon Dörffler to Charles XI, Kraków, 9 December 1684 · Riksarkivet, Diplomatica Polonica 19/101, image 209 right</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">45 of 46 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
+        <td class="sum">The one cipher passage of a despatch in the same code, read with the surviving key. The Polish court has moved the Lemberg post from Wednesday to Monday, and Dörffler reports why it is thought to have done so: to delay the letters of the foreign ministers there, because the court no longer likes what is done at Jaworów or Żółkiew to come out in Vienna at once. The despatch to the Chancellor of the same day carries the same passage, group for group.</td>
+        <td class="links"><a href="dorffler1684-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1684">Write-up, transcription, key, scripts</a>.</td>
+      </tr>
+      <tr class="verified">
+        <td class="yr">1685</td>
+        <td class="name"><a href="dorffler1685-reading.html">No French queen in Poland</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 9 March 1685 · Riksarkivet, Diplomatica Polonica 19/101, image 277 right</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">202 of 210 cipher words, with four more that rest on a doubtful digit; 199 if three one-digit slips that two reviewing models disagree on are left out; the Stockholm clerk’s decipherment stands between the lines</span></td>
+        <td class="sum">One page from the middle of a despatch in the same code, read with the surviving key. Dörffler declines to buy friends at his King’s cost. He is then told that the Queen, prompted by Béthune, is pushing an embassy to France, on the pretext that Poland cannot raise infantry enough for the campaign, and that its real aim is to marry Prince Jakub to Mademoiselle de Bourbon. The Emperor and his allies should offer eight to ten thousand men instead, and Dörffler is asked whether he has orders to work against a French queen in Poland. Ten words read only with one digit changed.</td>
+        <td class="links"><a href="dorffler1685-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1685">Write-up, transcription, key, scripts</a>.</td>
+      </tr>
+      <tr class="verified">
+        <td class="yr">1689</td>
+        <td class="name"><a href="dorffler1689-reading.html">Brandenburg, Prussia and the treaty of Altona</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 22 July 1689 · Riksarkivet, Diplomatica Polonica 19/102, images 540 right and 541 left</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">113 of 121 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
+        <td class="sum">All the cipher of a despatch in the same code as the page of 1682, read with the surviving key. Dörffler is to go carefully in what touches the Elector of Brandenburg at the Polish court; the lords and the King have declared themselves on the security of Ducal Prussia; and the distrust over Brandenburg’s conduct in the Holstein affair is lifted by the treaty of Altona. Five words are garbled in the cipher itself.</td>
+        <td class="links"><a href="dorffler1689-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1689">Write-up, transcription, key, scripts</a>.</td>
+      </tr>
+      <tr class="verified">
+        <td class="yr">1689</td>
+        <td class="name"><a href="dorffler1689-03-reading.html">Ready money for the Lithuanian Grand Hetman</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 25 March 1689 · Riksarkivet, Diplomatica Polonica 19/102, image 468 right</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">in part: 125 of 143 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
+        <td class="sum">One page from the middle of a despatch in the same code, read in part with the surviving key. At a conference the Imperial minister Zierowski reports that the Lithuanian Grand Hetman still upholds the Pfalzgräfin’s cause but may give way to the King in the end, and urges the neighbouring powers to help him with an advance of ready money, not with troops. Eleven words do not read, three of them at an ink blot, and seven more rest on a doubtful digit.</td>
+        <td class="links"><a href="dorffler1689-03-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1689-03">Write-up, transcription, key, scripts</a>.</td>
+      </tr>
+      <tr class="verified">
+        <td class="yr">1689</td>
+        <td class="name"><a href="dorffler1689-04-reading.html">A subsidy for the Lithuanian Hetman</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 15 April 1689 · Riksarkivet, Diplomatica Polonica 19/102, image 483 right</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">in part: 189 of 212 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
+        <td class="sum">One page from the middle of a despatch in the same code, read in part with the surviving key. The court’s favourites say the King must call out the nobility and hold a Diet in the field, by which he is feared to mean the enthronement of his son. The Imperial and Electoral ministers want the Lithuanian Hetman, almost the only one left standing against it, helped with a subsidy so that he can break up the dietines. Thirteen words do not read and eight more rest on a doubtful digit.</td>
+        <td class="links"><a href="dorffler1689-04-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1689-04">Write-up, transcription, key, scripts</a>.</td>
+      </tr>
+      <tr class="verified">
+        <td class="yr">1690</td>
+        <td class="name"><a href="dorffler1690-reading.html">Who is breaking the Diet</a><span class="where">Simon Dörffler to Charles XI, Warsaw, 14 February 1690 · Riksarkivet, Diplomatica Polonica 19/103, image 17 right</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">50 of 50 cipher words; the Stockholm clerk’s decipherment stands between the lines</span></td>
+        <td class="sum">The one cipher passage of a despatch in the same code, read with the surviving key. Dörffler names those he says are working together against the Diet: the Crown Hetman with the Sapiehas, the Crown Marshal, the Voivodes of Posen and Płock and others. It will be a great wonder, he writes, if the King can thwart them all and bring the Diet to its end. Four groups stand in the margin, placed by a sign above the line.</td>
+        <td class="links"><a href="dorffler1690-reading.html">Code groups, German and English</a> · <a href="{REPO}/tree/main/dorffler-1690">Write-up, transcription, key, scripts</a>.</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
 <script>
 (function () {{
   // Status sorts by how far a cipher is read; year breaks ties, and status breaks ties when sorting by year.
-  var RANK = {{ solved: 0, verified: 1, substantial: 2, partial: 3, open: 4 }};
-  var table = document.querySelector("table.ciphers");
-  var body = table.tBodies[0];
-  var rows = Array.prototype.slice.call(body.rows);
+  var RANK = {{ solved: 0, substantial: 1, partial: 2, open: 3 }};
   function year(r) {{ return parseInt(r.querySelector("td.yr").textContent, 10) || 0; }}
   function rank(r) {{ return r.className in RANK ? RANK[r.className] : 9; }}
   var KEYS = {{ year: [year, rank], status: [rank, year] }};
-  var current = {{ key: "status", dir: 1 }};
-  function sort(key, dir) {{
-    var fns = KEYS[key];
-    rows.sort(function (a, b) {{
-      return dir * (fns[0](a) - fns[0](b)) || fns[1](a) - fns[1](b);
-    }}).forEach(function (r) {{ body.appendChild(r); }});
-    Array.prototype.forEach.call(table.querySelectorAll("th.sortable"), function (th) {{
-      var mine = th.querySelector("button").dataset.key === key;
-      if (mine) th.setAttribute("aria-sort", dir > 0 ? "ascending" : "descending");
-      else th.removeAttribute("aria-sort");
-    }});
-    current = {{ key: key, dir: dir }};
-  }}
-  Array.prototype.forEach.call(table.querySelectorAll("button.sort"), function (b) {{
-    b.addEventListener("click", function () {{
-      var key = b.dataset.key;
-      sort(key, current.key === key ? -current.dir : 1);
+  Array.prototype.forEach.call(document.querySelectorAll("table.ciphers"), function (table) {{
+    var body = table.tBodies[0];
+    var rows = Array.prototype.slice.call(body.rows);
+    var current = {{ key: table.querySelector("th[aria-sort] button").dataset.key, dir: 1 }};
+    function sort(key, dir) {{
+      var fns = KEYS[key];
+      rows.sort(function (a, b) {{
+        return dir * (fns[0](a) - fns[0](b)) || fns[1](a) - fns[1](b);
+      }}).forEach(function (r) {{ body.appendChild(r); }});
+      Array.prototype.forEach.call(table.querySelectorAll("th.sortable"), function (th) {{
+        var mine = th.querySelector("button").dataset.key === key;
+        if (mine) th.setAttribute("aria-sort", dir > 0 ? "ascending" : "descending");
+        else th.removeAttribute("aria-sort");
+      }});
+      current = {{ key: key, dir: dir }};
+    }}
+    Array.prototype.forEach.call(table.querySelectorAll("button.sort"), function (b) {{
+      b.addEventListener("click", function () {{
+        var key = b.dataset.key;
+        sort(key, current.key === key ? -current.dir : 1);
+      }});
     }});
   }});
 }})();
