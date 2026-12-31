@@ -175,8 +175,9 @@ Say plainly when a result is a partial that cannot improve, and what new evidenc
 
 **Here.** A target folder has a `README.md`, the frozen transcription, the key, and a `verify.py` or
 `decode.py` with a line in `.github/workflows/ci.yml`. Update `TARGETS.md`, the root `README.md` and
-`docs/_build_site.py`: an index row and the legend counts, plus a reading page when there is enough
-connected text to read side by side. Failed attempts get a folder or a `TARGETS.md` row too. Then:
+`docs/_build_site.py`: an index row (a "Verified" one goes in the second table) and the legend counts,
+plus a reading page when there is enough connected text to read side by side. Failed attempts get a
+folder or a `TARGETS.md` row too. Then:
 
     uv run python docs/_build_site.py && uv run pytest -q    # build first: the tests read docs/index.html
 

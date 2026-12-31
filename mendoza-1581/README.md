@@ -1,6 +1,6 @@
 # Pedro de Mendoza, Genoa, to Philip II, 1581: three letters in cipher
 
-Archivo General de Simancas, Estado, legajo 1414, nos. 4, 54 and 93 (PARES: [no. 4](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549587), [no. 54](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550149), [no. 93](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550453)). Pedro de Mendoza was the King's ambassador to the Republic of Genoa. PARES catalogues the three as *cifrada*, and they belong to Cyphersolver catalogue 754. The images are on PARES and are linked, not kept here.
+Archivo General de Simancas, Estado, legajo 1414, nos. 4, 54 and 93 (PARES: [no. 4](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549587), [no. 54](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550149), [no. 93](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550453)). Pedro de Mendoza was the King's ambassador to the Republic of Genoa. PARES catalogues the three as *cifrada*, and they belong to Cyphersolver catalogue 754. The images are on PARES and are linked, not kept here. Submitted to Cyphersolver as [#5570](https://github.com/dbourdeau/cyphersolver/pull/5570) on 30 December 2026.
 
 ## Result
 
@@ -30,7 +30,7 @@ Carlos Carnicer and Javier Marcos tell the story of Fabiano's banishment and ret
 
 The cipher is the one S. Tomokiyo prints as Philip II's [Cp.30](https://cryptiana.web.fc2.com/code/spanish3.htm), after Devos. [`key.tsv`](key.tsv) is Brice Dudout's table of it, made for a Genoa letter of 1580 ([Cyphersolver, genova1580](https://github.com/dbourdeau/cyphersolver/tree/main/targets/genova1580)). A number or letter gives a consonant or a vowel. The mark after it gives the vowel that follows, the mark above it closes the syllable, and two dots double the consonant.
 
-[`key-additions.tsv`](key-additions.tsv) has the six values these letters add: `.7` *ch*; `30` underlined *bl*, on the pattern of the other underlined numbers; the code words `60` *república* and `88` *señoría*; and `8` and `3` under a flourished bar, which are the figures themselves. Without them the counts are 397 in no. 4 (95.0%), 307 in no. 54 (96.8%) and 850 in no. 93 (93.8%).
+[`key-additions.tsv`](key-additions.tsv) has the six values these letters add: `.7` *ch*; `30` underlined *bl*, on the pattern of the other underlined numbers; the code words `60` *república* and `88` *señoría*; and `8` and `3` under a flourished bar, which are the figures themselves. The unread code `88` in Dudout's Genoa letter of 1580 is the same sign, and *señoría* fits there too. Without the six the counts are 397 in no. 4 (95.0%), 307 in no. 54 (96.8%) and 850 in no. 93 (93.8%).
 
 **107**, in no. 93, is a code word not in the table. Genoa granted to 107 the right to keep its post to Rome in the city. In the table 108 is *su Magestad* and 109 *su alteza*, so *su santidad*, the Pope, would fit. It is left as a hole.
 
