@@ -345,7 +345,7 @@ def index():
 </header>
 
 <section class="ledger">
-  <p class="legend"><span class="pill solved">Deciphered</span> 4 <span class="pill verified">Verified</span> 10 <span class="pill substantial">Substantially deciphered</span> 11 <span class="pill partial">Partial</span> 6 <span class="pill open">Open</span> 2</p>
+  <p class="legend"><span class="pill solved">Deciphered</span> 5 <span class="pill verified">Verified</span> 11 <span class="pill substantial">Substantially deciphered</span> 11 <span class="pill partial">Partial</span> 6 <span class="pill open">Open</span> 2</p>
   <table class="ciphers">
     <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
@@ -355,6 +355,13 @@ def index():
         <td class="st"><span class="pill solved">Deciphered</span></td>
         <td class="sum">Ordered to dismantle five castles, Bernardo questions whether Chianni can be relieved and whether his soldiers are really to plunder the inhabitants. A glossed December letter supplies values for 294 of the 339 cipher signs.</td>
         <td class="links"><a href="lorenzana-reading.html">Italian, English and cipher signs</a> · <a href="{REPO}/tree/main/lorenzana-1432">Key and verification</a>.</td>
+      </tr>
+      <tr class="verified">
+        <td class="yr">1581</td>
+        <td class="name"><a href="{REPO}/blob/main/mendoza-1581/1414-004/reading.md">Alençon’s agent and the jewels</a><span class="where">Pedro de Mendoza, Genoa, to Philip II, 7 January 1581 · AGS Estado 1414, no. 4</span></td>
+        <td class="st"><span class="pill verified">Verified</span><span class="note">405 of 416 cipher words; the archive holds a decipherment, not consulted</span></td>
+        <td class="sum">A Frenchman in the service of the Duke of Alençon tries to borrow money in Genoa on jewels. He tells a man who reports to the ambassador that Alençon means to visit Saluzzo in disguise and wants to break into war, and that the King of France, his brother, holds him back.</td>
+        <td class="links"><a href="{REPO}/blob/main/mendoza-1581/1414-004/reading.md">Spanish and English</a> · <a href="{REPO}/tree/main/mendoza-1581">Write-up, transcription and key</a>.</td>
       </tr>
       <tr class="verified">
         <td class="yr">1644</td>
@@ -481,6 +488,13 @@ def index():
         <td class="st"><span class="pill substantial">Substantially deciphered</span><span class="note">441 of 481 cipher words in seven letters; read independently; first read by Craig Vander Galien for Cyphersolver</span></td>
         <td class="sum">Seven military dispatches read with the box-and-dot key in the Koninklijk Huisarchief (A23-311). Willem Lodewijk writes of two demi-cannons to drive the enemy from Ruinen and Ter Klencke, guides through the marshes and for the road to Lingen, blocking the way to Groningen, holding Gramsbergen until the enemy brings up artillery, and scouts to warn Philips van Nassau, who is with the last convoy to Coevorden. The letter of 28 August 1593 reads without a gap.</td>
         <td class="links"><a href="nassau-ewsum-reading.html">Dutch, English and key</a> · <a href="{REPO}/tree/main/nassau-ewsum-1593">Write-up, transcriptions and key</a>.</td>
+      </tr>
+      <tr class="solved">
+        <td class="yr">1581</td>
+        <td class="name"><a href="{REPO}/blob/main/mendoza-1581/1414-093/reading.md">The King’s postmaster in Genoa</a><span class="where">Pedro de Mendoza, Genoa, to Philip II, 29 April and 4 August 1581 · AGS Estado 1414, nos. 54 and 93</span></td>
+        <td class="st"><span class="pill solved">Deciphered</span><span class="note">312 of 315 and 856 of 886 cipher words</span></td>
+        <td class="sum">In April the ambassador reports that Dom António’s credit has collapsed in Genoa, and that a man of the Grand Duke of Tuscany spent three days secretly inspecting the city before its government knew. In August the Republic banishes the King’s postmaster, Nicolò Fabiano, and Mendoza’s protest gets the banishment lifted within two hours. The two letters are read with the published key of a cipher of Philip II.</td>
+        <td class="links">Spanish and English: <a href="{REPO}/blob/main/mendoza-1581/1414-054/reading.md">April</a>, <a href="{REPO}/blob/main/mendoza-1581/1414-093/reading.md">August</a> · <a href="{REPO}/tree/main/mendoza-1581">Write-up, transcriptions and key</a>.</td>
       </tr>
       <tr class="solved">
         <td class="yr">1640</td>

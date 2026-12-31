@@ -1,0 +1,62 @@
+"""Merge the blind readings into one frozen transcription.
+
+    python3 merge.py OUT_PREFIX r1.tsv r2.tsv [r3.tsv]
+
+Shape rules applied to every reading alike, none of them using a value: a lone 5-shape is written s (the two
+cannot be told apart), a dotted y is y, a loose dot before a 7 is joined to it (.7e),
+a lone 3 is joined to the figure after it (3 4+ is 34+), `_*` is `*`, and one short slash sign is `/`. The sign two readers share is taken; with
+no two alike the first reader's. Every place where the readers differ goes to PREFIX.doubts.tsv.
+"""
+import collections, difflib, re, sys
+
+def norm(t):
+    t = t.replace("?", "").replace("_*", "*")
+    t = re.sub(r"^5(?=\D|$)", "s", t)
+    t = re.sub(r"^y'$", "y", t)
+    t = t.replace("_:", ":_").replace("^:", ":^")
+    return {",": "/"}.get(t, t)
+
+def load(f):
+    d = {}
+    for l in open(f, encoding="utf-8"):
+        if "\t" in l:
+            k, b = l.rstrip("\n").split("\t", 1)
+            b = re.sub(r"(^| )\. (?=7)", r"\1.", b)
+            b = re.sub(r"<([^<>]*)>\??", lambda m: "<" + m.group(1).strip().replace(" ", "~") + ">", b)
+            b = re.sub(r"(^| )3\?? (?=[1-6])", r"\1 3", b)
+            d[k] = [norm(t) if t[0] != "<" else t for t in b.split() if t not in ("(", ")")]
+    return d
+
+def merge(rs):
+    base = rs[0]; cols = [[[t] + [None] * (len(rs) - 1)] for t in base]; ins = collections.defaultdict(lambda: [""] * len(rs))
+    for n, r in enumerate(rs[1:], 1):
+        for op, i, j, p, q in difflib.SequenceMatcher(None, base, r, autojunk=False).get_opcodes():
+            if op == "equal" or (op == "replace" and j - i == q - p):
+                for a, b in zip(range(i, j), range(p, q)): cols[a][0][n] = r[b]
+            elif op == "insert": ins[i][n] = " ".join(r[p:q])
+            else:
+                for a in range(i, j): cols[a][0][n] = "-"
+                cols[i][0][n] = " ".join(r[p:q]) or "-"
+    out, doubts = [], []
+    def put(v):
+        c = collections.Counter(x for x in v if x is not None); top, k = c.most_common(1)[0]
+        take = top if k > 1 else v[0]
+        if len(c) > 1: doubts.append((len(out) + 1, take, v))
+        out.extend(t for t in take.split() if t != "-")
+    for i, c in enumerate(cols):
+        if i in ins: put([x or "-" for x in ins[i]])
+        put(c[0])
+    if len(cols) in ins: put([x or "-" for x in ins[len(cols)]])
+    return out, doubts
+
+if __name__ == "__main__":
+    pre, files = sys.argv[1], [load(f) for f in sys.argv[2:]]
+    with open(pre + ".txt", "w") as o, open(pre + ".doubts.tsv", "w") as q:
+        q.write("line\tsign\ttaken\treader 1\treader 2\treader 3\n")
+        n = d = 0
+        for k in files[0]:
+            rs = [f[k] for f in files if k in f]
+            toks, ds = merge(rs); n += len(toks); d += len(ds)
+            o.write(k + "\t" + " ".join(toks) + "\n")
+            for i, t, v in ds: q.write("\t".join([k, str(i), t] + [x or "" for x in v] + [""] * (3 - len(v))) + "\n")
+    print(n, "signs,", d, "places where the readers differ")
