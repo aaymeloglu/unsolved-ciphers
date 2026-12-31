@@ -42,9 +42,9 @@
  "1414-049": {
   "signs": 299,
   "cipher_words": 167,
-  "holes": 5,
-  "read": 162,
-  "read_share": 0.9701,
+  "holes": 6,
+  "read": 161,
+  "read_share": 0.9641,
   "holes_that_read_with_another_readers_sign": 0
  },
  "1414-054": {
@@ -58,17 +58,17 @@
  "1414-067": {
   "signs": 638,
   "cipher_words": 381,
-  "holes": 10,
-  "read": 371,
-  "read_share": 0.9738,
+  "holes": 12,
+  "read": 369,
+  "read_share": 0.9685,
   "holes_that_read_with_another_readers_sign": 2
  },
  "1414-085": {
   "signs": 824,
   "cipher_words": 398,
-  "holes": 12,
-  "read": 386,
-  "read_share": 0.9698,
+  "holes": 13,
+  "read": 385,
+  "read_share": 0.9673,
   "holes_that_read_with_another_readers_sign": 2
  },
  "1414-093": {
@@ -81,9 +81,9 @@
  },
  "1414-107": {
   "signs": 1084,
-  "cipher_words": 550,
+  "cipher_words": 548,
   "holes": 9,
-  "read": 541,
+  "read": 539,
   "read_share": 0.9836,
   "holes_that_read_with_another_readers_sign": 4
  },
@@ -98,9 +98,9 @@
  "1414-161": {
   "signs": 706,
   "cipher_words": 402,
-  "holes": 4,
-  "read": 398,
-  "read_share": 0.99,
+  "holes": 6,
+  "read": 396,
+  "read_share": 0.9851,
   "holes_that_read_with_another_readers_sign": 0
  },
  "1414-163": {

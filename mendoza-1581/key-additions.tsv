@@ -23,7 +23,7 @@ code	107*	susantidad	the letters to Rome in nos. 26 and 40
 code	113*	tambien	"ocuparan 113* a Tabarca"
 code	118*	tiempo	"por tanto 118*"
 code	137*	uirrey	"al 137* de Napoles"
-code	143*	uoluntad	"con mas 143* dessea"
+code	143*	uerdad	from the clerk (no. 159): "para que lo pueda hazer con mas 143*"
 code	38	aca	"embiar nuncio 38"
 code	42	agora	"entreteniendo hasta 42"
 code	55	aqui	"que esta 55"
@@ -31,7 +31,7 @@ code	58	argel	"los de 58" beside Tabarca
 code	60	armas	"gente de 60 a punto"
 code	61	artilleria	"sacar la 61"
 code	62	assi	"y 62 he escrito"
-code	64	audiencia	"la 64 de la rota criminal"; between assi and auiso in the code list
+code	64	autoridad	from the clerk (no. 48): "la 64 de la rota criminal"
 code	65	auiso	"dandole 65 de todo"
 code	66	aun	"y 66 todo lo de Saluzo"
 code	67	aunque	"67 es bien que"
@@ -77,21 +77,25 @@ code	{rul}	genoues	"un {rul} que esta en Leon"; between gente and gouernador
 code	{sal}	gouernador	"por {sal} del Delfinado"
 code	{sil}_	gracias	"les di muchas {sil}_"
 code	{xol}	hermano	"su {xol}"
-code	{xol}_	hermanos	"poniendo a sus {xol}_"
+code	{xol}_	hermanos	the plural of {xol}; "poniendo a sus {xol}_", where no. 66 spells hijos
 code	{xul}	hombre	"es {xul} de credito"
 code	{Zul}	informacion	"la {Zul} que me ha dado de sus costumbres"; between hombre and Inglaterra
 code	{Bam}	inglaterra	"casi todas sus joyas en {Bam}"
 code	{bim}	instancia	"hazeme {bim} Felipe Lomelin"
 code	{com}	isla	"la dicha {com} Tercera"
 code	{fom}	luego	"me dieron {fom} muy particular cuenta"; between isla and manera
-code	{hum}	manera	"de {hum} que habla"
+code	{hum}	mas	from the clerk (no. 66): "de {hum} que habla muy sin respeto"
 code	{Pam}+	mucha	"con {Pam}+ confianca"
 code	{Pam}+_	muchas	"les di {Pam}+_ gracias"
 code	{quam}	muy	"{quam} particular cuenta"
-code	{vem}_	naues	"aprestando las {vem}_"
+code	{vem}_	naues	"aprestando las {vem}_"; r and v are one shape in this hand
 code	{sem}	negocio	"tenia este {sem}"
 code	{sem}_	negocios	"otros puntos de jurisdicion {sem}_"
 code	{tum}	nuncio	"embiar {tum} aca"; between negocio and opinion
 code	{yem}	opinion	"esta aqui en mala {yem}"
 code	{de}^	don	"al dicho {de}^ Antonio"
 code	{Z}.^	cen	the French lord of Cental: "{Z}.^ dal"
+code	85	capitan	from the clerk (no. 66): "un 85 que sirue en Turin"
+code	44.	alemania	from the clerk (no. 152): "a 44. por la dicha isla"
+code	{Pa}._	franceses	from the clerk (no. 48), where the sign is {Pal}._
+code	{vum}	ocasion	from the clerk (no. 159): "a lo menos {vum} es"; between nuncio and opinion
