@@ -63,6 +63,8 @@ bar. Work through these in order, before transcribing anything.
    Do not go by `catalogue.json`, which stays `open` long after a text is read.
 2. **Has it been printed?** Follow `CONVENTIONS.md` section 3: the sender's standard edition, the
    calendars, the source list's comments, r/codes. Look at the page for a decipherment between the lines.
+   Letters went out in several copies, some dated days apart, and the clerk's text may sit on any of them:
+   compare every cipher letter in the volume from the same weeks before writing that none was found.
    A text somebody has already deciphered in full is `verified` here, never "Deciphered". Upstream,
    copying out the old decipherment counts for nothing; reading the cipher with its key can count as a
    message, and rebuilding a lost key from the decipherment can count as a key.
