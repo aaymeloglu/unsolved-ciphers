@@ -13,6 +13,7 @@ from .controls import (
     sample_plaintext,
     spaced_control,
 )
+from .homophonic import NgramModel, solve
 from .lm import BackoffCharLM, CharLM, InterpolatedCharLM, WordLM, cached
 from .normalize import (
     BASE_FOLDS,
@@ -23,6 +24,7 @@ from .normalize import (
     strip_gutenberg,
 )
 from .segment import Segmenter
+from .shifted import MEXICAN_ROWS, row_key, solve_rows
 from .tokens import Token, cipher_tokens, parse, segments, symbol_counts, transformation_report
 
 __all__ = [
@@ -34,5 +36,6 @@ __all__ = [
     "BackoffCharLM", "CharLM", "InterpolatedCharLM", "WordLM", "cached",
     "BASE_FOLDS", "EARLY_MODERN_FOLDS", "GERMAN_FOLDS", "LATIN", "normalize", "strip_gutenberg",
     "Segmenter",
+    "NgramModel", "solve", "MEXICAN_ROWS", "row_key", "solve_rows",
     "Token", "cipher_tokens", "parse", "segments", "symbol_counts", "transformation_report",
 ]

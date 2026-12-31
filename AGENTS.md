@@ -142,7 +142,12 @@ copy a `verify.py` from before 18 Dec 2026, which lacks `probable`.
 
 - Run the same attack on a matched synthetic text first (`cipherkit.controls.matched_control`), with the
   target's length, symbol count and damage. If it fails there, stop and look for more text or a key.
-  Homophonic nomenclators under about five tokens per symbol have not fallen to statistics here.
+- For homophonic letters use `cipherkit.solve`. On clean controls it reads most texts at five signs per
+  symbol, about half at four and few at three. A few syllable or word signs do not stop it (Cocquet 1616).
+- A control that solves does not clear the solver. Cocquet's controls came out 95% right while the same
+  program got nothing from the letter; `cipherkit.solve` read most of it from the same transcription.
+  Try a second scorer before closing a target, and check that the key does not change part way through:
+  Boreel 1653 switches alphabets.
 - Try the column orders and keys already recovered for the same correspondents before searching for a new
   one.
 - A reading needs connected sentences and a score well clear of shuffled controls. Scattered words that
