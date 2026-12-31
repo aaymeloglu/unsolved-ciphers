@@ -1,0 +1,13 @@
+# Genoa, 1 April 1582 (Estado 1416, no. 45)
+
+The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç* and *ñ* added. **Bold** words do not read as the key gives them; the word the sense wants follows in brackets, and **?** stands for a sign without a value. Clear text is in italics, loosely read or summarised, and is not part of the count. The clerk's decipherment is no. 44, written in the margin of another copy.
+
+> *[A courier from Antwerp says that Alençon has sent to raise 5,000 horse in Germany. A ship that came from Tabarca in eight days brings Filippo Lomellini word that Algiers expects Luchali this summer with over a hundred galleys, and Lomellini has come to protest that he wants to give up]* a Tabarca, a do piensa embiar una nabe para recoger y poner en cobro la ropa que allá tiene. Hele respondido que mire lo que haze, porque se le cargará todo el daño que del averla desamparado **resaltar** [resultare], y que no será pagado de lo que pretende alcançar de lo pasado, y que está obligado a entregarme juntamente a Macacares, pues una vez cobrado se sabe que le ha buelto a entregar a franceses. Y a este tono le he ydo diziendo lo que me ha parecido porque no dexe por este año a Tabarca. Mas no confío que lo hará con este aviso, porque diz que es mucho el dano y la costa muy grande. Mandará V. Md. lo que es servido que se haga en caso que me apriete.
+>
+> *[On the money remitted by Baltasar Cattaneo, and on the Grand Duke's galleys, which are about to leave Livorno.]*
+
+## Translation
+
+*[A courier from Antwerp says that Alençon has sent to raise 5,000 horse in Germany. A ship that came from Tabarca in eight days brings Filippo Lomellini word that Algiers expects Luchali this summer with over a hundred galleys, and Lomellini has come to protest that he wants to give up]* Tabarca, where he means to send a ship to collect and make safe the goods he has there. I answered that he should look to what he does, for he will be charged with all the harm that comes of his having abandoned it, and will not be paid what he claims as owing from the past. I said too that he is bound to hand over Macacares to me along with it, since it is known that after it was once recovered he gave it back to the French. In this tone I have gone on saying what seemed right to me, so that he should not leave Tabarca this year. But I do not trust that he will do it with this news, for he says the loss is great and the cost very high. Your Majesty will order what you wish done in case he presses me.
+
+*[On the money remitted by Baltasar Cattaneo, and on the Grand Duke's galleys, which are about to leave Livorno.]*
