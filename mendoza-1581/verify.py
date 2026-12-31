@@ -32,10 +32,11 @@ def check(d, key):
         i = next((i for i, (a, b) in enumerate(zip(joined, stream)) if a != b), min(len(joined), len(stream)))
         where = [a for a in at if a[0] <= i][-1]
         sys.exit(f"{d.name}: words.txt differs at {where[1:]}: words {joined[max(0,i-20):i+20]!r}, key gives {stream[max(0,i-20):i+20]!r}")
+    size = lambda ws: sum(2 if w == "V.Md." else 1 for w in ws)  # code 145* is two words, Vuestra Magestad
     if any("_" in w and w[0] != "?" for w in words): sys.exit(f"{d.name}: a word with an unread sign is not marked ?")
     second = sum(w[0] == "^" for w in words); holes = second + sum(w[0] == "?" for w in words)
-    return {"signs": n, "cipher_words": len(words), "holes": holes, "read": len(words) - holes,
-            "read_share": round((len(words) - holes) / len(words), 4), "holes_that_read_with_another_readers_sign": second}
+    return {"signs": n, "cipher_words": size(words), "holes": holes, "read": size(words) - holes,
+            "read_share": round((size(words) - holes) / size(words), 4), "holes_that_read_with_another_readers_sign": second}
 
 if __name__ == "__main__":
     key, out = load_key(), {}

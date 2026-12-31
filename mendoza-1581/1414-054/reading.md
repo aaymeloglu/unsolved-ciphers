@@ -32,7 +32,7 @@ The hope that the Count of Vimioso gave in France, that Don António was now in 
 
 A French personage has passed through here to Mirandola with 8 horses, without stopping in this city more than two days, in which he had dealings with two citizens, of which the Doge has been warned.
 
-The Grand Duke of Tuscany has secretly sent to inspect this city and coast on account of the public health, and the said man was 3 days in the place without the Signoria learning of it. It is not a little ashamed of its carelessness and its ministers', and with reason; but it will not serve to make them more careful from now on, trusting that this person lives with it.
+The Grand Duke of Tuscany has secretly sent to inspect this city and coast on account of the public health, and the said man was 3 days in the place without the Signoria learning of it. It is not a little ashamed of its carelessness and its ministers', and with reason; but it will not serve to make them more careful from now on, trusting that the person lives with that care.
 
 *They have passed in the Council and Senate that all citizens are to go dressed in gowns from now on, thinking that the city will have more the form of a Republic, though the dress does not please many.*
 
