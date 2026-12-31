@@ -8,33 +8,33 @@ All twenty-six are verified: they were read with the key of 1581, and the King's
 
 | Letter | Signs | Cipher words | Read | Clerk's decipherment |
 |---|---:|---:|---:|---|
-| [No. 2, 4 January](1416-002/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3574785)) | 332 | 190 | 180 (94.7%) | [1](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3574791) |
-| [No. 5, 12 January](1416-005/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3575234)) | 435 | 236 | 214 (90.7%) | [9](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576013) |
+| [No. 2, 4 January](1416-002/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3574785)) | 332 | 188 | 178 (94.7%) | [1](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3574791) |
+| [No. 5, 12 January](1416-005/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3575234)) | 435 | 235 | 213 (90.6%) | [9](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576013) |
 | [No. 8, 22 January](1416-008/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3575995)) | 399 | 208 | 195 (93.8%) | [9](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576013) |
 | [No. 11, 26 January](1416-011/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576088)) | 408 | 218 | 202 (92.7%) | [10](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576042) |
-| [No. 13, 28 January](1416-013/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576194)) | 404 | 220 | 206 (93.6%) | [12](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576185) |
-| [No. 15, 30 January](1416-015/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576224)) | 240 | 126 | 126 (100.0%) | [14](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576215) |
+| [No. 13, 28 January](1416-013/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576194)) | 404 | 219 | 205 (93.6%) | [12](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576185) |
+| [No. 15, 30 January](1416-015/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576224)) | 240 | 125 | 125 (100.0%) | [14](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576215) |
 | [No. 17, 30 January](1416-017/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576248)) | 555 | 325 | 312 (96.0%) | [16](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576239) |
 | [No. 18, 30 January](1416-018/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576259)) | 622 | 320 | 308 (96.2%) | [16](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576239) |
 | [No. 22, 11 February](1416-022/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576338)) | 527 | 282 | 268 (95.0%) | [21](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576326) |
-| [No. 37, 24 March](1416-037/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576695)) | 545 | 303 | 288 (95.0%) | [36](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576681) |
-| [No. 43, 31 March](1416-043/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576778)) | 309 | 178 | 172 (96.6%) | [42](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576760) |
-| [No. 45, 1 April](1416-045/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576830)) | 238 | 135 | 134 (99.3%) | [44](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576809) |
-| [No. 49, 7 April](1416-049/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6700853)) | 682 | 361 | 342 (94.7%) | [48](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576939) |
-| [No. 53, 22 April](1416-053/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6701123)) | 465 | 267 | 260 (97.4%) | [52](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3577982) |
-| [No. 58, 24 April](1416-058/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578049)) | 1,074 | 593 | 569 (96.0%) | [59](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578060) |
+| [No. 37, 24 March](1416-037/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576695)) | 545 | 301 | 286 (95.0%) | [36](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576681) |
+| [No. 43, 31 March](1416-043/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576778)) | 309 | 176 | 170 (96.6%) | [42](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576760) |
+| [No. 45, 1 April](1416-045/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576830)) | 238 | 131 | 130 (99.2%) | [44](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576809) |
+| [No. 49, 7 April](1416-049/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6700853)) | 682 | 356 | 337 (94.7%) | [48](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3576939) |
+| [No. 53, 22 April](1416-053/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6701123)) | 465 | 265 | 258 (97.4%) | [52](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3577982) |
+| [No. 58, 24 April](1416-058/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578049)) | 1,074 | 592 | 568 (96.0%) | [59](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578060) |
 | [No. 62, 4 May](1416-062/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578103)) | 589 | 328 | 313 (95.4%) | [61](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578092) |
 | [No. 68, 6 May](1416-068/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578198)) | 74 | 43 | 41 (95.3%) | [66](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578175) |
 | [No. 71, 18 May](1416-071/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6703096)) | 238 | 134 | 126 (94.0%) | [70](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578238) |
-| [No. 73, 18 May](1416-073/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6703131)) | 316 | 174 | 169 (97.1%) | [72](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578267) |
+| [No. 73, 18 May](1416-073/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6703131)) | 316 | 173 | 168 (97.1%) | [72](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578267) |
 | [No. 79, 2 June](1416-079/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578461)) | 745 | 417 | 401 (96.2%) | [89](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578537) |
 | [No. 80, 2 June](1416-080/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578471)) | 749 | 413 | 399 (96.6%) | [89](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578537) |
-| [No. 81, 2 June](1416-081/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578480)) | 587 | 329 | 323 (98.2%) | [83](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578495) |
+| [No. 81, 2 June](1416-081/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578480)) | 587 | 328 | 322 (98.2%) | [83](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578495) |
 | [No. 84, 2 June](1416-084/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6831304)) | 71 | 39 | 38 (97.4%) | [83](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578495) |
 | [No. 86, 2 June](1416-086/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6704550)) | 182 | 95 | 90 (94.7%) | [82](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578487) |
 | [No. 88, 6 June](1416-088/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6704973)) | 22 | 11 | 11 (100.0%) | [87](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578526) |
 | [No. 91, 17 June](1416-091/reading.md) ([PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6705455)) | 460 | 262 | 256 (97.7%) | [90](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578550) |
-| Together | 11,268 | 6,207 | 5,943 (95.7%) | |
+| Together | 11,268 | 6,184 | 5,920 (95.7%) | |
 
 The twenty-six are twenty-three different letters, for three are second copies: no. 18 of no. 17, no. 80 of no. 79 and no. 84 of no. 81. Eighteen stand at 95% or more. Nos. 2, 5, 8, 11, 13, 49, 71 and 86 fall short.
 
