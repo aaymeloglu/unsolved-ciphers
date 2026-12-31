@@ -3,11 +3,12 @@
     python3 merge.py [--second-hand] OUT_PREFIX r1.tsv r2.tsv [r3.tsv]
 
 Shape rules applied to every reading alike, none of them using a value: a lone 5-shape is written s (the two
-cannot be told apart), a dotted y is y, a loose dot before a 7 is joined to it (.7e),
-a lone 3 is joined to the figure after it (3 4+ is 34+), `_*` is `*`, and one short slash sign is `/`. 106, and 88 or 77 with a
+cannot be told apart), a dotted y is y, a lone b is 6 (this 6 has a tall stem), a loose dot before a 7 is joined to it (.7e),
+a lone 3 is joined to the figure after it (3 4+ is 34+), `_*` is `*`, one short slash sign is `/`, and a lone stroke 1. is the double slash `//`. 106, and 88 or 77 with a
 vowel mark and no cross, are two signs (10 6, 8 8+). A tick written ~\\ is `, a wavy bar ~m over a sign is ^. With
---second-hand (nos. 49, 67, 153, 161, 163) a g or q with no vowel mark is a 9 with a long straight tail. The sign two readers
-share is taken; with no two alike the first reader's. Every place where the readers differ goes to PREFIX.doubts.tsv.
+--second-hand (nos. 49, 67, 153, 161, 163, 242) a g or q with no vowel mark is a 9 with a long straight tail. The sign two readers
+share is taken; with no two alike the first reader's. The first two readers had no way to write a looped bar, so where
+they have a crossed bar (15*) and the third a looped one (15&) the third is taken. Every place where the readers differ goes to PREFIX.doubts.tsv.
 """
 import collections, difflib, re, sys
 
@@ -17,11 +18,12 @@ def norm(t):
     t = t.replace("?", "").replace("_*", "*")
     t = re.sub(r"^5(?=\D|$)", "s", t)
     t = re.sub(r"^y'$", "y", t)
+    t = re.sub(r"^([ay])~v$", r"\1v", t)
     t = t.replace("_:", ":_").replace("^:", ":^").replace("~\\", "`").replace("^~2", "~2").replace("~P", "~p").replace("~.", ".")
     t = re.sub(r"^(\d+[+.@e|]?)~m$", r"\1^", t)
     t = re.sub(r"^(\d+@)\.('?)$", r"\1\2", t)
     if SECOND: t = re.sub(r"^[gq](?=[`'^v_:]|$)", "9", t)
-    return {",": "/"}.get(t, t)
+    return {",": "/", "1.": "//"}.get(t, t)
 
 def load(f):
     d = {}
@@ -30,6 +32,7 @@ def load(f):
             k, b = l.rstrip("\n").split("\t", 1)
             b = re.sub(r"(^| )\. (?=7)", r"\1.", b)
             b = re.sub(r"<([^<>]*)>\??", lambda m: "<" + m.group(1).strip().replace(" ", "~") + ">", b)
+            b = re.sub(r"(^| )b(?=[+.@e|?_'^:~]|v| |$)", r"\g<1>6", b)
             b = re.sub(r"(^| )3\?? (?=[1-6])", r"\1 3", b)
             b = re.sub(r"(^| )10\??6(?= |$)", r"\1 10 6", b)
             b = re.sub(r"(^| )(8|7)\2(?=[+.@e|][^ ]*)(?![^ ]*\*)", r"\1\2 \2", b)
@@ -50,6 +53,7 @@ def merge(rs):
     def put(v):
         c = collections.Counter(x for x in v if x is not None); top, k = c.most_common(1)[0]
         take = top if k > 1 else v[0]
+        if v[-1] and v[-1][:-1].isdigit() and v[-1][-1] == "&" and v[0][-1:] == "*": take = v[-1]
         if len(c) > 1: doubts.append((len(out) + 1, take, v))
         out.extend(t for t in take.split() if t != "-")
     for i, c in enumerate(cols):
