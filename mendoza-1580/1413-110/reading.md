@@ -1,0 +1,13 @@
+# Genoa, 17 January 1580 (Estado 1413, no. 110)
+
+The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç* and *ñ* added. **Bold** words do not read as the key gives them; the word the sense wants follows in brackets, and **?** stands for a sign without a value. Clear text is in italics, loosely read or summarised, and is not part of the count. The clerk's decipherment is in the margin beside the cipher. Only the passages in cipher are given, with the clear words that lead into them.
+
+> Dos honbres que han venido aquí de Provença con **sauo** [salvo] conduto para revelar conjuros y algunos tratados, de quienes pensava esta Señoría saver grandes secretos, no han dicho, a lo que entiendo, cosa de sustancia, mas de solo que se guarden, que tienen espías aquí dentro, y que estén sobre aviso, y que los foraxidos desta República animan a franceses a esta enpresa, facilitándosela mucho en este tienpo; que **tiene** [tienen] por muy cierta la guera, y que el **cristinnisimo** [Cristianísimo] ronperá a contenplación de la Reyna madre y su hermano; y que Velaguarda ha sido **ayuddo** [ayudado] con ponçoña, y que esperava que su hijo se acommodaría con Francia, y que allí pornían a Mos de San Fre por governador.
+>
+> Con **estas** [estar] los pasos tan cerados y la **besorden** [desorden] que ha **auuido** [avido] hasta agora en el estado de Milán en **esta** [esto] de las cartas, no se ha podido entender tan a menudo lo que pasa en Saluzo y Provenza como antes; **pro** [pero] de aquí adelante avrá más facilidad, y de **tod** [todo] será V. Md. avisado.
+
+## Translation
+
+Two men who have come here from Provence with a safe conduct to reveal conspiracies and certain plots, from whom this Signoria thought it would learn great secrets, have said nothing of substance, as I understand. They said only that people here should be on their guard, that there are spies here inside, and that they should be alert; that the outlaws of this Republic are urging the French on to this enterprise, making it out to be very easy at this time; that they hold war to be quite certain, and that the Most Christian King will break the peace to please the Queen Mother and his brother; that Bellegarde was helped on his way with poison; that it was hoped his son would come to terms with France; and that Monsieur de San Fre would be put there as governor.
+
+With the ways so closed, and the disorder there has been until now in the State of Milan in this matter of the letters, it has not been possible to learn as often as before what happens in Saluzzo and Provence. But from now on it will be easier, and Your Majesty will be told of everything.
