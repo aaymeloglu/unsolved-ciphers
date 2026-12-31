@@ -144,6 +144,9 @@ copy a `verify.py` from before 18 Dec 2026, which lacks `probable`.
   target's length, symbol count and damage. If it fails there, stop and look for more text or a key.
 - For homophonic letters use `cipherkit.solve`. On clean controls it reads most texts at five signs per
   symbol, about half at four and few at three. A few syllable or word signs do not stop it (Cocquet 1616).
+- For letters and syllables use `cipherkit.solve_syllabic`, with both ways of cutting words. It reads the
+  Mendoza letters of 1580 from the signs alone. Transcribe a mark that recurs over many signs as a sign of its own:
+  that is what made the difference there.
 - A control that solves does not clear the solver. Cocquet's controls came out 95% right while the same
   program got nothing from the letter; `cipherkit.solve` read most of it from the same transcription.
   Try a second scorer before closing a target, and check that the key does not change part way through:

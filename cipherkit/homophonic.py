@@ -13,7 +13,7 @@ The search is C, compiled with the system `cc` on first use and cached; it is mu
 faster than calling `anneal` with a Python score. `NgramModel.score` is the same score in
 Python, for use with `anneal`, `climb` or a check.
 
-What it cannot do: syllable or word signs, nulls, a key that changes part way through, or wrong
+What it cannot do: many syllable or word signs (see `syllabic`), nulls, a key that changes part way through, or wrong
 word breaks in `runs`. Run `controls.matched_control` first, and see README.md for what it reads.
 """
 from __future__ import annotations

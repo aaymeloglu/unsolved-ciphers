@@ -24,6 +24,7 @@ from .normalize import (
     strip_gutenberg,
 )
 from .segment import Segmenter
+from .syllabic import SyllableModel, cut, solve_syllabic, syllables
 from .shifted import MEXICAN_ROWS, row_key, solve_rows
 from .tokens import Token, cipher_tokens, parse, segments, symbol_counts, transformation_report
 
@@ -36,6 +37,7 @@ __all__ = [
     "BackoffCharLM", "CharLM", "InterpolatedCharLM", "WordLM", "cached",
     "BASE_FOLDS", "EARLY_MODERN_FOLDS", "GERMAN_FOLDS", "LATIN", "normalize", "strip_gutenberg",
     "Segmenter",
+    "SyllableModel", "cut", "solve_syllabic", "syllables",
     "NgramModel", "solve", "MEXICAN_ROWS", "row_key", "solve_rows",
     "Token", "cipher_tokens", "parse", "segments", "symbol_counts", "transformation_report",
 ]

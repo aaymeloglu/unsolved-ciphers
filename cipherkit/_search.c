@@ -200,3 +200,107 @@ int shifted_solve(int n_sym, int n_row, int n_val, int n_win, const int *win, co
     free(key); free(st); free(vc);
     return 0;
 }
+
+/* Search for a cipher whose signs stand for units: letters, syllables, short words. After Lasry,
+ * Waldispuhl and Megyesi, "Deciphering Historical Syllabic Ciphers" (HistoCrypt 2024). Windows are 4 signs,
+ * the score is the one at the top of this file taken over units, and `table` holds log(1 + corpus
+ * count) in 1/20ths, one byte per unit 4-gram, so 150 units fit in 500 MB.
+ *
+ * Every move swaps the values of two signs, which keeps the number of signs per unit as `start_key`
+ * has it. In the last `reassign` sweeps a sign may also take any value, which corrects that number.
+ * Doing so from the start fails: the score's divisor then pulls signs to rare units. */
+static float unit_window(const int *q, const int *k, const uint8_t *t, size_t v) {
+    return t[((k[q[0]] * v + k[q[1]]) * v + k[q[2]]) * v + k[q[3]]];
+}
+int syllabic_solve(int n_sym, int n_val, int n_win, const int *win, const uint8_t *table,
+                   const int *count, const int *fixed, const int *start_key, int reassign, int sweeps,
+                   double t0, double t1, uint64_t seed, int *best_key, double *best_score) {
+    int rc = 1, n_free = 0, at = 0, stamp = 0;
+    int *start = calloc(n_sym + 1, sizeof(int)), *list = malloc(sizeof(int) * (4 * n_win + 1));
+    int *key = malloc(sizeof(int) * n_sym), *freesym = malloc(sizeof(int) * n_sym);
+    int *mark = calloc(n_win + 1, sizeof(int)), *touched = malloc(sizeof(int) * (n_win + 1));
+    float *w = malloc(sizeof(float) * (n_win + 1)), *new_w = malloc(sizeof(float) * (n_win + 1));
+    long *vc = calloc(n_val, sizeof(long));
+    if (!start || !list || !key || !freesym || !mark || !touched || !w || !new_w || !vc) goto done;
+    rc = 0;
+    double total = 0, sq = 0, sum = 0;
+    uint64_t rng = seed + 1;
+    for (int a = 0; a < n_sym; a++) {
+        start[a] = at;
+        for (int i = 0; i < n_win; i++)
+            for (int j = 0; j < 4; j++)
+                if (win[4 * i + j] == a) { list[at++] = i; break; }
+        total += count[a];
+        key[a] = fixed[a] >= 0 ? fixed[a] : start_key[a];
+        if (fixed[a] < 0) freesym[n_free++] = a;
+    }
+    start[n_sym] = at;
+    for (int x = n_free - 1; x > 0; x--) { /* shuffle the values among the free signs */
+        int y = below(&rng, x + 1), a = freesym[x], b = freesym[y], t = key[a];
+        key[a] = key[b]; key[b] = t;
+    }
+    for (int a = 0; a < n_sym; a++) vc[key[a]] += count[a];
+    for (int v = 0; v < n_val; v++) sq += (double)vc[v] * vc[v];
+    for (int i = 0; i < n_win; i++) sum += (w[i] = unit_window(win + 4 * i, key, table, n_val));
+    double scale = 5.0 * total * total / ((double)n_win * n_val), cur = scale * sum / sq, best = cur;
+    memcpy(best_key, key, sizeof(int) * n_sym);
+    for (int sweep = 0; sweep < sweeps && n_free; sweep++) {
+        double t = t0 * pow(t1 / t0, sweeps > 1 ? (double)sweep / (sweeps - 1) : 1.0);
+        int so = below(&rng, n_free);
+        for (int x = 0; x < n_free; x++)
+            for (int y = x + 1; y < n_free + (sweep >= sweeps - reassign ? n_val : 0); y++) {
+                int a = freesym[(x + so) % n_free], b = -1, va = key[a], to;
+                if (y < n_free) { b = freesym[(y + so) % n_free]; to = key[b]; }
+                else to = y - n_free;
+                if (to == va) continue;
+                double ca = count[a], cb = b >= 0 ? count[b] : 0, d = ca - cb;
+                double sq2 = sq + 2 * d * (vc[to] - vc[va]) + 2 * d * d, sum2 = sum;
+                int n = 0;
+                key[a] = to; if (b >= 0) key[b] = va;
+                stamp++;
+                for (int half = 0; half < (b >= 0 ? 2 : 1); half++) {
+                    int s = half ? b : a;
+                    for (int j = start[s]; j < start[s + 1]; j++) {
+                        int i = list[j];
+                        if (mark[i] == stamp) continue;
+                        mark[i] = stamp;
+                        float z = unit_window(win + 4 * i, key, table, n_val);
+                        sum2 += z - w[i]; touched[n] = i; new_w[n++] = z;
+                    }
+                }
+                double now = scale * sum2 / sq2;
+                if (now >= cur || unit(&rng) < exp((now - cur) / t)) {
+                    vc[va] -= (long)d; vc[to] += (long)d;
+                    for (int j = 0; j < n; j++) w[touched[j]] = new_w[j];
+                    sum = sum2; sq = sq2; cur = now;
+                    if (cur > best) { best = cur; memcpy(best_key, key, sizeof(int) * n_sym); }
+                } else { key[a] = va; if (b >= 0) key[b] = to; }
+            }
+    }
+    *best_score = best;
+done:
+    free(start); free(list); free(key); free(freesym); free(mark); free(touched); free(w); free(new_w); free(vc);
+    return rc;
+}
+
+static int cmp_u32(const void *a, const void *b) {
+    uint32_t x = *(const uint32_t *)a, y = *(const uint32_t *)b;
+    return (x > y) - (x < y);
+}
+/* Fill `table` (n_val^4 zeroed bytes) from unit ids; a negative id is a break. n_val <= 255. */
+int unit_table(int n_val, long n, const int *ids, double weight, uint8_t *table) {
+    uint32_t *g = malloc(sizeof(uint32_t) * (n + 1)), v = n_val;
+    long m = 0;
+    if (!g) return 1;
+    for (long i = 0; i + 3 < n; i++)
+        if (ids[i] >= 0 && ids[i + 1] >= 0 && ids[i + 2] >= 0 && ids[i + 3] >= 0)
+            g[m++] = ((ids[i] * v + ids[i + 1]) * v + ids[i + 2]) * v + ids[i + 3];
+    qsort(g, m, sizeof(uint32_t), cmp_u32);
+    for (long i = 0, j; i < m; i = j) {
+        for (j = i; j < m && g[j] == g[i]; j++) {}
+        double x = 20.0 * log1p((j - i) * weight) + 0.5;
+        table[g[i]] = x > 255 ? 255 : (uint8_t)x;
+    }
+    free(g);
+    return 0;
+}

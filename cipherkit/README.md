@@ -4,7 +4,7 @@ The pieces every solver in this repo needs, written once. Before this package th
 folder held 140 scripts with the same add-0.5 quadgram scorer copied 13 times and the same
 annealing loop 7 times, and matched controls were run on about half the targets.
 
-Python 3.12, managed by uv; Pillow is the one dependency. `homophonic` and `shifted` also need a C
+Python 3.12, managed by uv; Pillow is the one dependency. `homophonic`, `syllabic` and `shifted` also need a C
 compiler (`cc`), which builds `_search.c` on first use into `~/.cache/cipherkit`.
 
 ## Modules
@@ -22,6 +22,7 @@ document the checks added after the Debosnys investigation, including a real-dat
 | `segment` | `Segmenter(text, order, oov, min_count, max_word)`: score a letter string by its best split into corpus words, with an order-n character fallback for unseen words. `score`, `segment`, `score_chunks` (any non-letter such as a `#` word-sign breaks a chunk), `from_corpus(lang)`. The Moray scorer; for ciphers that keep their word gaps. |
 | `anneal` | `anneal(symbols, values, score, fixed=, bijective=, iters=, t0=, t1=, seed=, init=)` over a plain dict. `frequency_init` for a ranked homophonic start. `climb` for a greedy finish. `restarts(run, seeds, workers)` for several seeds in parallel. |
 | `homophonic` | `solve(runs, NgramModel(corpus), fixed=, restarts=)`: the search to use for homophonic substitution from the ciphertext alone. Compiled C, about a second for a short letter. `NgramModel.score` is its score in Python. See "A homophonic solve" below. |
+| `syllabic` | `solve_syllabic(runs, SyllableModel(corpus, syllables(corpus, ("CV",))), reassign=)`: the same for ciphers whose signs stand for letters and syllables. See [below](#syllabic-ciphers). |
 | `shifted` | `solve_rows(runs, model)`: tries every key of a table whose rows each run through the alphabet from their own starting letter. `MEXICAN_ROWS` is the four-row table of Mexican telegrams of about 1912-1932 (456,976 keys, under a second). |
 | `controls` | `matched_control(corpus, target_tokens, design)` builds a synthetic cipher of the same length and symbol count. `mono_control`, `homophonic_control` (homophones apportioned by letter frequency), `spaced_control` (word gaps kept as tokens, whole words replaced by a sign). `key_recovery(found, true, weights)`. Two permutation tests with different nulls: `permutation_z(score, tokens, n)` shuffles the tokens (is the order informative under this key?); `permutation_z_key(score, key, tokens, n, fixed=)` shuffles the key's values among its glyphs (is this key better than a relabelling of the same glyphs?). |
 | `align` | Known plaintext to key. `read_tsv(path)` loads rows of `id`, `cipher` (space-separated units), `plain`, `evidence`; `align_rows(rows, fold=)` pairs one unit with one letter and returns per-symbol `Assignment`s (majority letter, every occurrence as `A01:3`, every disagreement in `conflicts`); `holdout(rows, key, fold=)` scores rows the key never saw; `apply(units, key)`. `literal_crib_scan(units, plaintext)` checks all one-letter placements and reports conflict witnesses. |
@@ -222,6 +223,44 @@ search: it asks whether this assignment beats the other assignments of the same 
 the same glyphs, which is what an annealer was competing against. A word-divided cipher
 scored by `Segmenter.score_chunks` needs the key shuffle, because shuffling the tokens also
 destroys the word gaps. The two z values are not comparable with each other.
+
+## Syllabic ciphers
+
+```python
+plain = normalize(text("es"), folds=EARLY_MODERN_FOLDS, keep_spaces=True)
+model = SyllableModel(plain, syllables(plain, ("CV",), 70))          # scheme="random", across=True for free cutting
+best = solve_syllabic([tokens], model, reassign=8, restarts=32, sweeps=60)
+print("-".join(best[0].key[t] for t in tokens))
+```
+
+The method is from Lasry, Waldispühl and Megyesi, [Deciphering Historical Syllabic
+Ciphers](https://dspace.ut.ee/items/76b22b8e-5ae1-41a6-8b15-8b2527b9762e) (HistoCrypt 2024): cut the corpus into the
+units the cipher is thought to have, count runs of four units, and swap the values of two signs at a
+time. `reassign` is added here: in the last sweeps a sign may take any value, which corrects a wrong
+guess at the number of signs per letter. On French controls it raised the share of signs right from
+about 0.84 to 0.96.
+
+**A real cipher.** `tools/bench_syllabic.py` gives it the signs of Mendoza's letters of 1580 and compares
+the result with the published key. With each raised final consonant counted as a sign of its own, six
+passages of 1,450 and 2,900 signs (145 to 194 different) came out 87% to 91% right, at 2.9 to 4.5 times
+the score of the same signs shuffled. With the raised consonants left on their signs there are 357 to
+381 different signs in 2,900, and at best 25% came out right. So look for marks that repeat over many signs, and split them off.
+
+**Synthetic ciphers** of 2,917 signs, 142 to 237 of them different, most with 40 word signs (31 Dec 2026):
+
+| What was wrong | Signs right |
+|---|---|
+| nothing (French, five passages) | 0.93 to 0.97 |
+| words cut freely, model cuts the longest syllable | 0.00 to 0.78 |
+| words cut into the longest syllable, model cuts freely | 0.00 to 0.95 |
+| 20% filler signs (English, French) | 0.90 to 0.95 |
+| 30% filler signs | 0.62 to 0.73 |
+| the 150 commonest words as signs, a fifth of the text | 0.97 to 0.99 |
+| 15% of signs miscopied | 0.77 to 0.83 |
+
+So run both ways of cutting. The language must be right too. Failed runs on text that is a real cipher
+can still score 1.1 to 2 times shuffled, so a good ratio is not a reading: several restarts have to
+end on the same key, and the text has to read.
 
 ## Shifted rows
 
