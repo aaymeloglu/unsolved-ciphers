@@ -49,3 +49,5 @@ Gemini 4 Neon (an AI model, through `agy`) applied the key by hand to four rows 
 ## Earlier work
 
 Cyphersolver's catalogue 2399 had this letter as unread, and notes that no key sheet in the same box uses these signs. The text was searched on 1 January 2027 in Mandrot's *Dépêches* (vols. 1 to 3), Gingins-la-Sarra's *Dépêches* (two vols.), Schlecht, Google Books and the Internet Archive, and not found. The *Calendar of State Papers, Milan* was not searched, nor the key register Albertoni 97 in Cremona. Five more letters in the same box, R5425 to R5429, appear to use the same signs and have not been tried.
+
+Submitted to Cyphersolver on 1 January 2027 as [#6054](https://github.com/dbourdeau/cyphersolver/pull/6054), target `r5430`.
