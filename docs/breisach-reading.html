@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The empty stores of Breisach, 1634</title>
+<meta name="description" content="A letter partly in cipher from the fortress of Breisach on the Rhine, 18 August 1634: the order to inspect the stores, the council that resisted it, and how little was found.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --paper:#ece9e1; --surface:#f6f4ee; --ink:#26221c; --muted:#6c655a; --rule:#d3cdc0; --accent:#933a2c; --link:#2e6270; --code:#e4e0d6;
+  --serif:"EB Garamond", Garamond, "Times New Roman", serif;
+  --sans:"IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono:"IBM Plex Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper:#1a1916; --surface:#23211d; --ink:#e7e2d7; --muted:#a69e90; --rule:#3b3730; --accent:#d78a76; --link:#86bcc6; --code:#2c2924; } }
+:root[data-theme="dark"] {
+  --paper:#1a1916; --surface:#23211d; --ink:#e7e2d7; --muted:#a69e90; --rule:#3b3730; --accent:#d78a76; --link:#86bcc6; --code:#2c2924; }
+* { box-sizing:border-box; }
+body { background:var(--paper); color:var(--ink); font-family:var(--sans); font-size:15.5px; line-height:1.55; padding-inline:clamp(16px,3vw,40px); padding-block:0 64px; }
+a { color:var(--link); text-decoration-thickness:1px; text-underline-offset:2px; }
+h1,h2,h3,h4 { font-family:var(--serif); font-weight:500; margin:0; text-wrap:balance; }
+.skip { position:absolute; left:8px; top:8px; z-index:20; padding:8px 14px; background:var(--paper); color:var(--ink); border-radius:3px; outline:2px solid var(--link); transform:translateY(-200%); }
+.skip:focus { transform:none; }
+main:focus { outline:none; }
+/* A language tag must not swap letterforms: EB Garamond sets Latin u as v when the text is marked as Latin. */
+body [lang] { font-feature-settings:"locl" 0; }
+.vh { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+.masthead { max-width:1400px; margin:0 auto; padding-block:40px 24px; border-bottom:1px solid var(--rule); }
+.eyebrow { font-family:var(--sans); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); margin:0 0 10px; }
+.masthead h1 { font-size:clamp(34px,5vw,58px); line-height:1.02; font-style:italic; font-weight:400; }
+.standfirst { font-family:var(--serif); font-size:clamp(18px,2vw,22px); line-height:1.4; max-width:62ch; margin:18px 0 0; }
+.lede { display:grid; grid-template-columns:1fr 1fr; gap:32px; max-width:1400px; margin:0 auto; padding-block:24px; border-bottom:1px solid var(--rule); }
+.lede p { margin:0 0 12px; max-width:62ch; }
+.lede h2 { font-size:20px; margin-bottom:8px; }
+.callout { border-left:3px solid var(--accent); padding-left:16px; }
+.legend { font-size:14px; color:var(--muted); }
+.legend code, .apparatus code { font-family:var(--mono); font-size:.9em; background:var(--code); padding:1px 4px; border-radius:3px; }
+nav.folios { position:sticky; top:env(safe-area-inset-top,0px); z-index:5; background:var(--paper); border-bottom:1px solid var(--rule); max-width:1400px; margin:0 auto; display:flex; gap:4px; overflow-x:auto; padding-block:8px; font-family:var(--serif); font-size:17px; }
+nav.folios a { text-decoration:none; padding:4px 10px; border-radius:4px; color:var(--ink); white-space:nowrap; }
+nav.folios a:hover, nav.folios a:focus-visible { background:var(--surface); outline:none; box-shadow:0 0 0 2px var(--accent); }
+.folio { max-width:1400px; margin:0 auto; padding-block:40px; border-bottom:1px solid var(--rule); scroll-margin-top:56px; }
+.folio-head { display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; margin-bottom:18px; }
+.folio-head h2 { font-size:30px; color:var(--accent); font-style:italic; }
+.folio-head p { margin:0; color:var(--muted); font-size:15px; }
+.cols { display:grid; grid-template-columns:minmax(260px,1fr) minmax(280px,1.15fr) minmax(280px,1.15fr); gap:32px; align-items:start; }
+.scan { margin:0; position:sticky; top:56px; }
+.scan .zoom { display:block; width:100%; padding:0; border:1px solid var(--rule); background:var(--surface); cursor:zoom-in; border-radius:2px; }
+.scan .zoom:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.scan img { display:block; width:100%; height:auto; }
+.scan figcaption { font-size:12.5px; color:var(--muted); margin-top:6px; letter-spacing:.02em; }
+.col h3 { font-size:13px; font-family:var(--sans); font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+.col p { margin:0 0 14px; }
+.col.it p { font-family:var(--serif); font-size:19px; line-height:1.45; }
+.col.en p { font-size:15.5px; line-height:1.6; }
+p.hand { font-family:var(--sans) !important; font-size:12px !important; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); margin:18px 0 6px !important; line-height:1.3 !important; }
+p.hand:first-child { margin-top:0 !important; }
+.apparatus { margin-top:28px; padding-top:18px; border-top:1px dashed var(--rule); }
+.apparatus h4 { font-family:var(--sans); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600; margin-bottom:8px; }
+.apparatus ul { margin:0; padding-left:18px; max-width:90ch; color:var(--ink); font-size:14.5px; }
+.apparatus li { margin-bottom:6px; }
+details.groups { margin-top:16px; }
+details.groups summary { cursor:pointer; color:var(--link); font-size:14.5px; }
+.scroll { overflow-x:auto; margin-top:10px; border:1px solid var(--rule); border-radius:3px; background:var(--surface); }
+table { border-collapse:collapse; font-size:13px; min-width:900px; }
+th, td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+th { font-family:var(--sans); font-weight:600; font-size:11.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+td.ln { font-variant-numeric:tabular-nums; color:var(--muted); }
+td.tok, td.lit { font-family:var(--mono); white-space:nowrap; }
+td.lit { color:var(--muted); }
+td.rd { font-family:var(--serif); font-size:15px; white-space:nowrap; }
+.fn { font-size:13px; color:var(--muted); margin:8px 0 0; }
+footer.colophon { max-width:1400px; margin:0 auto; padding-block:36px 0; display:grid; grid-template-columns:1fr 1fr; gap:32px; font-size:14px; color:var(--muted); }
+footer p { margin:0 0 10px; max-width:64ch; }
+footer h3 { font-size:18px; color:var(--ink); margin-bottom:8px; }
+dialog.lightbox { border:0; padding:0; background:var(--paper); color:var(--ink); width:min(100vw,1200px); max-width:100vw; height:100vh; max-height:100vh; margin:auto; }
+dialog.lightbox::backdrop { background:rgba(0,0,0,.72); }
+.lb-bar { display:flex; justify-content:space-between; align-items:center; padding:10px 16px; border-bottom:1px solid var(--rule); font-family:var(--serif); font-size:18px; position:sticky; top:0; background:var(--paper); }
+.lb-bar button { font:inherit; font-family:var(--sans); font-size:14px; background:var(--surface); color:var(--ink); border:1px solid var(--rule); padding:6px 12px; border-radius:4px; cursor:pointer; }
+.lb-bar button:focus-visible { outline:2px solid var(--accent); }
+.lb-body { overflow:auto; height:calc(100vh - 50px); }
+.lb-body img { display:block; width:100%; height:auto; }
+@media screen and (max-width: 1000px) { .cols { grid-template-columns:1fr 1fr; } .scan { grid-column:1 / -1; position:static; max-width:560px; } }
+@media screen and (max-width: 680px) { .cols, .lede, footer.colophon { grid-template-columns:1fr; } .scan { max-width:100%; } .col.it p { font-size:18px; } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior:smooth; } }
+@media print {
+  .screen-only, .skip { display:none; }
+  @page { size: 11in 8.5in; margin: 0.45in 0.5in; }
+  body { background:#fff; color:#111; font-size:10.5px; padding-inline:0; padding-block:0; }
+  :root { --paper:#fff; --surface:#f5f5f2; --ink:#111; --muted:#555; --rule:#bbb; --accent:#7a2f24; --link:#1f4f5c; --code:#eee; }
+  nav.folios, dialog.lightbox, details.groups { display:none !important; }
+  a { color:inherit; text-decoration:none; }
+  .masthead { padding-block:0 12px; }
+  .masthead h1 { font-size:34px; }
+  .standfirst { font-size:14px; }
+  .lede { padding-block:12px; gap:24px; page-break-after:always; }
+  .lede h2 { font-size:14px; }
+  .folio { page-break-before:always; padding-block:0 12px; border-bottom:0; }
+  .folio-head { margin-bottom:8px; }
+  .folio-head h2 { font-size:22px; }
+  .cols { grid-template-columns:2.9in 1fr 1fr; gap:18px; }
+  .scan { position:static; max-width:none; }
+  .scan .zoom { break-inside:avoid; }
+  .scan .zoom { border:1px solid #ccc; }
+  .scan figcaption { font-size:9px; }
+  .col.it p { font-size:12.5px; line-height:1.35; }
+  .col.en p { font-size:10.5px; line-height:1.45; }
+  p.hand { font-size:8.5px !important; margin:10px 0 3px !important; }
+  .apparatus { margin-top:10px; padding-top:8px; }
+  .apparatus ul { font-size:9.5px; }
+  footer.colophon { page-break-before:always; padding-block:0; font-size:10px; }
+}
+
+.scroll.plain { margin-top:0; border:0; border-radius:0; background:none; }
+h2.sub { font-size:1.17em; }
+h3.sub { font-size:1em; }
+.crumbs { max-width:1400px; margin:0 auto; padding-top:16px; font-size:14px; color:var(--muted); }
+.cipher p { font-family:var(--mono); font-size:13.5px; line-height:1.75; margin:0 0 14px; word-spacing:.15em; }
+.cipher p.clear { font-family:var(--serif); font-size:18px; font-style:italic; line-height:1.45; word-spacing:normal; }
+.cipher mark, td.tok mark { background:none; color:var(--accent); font-weight:500; border-bottom:1px solid var(--accent); }
+.col.it p.clear { font-style:italic; color:var(--muted); }
+.keytable { min-width:0; width:100%; }
+.entries { max-width:1400px; margin:0 auto; display:grid; grid-template-columns:repeat(3,1fr); gap:32px; padding-block:32px; border-bottom:1px solid var(--rule); }
+.entry h2 { font-size:30px; font-style:italic; color:var(--accent); margin-bottom:4px; }
+.entry .where { color:var(--muted); font-size:14px; margin:0 0 12px; }
+.entry p { margin:0 0 12px; max-width:62ch; }
+.entry .go { font-family:var(--serif); font-size:20px; }
+.ledger { max-width:1400px; margin:0 auto; padding-block:28px 32px; border-bottom:1px solid var(--rule); }
+.legend { font-size:13px; color:var(--muted); margin:0 0 16px; display:flex; flex-wrap:wrap; gap:6px 10px; align-items:center; }
+.legend .pill { margin-left:8px; }
+.legend .pill:first-child { margin-left:0; }
+table.ciphers { width:100%; min-width:0; border-collapse:collapse; font-size:14.5px; }
+table.ciphers th { text-align:left; font-family:var(--sans); font-weight:600; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); padding:8px 12px; border-bottom:1px solid var(--rule); }
+table.ciphers td { vertical-align:top; padding:14px 12px; border-bottom:1px solid var(--rule); }
+table.ciphers th button.sort { all:unset; cursor:pointer; color:inherit; font:inherit; letter-spacing:inherit; text-transform:inherit; white-space:nowrap; }
+table.ciphers th button.sort:focus-visible { outline:2px solid var(--link); outline-offset:3px; border-radius:2px; }
+table.ciphers th button.sort::after { content:"↕"; margin-left:5px; opacity:.45; }
+table.ciphers th[aria-sort="ascending"] button.sort::after { content:"↑"; opacity:1; }
+table.ciphers th[aria-sort="descending"] button.sort::after { content:"↓"; opacity:1; }
+table.ciphers th[aria-sort] { color:var(--ink); }
+table.ciphers tr { border-left:4px solid transparent; }
+table.ciphers tr.solved { border-left-color:var(--ok-ink); }
+table.ciphers tr.verified { border-left-color:var(--ver-ink); }
+table.ciphers tr.substantial { border-left-color:var(--sub-ink); }
+table.ciphers tr.partial { border-left-color:var(--part-ink); }
+table.ciphers tr.open { border-left-color:var(--open-ink); }
+table.ciphers td.yr { font-family:var(--serif); font-size:20px; font-variant-numeric:tabular-nums; color:var(--muted); white-space:nowrap; }
+table.ciphers td.name { width:22%; }
+table.ciphers td.name a { font-family:var(--serif); font-size:21px; font-style:italic; line-height:1.15; }
+table.ciphers td.name .where { display:block; color:var(--muted); font-size:13px; margin-top:6px; line-height:1.4; }
+table.ciphers td.st { width:12%; }
+table.ciphers td.st .note { display:block; font-size:12.5px; color:var(--muted); margin-top:6px; }
+table.ciphers td.sum { line-height:1.5; }
+table.ciphers td.links { width:16%; font-size:14px; }
+.pill { display:inline-block; font-size:11px; font-weight:600; letter-spacing:.07em; text-transform:uppercase; padding:3px 9px; border-radius:999px; white-space:nowrap; }
+.pill.solved { background:var(--ok-bg); color:var(--ok-ink); }
+.pill.verified { background:var(--ver-bg); color:var(--ver-ink); }
+.pill.substantial { background:var(--sub-bg); color:var(--sub-ink); }
+.pill.partial { background:var(--part-bg); color:var(--part-ink); }
+.pill.open { background:var(--open-bg); color:var(--open-ink); }
+:root { --ver-bg:#e4dcec; --ver-ink:#55397a; --ok-bg:#d9e8d2; --ok-ink:#2f5d2a; --sub-bg:#d5e5e8; --sub-ink:#245560; --part-bg:#f2e1bf; --part-ink:#7d5410; --open-bg:#e2ddd2; --open-ink:#655e53; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; } }
+:root[data-theme="dark"] { --ver-bg:#2e2540; --ver-ink:#c3acdf; --ok-bg:#24361f; --ok-ink:#a3d297; --sub-bg:#1d3236; --sub-ink:#90c6d0; --part-bg:#3b2f17; --part-ink:#e6c07a; --open-bg:#2c2924; --open-ink:#a69e90; }
+@media screen and (max-width: 900px) {
+  table.ciphers, table.ciphers tbody, table.ciphers tr, table.ciphers td { display:block; width:auto; }
+  table.ciphers thead { display:block; }
+  table.ciphers thead tr { display:flex; gap:20px; align-items:baseline; padding:0 0 8px; border-left:0; border-bottom:1px solid var(--rule); }
+  table.ciphers thead tr::before { content:"Sort by"; font-family:var(--sans); font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+  table.ciphers thead th { display:none; padding:0; border:0; }
+  table.ciphers thead th.sortable { display:block; }
+  table.ciphers tr { padding:14px 0 14px 14px; border-bottom:1px solid var(--rule); }
+  table.ciphers td { border:0; padding:4px 0; }
+  table.ciphers td.name, table.ciphers td.st, table.ciphers td.links { width:auto; }
+  table.ciphers td.st .note { display:inline; margin:0 0 0 8px; }
+  table.ciphers td.yr { font-size:15px; }
+}
+.more { max-width:1400px; margin:0 auto; padding-block:28px; border-bottom:1px solid var(--rule); }
+.more h2 { font-size:20px; margin-bottom:8px; }
+.more ul { margin:0; padding-left:18px; max-width:90ch; }
+.more li { margin-bottom:6px; }
+.entry .status { display:inline-block; margin:0 0 10px; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; }
+.masthead .status { display:inline-block; margin-top:16px; font-size:12px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:4px 10px; border-radius:3px; }
+.rows { border:1px solid var(--rule); background:var(--surface); border-radius:2px; padding:12px 14px; font-family:var(--mono); font-size:12.5px; line-height:1.5; color:var(--ink); }
+.rows p { margin:0 0 6px; word-break:break-word; }
+.rows p:last-child { margin-bottom:0; }
+.rows .rn { display:inline-block; min-width:2.2em; color:var(--muted); font-variant-numeric:tabular-nums; }
+td.lit b { color:var(--accent); font-weight:500; }
+td.lit i { color:var(--accent); }
+.wide { max-width:1400px; margin:0 auto; padding-block:40px; border-bottom:1px solid var(--rule); scroll-margin-top:56px; }
+.wide h2 { font-size:30px; color:var(--accent); font-style:italic; margin-bottom:18px; }
+.wide .two { display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:start; }
+.wide .two > * { min-width:0; }
+.wide p { margin:0 0 12px; max-width:68ch; }
+.wide h3 { font-size:13px; font-family:var(--sans); font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+.wide ul { margin:0 0 14px; padding-left:18px; max-width:70ch; font-size:14.5px; }
+.wide li { margin-bottom:6px; }
+.checks { width:100%; font-size:14px; min-width:0; }
+.checks td:first-child { white-space:nowrap; font-variant-numeric:tabular-nums; }
+.checks td.ok { color:#3d6b3a; font-weight:500; white-space:nowrap; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .checks td.ok { color:#8fc48a; } }
+.repairs td.tok { white-space:nowrap; }
+.wide .scroll table { min-width:0; width:100%; }
+footer.colophon ul { margin:0 0 10px; padding-left:18px; }
+footer.colophon li { margin-bottom:4px; }
+@media screen and (max-width: 1000px) { .entries { grid-template-columns:1fr 1fr; } }
+@media screen and (max-width: 680px) { .entries, .wide .two { grid-template-columns:1fr; } }
+@media print { .wide { page-break-before:always; padding-block:0 12px; border-bottom:0; } .wide h2 { font-size:22px; } .rows { font-size:8.5px; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="crumbs screen-only" aria-label="Breadcrumb"><a href="index.html">Unsolved ciphers</a> / <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/breisach-1634">Key and method</a></nav>
+<main id="main" tabindex="-1">
+<header class="masthead">
+  <p class="eyebrow">Two commissioners to an unnamed lord · Breisach, 18 August 1634 · Munich, Bayerische Staatsbibliothek, Clm 10406, no. 215</p>
+  <h1>The empty stores of Breisach, 1634</h1>
+  <p class="standfirst">A letter partly in cipher from the fortress of Breisach on the Rhine, 18 August 1634: the order to inspect the stores, the council that resisted it, and how little was found.</p>
+  <span class="status">Substantially deciphered · 692 of 878 cipher words read</span>
+</header>
+
+<section class="wide">
+  <h2>Overview</h2>
+  <p>In August 1634 two commissioners at Breisach, one signing in Italian and one in Spanish, told the council that they had orders from His Highness to inspect the whole fortress. Nobody would support them. The inspection was an insult, the members said, and the townspeople would lay in no more food if it might be taken from them. The Statthalter threatened to ask for a passport and go.</p>
+  <p>The search found forty <em>somas</em> of wine and a little grain. They suspect that the rest had been sold, or hidden and brought out little by little. There was meat, at least: a raid near Colmar had just brought in 515 cows. The letter goes on to the quarrel over the money they had charge of, the jealousies among the chief men, and the news that the French had taken La Mothe and the Rhinegrave was close by.</p>
+  <p>Most of the people are hidden behind code numbers and signs, which are printed as they stand: [204], [99], [#]. Nobody has found the list that would name them. A word in square brackets with a question mark is damaged, or spelled otherwise, and the word printed is the one the sense wants; [...] is lost, often in the binding. A word followed by * has a sign that can be read in two ways. The Italian signature is <em>Ant. Christanell</em>, perhaps with a final <em>o</em>; the other has not been read.</p>
+</section>
+
+<section class="wide">
+  <h2>The letter</h2>
+  <div class="two" aria-hidden="true"><h3>Spanish</h3><h3>English</h3></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">Mi S.r, el dia despues que escrivimos la que V.S. habra ya [?&#8288;recibido], fuimos al Consejo y propusimos que teniamos orden de S. A. para hazer una visita general, y que se nos diessen ministros para executalla. Huvo tan grandes debates, y [?&#8288;resistieron] de suerte que niuno hablo en fauor* de [204], diziendo que estas diligencias eran en notable perjuizio de [?&#8288;su] reputacion, y que eran evidentes [?&#8288;muestras] de difidencia, y que todo pendia de las siniestras informaciones que alguno hauia hecho, entendiendo por [150]; y que seria esta uisita de mayor dano [?&#8288;que] prouecho, por que los bruxeses no harian mas prouisiones, temiendo ser despoxados cada dia; y que saliendo infrutuosa, como creian por lo poco que hallariamos, lo sabria luego el enemigo, y que seria grande incombiniente.</p></div><div><h3 class="vh">English</h3><p>My Lord, the day after we wrote the letter that Your Lordship will by now have [?&#8288;received], we went to the Council and put it to them that we had an order from His Highness to make a general inspection, and that they should give us officers to carry it out. There were such great debates, and they [?&#8288;resisted] so much, that no one spoke in favour* of [204]. They said that these measures did notable harm to [?&#8288;their] reputation and were evident [?&#8288;signs] of distrust, and that it all hung on the sinister reports that someone had made, meaning [150]; that this inspection would do more harm [?&#8288;than] good, because the townspeople would lay in no more provisions, fearing to be stripped of them any day; and that if it proved fruitless, as they believed it would from the little we should find, the enemy would know of it at once, which would be a great drawback.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">Y el statalt dixo que, haviendo el y su hermano gastado tanto en [X] de [204], si agora le quitauan lo que tenia, y no le pagauan los 2000 florines que hauia dado a la ceca, que pediria un pasaporte al [189] y se saldria [?&#8288;del] [153]. Y el [151] dixo lo [?&#8288;mismo]. Y [?&#8288;diziendo], no obstante esto, resueltos, començaron a [?&#8288;callar], y dixeron que si teniamos mano para esto*, hechasemos tambien fuera las bocas [?&#8288;inutiles]. Salto el [99] y dixo que [...] hechar le la guarnicion, por las [?&#8288;razones] que apunte en la passada, de lo qual se ve que en cosas pensadas [?&#8288;para] impedir [?&#8288;la] uisita, y que se saldria de la [?&#8288;ple...].</p></div><div><h3 class="vh">English</h3><p>And the Statthalter said that he and his brother had spent so much on [X] of [204] that if what he had were now taken from him, and he were not paid the 2,000 florins he had given to the mint, he would ask [189] for a passport and leave [?&#8288;the] [153]. And the [151] said [?&#8288;the same]. When we [?&#8288;said] that we were resolved in spite of this, they began to [?&#8288;fall silent], and said that if we had the power to do this* we should throw out the [?&#8288;useless] mouths as well. The [99] burst out that [...] throw out the garrison, for the [?&#8288;reasons] I noted in my last, from which one sees that in matters devised [?&#8288;to] hinder [?&#8288;the] inspection, and that he would leave the [?&#8288;ple...].</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">En fin, todos se calentaron de manera [?&#8288;que] no se como encarezello. Y diziendoles que [...] que tiravamos a un blanco, que de que embarazo era la [?&#8288;uisita], pues se trataua del bien [?&#8288;comun], respondian que era contra su [?&#8288;reputazion], y no havia sacallos de aqui; y que a su tiempo harian su [...]. Al fin la uisita se hizo, con todo el [?&#8288;cuydado] que se a podido. Pero ello [...]. Dios me lo perdone, creo hizieron [...] todos para desluzir la [?&#8288;diligencia].</p></div><div><h3 class="vh">English</h3><p>In the end they all grew so heated [?&#8288;that] I do not know how to convey it. When we told them that [...] we were aiming at one target, and asked what hindrance the [?&#8288;inspection] was, since it concerned the [?&#8288;common] good, they answered that it was against their [?&#8288;reputation], and there was no moving them from this; and that in due time they would make their [...]. In the end the inspection was made, with all the [?&#8288;care] possible. But it [...]. God forgive me, I believe they all [...] to spoil the [?&#8288;undertaking].</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">Es bien verdad que los bruxeses [...] [137] no tienen [?&#8288;ni] mediocremente [?&#8288;lo] que an menester antes [?&#8288;padecen], y en las casas de [109]s y [O] y [?&#8288;consexeros] no se a hallado cosa [?&#8288;de] consideraçion, que todo lo deuen hauer escondido; de suerte que no se a metido nada en el [163], por que fuera solo travajo de bolverselo cada dia, y ningun prouecho. Y tambien el [99] se resoluio que, aunque se hallara [?&#8288;algo], no queria se sacase de [?&#8288;las] 10 casas, y que el era [110] por el [121], y que era menester guardarle differente respeto; y a esto le inçitava el [151]. Seria cosa de nunca acavar si se quisiesse escriuir todas las menudencias, pero todo seria apuntando por diario.</p></div><div><h3 class="vh">English</h3><p>It is quite true that the townspeople [...] [137] do not have [?&#8288;even] moderately [?&#8288;what] they need; rather they [?&#8288;suffer want]. In the houses of [109]s and [O] and [?&#8288;councillors] nothing [?&#8288;of] importance has been found, for they must have hidden it all. So nothing has been put into the [163], because it would only have been the labour of giving it back to them every day, and no profit. The [99] also made up his mind that, even if [?&#8288;something] were found, he did not want it taken out of [?&#8288;the] 10 houses; that he was [110] for the [121], and that a different respect had to be kept towards him; and the [151] egged him on in this. There would be no end to it if one wished to write all the details, but it would all be noted down as a diary.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">En casa de los Schamburges no se hallo sino 40 somas de uino, y de ceuada [λ] y otras semillas 50 [?&#8288;firteles], cosa que no corresponde a la fama, ni con muchos quilates; y no haviendo en el [163] 250, y siendo nada lo que se a hallado, yo no se como se atreuieron a escrevir que se podian tener por todo este mes. Pues fundarsse en lo que cada dia entra [8] el rio no me pareze era prudençia, pues podia faltar, y con solo que el enemigo caiera* en ello, con 30 [143] lo estorua; por que los uillanos*, a titulo de yr al molino, se auenturan a [?&#8288;metello] por la ganancia. Y aunque es lo que [...] a subleuado esta plaza, que cada dia la [?&#8288;sustentasen], como digo, [?&#8288;fundado] en cosa que [...] estado y puede estar en manos del enemigo impedilla.</p></div><div><h3 class="vh">English</h3><p>In the Schamburgs&#x27; house only 40 <em>somas</em> of wine were found, and of barley [λ] and other grains 50 [?&#8288;viertels], which does not match the report, not by many carats. As there are not 250 in the [163], and what has been found is nothing, I do not know how they dared to write that they could hold out for the whole of this month. To rely on what comes in every day [8] the river does not seem to me to have been prudence, for it could fail; the enemy need only hit upon it*, and with 30 [143] he stops it. For the peasants*, on the pretext of going to the mill, run the risk of [?&#8288;bringing it in] for the profit. And although it is what [...] has relieved this fortress, which they [?&#8288;sustained] every day, it is, as I say, [?&#8288;founded] on a matter that [...] been, and may be, in the enemy&#x27;s hands to prevent.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">Aunque a esto respondi, el [151] y otros del [153], ni el año pasado, con estar tan [?&#8288;apretados], pudo el [131] quitalles [...] [160] del rio. Pero sea como se fuere, a mi me a [...] temeridad, sino tienen mas escondido secreto; y [?&#8288;assi] o los Schamburges no an [?&#8288;tenido] tanto como se a dicho (cosa que implica a la [137] [169]), o an ydo uendiendo este tiempo, o lo tiene escondido, y lo uan sacando poco a [?&#8288;poco], o con participaçion de los que [?&#8288;gouiernan] por sus intereses, o con notable y [...], valiendosse de uillanos y [158]. Mas son consideraçiones nazidas del no haver hallado [?&#8288;cosa] de momento en sus casas, pero muy [...]. Uino hay ya muy poco, y [...] 7 bazos la mosa, y no hay [Z] que lo [?&#8288;beua]; pan se uende en muchas partes, y con [?&#8288;haver] tomado juramento a los [?&#8288;panaderos] y tauerneros, no se a podido sacar mas sino que lo compran en el rio.</p></div><div><h3 class="vh">English</h3><p>Although I answered this, the [151] and others of the [153], not even last year, when they were so [?&#8288;hard pressed], could the [131] take from them [...] [160] of the river. But be that as it may, to me it has [...] rashness, unless they have more hidden in secret. And [?&#8288;so] either the Schamburgs have not [?&#8288;had] as much as has been said (a thing that contradicts the [137] [169]), or they have been selling it all this time, or he has it hidden and they are bringing it out little by [?&#8288;little], or with the connivance of those who [?&#8288;govern], for their own interests, or with notable and [...], making use of peasants and [158]. But these are thoughts born of not having found [?&#8288;anything] of consequence in their houses, though very [...]. There is now very little wine, and [...] 7 batzen the measure, and there is no [Z] to [?&#8288;drink] it. Bread is sold in many places, and although an oath [?&#8288;has been] taken from the [?&#8288;bakers] and tavern keepers, nothing more could be got out of them than that they buy it on the river.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">[+138] hauia faltado. Pero como el enemigo fue con todas sus fuerzas abaxo a Rinfeld, se tuvo auiso que junto a Colmar hauia gran cantidad de vacas, y assi se embio al Coronel [?&#8288;Trilly] con su caualleria y la demas, y muchos [O] de la [145], en numero de 200, y en quatro horas se truxeron 515 vacas, que a sido el re[...] [&amp;] desta plaza. Y hay carne para mas de dos meses abundantemente, y se huuiera hecho lo que queriamos huuiera para mucho mas, que era pagar a los soldados un tanto, y que todas quedassen en la prouianda. Pero el S.r Marques y los coroneles lo conçertaron de otra manera. A cada regimiento se les ha dado tantas vacas conforme su pie de lista, ualutadas a 200 [?&#8288;florines] una con otra, para que den dos meses carne a razon de una libra cada dia por soldado. Cinquenta se han dado a los Brusseses a gozar, para que haya mas abundançia de leche y [...], que con 200 que hauia, y dexar los coroneles muchas en poder de los Brusseses mientras llega el tiempo de matallas, ay grande abundancia de manteca; y mas 60 que se dieron a los soldados del botin para uender y repartir, que tambien an [?&#8288;entrado las] mas en poder de los Brusseses, con que hay sobra de carne para muchissimos dias.</p></div><div><h3 class="vh">English</h3><p>[+138] had run short. But since the enemy went down to Rheinfelden with all his forces, word came that there was a great number of cows near Colmar. So Colonel [?&#8288;Trilly] was sent with his cavalry and the rest, and many [O] of the [145], 200 in number, and in four hours they brought in 515 cows, which has been the re[...] [&amp;] of this fortress. There is meat for more than two months in abundance. Had what we wanted been done there would have been enough for much longer: that is, to pay the soldiers a sum and keep all the cows in the commissariat. But the Lord Marquis and the colonels arranged it otherwise. Each regiment has been given cows according to its muster roll, valued at 200 [?&#8288;florins] each on average, so that they supply meat for two months at a pound a day for each soldier. Fifty have been given to the townspeople to enjoy, so that there may be more milk and [...]; with the 200 there were already, and the colonels leaving many in the hands of the townspeople until the time comes to slaughter them, there is a great abundance of butter. Another 60 were given to the soldiers who took the booty, to sell and share out, most of which have also [?&#8288;passed] into the hands of the townspeople, so that there is meat to spare for very many days.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">[+99] tomo [?&#8288;cinquenta] para si, y no se puede [fux] nada, por que el [99] se dexa lleuar como un nino. Ya nosotros no nos [?&#8288;toman] para nada, y aunque uamos de [?&#8288;oficio], a buelta de caueza hazen lo que [...] les antoxa.</p></div><div><h3 class="vh">English</h3><p>[+99] took [?&#8288;fifty] for himself, and nothing can be [fux], because the [99] lets himself be led like a child. They no longer [?&#8288;take] us for anything, and although we go in our [?&#8288;office], the moment one&#x27;s head is turned they do whatever [...] they fancy.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">Nos han hecho brauas [106]s y [?&#8288;protestas] de que hagamos uenir aqui el dinero, y que lo [?&#8288;pongamos] en su caxa para hazer [?&#8288;prouisiones], y acudir a las [123], que es toda la piedra del [?&#8288;escandalo] y su rabia. Pero lo hauemos desuiado, antepuniendo [...] peligro de auenturalle, y por la quenta que hauemos menester dar nosotros del; y los hauemos metido por camino que [?&#8288;acudan] a las prouisiones con el dinero que tienen, que seran seys [?&#8288;mil] florines. Pero hauemos dado letra [?&#8288;para] [155] que sean pagados a unos carnizeros [...] y 200 y tantos [?&#8288;florines] que se les [...] de alguna cantidad de [?&#8288;bestiames] que an [?&#8288;metido]; y como no se hauia hecho la presa, y no [?&#8288;hauia] ya [138], para animallos fue menester hazello.</p></div><div><h3 class="vh">English</h3><p>They have made us fierce [106]s and [?&#8288;protests] that we should have the money come here and [?&#8288;put] it in their chest to make [?&#8288;provisions] and meet the [123]s, which is the whole stumbling [?&#8288;block], and their fury. But we have turned it aside, putting first [...] the danger of risking it, and the account we ourselves must give of it. We have brought them round to [?&#8288;seeing to] the provisions with the money they have, which will be six [?&#8288;thousand] florins. But we have given a bill [?&#8288;for] [155] for some butchers to be paid [...] and 200-odd [?&#8288;florins] that they are [...] for a quantity of [?&#8288;cattle] they have [?&#8288;brought in]; as the capture had not been made, and there [?&#8288;was] no more [138], it had to be done to encourage them.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">Yo no uio modo como hazer entrar aquel dinero* aqui; no hay forma como hallar un [...]. Pero esperamos que, viendo que se an pagado [?&#8288;los] carniceros, si se offreziere alguna neçesidad hallaran personas que tomen las partidas donde los otros. Assi sera menester que no se nos quite la mano de [?&#8288;disponer] de aquel dinero en lo que pareziere mas combeniente, que se nos embien ordenes distintas de como hauemos de gouernarnos, teniendo consideracion a la [#].</p></div><div><h3 class="vh">English</h3><p>I see no way to get that money* in here; there is no means of finding a [...]. But we hope that, when it is seen that [?&#8288;the] butchers have been paid, if any need should arise they will find people to take up the sums where the others did. So it will be necessary that we are not deprived of the power to [?&#8288;dispose] of that money as seems most fitting, and that distinct orders are sent to us on how we are to conduct ourselves, having regard to the [#].</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">Pues que lances no ha hauido en querer que les mostrasemos la instrucion! A todo hauemos resistido, y callado a mil papelotes por no andar como dotores; mas despues que se dize que uiene el [#], andan mas atentados, y se [?&#8288;justifican], y pareze que hablan mas baxo. Y desde que nos hazen dar pan, carne y otras menudençias, que hasta agora e gastado de mi dinero, y çierto que no nos han hecho el menor agassajo; y estoy informado que no lo haze S. A. assi con los que van de aca, y pareze que an querido uengarsse en esto.</p></div><div><h3 class="vh">English</h3><p>And what quarrels there have been, with their wanting us to show them the instruction! We have stood firm against it all, and kept silent at a thousand scraps of paper so as not to go about like doctors of law. But since it is said that the [#] is coming they go more carefully, and [?&#8288;justify] themselves, and seem to talk more quietly. And since then they have been having bread, meat and other trifles given to us, whereas until now I have spent my own money; and it is certain that they have not shown us the least kindness. I am told that His Highness does not treat those who go from here in that way, and it seems that they have wanted to take their revenge in this.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">[+99] me a dicho que, aunque el [#] no uenga en 6 semanas, no importa, porque con hauer el enemigo unido sus fuerzas, y yrsse al parezer retirando la uia de [164] o Uitenberga, da comodidad de que los uillanos metan cantidad de bastimentos. Pero yo quisiera y fuesse muy presto, que [?&#8288;la] [136] suele produzir malos effetos; y estos [Tf] estan impacientes, aunque los alienta la [...] [93] que cada dia boy sembrando, y mas entre los [D]. En quanto a dinero, todos generalmente estan contentos con lo* que se les a dado; y tambien se a pagado la artilleria.</p></div><div><h3 class="vh">English</h3><p>[+99] has told me that even if the [#] does not come for 6 weeks it does not matter, because the enemy has united his forces and seems to be withdrawing by the road of [164] or Württemberg, which gives the peasants the chance to bring in a quantity of supplies. But I would wish it to be very soon, for [?&#8288;the] [136] usually has bad effects. These [Tf] are impatient, although they are heartened by the [...] [93] that I am sowing every day, above all among the [D]. As for money, all are in general content with what* they have been given; and the artillery has been paid too.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">El [124] a escrito aqui al stadalt todo lo que [204] le dixo en su primera audiencia, y esta [...] tan alterado, como se uera de sus cartas. A embiado, y dize que quiere yr a [...] [108], y que quiere que se proçeda por [?&#8288;justicia] contra el, y ser castigado si lo [?&#8288;mereçiere]. O sus emulos: el [108] a hecho mal en [?&#8288;estos] tiempos escreuir estas cosas, y mas de que se hablaua [...] de su hermano el marichal, que son cosas que suelen despeñar los animos. Despues que a [?&#8288;Saurdo] y a comprado una [158], y cada dia [?&#8288;compra] [λ], y lo da al [163], no se si es por desmentir [?&#8288;opiniones]. Yo, S.or, no se entendello, ni quisiera cargar mi [?&#8288;conciencia]. Si miro como hablan, pareze que tienen malas [?&#8288;intenciones]; si reparo [...] como se justifican, los tengo todos por buenos.</p></div><div><h3 class="vh">English</h3><p>The [124] has written here to the Statthalter everything that [204] said to him at his first audience, and he is [...] so upset, as will be seen from his letters. He has sent, and says that he wants to go to [...] [108], and that he wants [?&#8288;justice] to be done against him, and to be punished if he [?&#8288;deserves it]. Or his rivals: the [108] has done wrong to write these things in [?&#8288;these] times, and all the more because there was talk [...] of his brother the marshal, for these are things that drive men to despair. Since he [?&#8288;Saurdo] and has bought a [158], and every day [?&#8288;buys] [λ] and gives it to the [163], I do not know whether it is to give the lie to [?&#8288;opinions]. I, my Lord, cannot make it out, nor would I wish to burden my [?&#8288;conscience]. If I look at how they talk, they seem to have bad [?&#8288;intentions]; if I consider [...] how they justify themselves, I hold them all to be good.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">El [99] claramente tacha de malas correspondençias a [150], y dize que tiene cartas que le [?&#8288;nombran], y todos los demas se quexan del [...]; conozen que sus informaciones hazen effeto. [150] dize del [99], del [151], y de los [?&#8288;Schamburges]; de [150] no hoygo cosa. En [137] de los otros la mormuracion lo es, y yo a mi [169] tengo [...] por buen cauallero, y que no tiene [?&#8288;espiritu] [?&#8288;suficiente] para cosas semejantes. Al [151] deue de hazer sospechoso lo que a [?&#8288;sido], pues tambien el se [?&#8288;ofreze] yr a [106], y esta tan sujeto al [99].</p></div><div><h3 class="vh">English</h3><p>The [99] openly accuses [150] of bad correspondence, and says that he has letters that [?&#8288;name] him, and all the others complain of the [...]; they recognise that his reports have their effect. [150] speaks of the [99], of the [151], and of the [?&#8288;Schamburgs]; of [150] I hear nothing. In [137] of the others, the gossip is so, and to my [169] I hold [...] to be a good gentleman who does not have the [?&#8288;spirit] [?&#8288;enough] for such things. The [151] must be made suspect by what has [?&#8288;been], since he too [?&#8288;offers] to go to [106], and is so subject to the [99].</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">Deuen de glosar los Schamburges. Podria ser que huuiessen mirado mas a su interes que al [X] de [204], pero en lo demas no se que ellos por si sean poderosos para intentar nada. [150], digasse la verdad, es grande zora, y derechamente esta mal de muerte [?&#8288;con] el [99], y siente en estremo estar a su [168], y con todo [?&#8288;se esta] mal, y a vezes consigo mismo, que es graciosa cosa. Pero tambien considero que si tuuiera mala intencion, ocupando tantos [H] con su [138], huuiera podido mejor que ninguno hazer qualquiera cosa; y assi me pareze que es [?&#8288;calumnia] conocida, y cierto que le tengo por [?&#8288;hombre] de bien, aunque interesado. Y se deue aduertir mucho lo que escriue, aunque tengan por cimiento alguna pasion, que con ella se descubre a vezes lo que por otros respetos se callara. Son cosas considerables las que dize, y me las a comunicado porque me hago su confidente [?&#8288;para] comprar.</p></div><div><h3 class="vh">English</h3><p>They must be putting constructions on the Schamburgs. It may be that they have looked more to their own interest than to the [X] of [204], but for the rest I do not know that they are powerful enough by themselves to attempt anything. [150], to tell the truth, is a great fox, and is plainly at mortal odds [?&#8288;with] the [99], and resents in the extreme being at his [168], and even so [?&#8288;is] ill-disposed, and at times with himself, which is a droll thing. But I also consider that if he had any bad intention, holding so many [H] with his [138], he could have done anything better than anyone; and so it seems to me a known [?&#8288;slander], and I certainly take him for a well-meaning [?&#8288;man], although self-interested. What he writes should be carefully noted, even if it has some passion at its base, for through passion things sometimes come out that other considerations would keep silent. What he says is worth considering, and he has told it to me because I make myself his confidant [?&#8288;to] buy.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">De suerte, S.or, que mi conclusion es que me pareze (puedo engañarme) que ninguno debe de hauer pecado de conocido, sino que an tenido el ojo a como caminauan las cosas para ajustarse a la nececidad. Y puede ser que cada uno por uengar sus pasiones dira del otro lo [?&#8288;peor] que pudiere. Y en summa, o ello son zancadillas que se an armado los unos a los [?&#8288;otros], que no subsistiran a la menor [?&#8288;prueua], o si hay algo ellos se [?&#8288;descubriran] los altares. Y assi [204] podra proseguir, sin [?&#8288;darse] por entendida, en hazer confianza de lo que suele, y en parte de [150], y a su tiempo, [?&#8288;con] el tiento que es razon en materia de [?&#8288;reputaciones], podra por mano mas poderosa que la [?&#8288;nuestra] hazer las [?&#8288;aueriguaciones] que combengan. Pero no puedo dejar de dezir que me pareze que aman y temen poco.</p></div><div><h3 class="vh">English</h3><p>So, my Lord, my conclusion is that it seems to me (I may be mistaken) that none of them can have sinned knowingly, but that they kept an eye on how things were going, to adapt themselves to necessity. And it may be that each, to avenge his passions, will say the [?&#8288;worst] he can of the other. In short, either these are trips that they have set for [?&#8288;one another], which will not stand the least [?&#8288;test], or, if there is something in it, they will themselves [?&#8288;uncover] the altars. And so [204] can go on, without [?&#8288;letting it be seen] that he has understood, placing confidence in what he is used to, and in part of [150]; and in his own time, [?&#8288;with] the care that is right in matters of [?&#8288;reputation], he can have the fitting [?&#8288;inquiries] made by a hand more powerful than [?&#8288;ours]. But I cannot help saying that they seem to me to love and to fear little.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">Los françeses, despues de hauer tomado la Mota, se auançan hasta Markirch, pero se han buelto a retirar. El Ringrave esta aqui çerca con çinco compañias de caualleria, y dizen que recoje su gente y se retira la buelta de [?&#8288;Argentina] o Vitenberga. Yo creo que esto sera al paso que se [?&#8288;auançe] el socorro. Si acauasse de yrsse, se pasaria [?&#8288;mexor] aqui.</p></div><div><h3 class="vh">English</h3><p>The French, after taking La Mothe, are advancing as far as Markirch, but have turned back. The Rhinegrave is near here with five companies of cavalry, and they say that he is gathering his men and withdrawing towards [?&#8288;Strasbourg] or Württemberg. I believe this will keep pace with the [?&#8288;advance] of the relief. If he would only go, things would be [?&#8288;better] here.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">Como los [109]s uen que se dize que [...] el [#], quisieran chupar el dinero que a quedado [155], y piensan modos para ello, y [150] mas que [?&#8288;ninguno]. Pero si es cierto que biene, se podria, aunque [...] sobre ello, diuertir, y emplear en cosa de mas [...]; pues los [Zx] se contentaran con que los saquen [...], y combiene por muchas rasones. Tendremos mano [...] hasta que vengan [168]s claras.</p></div><div><h3 class="vh">English</h3><p>As the [109]s see that it is said that [...] the [#], they would like to suck up the money that is left [155], and are thinking of ways to do it, and [150] more than [?&#8288;anyone]. But if it is certain that he is coming, it could, although [...] over it, be diverted and used for something of more [...]; for the [Zx] will be content to be taken out [...], and it is fitting for many reasons. We shall hold our hand [...] until clear [168]s come.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">No se embian relaziones del registo de la visita, [?&#8288;por] que como no a sido nada, seria prolisidad. Con todo espero que el señor [147] [?&#8288;llegara] a muy buen tiempo, aunque los acidentes le detengan [...]. El [99] toma 70 [?&#8288;raciones] cada dia. Desde mañana se metera mano a los demas puntos de la Instruçion, aunque no sea para mas que dejar mas claridad al que huuiere de suceder; porque es menester, como digo, persona de mas [107] que acuda, y esto es, hablar verdades. Yo no lo puedo ser, por la falta de la lengua. Estos son los personaxes que representan en esta farsa. De los demas del [...] no reza la yglesia, y no oygo nombrarlos en cosa buena ni mala, aunque en sus proprios intereses deuen seguir la corriente.</p></div><div><h3 class="vh">English</h3><p>No reports of the register of the inspection are being sent, [?&#8288;because], as there was nothing, it would be tedious. All the same I hope that the lord [147] [?&#8288;will arrive] in very good time, although accidents may detain him [...]. The [99] takes 70 [?&#8288;rations] every day. From tomorrow we shall set to work on the other points of the Instruction, even if it serves only to leave things clearer for whoever is to succeed; for, as I say, a person of more [107] is needed who will see to it, and that is, to speak the truth. I cannot be that person, for want of the language. These are the characters who act in this farce. As for the rest of the [...], the Church says no prayers, and I do not hear them named in anything good or bad, although in their own interests they must follow the current.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">No se mas que dezir. Nuestro S.r guarde a V.S. como e menester. Brisach y Agosto 18, 1634.</p></div><div><h3 class="vh">English</h3><p>I know no more to say. Our Lord keep Your Lordship as I have need. Breisach, 18 August 1634.</p></div></div>
+<div class="two"><div><h3 class="vh">Spanish</h3><p lang="es">[left] Di V. S. Ill.ma diuotissimo et oblig.mo seruitore, Ant. Christanell[?&#8288;o]. [right] B. L. M. de V. S. su menor criado, [second signature, unread].</p></div><div><h3 class="vh">English</h3><p>[left, in Italian] Your Most Illustrious Lordship&#x27;s most devoted and obliged servant, Ant. Christanell[?&#8288;o]. [right, in Spanish] Kisses Your Lordship&#x27;s hands, your least servant, [second signature, unread].</p></div></div>
+</section>
+
+<section class="wide">
+  <h2>The cipher</h2>
+  <p>Numbers stand for letters and for syllables, and a dot underneath changes the value: 20 is <em>e</em>, but 20 with a dot is <em>na</em>. Both lists run in alphabetical order. Names have numbers above a hundred, or a sign of their own.</p>
+  <p>Craig Vander Galien first transcribed the letter and recovered most of the key, for <a href="https://github.com/dbourdeau/cyphersolver/pull/1866">Cyphersolver</a>, in December 2026. Many of the dotted 2s had been taken for 7s; once they are put right the order of the table shows, and the letter can be read.</p>
+  <p><a href="https://www.digitale-sammlungen.de/en/view/bsb00116454?page=697">Images at the Bayerische Staatsbibliothek</a> · <a href="https://github.com/aaymeloglu/unsolved-ciphers/tree/main/breisach-1634">Key, transcription and full notes</a></p>
+</section>
+</main>
+
+</body>
+</html>

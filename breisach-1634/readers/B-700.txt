@@ -1,0 +1,25 @@
+L01	51. 13. 73 37 °30 +143 13. 20 52 38. 47 55 10 ;; mark like "ga" above 30
+L02	porque 13. 51 56 27 {34./34} 11 23. 52 a titulo d[...] ;; dot only under the 3 of 34; two dots above 11
+L03	59 48 50. 18. 12. 23. 31. 12 56 61. 39. 25. 37 a 16. {2_./3_.}
+L04	34 41 por la 85 20. 38 72 12 y aunque es lo que m[...]
+L05	a 34. 14 11. 56 11 78 20 52 35. 44 10. 45. que ;; a struck number, {15/14}, before 14
+L06	70 75 77 9 10. 34 52 36. 38 35. 31. 60. como digo
+L07	{n} 75 78 61. 73 30. 82. 10 79. 75. estado y puede estar ;; first sign a letter n, possibly 72
+L08	61. 15. 23. 52 17 51. 125 57. pe 77 34 9 aunque
+L09	a esto respondi 51. +151 59 42 t 28. 52 18 51. +153
+L10	22. 51. 10 39 42 44 12 30. 78 con estar 35. 37 {1_/4_}
+L11	26. 35. 78 52 pudo el +131 45 55 27 35. 33 19 52 #
+L12	+160 18 51. 27. 41 , pero sea como se fuere a mi me a pen[...]
+L13	temeridad sino tienen mas escondido 31. 16 26. 38. y ass[...]
+L14	o 13. 51 52 95 36 69 47 86 51 23. 60. 36. 22. ;; a full stop on the line after the first 51, not under it
+L15	tanto como se a dho ) cosa que implica a la 137 169 ) 42
+L16	60. 59 78 55 19 37 77 61. 78 este tpo 6 13. 37. 20 21.
+L17	2 52 73 37 77 78 y lo 7 60. 30. 70 38 78 poco 12 #
+L18	42 73 , o con participacion de 13. 52 82. 88 55 27 2_
+L19	20. 38 +41 34. 52 62. 36. 26. 31. 51 o con notable y
+L20	tassema ualiendosse de 55 27 33 12 23. 52 59 +158 , mas
+L21	son consideraciones nazidas del no hauer 90 34 11 78 73
+L22	83. 18. 16. 37 38. 61. 34. 52 70 30. 51 , pero muy uerisi[...]
+L23	56 28 23. 90 59 60 12 19. °60 44 42 73 y 7 9 1_. ;; mark like v above the second 60
+L24	°7 65 48. 52 10. 18. 30. y no hay {J} 82. 13. 66 55 ;; letter n above 7; {J} is a large looped letter with a cross stroke
+L25	44 10 37 31. 56 61. 76 en muchas partes y con hau[...]
