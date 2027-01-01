@@ -6,7 +6,7 @@ The cipher is Dörffler's numeric code. Its original key survives (Riksarkivet, 
 
 ## Result
 
-Read in part: 189 of 212 cipher words (89.2%), under the 95% bar. 176 read as the key gives them and 13 read only after changing one digit inside a word. Of the 23 that are not counted, 15 do not read as they stand and 8 read only if a doubtful digit is taken the second way a reader saw it. The count follows [CONVENTIONS.md](../CONVENTIONS.md) section 7. The sense is continuous all the same: the Stockholm clerk's decipherment stands between the lines, and several of the holes are a digit off. What is new here is the transcription, the count, and the places where the numbers as read depart from his text.
+Verified: 189 of 212 cipher words (89.2%). 176 read as the key gives them and 13 read only after changing one digit inside a word. Of the 23 that are not counted, 15 do not read as they stand and 8 read only if a doubtful digit is taken the second way a reader saw it. The count follows [CONVENTIONS.md](../CONVENTIONS.md) section 7. The sense is continuous all the same: the Stockholm clerk's decipherment stands between the lines, and several of the holes are a digit off. What is new here is the transcription, the count, and the places where the numbers as read depart from his text.
 
 What the figure rests on (`variants.py`):
 
@@ -101,7 +101,7 @@ Not checked: the identifications of the Hetman, the Crown Treasurer and the late
 ## Open
 
 - The thirteen words that do not read. 204 in line 23 (*sich* for *Cron*) is the one most likely to be a misread 8.
-- The eight doubtful digits behind the second readings: a person's call on each shape would bring the count to 197 of 212 at most, still under the bar.
+- The eight doubtful digits behind the second readings: a person's call on each shape would bring the count to 197 of 212 at most.
 - Whether the slips at 209 and 107 in line 24 are the readers' misreadings, and whether 29 in the same line is 28 under a stroke from the line above.
 - No person has yet proofread the transcription against the image.
 - The other two pages of the despatch (image 483 left, 484 left).

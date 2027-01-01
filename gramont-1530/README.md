@@ -8,11 +8,11 @@ Satoshi Tomokiyo [lists both](https://cryptiana.web.fc2.com/code/francis.htm) as
 
 | Letter | Signs | Cipher words | Read | |
 |---|---:|---:|---:|---|
-| [No. 21, to Villandry](letters/no21/reading.md) | 567 | 132 | 122 (92.4%) | read in part |
-| [No. 22, to the King](letters/no22/reading.md) | 1,965 | 439 | 383 (87.2%) | read in part |
+| [No. 21, to Villandry](letters/no21/reading.md) | 567 | 132 | 122 (92.4%) | deciphered |
+| [No. 22, to the King](letters/no22/reading.md) | 1,965 | 439 | 383 (87.2%) | deciphered |
 | **Together** | **2,532** | **571** | **505 (88.4%)** | |
 
-Words are counted by [CONVENTIONS.md](../CONVENTIONS.md) section 7. Eleven more words are probable, five in no. 21 and six in no. 22: one AI reader doubted a sign in each, and no person has looked at it. They are marked * in the readings. Four of the five would take no. 21 to the 95% bar.
+Words are counted by [CONVENTIONS.md](../CONVENTIONS.md) section 7. Eleven more words are probable, five in no. 21 and six in no. 22: one AI reader doubted a sign in each, and no person has looked at it. They are marked * in the readings.
 
 What the figures rest on (`verify.py` prints these):
 

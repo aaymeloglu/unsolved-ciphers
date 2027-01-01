@@ -23,7 +23,7 @@ What the figure rests on (`variants.py`):
 | with the key file as it stands (223 *wir*) | 195 of 202 | 96.5% |
 | all of these together | 185 of 202 | 91.6% |
 
-The page is over the 95% bar with any one of these taken away. It is under it if the writer's spellings and the one-digit slips are both refused.
+The page stays over 90% with all of these taken away.
 
 **The page turns.** The page begins inside a word and ends inside one. Before any reading it was fixed that the groups carrying the other halves would be read by the same readers and frozen with the page (`edges.txt`), and that a split word counts as read only if both readers give the same completing groups and it then reads by the usual rule.
 

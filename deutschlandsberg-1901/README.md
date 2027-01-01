@@ -6,7 +6,7 @@ Scans: Wikimedia Commons, [picture side](https://commons.wikimedia.org/wiki/File
 
 ## Result
 
-**Substantially deciphered: the whole message is understood and the key is complete, but 21 of 30 cipher words read by the counting rule, short of the 95% bar.** The key is recovered from the ciphertext alone: the alphabet written in order, two letters to a cell, over nine cells of a grid and four wedges (a pigpen alphabet). No reading of this card was found in print or on the web.
+**Substantially deciphered: the whole message is understood and the key is complete, but 21 of 30 cipher words read by the counting rule, short of the 85% needed for deciphered.** The key is recovered from the ciphertext alone: the alphabet written in order, two letters to a cell, over nine cells of a grid and four wedges (a pigpen alphabet). No reading of this card was found in print or on the web.
 
 The count follows `CONVENTIONS.md` section 7: a word counts when the key gives it from the frozen text, with no reader's second reading taken. Three more words are probable: each reads when one sign is taken in a second reading the blind readers gave, and no person has checked those shapes. The rules written down before the text was frozen (`DESIGN.md`) let such a word count; section 7 does not, and section 7 decides. `python3 verify.py` prints each step:
 

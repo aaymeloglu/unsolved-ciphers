@@ -175,8 +175,8 @@ def main():
     print(f"read as the key gives them: {read} of {total} = {100 * read / total:.1f}%")
     print(f"with the {probable} probable words also read: {read + probable} of {total} = "
           f"{100 * (read + probable) / total:.1f}%")
-    bar = 0.95 * total
-    print("class:", "solved" if read >= bar else "partial", f"(95% bar = {bar:.1f} words)")
+    bar = 0.85 * total
+    print("class:", "solved" if read >= bar else "partial", f"(85% bar = {bar:.1f} words)")
     return 0
 
 

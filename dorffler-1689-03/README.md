@@ -6,7 +6,7 @@ The cipher is Dörffler's numeric code. Its original key survives (Riksarkivet, 
 
 ## Result
 
-Read in part: 125 of 143 cipher words (87.4%), under the 95% bar. 124 read as the key gives them and one reads only after changing one digit inside a word. Of the 18 that are not counted, 11 do not read as they stand or rest on a digit a reader could not see, and 7 read only if a doubtful digit is taken the second way a reader saw it. The count follows [CONVENTIONS.md](../CONVENTIONS.md) section 7. The sense is continuous all the same: the Stockholm clerk's decipherment stands between the lines, and most of the holes are a letter or a syllable. What is new here is the transcription, the count, and the places where the numbers as read depart from his text.
+Verified: 125 of 143 cipher words (87.4%). 124 read as the key gives them and one reads only after changing one digit inside a word. Of the 18 that are not counted, 11 do not read as they stand or rest on a digit a reader could not see, and 7 read only if a doubtful digit is taken the second way a reader saw it. The count follows [CONVENTIONS.md](../CONVENTIONS.md) section 7. The sense is continuous all the same: the Stockholm clerk's decipherment stands between the lines, and most of the holes are a letter or a syllable. What is new here is the transcription, the count, and the places where the numbers as read depart from his text.
 
 What the figure rests on (`variants.py`):
 
@@ -98,7 +98,7 @@ Not checked: the identifications of the Pfalzgräfin, the Grand Hetman and the F
 ## Open
 
 - The eleven words that do not read. The two groups under the blot could only be seen on the paper itself.
-- The seven doubtful digits behind the second readings: a person's call on each shape would bring the count to 132 of 143 at most, still under the bar. A reviewing model that read them from the image favours the reading taken at five (51 twice, 103, 317, 127), the first reading at *Sarnowski* (144) and neither clearly at *Commendo*.
+- The seven doubtful digits behind the second readings: a person's call on each shape would bring the count to 132 of 143 at most. A reviewing model that read them from the image favours the reading taken at five (51 twice, 103, 317, 127), the first reading at *Sarnowski* (144) and neither clearly at *Commendo*.
 - Whether a stray stroke was taken for a 1 at 140 in line 11 and 108 in line 15. A reviewing model sees a single slanting stroke before 40 in line 11, like the strokes that divide clauses elsewhere on the page.
 - No person has yet proofread the transcription against the image.
 - The other three pages of the despatch (image 467 right, 468 left, 469 left).

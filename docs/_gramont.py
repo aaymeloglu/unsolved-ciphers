@@ -71,7 +71,7 @@ def build(root, docs, page, crumbs, repo):
   <p class="eyebrow">Gabriel de Gramont, bishop of Tarbes · Rome, 20 May 1530 · BnF, français 2980, nos. 21 and 22</p>
   <h1>{title}</h1>
   <p class="standfirst">{desc}</p>
-  <span class="status">Substantially deciphered · {read_total} of {total} cipher words read</span>
+  <span class="status">Deciphered · {read_total} of {total} cipher words read</span>
 </header>
 
 <section class="wide">

@@ -113,7 +113,7 @@ def build(root, docs, page, crumbs, repo):
 
     body = f"""{crumbs.format(f'<a href="{repo}/tree/main/vande-perre-1653">write-up and files</a>')}
 <header class="masthead">
-  <p class="eyebrow">Deciphered · two fragments open · 19 September 2026</p>
+  <p class="eyebrow">Substantially deciphered · two fragments open · 19 September 2026</p>
   <h1>Vande Perre to de Bruyne, 1653</h1>
   <p class="standfirst">Paulus van de Perre, the Dutch ambassador in London during the peace talks of 1653, wrote to the pensionary of Zeeland with his most sensitive words in cipher. Thurloe’s office intercepted the letters and translated them, leaving the ciphered words as numbers, and Birch printed them that way in 1742. The cipher covers short phrases using a 22-letter alphabetical substitution, printed groups read as <em>ee</em>, and word codes. The alphabet was recovered from the printed digits; contemporary English glosses supply the code meanings.</p>
 </header>

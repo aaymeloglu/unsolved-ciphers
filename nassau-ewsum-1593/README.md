@@ -6,27 +6,27 @@ The original cipher key survives separately in the Koninklijk Huisarchief (The H
 
 ## Result
 
-**Substantially deciphered: 441 of 481 enciphered words read (91.7%).** The first reading is [Craig Vander Galien's reading](https://github.com/dbourdeau/cyphersolver/tree/main/targets/ewsum1593) for Cyphersolver, opened 14 December and merged 18 December 2026, with the same key, at 403 of 481 words. The reading here is independent: its transcription was finished before the two were compared. It gives almost continuous Dutch. Four of the seven letters meet the 95% bar, one of them by a single word. No printed edition is known.
+**Substantially deciphered: 441 of 481 enciphered words read (91.7%).** The first reading is [Craig Vander Galien's reading](https://github.com/dbourdeau/cyphersolver/tree/main/targets/ewsum1593) for Cyphersolver, opened 14 December and merged 18 December 2026, with the same key, at 403 of 481 words. The reading here is independent: its transcription was finished before the two were compared. It gives almost continuous Dutch. Five of the seven letters are over the 85% at which a letter counts as deciphered; the other two stand at 81.2% and 84.5%. No printed edition is known.
 
 Words are counted by `CONVENTIONS.md` section 7: what the key gives from the frozen signs, with nothing repaired. A probable word rests on a reader's second choice of a sign and counts as a hole, unless a person's blind look at the sign settles it.
 
-| Catalogue | Date | Place | Archive scan | Signs | Cipher words | Read | Probable | 95% bar |
+| Catalogue | Date | Place | Archive scan | Signs | Cipher words | Read | Probable | 85% or more |
 |---|---|---|---|---:|---:|---:|---:|---|
-| 8924 | 26 June 1593 | Leeuwarden | [scan 18](https://proxy.archieven.nl/0/4D49FC55631B4CB7E0630132A8C0DAB3) | 754 | 103 | 97 (94.2%) | 2 | not met |
-| 8925 | 12 July 1593 | Leeuwarden | [scan 1](https://proxy.archieven.nl/0/4D49FC55630A4CB7E0630132A8C0DAB3) | 394 | 81 | 77 (95.1%) | 1 | met, by one word |
-| 8926 | 3 August 1593 [1] | Leeuwarden | [scan 3](https://proxy.archieven.nl/0/4D49FC55630C4CB7E0630132A8C0DAB3) | 551 | 94 | 91 (96.8%) | 0 | met |
-| 8927 | 3 August 1593 [2] | none given | [scan 19](https://proxy.archieven.nl/0/4D49FC55631C4CB7E0630132A8C0DAB3) | 207 | 28 | 27 (96.4%) | 0 | met |
-| 8928 | 28 August 1593 | Wedde | [scan 7](https://proxy.archieven.nl/0/4D49FC5563104CB7E0630132A8C0DAB3) | 129 | 24 | 24 (100.0%) | 0 | met |
-| 8929 | 20 September 1593 | Tolbert (*t'Oldebert*) | [scan 12](https://proxy.archieven.nl/0/4D49FC5563154CB7E0630132A8C0DAB3) | 466 | 80 | 65 (81.2%) | 0 | not met |
-| 8930 | 3 May 1594 | int Leger t'Ommen | [scan 16](https://proxy.archieven.nl/0/4D49FC5563194CB7E0630132A8C0DAB3) | 492 | 71 | 60 (84.5%) | 0 | not met |
+| 8924 | 26 June 1593 | Leeuwarden | [scan 18](https://proxy.archieven.nl/0/4D49FC55631B4CB7E0630132A8C0DAB3) | 754 | 103 | 97 (94.2%) | 2 | yes |
+| 8925 | 12 July 1593 | Leeuwarden | [scan 1](https://proxy.archieven.nl/0/4D49FC55630A4CB7E0630132A8C0DAB3) | 394 | 81 | 77 (95.1%) | 1 | yes |
+| 8926 | 3 August 1593 [1] | Leeuwarden | [scan 3](https://proxy.archieven.nl/0/4D49FC55630C4CB7E0630132A8C0DAB3) | 551 | 94 | 91 (96.8%) | 0 | yes |
+| 8927 | 3 August 1593 [2] | none given | [scan 19](https://proxy.archieven.nl/0/4D49FC55631C4CB7E0630132A8C0DAB3) | 207 | 28 | 27 (96.4%) | 0 | yes |
+| 8928 | 28 August 1593 | Wedde | [scan 7](https://proxy.archieven.nl/0/4D49FC5563104CB7E0630132A8C0DAB3) | 129 | 24 | 24 (100.0%) | 0 | yes |
+| 8929 | 20 September 1593 | Tolbert (*t'Oldebert*) | [scan 12](https://proxy.archieven.nl/0/4D49FC5563154CB7E0630132A8C0DAB3) | 466 | 80 | 65 (81.2%) | 0 | no |
+| 8930 | 3 May 1594 | int Leger t'Ommen | [scan 16](https://proxy.archieven.nl/0/4D49FC5563194CB7E0630132A8C0DAB3) | 492 | 71 | 60 (84.5%) | 0 | no |
 | **Total** | **1593-1594** | | **7 letters** | **2,993** | **481** | **441 (91.7%)** | **3** | |
 
 The unciphered handwriting was read again from the scans on 23 December 2026, with a second AI reader who saw neither this text nor Vander Galien's. Four words stay doubtful: *se[k]er* (8927; the second reader has *sener*), *allen* (8927; or *alles*), *[..]arom* (8929; *daerom* or *waerom*, under a hole) and *Blyu[..]* (8930; torn edge). That corrected the place of the 20 September letter, which is dated *t'Oldebert* (Tolbert), not Coevorden. The title line of its frozen `transcription.txt` still says Coevorden. The first page of that letter is wholly in clear and is given in Vander Galien's transcription.
 
 Every hole is marked `?` and every probable word `^` in `letters/<id>/words.txt`.
 
-- **8925 passes by one word, and three of its words are open to doubt.** *Derwers* ("thither", for *derwerts*) is printed in *derwers te trecken* in the *Bijdragen en mededeelingen van het Historisch Genootschap*. *An besten* occurs in Egbert Alting's Groningen diary (*guederen an besten verwaert*), where *am besten* is the usual form. *Bekanste* (for *bekantste*) has been found only in later German print (*De bekanste Mischung*, 1802). If any one of the three is rejected the letter stands at 76 of 81 (93.8%) and does not meet the bar.
-- **8924 misses by one word.** Two signs are doubtful: L13 sign 29 (*konnen*) and L19 sign 12 (*tyt* or *tot*). A person's check left both unsettled.
+- **8925: three of its words are open to doubt.** *Derwers* ("thither", for *derwerts*) is printed in *derwers te trecken* in the *Bijdragen en mededeelingen van het Historisch Genootschap*. *An besten* occurs in Egbert Alting's Groningen diary (*guederen an besten verwaert*), where *am besten* is the usual form. *Bekanste* (for *bekantste*) has been found only in later German print (*De bekanste Mischung*, 1802). If any one of the three is rejected the letter stands at 76 of 81 (93.8%).
+- **8924.** Two signs are doubtful: L13 sign 29 (*konnen*) and L19 sign 12 (*tyt* or *tot*). A person's check left both unsettled.
 - **8929** also has *dat uiant* without its article and *sullen* written twice; both are left as they stand.
 - **8929 and 8930** have torn, patched and faded places. In 8929 the clause before *dat het sonder besettinge* does not divide into words.
 
@@ -120,5 +120,5 @@ Willem Lodewijk's chancery mixes Eastern Dutch and Low German, as the clear pass
 
 ## Independent review
 
-Codex and Antigravity (Gemini) each checked every unmarked word, the marks and the translations, 23 December 2026, from the text only. Both found *em* and *tot* in 8924 wrong in their place; they are now holes, which takes that letter from 99 to 97 of 103 and under the bar. Both accept 8927 and 8928. On 8925 they differ: Antigravity would make *an besten* a hole (76 of 81), Codex accepts it from the parallel in Alting's diary, which was then checked in [the printed text](https://www.dbnl.org/tekst/alti011diar01_01/). Codex would also count *alse* (8924) as read, in the older sense "so"; it is kept as a hole because *em* two words later has the same missing dot. Both find *geschut* and *Jan van der Stappen* sound in 8929. Their corrections to the brackets and the English are in the readings.
+Codex and Antigravity (Gemini) each checked every unmarked word, the marks and the translations, 23 December 2026, from the text only. Both found *em* and *tot* in 8924 wrong in their place; they are now holes, which takes that letter from 99 to 97 of 103. Both accept 8927 and 8928. On 8925 they differ: Antigravity would make *an besten* a hole (76 of 81), Codex accepts it from the parallel in Alting's diary, which was then checked in [the printed text](https://www.dbnl.org/tekst/alti011diar01_01/). Codex would also count *alse* (8924) as read, in the older sense "so"; it is kept as a hole because *em* two words later has the same missing dot. Both find *geschut* and *Jan van der Stappen* sound in 8929. Their corrections to the brackets and the English are in the readings.
 

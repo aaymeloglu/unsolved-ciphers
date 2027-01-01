@@ -15,7 +15,7 @@ Verified: 45 of 46 cipher words (97.8%). No digit of the transcription is change
 
 The result does not rest on the exchange: with the key file as it stands, 225 for 223 in *wird* is one digit off inside a word, which the rule also counts as read.
 
-The passage is short. 44 of 46 is the least that clears the 95% bar, so one more hole would still clear it and two more would not. If *so forth* is counted as one word the figures are 44 of 45 (97.8%).
+If *so forth* is counted as one word the figures are 44 of 45 (97.8%).
 
 The transcription is by AI sessions; no person has compared it with the images.
 

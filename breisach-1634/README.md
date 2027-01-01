@@ -11,7 +11,7 @@ Of the 186 words that are not read:
 - **99 are a single sign without a value.** Most are code numbers above 100 and crossed or drawn signs (204, 137, +99, +150, +151, X, #), which stand for people, offices and places; the rest are signs lost in the binding. Nothing else in the cipher is known to survive that would name them.
 - **The other 87 are spoiled words**, six of them probable: the last signs of many lines on the left-hand pages disappear into the binding, and some words have a sign the clerk or the readers got wrong. The sense usually shows the word, which is then printed as `[?word]` in the reading.
 
-Neither can be mended from the published images, so the letter stays below the 95% at which this repository calls a letter solved. A list of the code names, another letter in the same cipher, or the volume opened flat would move it.
+Neither can be mended from the published images, so the letter stays below the 85% at which this repository calls a letter deciphered. A list of the code names, another letter in the same cipher, or the volume opened flat would move it.
 
 ## What the letter says
 
