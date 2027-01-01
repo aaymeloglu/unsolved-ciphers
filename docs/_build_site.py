@@ -27,6 +27,7 @@ from _milan1494 import build as build_milan1494
 from _moray import build as build_moray
 from _nassau_ewsum import build as build_nassau_ewsum
 from _parts import CRUMBS, SKIP, region
+from _sforza import build as build_sforza
 from _vandeperre import build as build_vandeperre
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -346,7 +347,7 @@ def index():
 </header>
 
 <section class="ledger">
-  <p class="legend"><span class="pill solved">Deciphered</span> 6 <span class="pill substantial">Substantially deciphered</span> 10 <span class="pill partial">Partial</span> 6 <span class="pill open">Open</span> 2</p>
+  <p class="legend"><span class="pill solved">Deciphered</span> 7 <span class="pill substantial">Substantially deciphered</span> 10 <span class="pill partial">Partial</span> 6 <span class="pill open">Open</span> 2</p>
   <table class="ciphers">
     <thead><tr><th class="sortable"><button type="button" class="sort" data-key="year">Year</button></th><th>Cipher</th><th class="sortable" aria-sort="ascending"><button type="button" class="sort" data-key="status">Status</button></th><th>What it says</th><th>Read</th></tr></thead>
     <tbody>
@@ -356,6 +357,13 @@ def index():
         <td class="st"><span class="pill solved">Deciphered</span></td>
         <td class="sum">Ordered to dismantle five castles, Bernardo questions whether Chianni can be relieved and whether his soldiers are really to plunder the inhabitants. A glossed December letter supplies values for 294 of the 339 cipher signs.</td>
         <td class="links"><a href="lorenzana-reading.html">Italian, English and cipher signs</a> · <a href="{REPO}/tree/main/lorenzana-1432">Key and verification</a>.</td>
+      </tr>
+      <tr class="solved">
+        <td class="yr">1479?</td>
+        <td class="name"><a href="sforza-reading.html">Prospero da Camogli slips away</a><span class="where">An unnamed agent to an unnamed lord, 22 April · Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597, no. 130</span></td>
+        <td class="st"><span class="pill solved">Deciphered</span><span class="note">270 of 298 cipher words; the key was worked out from this letter alone</span></td>
+        <td class="sum">A diplomat has gone off against the emperor’s will and is expected in France, full of bitter words. The ambassador there is to discredit him before he arrives. A plot is afoot to split a league and punish its members one by one. Ten signs for names and titles are still open.</td>
+        <td class="links"><a href="sforza-reading.html">Italian and English</a> · <a href="{REPO}/tree/main/sforza-r5430">Write-up, transcription and key</a>.</td>
       </tr>
       <tr class="solved">
         <td class="yr">1513</td>
@@ -760,6 +768,7 @@ if __name__ == "__main__":
     build_nassau_ewsum(ROOT, DOCS, page, CRUMBS, REPO)
     build_gramont(ROOT, DOCS, page, CRUMBS, REPO)
     build_breisach(ROOT, DOCS, page, CRUMBS, REPO)
+    build_sforza(ROOT, DOCS, page, CRUMBS, REPO)
     index()
     (DOCS / ".nojekyll").write_text("")
     print("built", ", ".join(sorted(p.name for p in DOCS.glob("*.html"))))

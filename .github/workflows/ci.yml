@@ -50,6 +50,7 @@ jobs:
       - run: uv run python chicherin-1919-316/verify.py
       - run: uv run python gramont-1530/verify.py
       - run: uv run python breisach-1634/verify.py
+      - run: uv run python sforza-r5430/verify.py
       - run: uv run python mendoza-1581/verify.py
       - run: uv run python mendoza-1582/verify.py
       - run: uv run python tamez-1920/verify.py
