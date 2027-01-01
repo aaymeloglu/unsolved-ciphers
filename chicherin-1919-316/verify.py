@@ -243,7 +243,7 @@ def main():
     print(f"counted ({names}): {tot['read']} of {tot['words']} words read = {100 * tot['read'] / tot['words']:.1f}%; "
           f"with the {tot['probable']} probable words {tot['read'] + tot['probable']} "
           f"= {100 * (tot['read'] + tot['probable']) / tot['words']:.1f}%")
-    print("class:", "solved" if tot["read"] >= 0.95 * tot["words"] else "partial")
+    print("class:", "solved" if tot["read"] >= 0.85 * tot["words"] else "partial")
     return 0
 
 

@@ -21,7 +21,7 @@ Two things the figure rests on:
 
 What the image does and does not show about the sign: it is as dark as the numbers, but its strokes are finer than theirs. A pale thin line, like those the hand between the lines draws elsewhere on the page, runs through it, and that hand's words stop before it and go on after it. Which was drawn first the image does not show. The sign may be the writer's own mark of insertion, or a mark the decipherer at Stockholm made where the marginal groups came in. No second hash stands beside the marginal groups, only the bar. That the sign refers to them is an inference.
 
-Read in the order of the page, the groups fall inside *dem* (*de von Posen m Woywoden*). The count fixed beforehand took *de* and *m* as the two words that do not read: 49 of 51 (`margin_as_written.py`). The rule asks for a word "in its place in the sentence", and by that *von* and *Posen* do not count either: 47 of 51, under the bar. Both reviewers count it so. The page is therefore read in full if the four groups belong after 157, and read in part if they do not.
+Read in the order of the page, the groups fall inside *dem* (*de von Posen m Woywoden*). The count fixed beforehand took *de* and *m* as the two words that do not read: 49 of 51 (`margin_as_written.py`). The rule asks for a word "in its place in the sentence", and by that *von* and *Posen* do not count either: 47 of 51 (92.2%). Both reviewers count it so. Wherever the four groups belong, the page is over 85%.
 
 **The key.** 223 occurs once (*wie*) and 225 twice (*wird*, 225.17). The exchange is not made for this page: it was found on the 1683 page and checked there against every use of the two codes in the four volumes.
 

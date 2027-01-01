@@ -84,4 +84,4 @@ print(f"  with the three probable words:             {b} of {total} ({100*b/tota
 print(f"  if herzhaften is allowed (no dot at 4.11): {b2} of {total} ({100*b2/total:.1f}%)   <- most DESIGN.md allows")
 print(f"  if the three marks are not letters:        {c} of {total} ({100*c/total:.1f}%)")
 print(f"  if schreibe (b for h, a struck sign) too:  {d} of {total} ({100*d/total:.1f}%)")
-print(f"  never counted: {counts['hole']} (ohne written one; Kutt). Bar is 95%: not met.")
+print(f"  never counted: {counts['hole']} (ohne written one; Kutt). The bar for deciphered is 85%: not met.")

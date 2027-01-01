@@ -93,10 +93,17 @@ rule changes, change this section and recount; do not keep a second, looser coun
   and the corrected groups spell the whole word. A group that is a whole word by itself does not
   qualify: 123 for 223 (*wie*) is a hole, 112 for 212 (*vor*) inside *vorgekommen* is read. Slips
   are listed, marked in the reading, and never applied to the transcription.
-- **Bar.** A text is `solved` in the tracker and "Deciphered" on the index at 95% of words read
-  or more. A text of fewer than 40 cipher words meets the bar with at most two holes, and the
-  README says the floor was used. Under that it is `partial`; the index pill is "Substantially deciphered" when the
-  sense is continuous and "Partial" when only passages read. The README gives the count with
+- **Bars.** Both need continuous sense, and each letter is measured on its own: a row or folder with
+  several letters takes the label of its weakest.
+
+  | Words read | Tracker | Index |
+  |---|---|---|
+  | 85% or more | `solved` | "Deciphered" |
+  | 50% to under 85% | `partial` | "Substantially deciphered" |
+  | under 50%, or only passages read | `partial` | "Partial" |
+
+  These are ten points above Cyphersolver's own (75% read, 40% read in part, since 1 January 2027).
+  Submit there by theirs. Notes written before January 2027 may cite the earlier bar of 95%. The README gives the count with
   slips and without, and names anything the figure depends on (a key correction, a digit in a fold).
 - **Verified, not deciphered.** If a full decipherment of the same text already existed (the
   recipient's clerk between the lines, a printed edition, another project), the tracker says

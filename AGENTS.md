@@ -4,8 +4,9 @@ Attempts on historical ciphers, done by LLM agents (Claude Code, Codex, Gemini) 
 the work. This is the only instruction file. The rest of what you need is in the repo:
 
 - `CONVENTIONS.md`: evidence grades, matched controls, printed-edition checks and, in section 7, the
-  word-counting rule and the 95% bar. It is Cyphersolver's rule: never count more loosely or more
-  strictly than they do.
+  word-counting rule and the bars (85% deciphered, 50% substantially deciphered). The counting is
+  Cyphersolver's: never count words more loosely or more strictly than they do. The bars are ours, ten
+  points above theirs.
 - `TARGETS.md`: status and next step for every target touched. `CATALOGUE.md` section 5: the
   DECODE/BNE/PARES lead queue (refresh with `catalogue/upstream_status.py` before choosing from it).
 - `cipherkit/README.md`: the shared solver, corpus, transcription and key-verification package.
@@ -16,8 +17,8 @@ on a text: "Reading a text" and "Review". Changing `docs/` or anything a page pr
 ## What counts as success
 
 [Cyphersolver](https://github.com/dbourdeau/cyphersolver) (`dbourdeau/cyphersolver`, "upstream" below) is
-the shared ledger for this field. The best outcome is a complete reading, 95% of cipher words, of a text
-nobody has read. Its headline figures are separate, so say which one a target would move:
+the shared ledger for this field. The best outcome is a text nobody has read, deciphered: 85% of cipher
+words here, 75% there. Its headline figures are separate, so say which one a target would move:
 
 | Upstream figure | What moves it |
 |---|---|
@@ -70,7 +71,7 @@ bar. Work through these in order, before transcribing anything.
    message, and rebuilding a lost key from the decipherment can count as a key.
 3. **What is the ceiling?** Look at the images and at how similar texts have done:
    - *Results so far.* `outcome.texts[].read_share` in upstream's `targets/*/profile.json`, for the same
-     cipher system, hand or archive series. If none has reached 95%, assume this one will not either
+     cipher system, hand or archive series. If none has reached 85%, assume this one will not either
      unless you can name what is different about it.
    - *Damage.* Missing groups, a binding fold, and copying or reception errors are holes that no skill
      removes. One wrong letter costs a whole word, so 9% wrong letters loses about half the words. In a
@@ -203,9 +204,9 @@ added to that folder. Follow a recently accepted target for the layout; `NOTES.m
 
 - Run `docs/_check_profile.py`, `docs/_check_writeup.py` and `docs/_check_reading.py` on the folder. Paste
   the real last line of the third, and never repunctuate to improve it.
-- They publish a partial when every remaining gap is blocked from outside, at any share. With gaps that
-  can still be worked, it needs 80% of words and more (their README, "Read in part, open avenues"), so
-  finish those first. A text that does not yet form sentences goes in as "decoded, not read", uncounted.
+- Since 1 January 2027 they call a text read at 75% of its words and read in part at 40%, both only if it
+  forms sentences. Under 40%, or without sentences, it goes in as "decoded, not read", uncounted. A gap
+  that can still be worked may stay open in a partial, with its next step written down.
 - Leave `catalogue.json`, `research/leads.json`, generated site files and `reading_review` alone. To get an
   already-solved entry off their open list, file an issue.
 - Every push emails the maintainers: finish first, and answer a review in one push. Afterwards link the
@@ -253,7 +254,7 @@ audit files and Git, and replace an obsolete claim everywhere it appears.
 Before publishing, read every sentence, including text printed from data files (`apparatus.json`,
 `repairs.json`, `passages.json`, TSV notes, key `basis` strings, README sections). Cut or reword:
 
-- **Protocol jargon:** "held-out", "frozen", "the 95% bar", "matched control", "holes", bare grade letters.
+- **Protocol jargon:** "held-out", "frozen", "the 85% bar", "matched control", "holes", bare grade letters.
   Say what was done and what it showed ("tried on a printed letter, the method agreed at 84%").
 - **Unprompted denials and repeated caveats:** "no claim of a first decipherment", "coverage is not verified
   accuracy". State each limit once.

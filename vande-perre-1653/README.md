@@ -1,6 +1,9 @@
 # Vande Perre to de Bruyne, 1653: the Dutch cipher in Thurloe
 
-**Alphabet recovered; five letters substantially read, two short fragments unresolved.**
+**Substantially deciphered: the alphabet is recovered and five letters read, with two short fragments unresolved.**
+By [Cyphersolver's count](https://github.com/dbourdeau/cyphersolver/tree/main/targets/vandeperre1653) about 44 of the 61
+cipher words (72%) read as the key gives them; most of the others have a
+misprinted digit or two.
 Evidence reviewed 19 September 2026. The verified outbound inventory has **20 runs and 322
 printed groups: 304 S, 5 C, 13 I** after the explicit repairs. These are token mapping grades,
 not percentages of securely understood meaning: the unresolved strings also contain S letters.
