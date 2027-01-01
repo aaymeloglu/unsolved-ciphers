@@ -1,6 +1,8 @@
-# Genoa, 23 December 1581 (Estado 1414, no. 177)
+# Genoa, 23 December 1580 (Estado 1414, no. 177)
 
-The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç* and *ñ* added. **Bold** words do not read as the key gives them; the word the sense wants follows in brackets, and a bold word in brackets alone is a code whose meaning comes from the clerk's decipherment. Clear text is in italics, loosely read or summarised, and is not part of the count. No decipherment by a clerk was found.
+The spelling is the cipher's, with punctuation, capitals, accents, *v*, *j*, *ç* and *ñ* added. **Bold** words do not read as the key gives them; the word the sense wants follows in brackets, and a bold word in brackets alone is a code whose meaning comes from the clerk's decipherment. Clear text is in italics, loosely read or summarised, and is not part of the count. The clerk's decipherment is with the original of this letter, no. 192 of Estado 1413.
+
+This copy, marked as the triplicate, is dated 1581 by a slip. The original and the duplicate, [no. 237](../../mendoza-1580/1413-237/reading.md) of Estado 1413, have 1580, and were received at Elvas in January and February 1581.
 
 > *[On the bandits of the Pria, taken by the Signoria's commissioner, and on Mendoza's services.]*
 >
