@@ -51,7 +51,9 @@ def library() -> ctypes.CDLL:
             if os.path.exists(tmp):
                 os.remove(tmp)
     lib = ctypes.CDLL(path)
-    ints, floats, doubles = (ctypes.POINTER(t) for t in (ctypes.c_int, ctypes.c_float, ctypes.c_double))
+    ints, floats, doubles, octets = (
+        ctypes.POINTER(t) for t in (ctypes.c_int, ctypes.c_float, ctypes.c_double, ctypes.c_uint8)
+    )
     lib.homophonic_solve.argtypes = [
         ctypes.c_int, ctypes.c_int, ctypes.c_int, ints, floats, ints, ints, ctypes.c_int, ctypes.c_int,
         ctypes.c_double, ctypes.c_double, ctypes.c_uint64, ints, doubles,
@@ -59,5 +61,10 @@ def library() -> ctypes.CDLL:
     lib.homophonic_solve.restype = ctypes.c_int
     lib.shifted_solve.argtypes = [ctypes.c_int] * 4 + [ints, floats, ints, ints, ints, ctypes.c_int, ints, doubles]
     lib.shifted_solve.restype = ctypes.c_int
+    lib.syllabic_solve.argtypes = [ctypes.c_int] * 3 + [ints, octets, ints, ints, ints, ctypes.c_int, ctypes.c_int]
+    lib.syllabic_solve.argtypes += [ctypes.c_double, ctypes.c_double, ctypes.c_uint64, ints, doubles]
+    lib.syllabic_solve.restype = ctypes.c_int
+    lib.unit_table.argtypes = [ctypes.c_int, ctypes.c_long, ints, ctypes.c_double, octets]
+    lib.unit_table.restype = ctypes.c_int
     _lib = lib
     return lib
