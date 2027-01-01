@@ -51,7 +51,7 @@ As a check, 38% of the letters fall in Spanish words of five letters or more. Si
 
 Two AI readers took the numbers from enlarged strips without seeing the key, each other's work or the published transcription; a third read the 108 lines where they differed. The two agree on 94 to 97% of the signs, page by page. Their files are in [`readers/`](readers). [`transcription.txt`](transcription.txt) takes the majority and keeps the other readings after a slash. It was fixed before the words were counted, but not before the key was known: words in clear, and lines where all three differed, were settled by eye from the image by someone who had the key.
 
-The seven places where a second reading was taken are in [`edits.tsv`](edits.tsv); the words that rest on them are probable or holes, never read. Two are weak on the image: 698-04 (38 for 31, *esto*) and 703-22 (13 for 12, *lo*). Every hole is marked `?` in [`words.txt`](words.txt).
+The seven places where a second reading was taken are in [`edits.tsv`](edits.tsv); the words that rest on them are probable or holes, never read. Two are weak on the image: 698-04 (38 for 31, *esto*) and 703-22 (13 for 12, *lo*). Every hole is marked `?` in [`words.txt`](words.txt). The 52 holes whose signs are all present were compared once more with the scans on 31 December 2026, and the figures stand.
 
 - 697-12 has *fe* (81) where the sense wants *que* (81 with a mark). It counts as a hole.
 - 698-06: *utiles*, after *fuera las bocas* at the end of the line before. The idiom is *bocas inútiles*, and the sign for *in* would have stood in the binding. It counts as a hole.
