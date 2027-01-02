@@ -361,7 +361,7 @@ def index():
       <tr class="solved">
         <td class="yr">1479</td>
         <td class="name"><a href="sforza-reading.html">Milan’s man at the emperor’s court</a><span class="where">Six letters from an unnamed agent in Graz to the rulers of Milan and Cicco Simonetta, 16 March to 22 April 1479 · Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597, nos. 125 to 130</span></td>
-        <td class="st"><span class="pill solved">Deciphered</span><span class="note">3,245 of 3,411 cipher words; the key was worked out from the last letter alone</span></td>
+        <td class="st"><span class="pill solved">Deciphered</span><span class="note">3,245 of 3,411 cipher words; the key was worked out from the last letter alone; first key and partial readings by Prabal Gupta</span></td>
         <td class="sum">The pope’s envoys press the emperor Frederick III to give Milan to the king of Naples, and Prospero da Camogli urges him to lend his banners to the Swiss. He refuses them all. The pope’s own legate secretly helps Milan. Prospero then slips away towards France, where he must be discredited before he arrives.</td>
         <td class="links"><a href="sforza-reading.html">Italian and English</a> · <a href="{REPO}/tree/main/sforza-r5430">Write-up, transcriptions and key</a>.</td>
       </tr>

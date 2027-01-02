@@ -42,7 +42,7 @@ def build(root, docs, page, crumbs, repo):
   <p class="eyebrow">An unnamed agent to the rulers of Milan and Cicco Simonetta · Graz, 16 March to 22 April 1479 · Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597, nos. 125 to 130</p>
   <h1>{title}</h1>
   <p class="standfirst">{desc}</p>
-  <span class="status">Deciphered · 3,245 of 3,411 cipher words read</span>
+  <span class="status">Deciphered · 3,245 of 3,411 cipher words read · first key and partial readings by Prabal Gupta</span>
 </header>
 
 <section class="wide">
@@ -58,6 +58,7 @@ def build(root, docs, page, crumbs, repo):
 <section class="wide">
   <h2>The cipher</h2>
   <p>Each letter of the alphabet has between one and six signs, many of them like Greek letters, and the words run together without a break. No key is known. The values were worked out from the last letter alone, by looking for the alphabet that turns its 1,277 signs into the most natural Italian. The same alphabet then read the other five. Each of those, solved on its own, gives almost the same alphabet again.</p>
+  <p>Prabal Gupta was the first to break this cipher. He published <a href="https://github.com/prabal-rje/branicki-1757/tree/main/sforza-1597">a key and partial readings of all six letters</a> in November 2026. The key here was found separately.</p>
   <p><a href="{source}">Key, transcriptions and full notes</a></p>
 </section>"""
     (docs / "sforza-reading.html").write_text(page(title, desc, body))
