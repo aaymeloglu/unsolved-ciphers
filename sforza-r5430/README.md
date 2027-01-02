@@ -2,6 +2,8 @@
 
 **Deciphered, 1 January 2027: 3,245 of 3,411 cipher words (95.1%).** A man who calls himself a subject of Savoy reports from Graz to the rulers of Milan and to their first secretary, Cicco Simonetta. The pope and the king of Naples are at war with Milan's allies, and the Swiss threaten it from the north. The pope's envoys have come to turn the emperor Frederick III against Milan, and the agent works to stop them. The letters are in Italian with passages in Latin. The key was worked out from the last letter alone, without a key sheet, and then read the other five.
 
+**First key and partial readings: Prabal Gupta**, who [published them](https://github.com/prabal-rje/branicki-1757/tree/main/sforza-1597) for all six letters on 13 November 2026, from the ciphertext alone. See [Earlier work](#earlier-work).
+
 Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 nos. 125 to 130; Cyphersolver catalogue 2399. 14,930 signs, without word division. The images are on DECODE with a login, may not be shared and are not here. The transcriptions are ours.
 
 | Letter | Date | To | Cipher words | Read | |
@@ -82,6 +84,8 @@ The key was found from no. 130. Two copies of it were made separately before any
 Gemini 4 Neon (an AI model, through `agy`) compared fourteen rows of nos. 125 to 129 with the images, 1,161 signs, and disputed six. Two were changed: in no. 125 row 37 the sign before the tear is *s* and two signs are lost (*es[er]*), and in no. 129 row 7 a wave read as *n* is now a hole. It sees *m* and *o* at the end of no. 126 row 21, where the copy has *u* and *e* (*guere*); the faint stem and the sense keep *guere*. Two smaller doubts changed nothing. It applied the key by hand to fifteen rows and got the reading each time. It checked the English of all six letters against the Italian, which was then corrected in more than thirty places. Among them are *opera non innimicorum* (the work of people who are no enemies, not of enemies), *venendo da* (coming to the emperor, not from him) and *per esermi già monstrato alieno* (the writer, not Prospero, had shown himself an outsider). It did not compare the other rows of those five letters with the image. In no. 130 five rows had been compared in an earlier review, and no wrong sign was found.
 
 ## Earlier work
+
+[Prabal Gupta](https://github.com/prabal-rje/branicki-1757/tree/main/sforza-1597) broke this cipher first. On 13 November 2026 he published one key for the six letters, recovered from the ciphertext alone, with passages of each in Italian and English. His text gives a letter for 87.1% of the signs. The Cyphersolver maintainers compared his decode of no. 130 with ours: of the 1,100 letters it shows, 916 stand in the same order here. His work was not used for the key or the readings in this folder. Our search for earlier work missed it, and the maintainers pointed it out.
 
 Cyphersolver's catalogue 2399 had the six letters as unread, and notes that no key sheet in the same box uses these signs. On 1 January 2027 names and phrases from the letters were searched in Google Books and the Internet Archive, and inside *Ticino ducale*, the edition that prints Milanese state papers on the Swiss for these months; none of the six was found. The text of no. 130 was also searched in Mandrot's *Dépêches* (vols. 1 to 3), Gingins-la-Sarra's *Dépêches* (two vols.) and Schlecht's *Andrea Zamometić*. The *Calendar of State Papers, Milan* was not searched, nor the key register Albertoni 97 in Cremona.
 
